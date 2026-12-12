@@ -1,0 +1,15 @@
+{
+ "name": "Oaklane Gym",
+ "short_name": "Oaklane Gym",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#0a0c0e",
+ "theme_color": "#0a0c0e",
+ "icons": [
+  {
+   "src": "/assets/logo-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
