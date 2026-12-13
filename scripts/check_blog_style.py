@@ -20,6 +20,8 @@ class Page(HTMLParser):
         a = dict(attrs)
         if tag == "link" and a.get("rel", "").lower() == "stylesheet" and a.get("href") == STYLE_URL:
             self.shared_styles += 1
+        elif tag == "link" and a.get("rel", "").lower() == "stylesheet" and not a.get("href", "").startswith("https://fonts.googleapis.com/"):
+            self.prohibited.append("dodatkowy arkusz stylów")
         if tag == "style" or "style" in a:
             self.prohibited.append("własne style w HTML")
         if tag == "a" and a.get("href") == "/#form":
