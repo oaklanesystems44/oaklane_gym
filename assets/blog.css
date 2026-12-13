@@ -296,4 +296,6 @@ button, input, textarea { font: inherit; }
 .callout { border-color:rgba(170,186,198,.26); background:rgba(92,160,166,.07); }
 .article-cta { background:linear-gradient(135deg,rgba(92,160,166,.12),rgba(170,186,198,.04)),var(--surface); }
 .site-footer { background:#0a0c0e; }
+.article a.button:not(.button--secondary), .article a.button:not(.button--secondary):visited, .article a.button:not(.button--secondary):hover { color:#0b0e11; }
+.article a.button--secondary, .article a.button--secondary:visited, .article a.button--secondary:hover { color:var(--ink); }
 @media(max-width:760px) { .wordmark { font-size:1.2rem; letter-spacing:.16em; } .button { padding:0 22px; letter-spacing:.12em; } }
