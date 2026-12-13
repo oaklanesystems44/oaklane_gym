@@ -281,3 +281,19 @@ button, input, textarea { font: inherit; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+/* Kolory, typografia logo i przyciski zgodne ze stroną główną Oaklane Gym. */
+:root { --bg:#0a0c0e; --surface:#12161a; --surface-2:#1a2024; --ink:#e9edf0; --muted:#95a1a9; --line:rgba(170,186,198,.16); --gold:#c9d1d8; --orange:#86c9cb; --radius:6px; }
+.site-header { background:rgba(10,12,14,.86); }
+.wordmark { font-family:var(--display); font-size:1.7rem; font-weight:700; letter-spacing:.2em; color:#eef2f5; }
+.wordmark::after { background:linear-gradient(90deg,#c9d1d8 0%,#eef2f5 22%,#86c9cb 65%,rgba(134,201,203,.15) 100%); }
+.hero::before { background:radial-gradient(closest-side,rgba(92,160,166,.18),rgba(92,160,166,.03) 55%,transparent 70%); }
+.button { min-height:52px; border-radius:2px; padding:0 30px; background:linear-gradient(135deg,#f4f6f8,#c9d1d8 48%,#6f7b85); color:#0b0e11; font-size:.8rem; font-weight:600; letter-spacing:.16em; text-transform:uppercase; }
+.button--secondary { background:transparent; color:var(--ink); border-color:var(--line); }
+.article-card { background:linear-gradient(165deg,rgba(92,160,166,.10),transparent 52%),var(--surface); }
+.article-card:hover { border-color:rgba(134,201,203,.5); }
+.article p,.article li { color:#cbd2d7; }
+.callout { border-color:rgba(170,186,198,.26); background:rgba(92,160,166,.07); }
+.article-cta { background:linear-gradient(135deg,rgba(92,160,166,.12),rgba(170,186,198,.04)),var(--surface); }
+.site-footer { background:#0a0c0e; }
+@media(max-width:760px) { .wordmark { font-size:1.2rem; letter-spacing:.16em; } .button { padding:0 22px; letter-spacing:.12em; } }
