@@ -1,0 +1,403 @@
+{
+  "homes": {
+    "pl": "/",
+    "en": "/en/",
+    "de": "/de/",
+    "fr": "/fr/",
+    "uk": "/ua/"
+  },
+  "locales": {
+    "pl": [
+      "Polski",
+      "pl_PL",
+      "pl",
+      "Polityka prywatności",
+      "/polityka-prywatnosci/",
+      "Strona główna",
+      "Lista oczekujących",
+      "Blog o franczyzie siłowni 24/7",
+      "Praktyczne poradniki dla inwestorów i operatorów klubów fitness.",
+      "Przejdź do treści",
+      "Czytaj dalej",
+      "FAQ",
+      "Jak działa franczyza siłowni 24/7? 8 etapów startu",
+      "jak-dziala-franczyza-silowni-24-7"
+    ],
+    "en": [
+      "English",
+      "en_GB",
+      "en",
+      "Privacy policy",
+      "/en/privacy/",
+      "Home",
+      "Waiting list",
+      "24/7 gym franchise blog",
+      "Practical guides for fitness club investors and operators.",
+      "Skip to content",
+      "Read more",
+      "FAQ",
+      "How does a 24/7 gym franchise work? 8 steps to opening",
+      "how-24-7-gym-franchise-works"
+    ],
+    "de": [
+      "Deutsch",
+      "de_DE",
+      "de",
+      "Datenschutz",
+      "/de/datenschutz/",
+      "Startseite",
+      "Warteliste",
+      "Blog zum 24/7-Fitnessstudio-Franchise",
+      "Praxisleitfäden für Investoren und Betreiber von Fitnessstudios.",
+      "Zum Inhalt",
+      "Weiterlesen",
+      "Häufige Fragen",
+      "Wie funktioniert ein 24/7-Fitnessstudio-Franchise? 8 Schritte",
+      "fitnessstudio-franchise-24-7-ablauf"
+    ],
+    "fr": [
+      "Français",
+      "fr_FR",
+      "fr",
+      "Confidentialité",
+      "/fr/confidentialite/",
+      "Accueil",
+      "Liste d’attente",
+      "Blog sur la franchise de salle de sport 24/7",
+      "Guides pratiques pour les investisseurs et exploitants de salles de sport.",
+      "Aller au contenu",
+      "Lire la suite",
+      "Questions fréquentes",
+      "Comment fonctionne une franchise de salle de sport 24/7 ? 8 étapes",
+      "fonctionnement-franchise-salle-de-sport-24-7"
+    ],
+    "uk": [
+      "Українська",
+      "uk_UA",
+      "ua",
+      "Конфіденційність",
+      "/ua/konfidentsiinist/",
+      "Головна",
+      "Лист очікування",
+      "Блог про франшизу спортзалу 24/7",
+      "Практичні матеріали для інвесторів та операторів фітнес-клубів.",
+      "Перейти до змісту",
+      "Читати далі",
+      "Поширені запитання",
+      "Як працює франшиза спортзалу 24/7? 8 етапів відкриття",
+      "yak-pratsiuie-franshyza-sportzalu-24-7"
+    ]
+  },
+  "articles": {
+    "en": {
+      "desc": "From a free waiting list and site assessment to pilot validation, individual terms and opening: eight steps in the proposed Oaklane Gym model.",
+      "intro": "A gym franchise begins with understanding responsibilities, costs and the sequence of decisions, not simply signing an agreement or buying equipment. Oaklane Gym is preparing a premium unstaffed 24/7 gym model. The first pilot club is in preparation. This article describes the intended process, not an operating track record, commercial offer, legal advice or promise of returns.",
+      "diff": [
+        "How a franchise differs from opening independently",
+        "An independent operator must coordinate property, equipment, entry systems, membership sales, payments, invoicing, marketing and daily operations. A franchise provides a shared operating model and planned support from the central team. Oaklane Systems OS is being designed to coordinate access, billing, maintenance, contractors and investor reporting. Investors may choose their level of involvement, but automation does not remove business risks or the need for human intervention."
+      ],
+      "steps": [
+        [
+          "Join the waiting list",
+          "Register your interest for free, without signing an agreement or committing capital. Contact details and optional information about your region, premises, experience and intended number of clubs help prepare the discussion. Joining is not acceptance into the network."
+        ],
+        [
+          "Discuss your investment plans",
+          "A network development manager discusses your goals, whether you have premises, intend to convert an existing club or plan several locations. Ask who is responsible for operations, what information the investor dashboard will show and which decisions remain yours."
+        ],
+        [
+          "Assess the location",
+          "The proposed model allows you to submit your own property for assessment or consider a site suggested by the network. The waiting list determines the order of location discussions. Evaluate access, 24-hour use, safety, technical requirements, fit-out and local demand before committing."
+        ],
+        [
+          "Validate the pilot club",
+          "The first Oaklane Gym pilot is in preparation. The pilot is intended to test the operating model before individual offers are made. Ask which workflows have actually been tested, what exceptions were identified and how the findings affect subsequent openings."
+        ],
+        [
+          "NDA and individual offer",
+          "After the pilot opens, the process envisages an NDA and an individual proposal. The stated starting investment in Poland is PLN 440,000 (approximately EUR 100,000), including a PLN 150,000 franchise fee and a contribution towards rented equipment. Monthly rental and the contribution are determined for each club. These are indicative terms, not a complete or guaranteed budget."
+        ],
+        [
+          "Contracts and equipment rental",
+          "The proposed franchise includes a ten-year equipment rental rather than bank credit or equipment leasing, without a credit or leasing capacity check as described by Oaklane Gym. Confirm ownership, service, termination, liabilities and all payments in the actual agreements."
+        ],
+        [
+          "Prepare the facility",
+          "The model envisages fit-out, equipment installation and a pre-opening campaign coordinated by the network. Allocate responsibility, acceptance criteria, timelines and contingency plans for each task. Test entry, payments, emergency procedures and escalation before opening."
+        ],
+        [
+          "Open and operate",
+          "The planned central team handles member acquisition and membership sales; Oaklane Systems OS is intended to automate key workflows. The investor chooses the level of involvement. Actual outcomes depend on location, costs, contracts, demand and tested operational capabilities; there is no guarantee of revenue, profit or a completely passive investment."
+        ]
+      ],
+      "checktitle": "Questions to ask before choosing a franchise",
+      "checks": [
+        "Which tasks belong to the network and which to the investor or local team?",
+        "What location criteria and 24-hour safety requirements apply?",
+        "Which software features have been demonstrated, and which are still planned?",
+        "What is included in the initial investment, monthly rental and ongoing fees?",
+        "What happens if an opening is delayed or a contract is terminated?",
+        "What has the pilot demonstrated, and which decisions can the investor approve?"
+      ],
+      "faq": [
+        [
+          "Is the waiting list binding?",
+          "No. Registration is free and does not commit you to signing an agreement or investing. Offers are envisaged after the pilot opens."
+        ],
+        [
+          "How much does an Oaklane Gym franchise cost?",
+          "The indicative starting investment in Poland is PLN 440,000, including a PLN 150,000 franchise fee and an equipment contribution. Exact terms and monthly rental are individual."
+        ],
+        [
+          "Do I need my own premises?",
+          "No. You can submit premises for assessment or discuss a proposed site. Suitability must be confirmed."
+        ],
+        [
+          "Is the equipment leased?",
+          "The proposed model uses a ten-year rental within the franchise, not credit or leasing. Confirm the full terms in the contracts."
+        ],
+        [
+          "What does Oaklane Systems OS do?",
+          "The pre-launch software is designed for access, memberships, payments, invoicing, maintenance, equipment deliveries and investor reporting. Actual availability must be confirmed."
+        ]
+      ],
+      "cta": "Discuss the planned model or a potential location without commitment."
+    },
+    "de": {
+      "desc": "Von der unverbindlichen Warteliste über Standortprüfung und Pilotstudio bis zum individuellen Angebot und zur Eröffnung: der geplante Ablauf in acht Schritten.",
+      "intro": "Ein Fitnessstudio-Franchise beginnt mit der Klärung von Kosten, Verantwortlichkeiten und Entscheidungen, nicht mit dem Kauf von Geräten. Oaklane Gym bereitet ein Premium-Konzept für automatisierte 24/7-Studios ohne Empfang vor. Das erste Pilotstudio ist in Vorbereitung. Dieser Beitrag erläutert den geplanten Ablauf und ist weder ein verbindliches Angebot noch eine Rechtsberatung oder Renditezusage.",
+      "diff": [
+        "Franchise oder eigenes Studio?",
+        "Wer ein Studio eigenständig eröffnet, muss Standort, Ausstattung, Zutritt, Mitgliedschaften, Zahlungen, Rechnungen, Marketing und Betrieb koordinieren. Ein Franchise bietet ein gemeinsames Betriebskonzept und geplante Unterstützung durch die Zentrale. Oaklane Systems OS soll Zutritt, Abrechnung, Wartung und Berichte verbinden. Die Investoren wählen ihre Beteiligung am Betrieb; Automatisierung beseitigt jedoch keine wirtschaftlichen Risiken."
+      ],
+      "steps": [
+        [
+          "Auf die Warteliste setzen lassen",
+          "Die Interessensbekundung ist kostenlos und unverbindlich. Kontaktdaten und freiwillige Angaben zu Region, Immobilie, Erfahrung und Anzahl der Studios helfen bei der Vorbereitung. Die Anmeldung ist keine Aufnahmezusage."
+        ],
+        [
+          "Investitionspläne besprechen",
+          "Ein Entwicklungsmanager bespricht Ziele, vorhandene Immobilien, die Umstellung eines bestehenden Studios oder mehrere Standorte. Klären Sie Zuständigkeiten, verfügbare Kennzahlen und welche Entscheidungen der Investor selbst trifft."
+        ],
+        [
+          "Standort vorläufig prüfen",
+          "Sie können eigene Räume zur Prüfung vorschlagen oder einen Standort aus dem Netzwerk besprechen. Die Reihenfolge der Warteliste bestimmt den Vorrang bei der Standortwahl. Prüfen Sie Erreichbarkeit, 24-Stunden-Betrieb, Sicherheit, technische Bedingungen, Umbau und Nachfrage."
+        ],
+        [
+          "Pilotstudio auswerten",
+          "Das erste Pilotstudio ist in Vorbereitung. Es soll das Betriebsmodell praktisch prüfen, bevor individuelle Angebote erstellt werden. Fragen Sie, welche Abläufe getestet wurden, wie Ausnahmen behandelt werden und welche Erkenntnisse in weitere Eröffnungen einfließen."
+        ],
+        [
+          "NDA und individuelles Angebot",
+          "Nach dem Start des Pilotstudios sind eine Vertraulichkeitsvereinbarung und ein standortbezogenes Angebot vorgesehen. Für Polen wird eine Investition ab 440.000 PLN (rund 100.000 EUR) genannt, einschließlich 150.000 PLN Franchisegebühr und Eigenanteil für die Gerätemiete. Eigenanteil und monatliche Miete werden individuell vereinbart. Das ist kein garantierter Gesamtpreis."
+        ],
+        [
+          "Verträge und Gerätemiete",
+          "Geplant ist eine zehnjährige Gerätemiete im Franchise statt Kredit oder Leasing, nach dem Modell ohne Prüfung der Kredit- oder Leasingfähigkeit. Prüfen Sie Eigentum, Wartung, Kündigung, Haftung und alle Zahlungsverpflichtungen in den Verträgen."
+        ],
+        [
+          "Studio vorbereiten",
+          "Die Zentrale soll Ausbau, Gerätemontage und die Kampagne vor der Eröffnung koordinieren. Definieren Sie für jede Aufgabe Verantwortliche, Abnahmekriterien, Termine und Vorgehen bei Verzögerungen. Testen Sie Zutritt, Zahlungen und Notfallverfahren."
+        ],
+        [
+          "Eröffnen und betreiben",
+          "Die Zentrale soll Mitglieder gewinnen und Mitgliedschaften verkaufen; die Software soll wichtige Prozesse automatisieren. Der Investor entscheidet über seine Beteiligung. Standort, Nachfrage, Kosten, Verträge und nachgewiesene Funktionen bestimmen den Erfolg; Umsatz, Gewinn und vollständige Passivität sind nicht garantiert."
+        ]
+      ],
+      "checktitle": "Fragen vor der Franchise-Entscheidung",
+      "checks": [
+        "Welche Aufgaben übernimmt die Zentrale, welche der Investor?",
+        "Welche Standort- und Sicherheitsanforderungen gelten?",
+        "Welche Softwarefunktionen wurden bereits getestet?",
+        "Was ist in der Anfangsinvestition, Miete und laufenden Gebühren enthalten?",
+        "Wie sind Kündigung, Ausfälle und Verzögerungen geregelt?",
+        "Welche Ergebnisse liefert der Pilot, und welche Entscheidungen genehmigt der Investor?"
+      ],
+      "faq": [
+        [
+          "Ist die Warteliste verbindlich?",
+          "Nein. Die Anmeldung ist kostenlos und verpflichtet weder zum Vertragsabschluss noch zur Investition. Angebote sind nach dem Pilotstart vorgesehen."
+        ],
+        [
+          "Wie viel kostet ein Oaklane Gym?",
+          "Für Polen gilt ein Richtwert ab 440.000 PLN, einschließlich 150.000 PLN Franchisegebühr und Eigenanteil für Geräte. Die genauen Konditionen sind individuell."
+        ],
+        [
+          "Benötige ich eigene Räume?",
+          "Nein. Sie können Räume zur Prüfung vorschlagen oder einen Standort besprechen. Die Eignung muss bestätigt werden."
+        ],
+        [
+          "Werden die Geräte geleast?",
+          "Vorgesehen ist eine zehnjährige Miete im Franchise, kein Kredit oder Leasing. Maßgeblich sind die Verträge."
+        ],
+        [
+          "Was macht Oaklane Systems OS?",
+          "Die Software befindet sich vor der Markteinführung. Geplant sind Zutritt, Mitgliedschaften, Zahlungen, Rechnungen, Wartung, Lieferungen und Investorenberichte."
+        ]
+      ],
+      "cta": "Besprechen Sie unverbindlich das geplante Modell oder einen möglichen Standort."
+    },
+    "fr": {
+      "desc": "De la liste d’attente gratuite à l’ouverture, en passant par le choix du local, le pilote et l’offre personnalisée : huit étapes du modèle prévu par Oaklane Gym.",
+      "intro": "Une franchise de salle de sport commence par la compréhension des responsabilités, des coûts et des décisions, plutôt que par l’achat de matériel. Oaklane Gym prépare un concept premium ouvert 24 h/24 et 7 j/7, sans accueil permanent. Le premier club pilote est en préparation. Cet article présente le parcours envisagé : il ne constitue ni une offre commerciale, ni un conseil juridique, ni une promesse de rendement.",
+      "diff": [
+        "Franchise ou ouverture indépendante ?",
+        "Un exploitant indépendant doit coordonner le local, les équipements, les accès, les abonnements, les paiements, la facturation, le marketing et les opérations quotidiennes. Une franchise propose un modèle commun et un accompagnement prévu par le réseau. Oaklane Systems OS est conçu pour centraliser ces processus et le suivi investisseur. L’automatisation ne supprime toutefois ni les risques ni la nécessité d’interventions humaines."
+      ],
+      "steps": [
+        [
+          "S’inscrire sur la liste d’attente",
+          "La manifestation d’intérêt est gratuite et sans engagement. Les coordonnées et les informations facultatives sur la région, le local, l’expérience ou le nombre de clubs envisagés facilitent la discussion. L’inscription ne vaut pas acceptation dans le réseau."
+        ],
+        [
+          "Échanger sur le projet d’investissement",
+          "Un responsable du développement examine vos objectifs : un ou plusieurs clubs, un local existant, une recherche d’emplacement ou la conversion d’une salle. Demandez quelles sont les responsabilités respectives, les données disponibles et les décisions qui restent à votre charge."
+        ],
+        [
+          "Évaluer l’emplacement",
+          "Vous pouvez proposer un local ou étudier un emplacement suggéré par le réseau. La liste fixe l’ordre de priorité pour les discussions. Vérifiez l’accès, les contraintes d’ouverture permanente, la sécurité, les conditions techniques, les travaux et la demande locale."
+        ],
+        [
+          "Valider le club pilote",
+          "Le premier club pilote est en préparation. Il doit servir à éprouver le modèle avant la présentation des offres individuelles. Demandez quels processus auront été testés, quelles exceptions ont été identifiées et quelles leçons seront appliquées aux futurs clubs."
+        ],
+        [
+          "Accord de confidentialité et offre individuelle",
+          "Après l’ouverture du pilote, le parcours prévoit un NDA et une proposition propre au club. En Pologne, l’investissement indicatif débute à 440 000 PLN (environ 100 000 EUR), comprenant un droit d’entrée de 150 000 PLN et un apport pour le matériel loué. L’apport et le loyer mensuel sont définis individuellement. Il ne s’agit pas d’un budget total garanti."
+        ],
+        [
+          "Contrats et location du matériel",
+          "Le modèle prévoit une location du matériel pendant dix ans dans le cadre de la franchise, sans crédit ni crédit-bail et, selon Oaklane Gym, sans vérification de capacité de crédit ou de leasing. Les conditions de propriété, d’entretien, de résiliation et de paiement doivent être vérifiées dans les contrats."
+        ],
+        [
+          "Préparer la salle",
+          "Le réseau prévoit de coordonner l’aménagement, l’installation du matériel et la campagne de préouverture. Fixez des responsables, des délais, des critères de réception et une procédure de gestion des retards. Vérifiez les accès, les paiements et les procédures d’urgence avant le lancement."
+        ],
+        [
+          "Ouvrir et exploiter",
+          "La centrale doit acquérir les membres et vendre les abonnements, tandis que le logiciel doit automatiser les principaux processus. L’investisseur choisit son implication. Les résultats dépendent du site, de la demande, des coûts, des contrats et des fonctions réellement validées. Aucun chiffre d’affaires, bénéfice ou caractère totalement passif n’est garanti."
+        ]
+      ],
+      "checktitle": "Questions à poser avant de choisir une franchise",
+      "checks": [
+        "Quelles tâches relèvent du réseau, de l’investisseur et de l’équipe locale ?",
+        "Quels critères d’emplacement et de sécurité sont appliqués ?",
+        "Quelles fonctions du logiciel ont été testées ?",
+        "Que couvrent l’investissement initial, la location et les frais récurrents ?",
+        "Que prévoient les contrats en cas de retard ou de résiliation ?",
+        "Quels résultats le pilote a-t-il démontrés et quelles décisions l’investisseur peut-il valider ?"
+      ],
+      "faq": [
+        [
+          "La liste d’attente est-elle engageante ?",
+          "Non. L’inscription est gratuite, sans obligation de signer ni d’investir. Les offres sont prévues après le lancement du pilote."
+        ],
+        [
+          "Combien coûte une franchise Oaklane Gym ?",
+          "Le montant indicatif en Pologne est de 440 000 PLN minimum, dont 150 000 PLN de droit d’entrée et un apport lié au matériel. Les conditions exactes sont individuelles."
+        ],
+        [
+          "Dois-je disposer de mon propre local ?",
+          "Non. Vous pouvez proposer un local ou discuter d’un emplacement. Son adéquation doit être confirmée."
+        ],
+        [
+          "Le matériel est-il financé en crédit-bail ?",
+          "Le modèle prévoit une location de dix ans dans la franchise, et non un crédit ou un crédit-bail. Les contrats font foi."
+        ],
+        [
+          "Quel est le rôle d’Oaklane Systems OS ?",
+          "Le logiciel est en phase de prélancement. Les fonctions prévues couvrent les accès, les abonnements, les paiements, la facturation, la maintenance, les livraisons et le suivi investisseur."
+        ]
+      ],
+      "cta": "Échangez sans engagement sur le modèle prévu ou un emplacement potentiel."
+    },
+    "uk": {
+      "desc": "Від безкоштовного листа очікування та оцінки приміщення до пілотного клубу, індивідуальної пропозиції й відкриття: вісім етапів моделі Oaklane Gym.",
+      "intro": "Франшиза спортзалу починається з розуміння обов’язків, витрат і послідовності рішень, а не з купівлі обладнання. Oaklane Gym готує преміальну концепцію цілодобових клубів без рецепції. Перший пілотний клуб перебуває на етапі підготовки. Ця стаття описує запланований процес і не є комерційною пропозицією, юридичною консультацією чи обіцянкою прибутку.",
+      "diff": [
+        "Чим франшиза відрізняється від самостійного відкриття?",
+        "Незалежний власник має організувати приміщення, обладнання, доступ, абонементи, платежі, рахунки, маркетинг і щоденну роботу. Франшиза пропонує спільну операційну модель та заплановану підтримку центральної команди. Oaklane Systems OS розробляється для координації цих процесів і звітності інвестора. Автоматизація не усуває підприємницьких ризиків і потреби в участі людей."
+      ],
+      "steps": [
+        [
+          "Записатися до листа очікування",
+          "Подання заявки безкоштовне й не зобов’язує укладати договір або вкладати кошти. Контактні дані та необов’язкова інформація про регіон, приміщення, досвід і кількість клубів допоможуть підготувати розмову. Запис не означає прийняття до мережі."
+        ],
+        [
+          "Обговорити інвестиційні плани",
+          "Менеджер розвитку мережі обговорить ваші цілі: один або декілька клубів, наявне приміщення, пошук локації чи переобладнання діючого залу. Уточніть відповідальність сторін, дані в кабінеті інвестора та рішення, які залишаються за вами."
+        ],
+        [
+          "Попередньо оцінити локацію",
+          "Можна запропонувати власне приміщення для оцінки або обговорити варіант мережі. Черговість запису визначає пріоритет обговорення локації. Перевірте доступність, можливість цілодобової роботи, безпеку, технічні умови, ремонт і місцевий попит."
+        ],
+        [
+          "Перевірити пілотний клуб",
+          "Перший клуб Oaklane Gym готується до запуску. Пілот має перевірити модель на практиці до надання індивідуальних пропозицій. Варто запитати, які процеси випробувано, як вирішуються виняткові ситуації та які висновки врахують під час наступних відкриттів."
+        ],
+        [
+          "NDA та індивідуальна пропозиція",
+          "Після запуску пілота передбачається угода про конфіденційність і пропозиція для конкретного клубу. Орієнтовна інвестиція в Польщі — від 440 000 PLN (близько 100 000 EUR), зокрема франшизний внесок 150 000 PLN і власний внесок за орендоване обладнання. Власний внесок і місячна орендна плата визначаються індивідуально. Це не гарантований повний бюджет."
+        ],
+        [
+          "Договори та оренда обладнання",
+          "Модель передбачає десятирічну оренду обладнання у межах франшизи, а не кредит чи лізинг; за описом Oaklane Gym перевірки кредитоспроможності для цієї схеми немає. Право власності, обслуговування, припинення договору та платежі слід перевіряти в документах."
+        ],
+        [
+          "Підготувати клуб",
+          "Мережа планує координувати адаптацію приміщення, монтаж обладнання й кампанію до відкриття. Для кожного завдання потрібні відповідальна особа, строки, критерії приймання та план на випадок затримок. До відкриття необхідно перевірити доступ, платежі й аварійні процедури."
+        ],
+        [
+          "Відкрити й експлуатувати клуб",
+          "Центральна команда має залучати клієнтів і продавати абонементи, а програмне забезпечення — автоматизувати основні процеси. Інвестор обирає рівень участі. Результати залежать від локації, попиту, витрат, договорів і перевірених функцій. Дохід, прибуток та повна пасивність не гарантуються."
+        ]
+      ],
+      "checktitle": "Запитання перед вибором франшизи",
+      "checks": [
+        "Які завдання виконує мережа, а які — інвестор або місцева команда?",
+        "Які критерії локації та безпеки застосовуються?",
+        "Які функції програмного забезпечення вже перевірено?",
+        "Що входить у початкову інвестицію, оренду та поточні платежі?",
+        "Що передбачають договори в разі затримок або припинення співпраці?",
+        "Які результати показав пілот і які рішення погоджує інвестор?"
+      ],
+      "faq": [
+        [
+          "Чи зобов’язує запис до листа очікування?",
+          "Ні. Запис безкоштовний і не зобов’язує підписувати договір або інвестувати. Пропозиції передбачено після запуску пілота."
+        ],
+        [
+          "Скільки коштує франшиза Oaklane Gym?",
+          "Орієнтир для Польщі — від 440 000 PLN, зокрема 150 000 PLN франшизного внеску й власний внесок за обладнання. Точні умови визначаються індивідуально."
+        ],
+        [
+          "Чи потрібне власне приміщення?",
+          "Ні. Можна запропонувати приміщення або обговорити локацію. Придатність потрібно підтвердити."
+        ],
+        [
+          "Чи надається обладнання в лізинг?",
+          "Передбачено десятирічну оренду в межах франшизи, а не кредит чи лізинг. Визначальними є договори."
+        ],
+        [
+          "Яка роль Oaklane Systems OS?",
+          "Програмне забезпечення ще до комерційного запуску. Плануються доступ, абонементи, платежі, рахунки, сервіс, постачання обладнання та звітність інвестора."
+        ]
+      ],
+      "cta": "Обговоріть заплановану модель або потенційну локацію без зобов’язань."
+    }
+  },
+  "blogpaths": {
+    "pl": "/blog/",
+    "en": "/en/blog/",
+    "de": "/de/blog/",
+    "fr": "/fr/blog/",
+    "uk": "/ua/blog/"
+  },
+  "artpaths": {
+    "pl": "/jak-dziala-franczyza-silowni-24-7/",
+    "en": "/en/how-24-7-gym-franchise-works/",
+    "de": "/de/fitnessstudio-franchise-24-7-ablauf/",
+    "fr": "/fr/fonctionnement-franchise-salle-de-sport-24-7/",
+    "uk": "/ua/yak-pratsiuie-franshyza-sportzalu-24-7/"
+  }
+}

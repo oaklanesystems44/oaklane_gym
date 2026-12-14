@@ -1,0 +1,3 @@
+# SEO and multilingual blog
+
+The existing Polish guide and its EN, DE, FR and UK equivalents use stable separate URLs. Each translation has self-canonical, reciprocal hreflang and a local waiting-list CTA. RSS and the sitemap include the five locales. The original Polish article and its URL have been preserved. Keep `scripts/blog-locales.json` as editorial reference. Update all affected localized pages, feeds, sitemap and llms.txt when adding an article. Do not invent operating results or legal identifiers; pilot status and indicative investment terms must be consistent. Confirm crawl access in Cloudflare, Google Search Console and Bing Webmaster Tools. Translations are editorial drafts and should be reviewed by native speakers before regulated or contractual use.
