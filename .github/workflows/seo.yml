@@ -1,0 +1,37 @@
+name: SEO checks and IndexNow
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "40 8 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: seo-main
+  cancel-in-progress: false
+jobs:
+  seo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate multilingual blog
+        run: python3 scripts/check_blog_style.py
+      - name: Restore last successful submission
+        uses: actions/cache/restore@v4
+        with:
+          path: .seo-state
+          key: seo-indexnow-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: seo-indexnow-v1-
+      - name: Verify live deployment and notify IndexNow
+        run: python3 scripts/seo_check.py . oaklanegym.com 7cf4b2e8a61d49b7a213f9e48c06d5a2 ${{ github.event_name == 'workflow_dispatch' && '--all' || '' }}
+      - name: Store submitted URLs
+        if: success() && hashFiles('.seo-state/indexnow.json') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .seo-state
+          key: seo-indexnow-v1-${{ github.run_id }}-${{ github.run_attempt }}

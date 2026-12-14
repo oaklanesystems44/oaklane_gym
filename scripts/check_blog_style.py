@@ -3,6 +3,7 @@
 from html.parser import HTMLParser
 from pathlib import Path
 import sys
+import json
 
 ROOT = Path(__file__).resolve().parents[1]
 CSS = ROOT / "assets" / "blog.css"
@@ -10,8 +11,9 @@ STYLE_URL = "/assets/blog.css?v=3"
 
 
 class Page(HTMLParser):
-    def __init__(self):
+    def __init__(self, cta):
         super().__init__()
+        self.cta = cta
         self.shared_styles = 0
         self.has_cta = False
         self.prohibited = []
@@ -24,19 +26,19 @@ class Page(HTMLParser):
             self.prohibited.append("dodatkowy arkusz stylów")
         if tag == "style" or "style" in a:
             self.prohibited.append("własne style w HTML")
-        if tag == "a" and a.get("href") == "/#form":
+        if tag == "a" and a.get("href") == self.cta:
             self.has_cta = True
 
 
 def main():
-    pages = [ROOT / "blog" / "index.html", ROOT / "jak-dziala-franczyza-silowni-24-7" / "index.html"]
-    pages += sorted((ROOT / "blog").glob("*/index.html"))
+    locale = json.loads((ROOT / "scripts" / "blog-locales.json").read_text(encoding="utf-8"))
+    pages = [(ROOT / (p.lstrip("/") + "index.html"), locale["homes"][lang] + "#form") for group in ("blogpaths", "artpaths") for lang,p in locale[group].items()]
     errors = []
     css = CSS.read_text(encoding="utf-8")
     if ".article a.button:not(.button--secondary)" not in css:
         errors.append("brak wspólnej reguły kontrastu przycisku")
-    for path in pages:
-        p = Page()
+    for path, cta in pages:
+        p = Page(cta)
         p.feed(path.read_text(encoding="utf-8"))
         if p.shared_styles != 1:
             errors.append(f"{path.relative_to(ROOT)}: wymagany dokładnie jeden wspólny arkusz {STYLE_URL}")
