@@ -1,0 +1,99 @@
+{
+  "id": "opening-cost",
+  "publication_date": "2026-12-15",
+  "updated_date": "2026-12-15",
+  "status": "published",
+  "editorial_status": "approved",
+  "related": ["franchise-24-7-process", "franchise-or-independent", "break-even"],
+  "sources": [
+    {"name": "U.S. Small Business Administration: Write your business plan", "url": "https://www.sba.gov/business-guide/plan-your-business/write-your-business-plan"},
+    {"name": "European Commission: Your Europe for businesses", "url": "https://europa.eu/youreurope/business/index_en.htm"}
+  ],
+  "locales": {
+    "pl": {
+      "slug": "ile-kosztuje-otwarcie-silowni",
+      "title": "Ile kosztuje otwarcie siłowni? Jak zbudować budżet bez udawanej precyzji",
+      "meta": "Jak przygotować scenariusz kosztów otwarcia siłowni: lokal, adaptacja, wyposażenie, uruchomienie, rezerwa i pytania do dostawców.",
+      "dek": "Zamiast jednej liczby: struktura budżetu, założenia i pytania, które warto udokumentować.",
+      "category": "Koszty otwarcia", "excerpt": "Jak rozdzielić nakłady, koszty uruchomienia i rezerwę w analizie inwestycji fitness.", "read_minutes": 7,
+      "keywords": ["ile kosztuje otwarcie siłowni", "koszt otwarcia klubu fitness", "budżet siłowni"],
+      "intro": "Koszt otwarcia siłowni nie jest jedną uniwersalną kwotą. Zależy od miasta, stanu lokalu, powierzchni, standardu, modelu obsługi, umów oraz tego, co zostanie w budżecie na poprawki po otwarciu.",
+      "notice": "Wszystkie liczby w kalkulatorze i w przykładach są własnymi założeniami użytkownika. Nie opisują kosztu, oferty ani wyniku Oaklane Gym.",
+      "sections": [
+        {"heading": "Najpierw rozdziel nakłady od kosztów miesięcznych", "paragraphs": ["Do nakładów początkowych zwykle należą adaptacja lokalu, instalacje, wyposażenie, oznakowanie, depozyty, przyłącza, koszty otwarcia oraz rezerwa. Czynsz, media, sprzątanie, serwis, marketing i obsługa to osobny miesięczny model. Mieszanie obu grup zaciera moment, w którym potrzebna jest gotówka, i utrudnia porównanie wariantów.", "Dobrą praktyką jest opisanie każdego wiersza źródłem: ofertą wykonawcy, warunkami najmu, katalogiem producenta albo ostrożnym założeniem. Wtedy łatwo odróżnić cenę potwierdzoną od pozycji, którą trzeba jeszcze zweryfikować."]},
+        {"heading": "Zbuduj trzy scenariusze zamiast jednego kosztorysu", "paragraphs": ["Scenariusz bazowy nie powinien być optymistyczną sumą najniższych cen. Przygotuj również wariant ostrożny z dłuższą adaptacją, dodatkowymi pracami technicznymi lub wyższym depozytem oraz wariant ograniczonego zakresu. Porównuj te same pozycje, nie tylko końcową sumę.", "Nie zakładaj, że automatyzacja lub franczyza usuwa wszystkie wydatki. Zapytaj, kto finansuje integracje, testy wejść, awarie, odbiory, komunikację przed otwarciem i korekty po pierwszych tygodniach działania. Te pytania są ważniejsze niż pozornie precyzyjna liczba bez kontekstu."]},
+        {"heading": "Co zebrać przed rozmową o finansowaniu", "paragraphs": ["Przygotuj metraż, zdjęcia i stan techniczny lokalu, projektowany zakres prac, warunki najmu, planowany standard wyposażenia oraz harmonogram. Poproś o rozdzielenie cen netto i brutto, kosztów jednorazowych i okresowych oraz elementów opcjonalnych.", "Jeżeli analizujesz model franczyzowy, traktuj jego materiał jako punkt do sprawdzenia, nie jako pełny budżet. Ustal, które kwoty są lokalizacyjne, co wchodzi w opłatę wstępną, jakie są warunki zmiany lub rozwiązania umowy i gdzie pozostaje ryzyko po stronie inwestora."]}
+      ],
+      "checklist_title": "Checklista budżetu otwarcia", "checklist": ["Mam osobną tabelę nakładów początkowych i kosztów miesięcznych.", "Dla każdej większej pozycji zapisuję źródło oraz datę oferty.", "Uwzględniam depozyt, przyłącza, odbiory i rezerwę na nieprzewidziane prace.", "Porównuję co najmniej wariant bazowy i ostrożny.", "Nie traktuję przykładowego budżetu jako gwarancji kosztu ani wyniku."],
+      "faq": [["Czy kalkulator podaje koszt Oaklane Gym?", "Nie. Kalkulator sumuje wyłącznie liczby wpisane przez użytkownika i ma służyć do porządkowania własnych założeń."], ["Czy wyposażenie jest jedynym dużym wydatkiem?", "Nie. Stan lokalu, instalacje, depozyt, wymagania bezpieczeństwa i okres przed otwarciem mogą istotnie zmieniać zakres nakładów."], ["Czy jedna cena wystarcza do decyzji?", "Nie. Warto sprawdzić zakres, terminy, podatki, koszty powtarzalne, ryzyka umowne i rezerwę."]]
+    },
+    "en": {
+      "slug": "how-much-does-it-cost-to-open-a-gym",
+      "title": "How much does it cost to open a gym? Build a budget without false precision",
+      "meta": "How to structure a gym-opening budget: premises, fit-out, equipment, launch costs, contingency and supplier questions.",
+      "dek": "Not one headline number: a way to document scope, assumptions and unresolved questions.",
+      "category": "Opening costs", "excerpt": "Separate capital costs, launch costs and contingency when assessing a fitness-club investment.", "read_minutes": 7,
+      "keywords": ["how much does it cost to open a gym", "gym startup costs", "fitness club budget"],
+      "intro": "Opening a gym does not have one universal price. The answer changes with the city, unit condition, floor area, operating model, contracts and the cash kept aside for adjustments after launch.",
+      "notice": "Any figures in the calculator and examples are the visitor’s own assumptions. They are not an Oaklane Gym cost, offer or outcome forecast.",
+      "sections": [
+        {"heading": "Separate capital expenditure from monthly operating cost", "paragraphs": ["Initial capital often includes fit-out, utilities work, equipment, signage, deposits, connections, launch activity and contingency. Rent, utilities, cleaning, maintenance, marketing and staffing belong in a separate monthly model. Combining them hides when cash is needed and makes alternatives hard to compare.", "Attach a source to each line: a contractor quotation, lease term, manufacturer proposal or explicitly labelled assumption. That makes it clear which numbers are confirmed and which still need diligence."]},
+        {"heading": "Use three scenarios, not one spreadsheet total", "paragraphs": ["A base case should not be a collection of the lowest quotes. Add a cautious case for delayed works, technical surprises or a larger deposit, and a limited-scope case. Compare the same line items in each rather than only the final total.", "Do not assume automation or a franchise removes every cost. Ask who funds integrations, access testing, faults, acceptance checks, pre-opening communication and early operational corrections. Those answers matter more than a precise-looking unsupported number."]},
+        {"heading": "What to collect before discussing funding", "paragraphs": ["Bring the area, photographs and condition of the unit, intended works, lease terms, equipment standard and timeline. Ask suppliers to separate net and gross prices, one-off and recurring charges, and optional items.", "When considering a franchise, treat its material as a starting point for verification rather than a complete budget. Confirm which amounts vary by site, what an initial fee includes, what happens on delay or termination, and which risks remain with the investor."]}
+      ],
+      "checklist_title": "Opening-budget checklist", "checklist": ["I keep capital costs and monthly costs in separate tables.", "Every significant line has a source and quote date.", "I include deposits, connections, acceptance checks and contingency.", "I compare at least a base and cautious scenario.", "I do not treat an illustrative budget as a guaranteed cost or result."],
+      "faq": [["Does the calculator give an Oaklane Gym cost?", "No. It only adds the figures entered by the visitor and is for organising personal assumptions."], ["Is equipment the only major cost?", "No. Unit condition, technical work, deposits, safety requirements and the pre-opening period can materially change the capital needed."], ["Is one price enough to make a decision?", "No. Check scope, timing, taxes, recurring costs, contractual risk and contingency."]]
+    },
+    "de": {
+      "slug": "fitnessstudio-eroeffnen-kosten",
+      "title": "Was kostet die Eröffnung eines Fitnessstudios? Budget ohne Scheingenauigkeit planen",
+      "meta": "So strukturieren Sie die Kosten für die Eröffnung eines Fitnessstudios: Standort, Ausbau, Ausstattung, Start, Reserve und Fragen an Anbieter.",
+      "dek": "Nicht eine Schlagzeilenzahl, sondern ein nachvollziehbarer Rahmen für Umfang, Annahmen und offene Punkte.",
+      "category": "Eröffnungskosten", "excerpt": "Investition, Anlaufkosten und Reserve bei der Prüfung eines Fitnessstudios sauber trennen.", "read_minutes": 7,
+      "keywords": ["Fitnessstudio eröffnen Kosten", "Kosten Fitnessstudio eröffnen", "Fitnessstudio Investition"],
+      "intro": "Für die Eröffnung eines Fitnessstudios gibt es keinen universellen Preis. Stadt, Zustand der Fläche, Größe, Standard, Betriebsmodell, Verträge und eine Reserve für Korrekturen nach dem Start verändern die Rechnung.",
+      "notice": "Die Werte im Rechner und in Beispielen sind eigene Annahmen der Nutzer. Sie sind weder Kostenangabe, Angebot noch Ergebnisprognose von Oaklane Gym.",
+      "sections": [
+        {"heading": "Investition und monatliche Kosten getrennt planen", "paragraphs": ["Zu den einmaligen Ausgaben zählen häufig Ausbau, technische Anschlüsse, Ausstattung, Beschilderung, Kautionen, Eröffnung und Reserve. Miete, Energie, Reinigung, Wartung, Marketing und Personal gehören in ein separates Monatsmodell. Wer beides vermischt, verliert den Überblick über den Kapitalbedarf und erschwert den Vergleich von Varianten.", "Hinterlegen Sie jede Position mit einer Quelle: Angebot, Mietkondition, Herstellerunterlage oder klar gekennzeichneter Annahme. Damit bleibt sichtbar, was bereits bestätigt ist und was noch geprüft werden muss."]},
+        {"heading": "Drei Szenarien sind belastbarer als eine Summe", "paragraphs": ["Ein Basisszenario sollte nicht nur aus den niedrigsten Angeboten bestehen. Ergänzen Sie ein vorsichtiges Szenario für Verzögerungen, technische Mehrarbeiten oder höhere Kautionen sowie einen reduzierten Umfang. Vergleichen Sie in jedem Fall dieselben Positionen.", "Automatisierung oder ein Franchise beseitigen nicht automatisch alle Kosten. Klären Sie Zuständigkeiten für Integrationen, Zutrittstests, Störungen, Abnahmen, Kommunikation vor der Eröffnung und Nacharbeiten in den ersten Wochen."]},
+        {"heading": "Unterlagen für das Finanzierungsgespräch", "paragraphs": ["Sammeln Sie Fläche, Fotos und Zustand, geplante Arbeiten, Mietbedingungen, Ausstattungsstandard und Zeitplan. Bitten Sie um die Trennung von Netto- und Bruttopreisen, einmaligen und laufenden Gebühren sowie optionalen Positionen.", "Bei einem Franchise ist jedes Material zunächst ein Prüfpunkt. Klären Sie standortabhängige Beträge, den Inhalt einer Einstiegsgebühr, Folgen von Verzögerung oder Kündigung und die verbleibenden Risiken des Investors."]}
+      ],
+      "checklist_title": "Checkliste Eröffnungsbudget", "checklist": ["Investition und Monatskosten stehen in getrennten Tabellen.", "Jede größere Position hat Quelle und Angebotsdatum.", "Kautionen, Anschlüsse, Abnahmen und Reserve sind enthalten.", "Ich vergleiche mindestens Basis- und Vorsichtsszenario.", "Ein Beispielbudget ist für mich keine Kosten- oder Ergebnissicherung."],
+      "faq": [["Berechnet das Tool die Kosten von Oaklane Gym?", "Nein. Es addiert nur Werte der Nutzer und hilft bei der Strukturierung eigener Annahmen."], ["Ist Ausstattung der einzige große Kostenblock?", "Nein. Flächenzustand, Technik, Kaution, Sicherheitsanforderungen und Anlaufzeit können den Bedarf deutlich verändern."], ["Reicht eine Zahl für eine Entscheidung?", "Nein. Umfang, Terminplan, Steuern, laufende Kosten, Vertragsrisiken und Reserve gehören ebenfalls dazu."]]
+    },
+    "fr": {
+      "slug": "combien-coute-ouvrir-salle-de-sport",
+      "title": "Combien coûte l’ouverture d’une salle de sport ? Construire un budget sans fausse précision",
+      "meta": "Comment structurer le budget d’ouverture d’une salle de sport : local, aménagement, équipement, lancement, réserve et questions aux fournisseurs.",
+      "dek": "Pas un chiffre isolé, mais une méthode pour documenter le périmètre, les hypothèses et les questions ouvertes.",
+      "category": "Coûts d’ouverture", "excerpt": "Séparer investissement, lancement et réserve pour analyser un projet de club fitness.", "read_minutes": 7,
+      "keywords": ["combien coûte ouvrir une salle de sport", "coût ouverture salle de sport", "budget club fitness"],
+      "intro": "L’ouverture d’une salle de sport n’a pas un prix universel. La ville, l’état du local, la surface, le niveau de finition, le modèle d’exploitation et la réserve de trésorerie modifient fortement le budget.",
+      "notice": "Les chiffres du calculateur et des exemples sont les hypothèses de l’utilisateur. Ils ne constituent ni un coût, ni une offre, ni une prévision Oaklane Gym.",
+      "sections": [
+        {"heading": "Distinguer investissement initial et charges mensuelles", "paragraphs": ["L’investissement initial peut couvrir l’aménagement, les travaux techniques, les équipements, l’enseigne, les dépôts, les raccordements, le lancement et une réserve. Le loyer, l’énergie, le nettoyage, la maintenance, le marketing et le personnel relèvent d’un modèle mensuel distinct. Les mélanger masque le calendrier réel des besoins de trésorerie.", "Associez chaque ligne à une source : devis, bail, proposition d’un fabricant ou hypothèse explicitement signalée. Cette discipline sépare les montants vérifiés de ceux qui doivent encore être examinés."]},
+        {"heading": "Comparer trois scénarios plutôt qu’un seul total", "paragraphs": ["Un scénario de base ne doit pas être la somme des devis les plus bas. Ajoutez un scénario prudent pour un retard, des travaux techniques supplémentaires ou un dépôt plus élevé, ainsi qu’un scénario de périmètre réduit. Comparez les mêmes postes dans chaque cas.", "L’automatisation ou la franchise ne font pas disparaître tous les coûts. Demandez qui finance les intégrations, les tests d’accès, les incidents, les réceptions, la communication de préouverture et les corrections des premières semaines."]},
+        {"heading": "Préparer l’échange sur le financement", "paragraphs": ["Rassemblez surface, photos et état du local, travaux envisagés, conditions du bail, standard d’équipement et calendrier. Demandez une séparation nette entre prix HT et TTC, coûts ponctuels et récurrents, options et exclusions.", "Dans une franchise, un document commercial est un point de départ à vérifier. Identifiez les postes dépendants du local, le contenu des droits initiaux, les conséquences d’un retard ou d’une résiliation et les risques restant à votre charge."]}
+      ],
+      "checklist_title": "Checklist budget d’ouverture", "checklist": ["Investissement initial et charges mensuelles sont séparés.", "Chaque poste important a une source et une date de devis.", "Dépôts, raccordements, réceptions et réserve sont intégrés.", "Je compare au moins un scénario de base et un scénario prudent.", "Un budget indicatif n’est ni un coût ni un résultat garanti."],
+      "faq": [["Le calculateur donne-t-il le coût d’Oaklane Gym ?", "Non. Il additionne seulement les données saisies par le visiteur et sert à organiser ses hypothèses."], ["L’équipement est-il le seul poste majeur ?", "Non. L’état du local, la technique, les dépôts, la sécurité et la période de préouverture peuvent modifier fortement l’investissement."], ["Un seul prix suffit-il pour décider ?", "Non. Il faut aussi examiner le périmètre, les délais, les taxes, les coûts récurrents, les risques contractuels et la réserve."]]
+    },
+    "uk": {
+      "slug": "skilky-koshtuie-vidkryty-sportzal",
+      "title": "Скільки коштує відкрити спортзал? Як скласти бюджет без хибної точності",
+      "meta": "Як структурувати бюджет відкриття спортзалу: приміщення, адаптація, обладнання, запуск, резерв і питання до постачальників.",
+      "dek": "Не одна цифра, а спосіб зафіксувати обсяг, припущення та відкриті питання.",
+      "category": "Витрати на відкриття", "excerpt": "Як відокремити капітальні витрати, витрати запуску й резерв у проєкті фітнес-клубу.", "read_minutes": 7,
+      "keywords": ["скільки коштує відкрити спортзал", "вартість відкриття спортзалу", "бюджет фітнес клубу"],
+      "intro": "Відкриття спортзалу не має однієї універсальної ціни. На бюджет впливають місто, стан і площа приміщення, стандарт, операційна модель, договори та резерв на коригування після запуску.",
+      "notice": "Цифри в калькуляторі та прикладах є власними припущеннями користувача. Це не вартість, пропозиція чи прогноз результату Oaklane Gym.",
+      "sections": [
+        {"heading": "Відокремте інвестиції від щомісячних витрат", "paragraphs": ["Початкові інвестиції часто включають адаптацію приміщення, технічні роботи, обладнання, вивіску, депозит, підключення, запуск і резерв. Оренда, комунальні послуги, прибирання, сервіс, маркетинг і персонал повинні бути в окремій місячній моделі. Змішування цих груп приховує потребу в грошах у часі.", "Для кожного рядка зафіксуйте джерело: пропозицію підрядника, умови оренди, каталог виробника або чітко позначене припущення. Так видно, що вже підтверджено, а що ще потребує перевірки."]},
+        {"heading": "Порівнюйте три сценарії, а не одну суму", "paragraphs": ["Базовий сценарій не має бути набором найнижчих цін. Додайте обережний сценарій із затримкою, додатковими технічними роботами або більшим депозитом і сценарій обмеженого обсягу. Порівнюйте ті самі статті витрат.", "Автоматизація чи франшиза не прибирають усі витрати. Запитайте, хто оплачує інтеграції, тестування доступу, несправності, приймання робіт, комунікацію перед відкриттям і корекції після старту."]},
+        {"heading": "Що підготувати до розмови про фінансування", "paragraphs": ["Підготуйте площу, фото і стан приміщення, заплановані роботи, умови оренди, стандарт обладнання і графік. Попросіть окремо показати ціни без і з податками, одноразові та регулярні платежі, опції й виключення.", "Якщо розглядаєте франшизу, сприймайте її матеріали як початок перевірки. Уточніть суми, що залежать від локації, зміст початкового платежу, наслідки затримки чи розірвання договору та ризики інвестора."]}
+      ],
+      "checklist_title": "Чекліст бюджету відкриття", "checklist": ["Початкові інвестиції та місячні витрати в окремих таблицях.", "Кожна суттєва стаття має джерело й дату пропозиції.", "Ураховано депозит, підключення, приймання і резерв.", "Порівнюю щонайменше базовий та обережний сценарій.", "Приблизний бюджет не вважаю гарантованою вартістю чи результатом."],
+      "faq": [["Чи показує калькулятор вартість Oaklane Gym?", "Ні. Він лише додає числа, введені користувачем, і допомагає впорядкувати власні припущення."], ["Чи є обладнання єдиною великою витратою?", "Ні. Стан приміщення, технічні роботи, депозит, вимоги безпеки та період запуску можуть істотно змінити потребу в коштах."], ["Чи достатньо однієї ціни для рішення?", "Ні. Перевірте також обсяг, строки, податки, регулярні витрати, договірні ризики та резерв."]]
+    }
+  }
+}

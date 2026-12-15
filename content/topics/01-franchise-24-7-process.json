@@ -1,0 +1,56 @@
+{
+  "id": "franchise-24-7-process",
+  "publication_date": "2026-12-13",
+  "updated_date": "2026-12-15",
+  "status": "published",
+  "editorial_status": "approved",
+  "legacy": true,
+  "related": ["opening-cost", "franchise-or-independent"],
+  "locales": {
+    "pl": {
+      "slug": "jak-dziala-franczyza-silowni-24-7",
+      "title": "Franczyza siłowni 24/7: 8 etapów",
+      "meta": "Jak wygląda droga od listy oczekujących do otwarcia klubu we franczyzie siłowni 24/7? Poznaj 8 etapów modelu Oaklane Gym.",
+      "dek": "Od listy oczekujących przez pilotaż i indywidualną ofertę po przygotowanie oraz otwarcie klubu.",
+      "category": "Franczyza siłowni",
+      "excerpt": "Osiem etapów, które warto rozumieć przed rozmową o modelu franczyzowym.",
+      "read_minutes": 8
+    },
+    "en": {
+      "slug": "how-24-7-gym-franchise-works",
+      "title": "24/7 gym franchise: 8 steps",
+      "meta": "From a waiting list and site assessment to pilot validation, individual terms and opening: eight steps in the proposed Oaklane Gym model.",
+      "dek": "The proposed path from initial interest through pilot validation and a location-specific offer.",
+      "category": "Gym franchise",
+      "excerpt": "Eight stages to examine before discussing a 24/7 gym franchise model.",
+      "read_minutes": 8
+    },
+    "de": {
+      "slug": "fitnessstudio-franchise-24-7-ablauf",
+      "title": "24/7-Fitnessstudio-Franchise: 8 Schritte",
+      "meta": "Von der Warteliste über Standortprüfung und Pilotstudio bis zum individuellen Angebot und zur Eröffnung: der geplante Ablauf in acht Schritten.",
+      "dek": "Der vorgesehene Weg vom ersten Interesse bis zur Eröffnung eines Standorts.",
+      "category": "Fitnessstudio-Franchise",
+      "excerpt": "Acht Schritte, die vor einem Franchisegespräch geprüft werden sollten.",
+      "read_minutes": 8
+    },
+    "fr": {
+      "slug": "fonctionnement-franchise-salle-de-sport-24-7",
+      "title": "Franchise salle de sport 24/7 : 8 étapes",
+      "meta": "Huit étapes indicatives, de l’intérêt initial à une offre liée à un emplacement, dans le modèle Oaklane Gym proposé.",
+      "dek": "Le parcours prévu, de la première demande à une offre liée à un emplacement.",
+      "category": "Franchise salle de sport",
+      "excerpt": "Huit étapes à examiner avant une discussion sur un modèle de franchise fitness.",
+      "read_minutes": 8
+    },
+    "uk": {
+      "slug": "yak-pratsiuie-franshyza-sportzalu-24-7",
+      "title": "Франшиза спортзалу 24/7: 8 етапів",
+      "meta": "Від листа очікування й оцінки локації до пілотного клубу, індивідуальної пропозиції та відкриття: вісім етапів запланованої моделі Oaklane Gym.",
+      "dek": "Запланований шлях від першого інтересу до пропозиції для конкретної локації.",
+      "category": "Франшиза спортзалу",
+      "excerpt": "Вісім етапів, які варто перевірити перед розмовою про франшизу.",
+      "read_minutes": 8
+    }
+  }
+}

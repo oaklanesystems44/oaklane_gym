@@ -299,3 +299,28 @@ button, input, textarea { font: inherit; }
 .article a.button:not(.button--secondary), .article a.button:not(.button--secondary):visited, .article a.button:not(.button--secondary):hover { color:#0b0e11; }
 .article a.button--secondary, .article a.button--secondary:visited, .article a.button--secondary:hover { color:var(--ink); }
 @media(max-width:760px) { .wordmark { font-size:1.2rem; letter-spacing:.16em; } .button { padding:0 22px; letter-spacing:.12em; } }
+
+/* Investor tools and richer multilingual hubs. */
+.hub-copy { max-width: 760px; margin: 0 0 48px; border-left: 2px solid var(--gold); padding-left: 22px; }
+.hub-copy h2, .sources h2, .related h2 { margin: 0 0 12px; font-family: var(--display); font-size: 2rem; line-height: 1.05; }
+.hub-copy p, .sources li { color: var(--muted); }
+.card-link { display: inline-block; margin-top: 20px; color: var(--gold); font-weight: 700; font-size: .88rem; }
+.article-card--compact { min-height: 210px; }
+.article-card--tool { background: linear-gradient(165deg, rgba(134,201,203,.16), transparent 52%), var(--surface); }
+.sources, .related { margin-top: 56px; }
+.sources ul { padding-left: 1.25em; }
+.tool-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.tool-grid--checklists { margin-top: 20px; }
+.tool-card { border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(22px, 4vw, 34px); background: linear-gradient(155deg, rgba(134,201,203,.07), transparent 58%), var(--surface); }
+.tool-card h2 { margin: 0 0 18px; font-family: var(--display); font-size: clamp(1.7rem, 3vw, 2.25rem); line-height: 1; }
+.tool-card form { display: grid; gap: 20px; }
+.tool-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
+.tool-fields label { display: grid; gap: 6px; color: var(--muted); font-size: .84rem; font-weight: 700; }
+.tool-fields input, .tool-fields textarea { width: 100%; border: 1px solid var(--line); border-radius: 4px; padding: 11px 12px; background: rgba(0,0,0,.2); color: var(--ink); font: inherit; }
+.tool-fields textarea { resize: vertical; }
+.tool-card output { display: block; min-height: 1.6em; color: var(--gold); font-weight: 700; line-height: 1.45; }
+.tool-check { display: flex; gap: 11px; align-items: flex-start; margin: 13px 0; color: var(--ink); cursor: pointer; }
+.tool-check input { width: 1.15rem; height: 1.15rem; margin-top: .22rem; accent-color: var(--gold); }
+.tool-card--check .button { margin-top: 18px; }
+.tool-card--template { margin-top: 20px; }
+@media (max-width: 760px) { .tool-grid, .tool-fields { grid-template-columns: 1fr; } }
