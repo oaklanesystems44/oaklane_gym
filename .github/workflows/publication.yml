@@ -1,0 +1,61 @@
+name: Publish approved multilingual content
+
+on:
+  # The generator uses Europe/Warsaw internally, so this job never publishes a
+  # future-dated topic even when UTC and local dates differ.
+  schedule:
+    - cron: "15 1 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Build and validate without committing generated files
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-approved-content
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build only due, approved content
+        run: python3 scripts/build_blog.py
+      - name: Validate generated public surface
+        run: |
+          python3 scripts/build_blog.py --check
+          python3 scripts/check_prelaunch_claims.py
+          python3 scripts/check_blog_style.py
+          git diff --check
+      - name: Commit due publication
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.dry_run == false }}
+        run: |
+          # Topic slugs live at the locale root as well as under /blog, so
+          # stage the complete generated diff. Editorial source JSON is
+          # already committed before its scheduled date; the builder only
+          # changes public output that is due and approved.
+          git add -A --
+          if git diff --cached --quiet; then
+            echo "No approved content is due."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(content): publish approved multilingual guides"
+          git push
+
+# The separate SEO/IndexNow workflow has its own daily schedule.  This avoids
+# relying on a GITHUB_TOKEN-created commit to trigger another workflow before
+# Cloudflare Pages has deployed the changed public files.

@@ -1,58 +1,94 @@
 #!/usr/bin/env python3
-"""Check that published Oaklane Gym blog pages use the shared design."""
+"""Validate the shared style and lead CTA on every published content page.
+
+The sitemap is the public contract, so this intentionally discovers pages from
+it instead of keeping a hard-coded list of the first five translations.
+"""
+
+from __future__ import annotations
+
+import sys
+import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from pathlib import Path
-import sys
-import json
+from urllib.parse import urlsplit
+
 
 ROOT = Path(__file__).resolve().parents[1]
-CSS = ROOT / "assets" / "blog.css"
-STYLE_URL = "/assets/blog.css?v=3"
+STYLE_PREFIX = "/assets/blog.css"
+HOMES = {"pl": "/", "en": "/en/", "de": "/de/", "fr": "/fr/", "uk": "/ua/"}
+NS = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
 
 
 class Page(HTMLParser):
-    def __init__(self, cta):
+    def __init__(self) -> None:
         super().__init__()
-        self.cta = cta
-        self.shared_styles = 0
-        self.has_cta = False
-        self.prohibited = []
+        self.lang = ""
+        self.styles: list[str] = []
+        self.links: list[str] = []
+        self.prohibited: list[str] = []
 
-    def handle_starttag(self, tag, attrs):
-        a = dict(attrs)
-        if tag == "link" and a.get("rel", "").lower() == "stylesheet" and a.get("href") == STYLE_URL:
-            self.shared_styles += 1
-        elif tag == "link" and a.get("rel", "").lower() == "stylesheet" and not a.get("href", "").startswith("https://fonts.googleapis.com/"):
-            self.prohibited.append("dodatkowy arkusz stylów")
-        if tag == "style" or "style" in a:
-            self.prohibited.append("własne style w HTML")
-        if tag == "a" and a.get("href") == self.cta:
-            self.has_cta = True
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        values = dict(attrs)
+        if tag == "html":
+            self.lang = values.get("lang", "")
+        if tag == "link" and values.get("rel", "").lower() == "stylesheet":
+            href = values.get("href", "")
+            if href.startswith(STYLE_PREFIX):
+                self.styles.append(href)
+            elif not href.startswith("https://fonts.googleapis.com/"):
+                self.prohibited.append("additional stylesheet")
+        if tag == "style" or "style" in values:
+            self.prohibited.append("inline style")
+        if tag == "a":
+            self.links.append(values.get("href", ""))
 
 
-def main():
-    locale = json.loads((ROOT / "scripts" / "blog-locales.json").read_text(encoding="utf-8"))
-    pages = [(ROOT / (p.lstrip("/") + "index.html"), locale["homes"][lang] + "#form") for group in ("blogpaths", "artpaths") for lang,p in locale[group].items()]
-    errors = []
-    css = CSS.read_text(encoding="utf-8")
-    if ".article a.button:not(.button--secondary)" not in css:
-        errors.append("brak wspólnej reguły kontrastu przycisku")
-    for path, cta in pages:
-        p = Page(cta)
-        p.feed(path.read_text(encoding="utf-8"))
-        if p.shared_styles != 1:
-            errors.append(f"{path.relative_to(ROOT)}: wymagany dokładnie jeden wspólny arkusz {STYLE_URL}")
-        if not p.has_cta:
-            errors.append(f"{path.relative_to(ROOT)}: brak odnośnika do oryginalnego formularza")
-        if p.prohibited:
-            errors.append(f"{path.relative_to(ROOT)}: {', '.join(p.prohibited)}")
+def local_file(url: str) -> Path:
+    path = urlsplit(url).path
+    return ROOT / (path.lstrip("/") + ("index.html" if path.endswith("/") else ""))
+
+
+def main() -> int:
+    css = (ROOT / "assets" / "blog.css").read_text(encoding="utf-8")
+    errors: list[str] = []
+    if ".tool-grid" not in css or ".article a.button:not(.button--secondary)" not in css:
+        errors.append("shared stylesheet misses required content styles")
+
+    sitemap = ET.parse(ROOT / "sitemap.xml").getroot()
+    checked = 0
+    for node in sitemap.findall("s:url", NS):
+        url = node.findtext("s:loc", namespaces=NS)
+        if not url:
+            continue
+        file = local_file(url)
+        if not file.exists():
+            errors.append(f"{url}: missing local file")
+            continue
+        source = file.read_text(encoding="utf-8")
+        if STYLE_PREFIX not in source:
+            continue
+        checked += 1
+        page = Page()
+        page.feed(source)
+        if page.lang not in HOMES:
+            errors.append(f"{file.relative_to(ROOT)}: unsupported html language {page.lang!r}")
+            continue
+        if len(page.styles) != 1:
+            errors.append(f"{file.relative_to(ROOT)}: expected one shared blog stylesheet")
+        cta = HOMES[page.lang] + "#form"
+        if cta not in page.links:
+            errors.append(f"{file.relative_to(ROOT)}: missing lead CTA {cta}")
+        if page.prohibited:
+            errors.append(f"{file.relative_to(ROOT)}: {', '.join(page.prohibited)}")
+
     for error in errors:
         print(error, file=sys.stderr)
     if errors:
         return 1
-    print(f"OK: wspólny styl i formularz — {len(pages)} stron")
+    print(f"OK: shared style and lead CTA on {checked} public content pages")
     return 0
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    raise SystemExit(main())

@@ -61,15 +61,35 @@ def page(data,url,alts):
     if alts and alts.get(p.lang)!=url: raise ValueError(url+": no self alternate")
     return p
 
+def schema_types(value):
+    """Return every schema.org type in a JSON-LD object, list or @graph."""
+    found=set()
+    if isinstance(value,dict):
+        value_type=value.get("@type")
+        if isinstance(value_type,list): found.update(value_type)
+        elif isinstance(value_type,str): found.add(value_type)
+        for child in value.values(): found.update(schema_types(child))
+    elif isinstance(value,list):
+        for child in value: found.update(schema_types(child))
+    return found
+
 def validate(root,entries):
+    pages={}
+    article_urls=set()
     for u,x in entries.items():
         p=page(local(root,u).read_bytes(),u,x["alts"])
+        pages[u]=p
         for other in x["alts"].values():
             if entries.get(other,{}).get("alts")!=x["alts"]: raise ValueError(u+": nonreciprocal hreflang")
         for feed in p.feeds:
             feed=urljoin(u,feed)
             for item in ET.parse(local(root,feed)).getroot().findall("./channel/item/link"):
                 if item.text not in entries: raise ValueError(u+": RSS item missing from sitemap")
+                article_urls.add(item.text)
+    for u in article_urls:
+        types=set().union(*(schema_types(item) for item in pages[u].ld))
+        if "BlogPosting" not in types or "BreadcrumbList" not in types:
+            raise ValueError(u+": published RSS article needs BlogPosting and BreadcrumbList JSON-LD")
     print(f"Local SEO: {len(entries)} sitemap URLs validated.",flush=True)
 
 def robots_check(body,entries):
