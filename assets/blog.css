@@ -304,6 +304,10 @@ button, input, textarea { font: inherit; }
 .hub-copy { max-width: 760px; margin: 0 0 48px; border-left: 2px solid var(--gold); padding-left: 22px; }
 .hub-copy h2, .sources h2, .related h2 { margin: 0 0 12px; font-family: var(--display); font-size: 2rem; line-height: 1.05; }
 .hub-copy p, .sources li { color: var(--muted); }
+.hub-copy h3 { margin: 26px 0 10px; font-size: 1.05rem; }
+.hub-copy ol { margin: 0; padding-left: 1.3em; }
+.hub-copy li { margin: 0 0 10px; color: var(--muted); }
+.hub-copy li a { color: var(--ink); font-weight: 700; }
 .card-link { display: inline-block; margin-top: 20px; color: var(--gold); font-weight: 700; font-size: .88rem; }
 .article-card--compact { min-height: 210px; }
 .article-card--tool { background: linear-gradient(165deg, rgba(134,201,203,.16), transparent 52%), var(--surface); }
