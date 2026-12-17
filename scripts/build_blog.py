@@ -92,9 +92,14 @@ UI: dict[str, dict[str, Any]] = {
     "pl": {
         "nav_home": "Strona główna", "nav_blog": "Blog", "nav_tools": "Narzędzia", "nav_wait": "Lista oczekujących",
         "skip": "Przejdź do treści", "language": "Język", "crumb": "Okruszki", "blog_eyebrow": "Oaklane Gym · wiedza dla inwestorów",
-        "blog_title": "Franczyza siłowni i biznes fitness: materiały dla inwestorów",
+        "blog_title": "Franczyza siłowni: poradniki dla inwestorów",
         "blog_lead": "Praktyczne materiały o ocenie kosztów, lokalizacji, automatyzacji i decyzjach przed otwarciem klubu fitness.",
         "hub_title": "Jak korzystać z bazy wiedzy", "hub_text": "Publikacje porządkują pytania do własnej analizy. Nie zastępują oferty, umowy, badania lokalnego rynku ani porady prawnej, podatkowej lub finansowej.",
+        "hub_steps_title": "Proponowana kolejność analizy", "hub_steps": [
+            {"destination": "opening-cost", "label": "Najpierw oceń budżet i rezerwę", "text": "Rozdziel nakłady jednorazowe, koszty bieżące i rezerwę. Porównuj dane z ofertami dostawców oraz własną oceną lokalnego popytu, a nie z deklarowanym wynikiem."},
+            {"destination": "franchise-24-7-process", "label": "Potem zbierz dowody dla modelu", "text": "Zapisz odpowiedzialności, etapy i punkty akceptacji. Pomaga to oddzielić opis planu od warunków umowy i faktycznej gotowości konkretnej lokalizacji."},
+            {"destination": "tools", "label": "Na końcu udokumentuj własne założenia", "text": "Użyj kalkulatorów i checklist, aby spisać pytania do wynajmującego, dostawców oraz niezależnych doradców przed podjęciem zobowiązania."},
+        ],
         "latest": "Najnowsze materiały", "read": "Czytaj materiał", "article_label": "materiał informacyjny", "source": "Źródła i dalsza weryfikacja",
         "related": "Powiązane materiały", "cta_eyebrow": "Kolejny krok", "cta_title": "Chcesz omówić potencjalną lokalizację?",
         "cta_text": "Lista oczekujących jest bezpłatna i nie oznacza zawarcia umowy ani przyjęcia do sieci.", "cta_button": "Zapisz się na listę oczekujących",
@@ -111,8 +116,13 @@ UI: dict[str, dict[str, Any]] = {
     },
     "en": {
         "nav_home": "Home", "nav_blog": "Blog", "nav_tools": "Tools", "nav_wait": "Waiting list", "skip": "Skip to content", "language": "Language", "crumb": "Breadcrumbs", "blog_eyebrow": "Oaklane Gym · investor knowledge",
-        "blog_title": "Gym franchise and fitness business guidance for investors", "blog_lead": "Practical guides to costs, sites, automation and the decisions made before opening a fitness club.",
+        "blog_title": "Gym franchise guides for investors", "blog_lead": "Practical guides to costs, sites, automation and the decisions made before opening a fitness club.",
         "hub_title": "How to use this knowledge base", "hub_text": "These guides help organise questions for your own diligence. They do not replace an offer, contract, local-market research or legal, tax or financial advice.",
+        "hub_steps_title": "A practical order for your analysis", "hub_steps": [
+            {"destination": "opening-cost", "label": "Start with budget and contingency", "text": "Separate one-off set-up costs, recurring costs and contingency. Compare inputs with supplier quotes and your own assessment of local demand rather than a claimed outcome."},
+            {"destination": "franchise-24-7-process", "label": "Then gather evidence for the model", "text": "Record the owners, stages and acceptance points you need to verify. This separates a planned model from contractual terms and local readiness."},
+            {"destination": "tools", "label": "Finally, document your assumptions", "text": "Use the calculators and checklists to keep questions for the landlord, suppliers and independent advisers before making a commitment."},
+        ],
         "latest": "Latest guides", "read": "Read guide", "article_label": "informational guide", "source": "Sources and further checks", "related": "Related guides",
         "cta_eyebrow": "Next step", "cta_title": "Want to discuss a potential site?", "cta_text": "Joining the waiting list is free and does not mean you enter into a contract or are accepted into a network.", "cta_button": "Join the waiting list", "back_blog": "Back to the blog", "footer": "Oaklane Gym is preparing a premium 24/7 gym brand. Its first pilot club is in preparation.",
         "tools_title": "Fitness-club investor tools", "tools_meta": "Calculators, checklists and a business-plan template for people assessing a fitness-club opening.", "tools_intro": "Use your own assumptions to structure questions for suppliers, landlords and advisers.", "tools_notice": "Results are illustrative educational calculations, not an Oaklane Gym forecast, offer or guarantee.",
@@ -125,8 +135,13 @@ UI: dict[str, dict[str, Any]] = {
     },
     "de": {
         "nav_home": "Startseite", "nav_blog": "Blog", "nav_tools": "Tools", "nav_wait": "Warteliste", "skip": "Zum Inhalt", "language": "Sprache", "crumb": "Brotkrumen", "blog_eyebrow": "Oaklane Gym · Wissen für Investoren",
-        "blog_title": "Fitnessstudio-Franchise und Fitnessgeschäft: Wissen für Investoren", "blog_lead": "Praxisleitfäden zu Kosten, Standort, Automatisierung und Entscheidungen vor der Studioeröffnung.",
+        "blog_title": "Fitnessstudio-Franchise: Leitfäden", "blog_lead": "Praxisleitfäden zu Kosten, Standort, Automatisierung und Entscheidungen vor der Studioeröffnung.",
         "hub_title": "So nutzen Sie diese Wissensbasis", "hub_text": "Die Beiträge strukturieren Fragen für die eigene Prüfung. Sie ersetzen weder Angebot und Vertrag noch lokale Marktanalyse oder Rechts-, Steuer- und Finanzberatung.",
+        "hub_steps_title": "Sinnvolle Reihenfolge der Prüfung", "hub_steps": [
+            {"destination": "opening-cost", "label": "Mit Budget und Reserve beginnen", "text": "Trennen Sie einmalige Investitionen, laufende Kosten und Reserve. Vergleichen Sie Eingaben mit Lieferantenangeboten und Ihrer eigenen Einschätzung der lokalen Nachfrage, nicht mit einem behaupteten Ergebnis."},
+            {"destination": "franchise-24-7-process", "label": "Dann Nachweise für das Modell sammeln", "text": "Halten Sie Verantwortlichkeiten, Etappen und Abnahmepunkte fest. So lassen sich ein geplantes Modell, Vertragsbedingungen und die tatsächliche Bereitschaft eines Standorts besser unterscheiden."},
+            {"destination": "tools", "label": "Zum Schluss eigene Annahmen dokumentieren", "text": "Nutzen Sie Rechner und Checklisten, um Fragen an Vermieter, Lieferanten und unabhängige Berater vor einer Verpflichtung festzuhalten."},
+        ],
         "latest": "Aktuelle Leitfäden", "read": "Leitfaden lesen", "article_label": "Informationsmaterial", "source": "Quellen und weitere Prüfung", "related": "Passende Leitfäden",
         "cta_eyebrow": "Nächster Schritt", "cta_title": "Möchten Sie einen möglichen Standort besprechen?", "cta_text": "Der Eintrag in die Warteliste ist kostenlos und bedeutet weder Vertragsschluss noch Aufnahme in ein Netzwerk.", "cta_button": "In die Warteliste eintragen", "back_blog": "Zum Blog", "footer": "Oaklane Gym bereitet eine Premium-Marke für 24/7-Fitnessstudios vor. Das erste Pilotstudio ist in Vorbereitung.",
         "tools_title": "Tools für Fitnessstudio-Investoren", "tools_meta": "Rechner, Checklisten und Businessplan-Vorlage für die Prüfung einer Studioeröffnung.", "tools_intro": "Nutzen Sie eigene Annahmen, um Fragen an Anbieter, Vermieter und Berater zu strukturieren.", "tools_notice": "Die Ergebnisse sind beispielhafte Bildungsrechnungen, keine Prognose, kein Angebot und keine Garantie von Oaklane Gym.",
@@ -139,8 +154,13 @@ UI: dict[str, dict[str, Any]] = {
     },
     "fr": {
         "nav_home": "Accueil", "nav_blog": "Blog", "nav_tools": "Outils", "nav_wait": "Liste d’attente", "skip": "Aller au contenu", "language": "Langue", "crumb": "Fil d’Ariane", "blog_eyebrow": "Oaklane Gym · ressources investisseurs",
-        "blog_title": "Franchise de salle de sport et business fitness : ressources investisseurs", "blog_lead": "Guides pratiques sur les coûts, l’emplacement, l’automatisation et les décisions avant l’ouverture d’un club.",
+        "blog_title": "Franchise salle de sport : guides", "blog_lead": "Guides pratiques sur les coûts, l’emplacement, l’automatisation et les décisions avant l’ouverture d’un club.",
         "hub_title": "Utiliser cette base de connaissances", "hub_text": "Les contenus organisent les questions à poser dans votre propre analyse. Ils ne remplacent ni une offre, ni un contrat, ni une étude locale, ni un conseil juridique, fiscal ou financier.",
+        "hub_steps_title": "Ordre pratique pour votre analyse", "hub_steps": [
+            {"destination": "opening-cost", "label": "Commencez par le budget et la réserve", "text": "Distinguez les coûts initiaux, les coûts récurrents et la réserve. Comparez les données aux devis des fournisseurs et à votre analyse de la demande locale, plutôt qu’à un résultat annoncé."},
+            {"destination": "franchise-24-7-process", "label": "Réunissez ensuite les preuves du modèle", "text": "Notez les responsables, les étapes et les points d’acceptation à vérifier. Cela aide à distinguer un modèle prévu des conditions contractuelles et de la préparation locale."},
+            {"destination": "tools", "label": "Documentez enfin vos hypothèses", "text": "Utilisez les calculateurs et checklists pour conserver les questions destinées au bailleur, aux fournisseurs et aux conseillers indépendants avant tout engagement."},
+        ],
         "latest": "Guides récents", "read": "Lire le guide", "article_label": "contenu informatif", "source": "Sources et vérifications complémentaires", "related": "Guides associés",
         "cta_eyebrow": "Prochaine étape", "cta_title": "Échanger sur un emplacement potentiel ?", "cta_text": "L’inscription sur la liste d’attente est gratuite et ne constitue ni un contrat ni une admission dans un réseau.", "cta_button": "Rejoindre la liste d’attente", "back_blog": "Retour au blog", "footer": "Oaklane Gym prépare une marque premium de salles de sport 24 h/24 et 7 j/7. Le premier club pilote est en préparation.",
         "tools_title": "Outils pour investisseurs de clubs fitness", "tools_meta": "Calculateurs, checklists et modèle de business plan pour analyser l’ouverture d’un club fitness.", "tools_intro": "Utilisez vos propres hypothèses pour structurer les questions destinées aux fournisseurs, bailleurs et conseillers.", "tools_notice": "Les résultats sont des calculs pédagogiques indicatifs, et non une prévision, une offre ou une garantie d’Oaklane Gym.",
@@ -153,8 +173,13 @@ UI: dict[str, dict[str, Any]] = {
     },
     "uk": {
         "nav_home": "Головна", "nav_blog": "Блог", "nav_tools": "Інструменти", "nav_wait": "Лист очікування", "skip": "Перейти до змісту", "language": "Мова", "crumb": "Навігація", "blog_eyebrow": "Oaklane Gym · знання для інвесторів",
-        "blog_title": "Франшиза спортзалу та фітнес-бізнес: матеріали для інвесторів", "blog_lead": "Практичні матеріали про витрати, локацію, автоматизацію та рішення перед відкриттям фітнес-клубу.",
+        "blog_title": "Франшиза спортзалу: поради інвесторам", "blog_lead": "Практичні матеріали про витрати, локацію, автоматизацію та рішення перед відкриттям фітнес-клубу.",
         "hub_title": "Як користуватися базою знань", "hub_text": "Матеріали допомагають структурувати питання для власної перевірки. Вони не замінюють пропозицію, договір, локальне дослідження ринку чи юридичну, податкову або фінансову консультацію.",
+        "hub_steps_title": "Практична послідовність аналізу", "hub_steps": [
+            {"destination": "opening-cost", "label": "Почніть із бюджету та резерву", "text": "Відокремте одноразові витрати на запуск, регулярні витрати й резерв. Порівнюйте дані з пропозиціями постачальників і власною оцінкою локального попиту, а не з заявленим результатом."},
+            {"destination": "franchise-24-7-process", "label": "Потім зберіть докази для моделі", "text": "Зафіксуйте відповідальних, етапи та точки приймання, які потрібно перевірити. Це допоможе відрізнити заплановану модель від умов договору й фактичної готовності локації."},
+            {"destination": "tools", "label": "Наприкінці задокументуйте власні припущення", "text": "Використайте калькулятори й чеклісти, щоб зберегти питання до орендодавця, постачальників і незалежних радників перед узяттям зобов’язань."},
+        ],
         "latest": "Нові матеріали", "read": "Читати матеріал", "article_label": "інформаційний матеріал", "source": "Джерела та подальша перевірка", "related": "Пов’язані матеріали",
         "cta_eyebrow": "Наступний крок", "cta_title": "Хочете обговорити потенційну локацію?", "cta_text": "Запис до листа очікування безкоштовний і не означає укладення договору або прийняття до мережі.", "cta_button": "Записатися до листа очікування", "back_blog": "Повернутися до блогу", "footer": "Oaklane Gym готує преміальний бренд цілодобових спортзалів. Перший пілотний клуб перебуває у підготовці.",
         "tools_title": "Інструменти для інвестора фітнес-клубу", "tools_meta": "Калькулятори, чеклісти та шаблон бізнес-плану для оцінювання відкриття фітнес-клубу.", "tools_intro": "Використовуйте власні припущення, щоб структурувати питання до постачальників, орендодавців і радників.", "tools_notice": "Результати є орієнтовними навчальними розрахунками, а не прогнозом, пропозицією чи гарантією Oaklane Gym.",
@@ -408,6 +433,22 @@ def render_article(topic: dict[str, Any], language: str, public_topics: list[dic
 '''
 
 
+def hub_steps_html(language: str, public_topics: list[dict[str, Any]]) -> str:
+    ui, locale = UI[language], LOCALES[language]
+    topics = {topic["id"]: topic for topic in public_topics}
+    steps = []
+    for step in ui["hub_steps"]:
+        destination = step["destination"]
+        if destination == "tools":
+            href = locale["tools"]
+        elif topic := topics.get(destination):
+            href = topic_path(topic, language)
+        else:
+            continue
+        steps.append(f'<li><a href="{esc(href)}">{esc(step["label"])}</a><span> — {esc(step["text"])}</span></li>')
+    return f'<h3>{esc(ui["hub_steps_title"])}</h3><ol>{"".join(steps)}</ol>' if steps else ""
+
+
 def render_blog_index(language: str, public_topics: list[dict[str, Any]]) -> str:
     ui, locale = UI[language], LOCALES[language]
     paths = {code: LOCALES[code]["blog"] for code in LOCALES}
@@ -418,6 +459,7 @@ def render_blog_index(language: str, public_topics: list[dict[str, Any]]) -> str
         item = topic["locales"][language]
         cards.append(f'<a class="article-card" href="{esc(topic_path(topic, language))}"><p class="article-card__meta">{esc(item["category"])} · {esc(display_date(topic["publication_date"], language))}</p><h3>{esc(item["title"])}</h3><p>{esc(item["excerpt"])}</p><span class="card-link">{esc(ui["read"])}</span></a>')
     cards.append(f'<a class="article-card article-card--tool" href="{esc(locale["tools"])}"><p class="article-card__meta">Oaklane Gym</p><h3>{esc(ui["tools_title"])}</h3><p>{esc(ui["tools_intro"])}</p><span class="card-link">{esc(ui["nav_tools"])}</span></a>')
+    hub_steps = hub_steps_html(language, public_topics)
     return f'''{GENERATED}
 {page_head(language, ui["blog_title"] + " | Oaklane Gym", ui["blog_lead"], locale["blog"], alternate_links(paths), schema, "website")}
 <body>
@@ -426,7 +468,7 @@ def render_blog_index(language: str, public_topics: list[dict[str, Any]]) -> str
   <div class="reading">{language_nav(paths, language)}</div>
   <section class="hero"><div class="wrap"><p class="eyebrow">{esc(ui["blog_eyebrow"])}</p><h1>{esc(ui["blog_title"])}</h1><p class="lead">{esc(ui["blog_lead"])}</p><div class="cta-row"><a class="button" href="{esc(locale["tools"])}">{esc(ui["nav_tools"])}</a><a class="button button--secondary" href="{esc(locale["home"] + "#form")}">{esc(ui["cta_button"])}</a></div></div></section>
   <section class="main"><div class="wrap">
-    <section class="hub-copy"><h2>{esc(ui["hub_title"])}</h2><p>{esc(ui["hub_text"])}</p></section>
+    <section class="hub-copy"><h2>{esc(ui["hub_title"])}</h2><p>{esc(ui["hub_text"])}</p>{hub_steps}</section>
     <div class="section-heading"><div><p class="eyebrow">{esc(ui["nav_blog"])}</p><h2>{esc(ui["latest"])}</h2></div></div>
     <div class="article-grid">{"".join(cards)}</div>
   </div></section>
