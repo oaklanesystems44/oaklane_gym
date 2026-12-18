@@ -18,6 +18,13 @@
 
 ## Published multilingual guides
 
+### franchise-or-independent (2026-12-18)
+- [Polski: Franczyza siłowni czy własna marka? Jak porównać dwa modele bez obietnic](https://oaklanegym.com/franczyza-silowni-czy-wlasna-marka/)
+- [English: Gym franchise or independent brand? Compare the models without promises](https://oaklanegym.com/en/gym-franchise-vs-independent-gym/)
+- [Deutsch: Fitnessstudio-Franchise oder eigene Marke? Zwei Modelle ohne Versprechen vergleichen](https://oaklanegym.com/de/fitnessstudio-franchise-oder-eigene-marke/)
+- [Français: Franchise de salle de sport ou marque indépendante ? Comparer sans promesse](https://oaklanegym.com/fr/franchise-salle-de-sport-ou-marque-independante/)
+- [Українська: Франшиза спортзалу чи власний бренд? Як порівняти моделі без обіцянок](https://oaklanegym.com/ua/franshyza-sportzalu-chy-vlasna-marka/)
+
 ### opening-cost (2026-12-15)
 - [Polski: Ile kosztuje otwarcie siłowni? Jak zbudować budżet bez udawanej precyzji](https://oaklanegym.com/ile-kosztuje-otwarcie-silowni/)
 - [English: How much does it cost to open a gym? Build a budget without false precision](https://oaklanegym.com/en/how-much-does-it-cost-to-open-a-gym/)
