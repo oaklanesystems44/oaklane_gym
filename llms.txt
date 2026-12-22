@@ -18,6 +18,13 @@
 
 ## Published multilingual guides
 
+### 24-7-business-model (2026-12-22)
+- [Polski: Jak działa model biznesowy siłowni 24/7? Procesy, wyjątki i odpowiedzialność](https://oaklanegym.com/model-biznesowy-silowni-24-7/)
+- [English: How does a 24/7 gym business model work? Processes, exceptions and accountability](https://oaklanegym.com/en/24-7-gym-business-model/)
+- [Deutsch: Wie funktioniert ein 24/7-Fitnessstudio? Prozesse, Ausnahmen und Verantwortung](https://oaklanegym.com/de/24-7-fitnessstudio-geschaeftsmodell/)
+- [Français: Comment fonctionne une salle de sport 24/7 ? Processus, exceptions et responsabilités](https://oaklanegym.com/fr/modele-economique-salle-de-sport-24-7/)
+- [Українська: Як працює бізнес-модель спортзалу 24/7? Процеси, винятки й відповідальність](https://oaklanegym.com/ua/biznes-model-sportzalu-24-7/)
+
 ### franchise-or-independent (2026-12-18)
 - [Polski: Franczyza siłowni czy własna marka? Jak porównać dwa modele bez obietnic](https://oaklanegym.com/franczyza-silowni-czy-wlasna-marka/)
 - [English: Gym franchise or independent brand? Compare the models without promises](https://oaklanegym.com/en/gym-franchise-vs-independent-gym/)
