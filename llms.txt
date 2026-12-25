@@ -18,6 +18,13 @@
 
 ## Published multilingual guides
 
+### gym-business-plan (2026-12-25)
+- [Polski: Jak przygotować biznesplan klubu fitness, który można sprawdzić](https://oaklanegym.com/biznesplan-klubu-fitness/)
+- [English: How to prepare a gym business plan that can be checked](https://oaklanegym.com/en/gym-business-plan/)
+- [Deutsch: Wie erstellt man einen prüfbaren Businessplan für ein Fitnessstudio?](https://oaklanegym.com/de/fitnessstudio-businessplan/)
+- [Français: Comment préparer un business plan de salle de sport vérifiable ?](https://oaklanegym.com/fr/business-plan-salle-de-sport/)
+- [Українська: Як підготувати бізнес-план фітнес-клубу, який можна перевірити](https://oaklanegym.com/ua/biznes-plan-fitnes-klubu/)
+
 ### 24-7-business-model (2026-12-22)
 - [Polski: Jak działa model biznesowy siłowni 24/7? Procesy, wyjątki i odpowiedzialność](https://oaklanegym.com/model-biznesowy-silowni-24-7/)
 - [English: How does a 24/7 gym business model work? Processes, exceptions and accountability](https://oaklanegym.com/en/24-7-gym-business-model/)
