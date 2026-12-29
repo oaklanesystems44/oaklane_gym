@@ -1,0 +1,271 @@
+{
+  "id": "gym-market-research",
+  "publication_date": "2027-01-12",
+  "updated_date": "2026-12-29",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "location-selection",
+    "franchise-or-independent",
+    "gym-business-plan"
+  ],
+  "sources": [
+    {
+      "name": "U.S. Small Business Administration: market research and planning (US)",
+      "url": "https://www.sba.gov/counseling/plan-your-business/"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "jak-zbadac-rynek-przed-otwarciem-silowni",
+      "title": "Jak zbadać rynek przed otwarciem siłowni?",
+      "meta": "Sprawdź, jak ocenić lokalny popyt, konkurencję i dojazd przed otwarciem siłowni lub wyborem franczyzy klubu fitness.",
+      "dek": "Badanie rynku pomaga uporządkować pytania o lokalizację, klientów i konkurencję.",
+      "category": "Analiza rynku",
+      "excerpt": "Badanie rynku pomaga uporządkować pytania o lokalizację, klientów i konkurencję.",
+      "read_minutes": 4,
+      "intro": "Badanie rynku pomaga uporządkować pytania o lokalizację, klientów i konkurencję.",
+      "notice": "Materiał edukacyjny nie jest prognozą ani poradą inwestycyjną.",
+      "sections": [
+        {
+          "heading": "Zacznij od obszaru, nie od liczby mieszkańców",
+          "paragraphs": [
+            "Zaznacz na mapie potencjalny lokal i oszacuj, skąd klienci mogą do niego wygodnie dotrzeć. Sprawdź dojazd o różnych porach, dostępność transportu i parkingu oraz przeszkody takie jak ruchliwe drogi. Granice obszaru są hipotezą: inaczej może wyglądać zasięg klubu osiedlowego, a inaczej obiektu przy dużym węźle komunikacyjnym."
+          ]
+        },
+        {
+          "heading": "Porównaj ofertę konkurencji w terenie",
+          "paragraphs": [
+            "Zbierz publiczne informacje o pobliskich klubach: profil oferty, godziny, lokalizację i dostępne warunki członkostwa. Odnotuj datę sprawdzenia i źródło, a niejasne szczegóły pozostaw jako pytania. Wizyta w okolicy w porach, w których mają trenować Twoi klienci, pomaga sprawdzić widoczność lokalu i ruch; nie pozwala jednak sama w sobie wiarygodnie policzyć członków konkurencji."
+          ]
+        },
+        {
+          "heading": "Rozmawiaj o zachowaniu, nie tylko o zamiarze",
+          "paragraphs": [
+            "Zapytaj potencjalnych klientów, gdzie ćwiczą, jak dojeżdżają i co przeszkadza im w regularnym treningu. Chęć skorzystania z nowego klubu nie jest deklaracją zakupu. Zapisuj również głosy osób niezainteresowanych: mogą ujawnić ograniczenia, których nie widać w ankiecie skierowanej wyłącznie do entuzjastów fitnessu."
+          ]
+        },
+        {
+          "heading": "Zamień ustalenia w decyzję",
+          "paragraphs": [
+            "Przygotuj warianty założeń dotyczących liczby członków, kosztów i czasu potrzebnego na rozruch. Oddziel informacje potwierdzone od szacunków i sprawdź, jak zmiana założeń wpływa na plan. Jeśli rozważasz franczyzę siłowni, poproś o aktualne dokumenty oferty i omów zakres wsparcia oraz zobowiązania przed podjęciem decyzji. Żadna analiza nie gwarantuje wyniku inwestycji."
+          ]
+        }
+      ],
+      "checklist_title": "Checklista analizy",
+      "checklist": [
+        "Określam obszar dojazdu i zapisuję przyjęte założenia.",
+        "Porównuję publiczne informacje o konkurencji oraz ich daty.",
+        "Rozmawiam z różnymi grupami potencjalnych klientów.",
+        "Oddzielam fakty od szacunków i testuję scenariusze."
+      ],
+      "faq": [
+        [
+          "Czy zainteresowanie w ankiecie gwarantuje sprzedaż?",
+          "Nie. Deklaracja zainteresowania nie jest zobowiązaniem do zakupu."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-market-research-before-opening",
+      "title": "How to research the market before opening a gym",
+      "meta": "Assess local demand, competitors and travel patterns before opening a gym or considering a fitness franchise.",
+      "dek": "Research helps organise questions about location, customers and competitors.",
+      "category": "Market research",
+      "excerpt": "Research helps organise questions about location, customers and competitors.",
+      "read_minutes": 4,
+      "intro": "Research helps organise questions about location, customers and competitors.",
+      "notice": "This educational guide is not a forecast or investment advice.",
+      "sections": [
+        {
+          "heading": "Map the catchment area",
+          "paragraphs": [
+            "Mark the proposed premises and consider where members could travel from conveniently. Check journeys at different times, transport links, parking and barriers such as busy roads. Treat the catchment as a working assumption: a neighbourhood club may draw people differently from a location beside a transport hub."
+          ]
+        },
+        {
+          "heading": "Compare the competition on the ground",
+          "paragraphs": [
+            "Record public information about nearby gyms, including their locations, opening hours, positioning and available membership terms. Note the source and date, and leave unclear details as questions. Visiting the area at relevant times can help assess visibility and activity, but a short visit cannot reliably establish a competitor's membership numbers."
+          ]
+        },
+        {
+          "heading": "Ask about real behaviour",
+          "paragraphs": [
+            "Ask prospective members where they currently exercise, how they travel and what makes regular training difficult. Interest in a new gym is not a purchase commitment. Include people who are not interested: their reasons may reveal limitations that a fitness-enthusiast survey misses."
+          ]
+        },
+        {
+          "heading": "Turn findings into a decision",
+          "paragraphs": [
+            "Build scenarios for membership, costs and the time needed to open. Separate verified information from estimates and test how changed assumptions affect the plan. If considering a gym franchise, request current offer documents and discuss support and obligations before deciding. Research cannot guarantee an investment outcome."
+          ]
+        }
+      ],
+      "checklist_title": "Research checklist",
+      "checklist": [
+        "Define the catchment and record assumptions.",
+        "Compare dated public information about competitors.",
+        "Speak to different groups of potential customers.",
+        "Separate evidence from estimates and test scenarios."
+      ],
+      "faq": [
+        [
+          "Does survey interest guarantee sales?",
+          "No. Expressed interest is not a purchase commitment."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "marktanalyse-vor-fitnessstudio-eroeffnung",
+      "title": "Den Markt vor der Eröffnung eines Fitnessstudios prüfen",
+      "meta": "So prüfen Sie Nachfrage, Wettbewerb und Erreichbarkeit, bevor Sie ein Fitnessstudio eröffnen oder ein Franchise wählen.",
+      "dek": "Eine Marktanalyse strukturiert Fragen zu Standort, Kunden und Wettbewerb.",
+      "category": "Marktanalyse",
+      "excerpt": "Eine Marktanalyse strukturiert Fragen zu Standort, Kunden und Wettbewerb.",
+      "read_minutes": 4,
+      "intro": "Eine Marktanalyse strukturiert Fragen zu Standort, Kunden und Wettbewerb.",
+      "notice": "Dieser Beitrag dient der Information und ist keine Prognose oder Anlageberatung.",
+      "sections": [
+        {
+          "heading": "Einzugsgebiet abgrenzen",
+          "paragraphs": [
+            "Markieren Sie den möglichen Standort und überlegen Sie, von wo Mitglieder bequem anreisen können. Prüfen Sie Wege zu verschiedenen Zeiten, Verkehrsanbindung, Parkmöglichkeiten und Hindernisse wie stark befahrene Straßen. Das Einzugsgebiet bleibt zunächst eine Annahme: Ein Nachbarschaftsstudio erreicht Menschen anders als ein Standort an einem Verkehrsknotenpunkt."
+          ]
+        },
+        {
+          "heading": "Wettbewerb vor Ort vergleichen",
+          "paragraphs": [
+            "Sammeln Sie öffentliche Angaben zu nahe gelegenen Studios: Standort, Öffnungszeiten, Angebot und verfügbare Mitgliedschaftsbedingungen. Notieren Sie Quelle und Datum und kennzeichnen Sie offene Fragen. Ein Besuch zu relevanten Zeiten hilft, Sichtbarkeit und Umfeld einzuschätzen; die Mitgliederzahl eines Wettbewerbers lässt sich daraus nicht zuverlässig ableiten."
+          ]
+        },
+        {
+          "heading": "Nach tatsächlichem Verhalten fragen",
+          "paragraphs": [
+            "Fragen Sie potenzielle Mitglieder, wo sie heute trainieren, wie sie anreisen und was regelmäßiges Training erschwert. Interesse an einem neuen Studio ist keine Kaufzusage. Sprechen Sie auch mit Personen ohne Interesse, um mögliche Einschränkungen zu erkennen."
+          ]
+        },
+        {
+          "heading": "Ergebnisse für die Entscheidung nutzen",
+          "paragraphs": [
+            "Erstellen Sie Szenarien für Mitgliederzahlen, Kosten und Anlaufzeit. Trennen Sie bestätigte Angaben von Schätzungen und prüfen Sie die Auswirkungen veränderter Annahmen. Bei Interesse an einem Fitness-Franchise fordern Sie aktuelle Angebotsunterlagen an und besprechen Sie Leistungen und Verpflichtungen vor der Entscheidung. Eine Marktanalyse garantiert keinen Anlageerfolg."
+          ]
+        }
+      ],
+      "checklist_title": "Checkliste Marktanalyse",
+      "checklist": [
+        "Einzugsgebiet und Annahmen dokumentieren.",
+        "Datierte öffentliche Angaben zum Wettbewerb vergleichen.",
+        "Verschiedene Gruppen potenzieller Kunden befragen.",
+        "Fakten von Schätzungen trennen und Szenarien prüfen."
+      ],
+      "faq": [
+        [
+          "Garantiert Interesse in einer Umfrage spätere Verkäufe?",
+          "Nein. Bekundetes Interesse ist keine Kaufzusage."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "etude-marche-avant-ouverture-salle-de-sport",
+      "title": "Étudier le marché avant d’ouvrir une salle de sport",
+      "meta": "Évaluez la demande locale, la concurrence et l’accessibilité avant d’ouvrir une salle ou de choisir une franchise fitness.",
+      "dek": "Une étude structure les questions sur le site, les clients et la concurrence.",
+      "category": "Étude de marché",
+      "excerpt": "Une étude structure les questions sur le site, les clients et la concurrence.",
+      "read_minutes": 4,
+      "intro": "Une étude structure les questions sur le site, les clients et la concurrence.",
+      "notice": "Ce guide pédagogique ne constitue ni une prévision ni un conseil en investissement.",
+      "sections": [
+        {
+          "heading": "Délimiter la zone de chalandise",
+          "paragraphs": [
+            "Situez le local envisagé sur une carte et estimez d’où les adhérents pourraient venir facilement. Examinez les trajets à différents horaires, les transports, le stationnement et les obstacles comme les axes très fréquentés. La zone reste une hypothèse : une salle de quartier et un site près d’un pôle de transport n’attirent pas nécessairement le même public."
+          ]
+        },
+        {
+          "heading": "Comparer les offres sur le terrain",
+          "paragraphs": [
+            "Relevez les informations publiques sur les salles voisines : emplacement, horaires, positionnement et conditions d’adhésion disponibles. Notez la source et la date, et gardez les points flous sous forme de questions. Une visite aux heures pertinentes aide à apprécier la visibilité et l’environnement, mais ne permet pas de connaître avec fiabilité le nombre d’adhérents d’un concurrent."
+          ]
+        },
+        {
+          "heading": "Interroger sur les habitudes réelles",
+          "paragraphs": [
+            "Demandez aux clients potentiels où ils pratiquent, comment ils se déplacent et ce qui freine leur régularité. Un intérêt déclaré pour une nouvelle salle n’est pas un engagement d’achat. Écoutez aussi les personnes non intéressées : leurs réponses peuvent révéler des limites ignorées par une enquête menée uniquement auprès de passionnés."
+          ]
+        },
+        {
+          "heading": "Utiliser les résultats pour décider",
+          "paragraphs": [
+            "Construisez plusieurs scénarios de fréquentation, de coûts et de durée de démarrage. Séparez les données vérifiées des estimations et mesurez l’effet d’un changement d’hypothèse. Si vous envisagez une franchise, demandez les documents commerciaux actualisés et examinez l’accompagnement et les obligations avant de décider. L’étude ne garantit aucun résultat financier."
+          ]
+        }
+      ],
+      "checklist_title": "Checklist de recherche",
+      "checklist": [
+        "Définir la zone et noter les hypothèses.",
+        "Comparer les informations publiques datées sur les concurrents.",
+        "Interroger différents groupes de clients potentiels.",
+        "Séparer les faits des estimations et tester des scénarios."
+      ],
+      "faq": [
+        [
+          "Un intérêt dans une enquête garantit-il des ventes ?",
+          "Non. Une intention déclarée ne constitue pas un engagement d’achat."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "doslidzhennia-rynku-pered-vidkryttiam-sportzalu",
+      "title": "Як дослідити ринок перед відкриттям спортзалу",
+      "meta": "Оцініть місцевий попит, конкурентів і зручність доїзду перед відкриттям спортзалу або вибором фітнес-франшизи.",
+      "dek": "Дослідження допомагає впорядкувати питання про локацію, клієнтів і конкурентів.",
+      "category": "Дослідження ринку",
+      "excerpt": "Дослідження допомагає впорядкувати питання про локацію, клієнтів і конкурентів.",
+      "read_minutes": 4,
+      "intro": "Дослідження допомагає впорядкувати питання про локацію, клієнтів і конкурентів.",
+      "notice": "Цей навчальний матеріал не є прогнозом чи інвестиційною порадою.",
+      "sections": [
+        {
+          "heading": "Визначте зону охоплення",
+          "paragraphs": [
+            "Позначте потенційне приміщення на карті та оцініть, звідки відвідувачам буде зручно діставатися. Перевірте маршрути в різний час, транспорт, паркування та перешкоди на кшталт жвавих доріг. Межі зони залишаються припущенням: районний клуб і зал біля транспортного вузла можуть приваблювати різних людей."
+          ]
+        },
+        {
+          "heading": "Порівняйте конкурентів на місці",
+          "paragraphs": [
+            "Зберіть відкриту інформацію про сусідні клуби: розташування, години роботи, формат і доступні умови абонементів. Запишіть джерело та дату, а незрозумілі деталі залиште як запитання. Візит у відповідний час допоможе оцінити видимість і оточення, але не дасть змоги достовірно визначити кількість клієнтів конкурента."
+          ]
+        },
+        {
+          "heading": "Запитуйте про реальну поведінку",
+          "paragraphs": [
+            "Дізнайтеся, де потенційні клієнти тренуються зараз, як добираються та що заважає їм займатися регулярно. Зацікавленість новим залом не означає готовності придбати абонемент. Вислухайте також тих, хто не зацікавлений: їхні відповіді можуть виявити обмеження, непомітні в опитуванні лише любителів фітнесу."
+          ]
+        },
+        {
+          "heading": "Перетворіть висновки на рішення",
+          "paragraphs": [
+            "Підготуйте кілька сценаріїв кількості клієнтів, витрат і часу запуску. Відокремте підтверджені дані від оцінок і перевірте вплив змін припущень. Якщо розглядаєте франшизу спортзалу, запросіть актуальні документи пропозиції та обговоріть підтримку і зобов’язання до ухвалення рішення. Дослідження не гарантує результату інвестиції."
+          ]
+        }
+      ],
+      "checklist_title": "Контрольний список",
+      "checklist": [
+        "Визначте зону охоплення та запишіть припущення.",
+        "Порівняйте датовані відкриті дані про конкурентів.",
+        "Поговоріть із різними групами потенційних клієнтів.",
+        "Відокремте факти від оцінок і перевірте сценарії."
+      ],
+      "faq": [
+        [
+          "Чи гарантує зацікавленість в опитуванні продажі?",
+          "Ні. Висловлений інтерес не є зобов’язанням придбати абонемент."
+        ]
+      ]
+    }
+  }
+}
+
