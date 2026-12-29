@@ -1,0 +1,275 @@
+{
+  "id": "gym-equipment-planning",
+  "publication_date": "2027-01-29",
+  "updated_date": "2026-12-29",
+  "status": "planned",
+  "editorial_status": "draft",
+  "related": [
+    "location-selection",
+    "opening-cost",
+    "gym-business-plan"
+  ],
+  "sources": [
+    {
+      "name": "U.S. Small Business Administration: plan your business (U.S. context)",
+      "url": "https://www.sba.gov/counseling/plan-your-business/"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "planowanie-wyposazenia-klubu-fitness",
+      "title": "Wyposażenie klubu fitness: planowanie stref i przepływu",
+      "meta": "Zaplanuj wyposażenie siłowni przez strefy, dostępność, bezpieczeństwo, serwis i rejestr założeń.",
+      "dek": "Lista urządzeń ma wynikać z planowanych aktywności, ograniczeń lokalu i obsługi, a nie z katalogu.",
+      "category": "Planowanie wyposażenia",
+      "excerpt": "Zaplanuj wyposażenie siłowni przez strefy, dostępność, bezpieczeństwo, serwis i rejestr założeń.",
+      "read_minutes": 4,
+      "intro": "Lista urządzeń ma wynikać z planowanych aktywności, ograniczeń lokalu i obsługi, a nie z katalogu.",
+      "sections": [
+        {
+          "heading": "Od funkcji do stref",
+          "paragraphs": [
+            "Opisz użytkowników i aktywności, a następnie narysuj strefy treningu, komunikacji, przechowywania i zaplecza. Zaznacz wejście, drogi ewakuacji i miejsca wymagające dostępu technicznego.",
+            "Przeanalizuj zachowanie w różnych godzinach oraz scenariusze przestoju. Sprawdź, czy przejścia i przestrzeń manewrowa odpowiadają potrzebom różnych osób i lokalnym wymaganiom."
+          ]
+        },
+        {
+          "heading": "Zweryfikuj budynek oraz obsługę",
+          "paragraphs": [
+            "Przed wyborem modeli poproś właściwych specjalistów o sprawdzenie nośności, mediów, wentylacji, akustyki i dostępu podczas dostaw. Nie zakładaj, że oferta urządzeń potwierdza zgodność z lokalem.",
+            "Zapisz wymagania montażu, szkolenia, przeglądów, czyszczenia i wycofania uszkodzonego sprzętu. Ustal odpowiedzialnego i dostępność części, serwisu oraz dokumentacji w lokalnym języku."
+          ]
+        },
+        {
+          "heading": "Porównuj całkowity zakres",
+          "paragraphs": [
+            "Poproś dostawców o porównywalny wykaz obejmujący transport, wniesienie, montaż, gwarancję, przeglądy i opcje wycofania. Oddziel koszty potwierdzone od założeń i sprawdź czas reakcji zapisany w warunkach.",
+            "Przeprowadź przegląd planu z projektantem, operatorem i osobą odpowiedzialną za bezpieczeństwo; zarejestruj niepewności, decyzje i zmiany. Materiał nie jest rekomendacją zakupu ani potwierdzeniem oferty Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Strefy wynikają z planowanych aktywności.",
+        "Drogi i dostęp techniczny są opisane.",
+        "Nośność i media sprawdzają specjaliści.",
+        "Znam zakres montażu i serwisu.",
+        "Porównuję pełne warunki, nie samą cenę."
+      ],
+      "faq": [
+        [
+          "Czy liczba maszyn wystarcza do planowania?",
+          "Nie. Trzeba ocenić także przestrzeń, sposób użycia, dostępność i obsługę."
+        ],
+        [
+          "Czy podobne oferty zawsze obejmują ten sam serwis?",
+          "Nie. Zakres, czas reakcji i wyłączenia należy porównać w dokumentach."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-equipment-planning-by-zone",
+      "title": "Gym equipment planning: zones and movement",
+      "meta": "Plan gym equipment around zones, circulation, accessibility, servicing and documented assumptions.",
+      "dek": "Start with intended activities, building limits and upkeep, not a supplier catalogue.",
+      "category": "Equipment planning",
+      "excerpt": "Plan gym equipment around zones, circulation, accessibility, servicing and documented assumptions.",
+      "read_minutes": 4,
+      "intro": "Start with intended activities, building limits and upkeep, not a supplier catalogue.",
+      "sections": [
+        {
+          "heading": "From activities to zones",
+          "paragraphs": [
+            "Describe users and activities, then map training, circulation, storage and support areas. Mark the entrance, evacuation routes and places requiring technical access.",
+            "Consider different times of day and downtime. Check whether routes and manoeuvring space suit different users and locally applicable requirements."
+          ]
+        },
+        {
+          "heading": "Verify the building and maintenance",
+          "paragraphs": [
+            "Before selecting models, ask qualified specialists to assess floor loading, utilities, ventilation, acoustics and delivery access. An equipment quote does not establish building suitability.",
+            "Document installation, training, inspection, cleaning and removal-from-use procedures. Assign ownership and check parts, service availability and documentation in the relevant language."
+          ]
+        },
+        {
+          "heading": "Compare the complete scope",
+          "paragraphs": [
+            "Request comparable quotes covering transport, delivery, installation, warranty, inspections and removal options. Separate confirmed costs from assumptions and read the stated response conditions.",
+            "Review the layout with a designer, operator and safety lead; record unresolved questions, decisions and changes. This is not a purchase recommendation or confirmation of an Oaklane Gym offer."
+          ]
+        }
+      ],
+      "checklist_title": "Planning checklist",
+      "checklist": [
+        "Zones reflect intended activities.",
+        "Routes and service access are documented.",
+        "Specialists assess loading and utilities.",
+        "Installation and maintenance scope is clear.",
+        "Full terms, not only price, are compared."
+      ],
+      "faq": [
+        [
+          "Is the number of machines enough to plan?",
+          "No. Assess space, use, accessibility and maintenance as well."
+        ],
+        [
+          "Do similar quotes include the same service?",
+          "Not necessarily. Compare scope, response times and exclusions in writing."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "fitnessstudio-ausstattung-planen",
+      "title": "Fitnessstudio-Ausstattung planen: Zonen und Wege",
+      "meta": "Fitnessgeräte nach Zonen, Wegen, Zugänglichkeit, Wartung und dokumentierten Annahmen planen.",
+      "dek": "Ausgangspunkt sind Aktivitäten, Standortgrenzen und Betrieb – nicht der Produktkatalog.",
+      "category": "Ausstattungsplanung",
+      "excerpt": "Fitnessgeräte nach Zonen, Wegen, Zugänglichkeit, Wartung und dokumentierten Annahmen planen.",
+      "read_minutes": 4,
+      "intro": "Ausgangspunkt sind Aktivitäten, Standortgrenzen und Betrieb – nicht der Produktkatalog.",
+      "sections": [
+        {
+          "heading": "Von Aktivitäten zu Zonen",
+          "paragraphs": [
+            "Beschreiben Sie Nutzer und Aktivitäten; planen Sie Trainings-, Verkehrs-, Lager- und Nebenflächen. Markieren Sie Eingang, Fluchtwege und technische Zugänge.",
+            "Prüfen Sie verschiedene Tageszeiten und Ausfallfälle. Berücksichtigen Sie Bewegungsflächen, unterschiedliche Nutzer und örtlich geltende Anforderungen."
+          ]
+        },
+        {
+          "heading": "Gebäude und Betrieb prüfen",
+          "paragraphs": [
+            "Lassen Sie vor der Modellauswahl Tragfähigkeit, Anschlüsse, Lüftung, Akustik und Anlieferung durch qualifizierte Fachleute prüfen. Ein Geräteangebot bestätigt nicht die Eignung des Gebäudes.",
+            "Dokumentieren Sie Montage, Einweisung, Prüfungen, Reinigung und Stilllegung defekter Geräte. Klären Sie Zuständigkeiten, Ersatzteile, Service und Dokumentation."
+          ]
+        },
+        {
+          "heading": "Gesamten Leistungsumfang vergleichen",
+          "paragraphs": [
+            "Fordern Sie vergleichbare Angebote für Transport, Einbringung, Montage, Garantie, Wartung und Abholung an. Trennen Sie bestätigte Kosten von Annahmen und lesen Sie Reaktionsbedingungen.",
+            "Prüfen Sie den Plan mit Planung, Betrieb und Sicherheitsverantwortlichen. Halten Sie offene Punkte und Änderungen fest. Dies ist keine Kaufempfehlung oder bestätigtes Oaklane-Gym-Angebot."
+          ]
+        }
+      ],
+      "checklist_title": "Planungscheckliste",
+      "checklist": [
+        "Zonen folgen den geplanten Aktivitäten.",
+        "Wege und Servicezugang sind dokumentiert.",
+        "Fachleute prüfen Tragfähigkeit und Anschlüsse.",
+        "Montage und Wartung sind geklärt.",
+        "Vollständige Bedingungen werden verglichen."
+      ],
+      "faq": [
+        [
+          "Reicht die Zahl der Geräte für die Planung?",
+          "Nein. Fläche, Nutzung, Zugänglichkeit und Wartung gehören ebenfalls dazu."
+        ],
+        [
+          "Enthalten ähnliche Angebote denselben Service?",
+          "Nicht unbedingt. Umfang, Reaktionszeiten und Ausschlüsse schriftlich vergleichen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "planifier-equipements-salle-sport-zones",
+      "title": "Planifier les équipements d’une salle : zones et circulation",
+      "meta": "Planifier les équipements selon les zones, l’accessibilité, la maintenance et les hypothèses documentées.",
+      "dek": "Partez des activités prévues, des limites du local et de l’entretien, non du catalogue.",
+      "category": "Planification des équipements",
+      "excerpt": "Planifier les équipements selon les zones, l’accessibilité, la maintenance et les hypothèses documentées.",
+      "read_minutes": 4,
+      "intro": "Partez des activités prévues, des limites du local et de l’entretien, non du catalogue.",
+      "sections": [
+        {
+          "heading": "Des activités aux zones",
+          "paragraphs": [
+            "Décrivez les usagers et activités, puis dessinez les espaces d’entraînement, circulation, rangement et service. Indiquez entrée, évacuation et accès techniques.",
+            "Étudiez plusieurs moments de la journée et les indisponibilités. Vérifiez circulation et manœuvre pour différents usagers selon les exigences locales."
+          ]
+        },
+        {
+          "heading": "Vérifier le local et la maintenance",
+          "paragraphs": [
+            "Avant de choisir les modèles, faites examiner charge du sol, réseaux, ventilation, acoustique et accès livraison par des professionnels qualifiés. Un devis ne prouve pas l’adéquation du local.",
+            "Documentez installation, formation, contrôles, nettoyage et retrait d’un appareil défectueux. Désignez un responsable et vérifiez pièces, service et documentation."
+          ]
+        },
+        {
+          "heading": "Comparer le périmètre complet",
+          "paragraphs": [
+            "Demandez des offres comparables incluant transport, manutention, installation, garantie, contrôles et retrait. Distinguez coûts confirmés et hypothèses, puis vérifiez les délais contractuels.",
+            "Revoyez le plan avec concepteur, exploitant et responsable sécurité ; notez les questions ouvertes et décisions. Ce guide n’est ni conseil d’achat ni offre confirmée d’Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Liste de planification",
+      "checklist": [
+        "Les zones suivent les activités prévues.",
+        "Circulation et accès de maintenance sont documentés.",
+        "Des spécialistes vérifient charge et réseaux.",
+        "Installation et entretien sont définis.",
+        "Les conditions complètes sont comparées."
+      ],
+      "faq": [
+        [
+          "Le nombre de machines suffit-il ?",
+          "Non. Il faut aussi évaluer espace, usages, accessibilité et maintenance."
+        ],
+        [
+          "Des devis semblables incluent-ils le même service ?",
+          "Pas nécessairement. Comparez par écrit le périmètre, les délais et exclusions."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "planuvannia-obladnannia-fitnes-klubu",
+      "title": "Планування обладнання спортзалу: зони та рух",
+      "meta": "Плануйте обладнання за зонами, рухом, доступністю, сервісом і зафіксованими припущеннями.",
+      "dek": "Почніть із запланованих занять, обмежень приміщення та обслуговування, а не каталогу.",
+      "category": "Планування обладнання",
+      "excerpt": "Плануйте обладнання за зонами, рухом, доступністю, сервісом і зафіксованими припущеннями.",
+      "read_minutes": 4,
+      "intro": "Почніть із запланованих занять, обмежень приміщення та обслуговування, а не каталогу.",
+      "sections": [
+        {
+          "heading": "Від занять до зон",
+          "paragraphs": [
+            "Опишіть користувачів і заняття та позначте зони тренувань, проходів, зберігання і допоміжних робіт. Нанесіть вхід, шляхи евакуації та технічний доступ.",
+            "Розгляньте різний час доби й простої. Перевірте простір для руху різних людей з урахуванням місцевих вимог."
+          ]
+        },
+        {
+          "heading": "Перевірте приміщення й обслуговування",
+          "paragraphs": [
+            "До вибору моделей залучіть кваліфікованих спеціалістів для оцінки навантаження підлоги, мереж, вентиляції, акустики та доступу доставки. Пропозиція обладнання не підтверджує придатність приміщення.",
+            "Зафіксуйте монтаж, інструктаж, огляди, очищення та виведення несправного обладнання з використання. Призначте відповідальних, перевірте запчастини, сервіс і документацію."
+          ]
+        },
+        {
+          "heading": "Порівнюйте повний обсяг",
+          "paragraphs": [
+            "Попросіть зіставні пропозиції з доставкою, перенесенням, монтажем, гарантією, оглядами й вивезенням. Відокремте підтверджені витрати від припущень і перевірте умови реагування.",
+            "Перегляньте план із проєктувальником, оператором і відповідальним за безпеку; запишіть невирішені питання та рішення. Це не рекомендація покупки і не підтвердження пропозиції Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Планувальний список",
+      "checklist": [
+        "Зони відповідають запланованим заняттям.",
+        "Проходи й технічний доступ зафіксовано.",
+        "Фахівці перевіряють навантаження й мережі.",
+        "Монтаж і обслуговування визначено.",
+        "Порівнюються повні умови, а не лише ціна."
+      ],
+      "faq": [
+        [
+          "Чи достатньо кількості тренажерів для плану?",
+          "Ні. Також важливі простір, використання, доступність та обслуговування."
+        ],
+        [
+          "Чи однаковий сервіс у схожих пропозиціях?",
+          "Не обов’язково. Порівняйте письмово обсяг, строки реагування й виключення."
+        ]
+      ]
+    }
+  }
+}
