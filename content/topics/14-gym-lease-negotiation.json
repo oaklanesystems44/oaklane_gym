@@ -1,0 +1,275 @@
+{
+  "id": "gym-lease-negotiation",
+  "publication_date": "2027-01-26",
+  "updated_date": "2026-12-29",
+  "status": "planned",
+  "editorial_status": "draft",
+  "related": [
+    "location-selection",
+    "gym-business-plan",
+    "franchise-offer"
+  ],
+  "sources": [
+    {
+      "name": "U.S. Small Business Administration: business location (U.S. context)",
+      "url": "https://www.sba.gov/counseling/launch-your-business/"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "najem-lokalu-pod-silownie-pytania",
+      "title": "Najem lokalu pod siłownię: pytania przed negocjacją",
+      "meta": "Porównaj lokal pod siłownię: przeznaczenie, stan techniczny, koszty, podział obowiązków i warunki wyjścia.",
+      "dek": "Umowę oceniaj razem z projektem adaptacji i harmonogramem, a nie tylko przez pryzmat stawki czynszu.",
+      "category": "Lokalizacja i najem",
+      "excerpt": "Porównaj lokal pod siłownię: przeznaczenie, stan techniczny, koszty, podział obowiązków i warunki wyjścia.",
+      "read_minutes": 4,
+      "intro": "Umowę oceniaj razem z projektem adaptacji i harmonogramem, a nie tylko przez pryzmat stawki czynszu.",
+      "sections": [
+        {
+          "heading": "Przeznaczenie i lokalizacja",
+          "paragraphs": [
+            "Zanim podpiszesz dokumenty, sprawdź z zarządcą i lokalnymi specjalistami, czy planowany sposób korzystania jest możliwy. Potwierdź dostępność budynku i uzgodnij sposób postępowania, gdy wymagana zgoda nie zostanie uzyskana.",
+            "Zapisz godziny dostępu członków i dostawców, dostępność transportu i warunki sąsiedztwa. Informacje z ogłoszenia porównaj z dokumentacją i oględzinami."
+          ]
+        },
+        {
+          "heading": "Technika i koszty",
+          "paragraphs": [
+            "Zleć odpowiednią ocenę nośności, wentylacji, instalacji, ewakuacji i dostępności osobom z właściwymi uprawnieniami. Poproś o dokumenty i spisz, czego nie udało się jeszcze potwierdzić.",
+            "Oprócz czynszu zestaw opłaty eksploatacyjne, media, podatki i ubezpieczenie, kaucję, zasady indeksacji oraz nakłady na adaptację. Uwzględnij scenariusz opóźnienia i porównaj warunki zwrotu nakładów."
+          ]
+        },
+        {
+          "heading": "Umowa i scenariusze wyjścia",
+          "paragraphs": [
+            "Ustal zakres prac, wymagane zgody, odpowiedzialność za serwis, terminy przekazania i usuwania usterek. Sprawdź, kto finansuje dostosowanie i co dzieje się po zakończeniu najmu.",
+            "Omów z niezależnym prawnikiem warunki wypowiedzenia, podnajmu, zabezpieczeń i przywrócenia lokalu oraz zasady, które obowiązują w danym kraju. Negocjuj na podstawie zapisanych scenariuszy, nie obietnicy wyniku."
+          ]
+        }
+      ],
+      "checklist_title": "Lista przed decyzją",
+      "checklist": [
+        "Czy sposób korzystania i godziny są potwierdzone?",
+        "Kto ponosi koszty mediów i adaptacji?",
+        "Jak rozliczane są opóźnienia i nakłady?",
+        "Kto odpowiada za przeglądy i naprawy?",
+        "Jakie warunki wyjścia sprawdził prawnik?"
+      ],
+      "faq": [
+        [
+          "Czy niski czynsz oznacza niski koszt lokalu?",
+          "Nie. Porównaj całkowity koszt, dostępność i niepewne nakłady w tym samym okresie."
+        ],
+        [
+          "Czy umowa gwarantuje możliwość adaptacji?",
+          "Nie zakładaj tego: zbierz wymagane zgody i potwierdź techniczną wykonalność przed zobowiązaniem."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-lease-negotiation-questions",
+      "title": "Gym lease negotiation: questions before signing",
+      "meta": "Compare a gym lease using permitted use, technical condition, total cost, responsibilities and exit terms.",
+      "dek": "Assess the lease alongside the fit-out plan and project timeline, not rent alone.",
+      "category": "Location and lease",
+      "excerpt": "Compare a gym lease using permitted use, technical condition, total cost, responsibilities and exit terms.",
+      "read_minutes": 4,
+      "intro": "Assess the lease alongside the fit-out plan and project timeline, not rent alone.",
+      "sections": [
+        {
+          "heading": "Use and location",
+          "paragraphs": [
+            "Before signing, check the intended use with the landlord and qualified local advisers. Confirm building access and agree what happens if a required consent cannot be obtained.",
+            "Record member and supplier access hours, transport and neighbour constraints. Compare listing claims with documents and a site visit."
+          ]
+        },
+        {
+          "heading": "Technical condition and total cost",
+          "paragraphs": [
+            "Have qualified professionals assess floor loading, ventilation, utilities, evacuation and accessibility as appropriate. Request records and list anything still unverified.",
+            "Alongside rent, compare service charges, utilities, taxes, insurance, deposits, indexation and fit-out spending. Model delays and the treatment of fit-out costs at exit."
+          ]
+        },
+        {
+          "heading": "Contract and exit scenarios",
+          "paragraphs": [
+            "Define works, approvals, maintenance duties, handover dates and defect remedies. Clarify who funds alterations and what happens when the lease ends.",
+            "Review termination, subletting, guarantees and reinstatement with independent local counsel. Negotiate against documented scenarios rather than an assumed outcome."
+          ]
+        }
+      ],
+      "checklist_title": "Decision checklist",
+      "checklist": [
+        "Are use and access hours confirmed?",
+        "Who pays for utilities and fit-out?",
+        "How are delays and improvements handled?",
+        "Who maintains and repairs each system?",
+        "Has local counsel reviewed exit terms?"
+      ],
+      "faq": [
+        [
+          "Does low rent mean a low total cost?",
+          "No. Compare the full cost, access and uncertain works over the same period."
+        ],
+        [
+          "Does the lease guarantee a feasible fit-out?",
+          "Do not assume it: obtain required consents and a technical assessment before committing."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "fitnessstudio-mietvertrag-fragen",
+      "title": "Mietvertrag fürs Fitnessstudio: Fragen vor der Verhandlung",
+      "meta": "Fitnessstudio-Mietvertrag prüfen: Nutzung, Technik, Gesamtkosten, Zuständigkeiten und Ausstieg.",
+      "dek": "Mietvertrag, Ausbau und Zeitplan gemeinsam prüfen – nicht nur den Mietpreis.",
+      "category": "Standort und Miete",
+      "excerpt": "Fitnessstudio-Mietvertrag prüfen: Nutzung, Technik, Gesamtkosten, Zuständigkeiten und Ausstieg.",
+      "read_minutes": 4,
+      "intro": "Mietvertrag, Ausbau und Zeitplan gemeinsam prüfen – nicht nur den Mietpreis.",
+      "sections": [
+        {
+          "heading": "Nutzung und Standort",
+          "paragraphs": [
+            "Prüfen Sie vor der Bindung mit Vermieter und örtlichen Fachleuten, ob die geplante Nutzung möglich ist. Klären Sie den Zugang und das Vorgehen, falls eine erforderliche Zustimmung ausbleibt.",
+            "Dokumentieren Sie Zugangszeiten für Mitglieder und Lieferanten, Verkehrsanbindung und Nachbarschaft. Vergleichen Sie Inserat, Unterlagen und Besichtigung."
+          ]
+        },
+        {
+          "heading": "Technik und Gesamtkosten",
+          "paragraphs": [
+            "Lassen Sie Tragfähigkeit, Lüftung, Anschlüsse, Fluchtwege und Barrierefreiheit soweit erforderlich durch qualifizierte Fachleute prüfen. Halten Sie offene Nachweise schriftlich fest.",
+            "Vergleichen Sie neben der Miete Nebenkosten, Energie, Steuern, Versicherung, Kaution, Indexierung und Ausbau. Rechnen Sie Verzögerungen und die Behandlung von Investitionen beim Auszug durch."
+          ]
+        },
+        {
+          "heading": "Vertrag und Ausstieg",
+          "paragraphs": [
+            "Legen Sie Arbeiten, Zustimmungen, Wartung, Übergabetermine und Mängelbeseitigung fest. Klären Sie Finanzierung von Umbauten und deren Behandlung zum Vertragsende.",
+            "Prüfen Sie Kündigung, Untervermietung, Sicherheiten und Rückbau mit unabhängiger lokaler Rechtsberatung. Verhandeln Sie anhand dokumentierter Szenarien."
+          ]
+        }
+      ],
+      "checklist_title": "Checkliste vor der Entscheidung",
+      "checklist": [
+        "Sind Nutzung und Zugangszeiten bestätigt?",
+        "Wer bezahlt Betrieb und Ausbau?",
+        "Wie werden Verzögerungen und Investitionen behandelt?",
+        "Wer wartet und repariert die Anlagen?",
+        "Hat lokale Rechtsberatung die Ausstiegsklauseln geprüft?"
+      ],
+      "faq": [
+        [
+          "Bedeutet niedrige Miete niedrige Gesamtkosten?",
+          "Nein. Vergleichen Sie Gesamtkosten, Zugang und unsicheren Ausbau über denselben Zeitraum."
+        ],
+        [
+          "Garantiert der Vertrag einen möglichen Ausbau?",
+          "Nicht automatisch. Klären Sie Zustimmungen und technische Machbarkeit vor einer Bindung."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "location-local-salle-sport-questions",
+      "title": "Louer un local pour une salle de sport : questions clés",
+      "meta": "Évaluer un bail de salle de sport : usage, technique, coûts, responsabilités et conditions de sortie.",
+      "dek": "Le bail se vérifie avec le projet d’aménagement et son calendrier, pas seulement avec le loyer.",
+      "category": "Local et bail",
+      "excerpt": "Évaluer un bail de salle de sport : usage, technique, coûts, responsabilités et conditions de sortie.",
+      "read_minutes": 4,
+      "intro": "Le bail se vérifie avec le projet d’aménagement et son calendrier, pas seulement avec le loyer.",
+      "sections": [
+        {
+          "heading": "Usage et emplacement",
+          "paragraphs": [
+            "Avant tout engagement, vérifiez l’usage envisagé avec le bailleur et des professionnels locaux qualifiés. Confirmez l’accès et prévoyez le cas où une autorisation nécessaire serait refusée.",
+            "Consignez les horaires d’accès des membres et prestataires, les transports et contraintes de voisinage. Comparez annonce, documents et visite."
+          ]
+        },
+        {
+          "heading": "Technique et coût total",
+          "paragraphs": [
+            "Faites évaluer si nécessaire la charge du plancher, la ventilation, les réseaux, l’évacuation et l’accessibilité par des professionnels compétents. Notez les preuves encore manquantes.",
+            "Comparez loyer, charges, énergie, taxes, assurance, dépôt, indexation et travaux. Étudiez un retard et le traitement des aménagements à la sortie."
+          ]
+        },
+        {
+          "heading": "Bail et scénarios de sortie",
+          "paragraphs": [
+            "Définissez travaux, autorisations, maintenance, livraison et correction des défauts. Clarifiez qui finance les adaptations et leur sort à la fin du bail.",
+            "Examinez résiliation, sous-location, garanties et remise en état avec un conseil juridique local indépendant. Négociez sur des scénarios documentés."
+          ]
+        }
+      ],
+      "checklist_title": "Liste avant décision",
+      "checklist": [
+        "Usage et horaires confirmés ?",
+        "Qui paie les charges et travaux ?",
+        "Comment traiter retards et aménagements ?",
+        "Qui entretient et répare chaque installation ?",
+        "Les conditions de sortie ont-elles été examinées ?"
+      ],
+      "faq": [
+        [
+          "Un loyer faible garantit-il un coût faible ?",
+          "Non. Comparez coût total, accès et travaux incertains sur une même période."
+        ],
+        [
+          "Le bail garantit-il la faisabilité des travaux ?",
+          "Ne le supposez pas : vérifiez autorisations et faisabilité technique avant de vous engager."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "orenda-prymishchennia-dlia-sportzalu",
+      "title": "Оренда приміщення для спортзалу: питання до переговорів",
+      "meta": "Оцініть оренду спортзалу: призначення, технічний стан, витрати, відповідальність та вихід.",
+      "dek": "Договір варто розглядати разом із проєктом адаптації та графіком, а не лише ставкою оренди.",
+      "category": "Локація та оренда",
+      "excerpt": "Оцініть оренду спортзалу: призначення, технічний стан, витрати, відповідальність та вихід.",
+      "read_minutes": 4,
+      "intro": "Договір варто розглядати разом із проєктом адаптації та графіком, а не лише ставкою оренди.",
+      "sections": [
+        {
+          "heading": "Призначення та локація",
+          "paragraphs": [
+            "До зобов’язань перевірте заплановане використання з орендодавцем і місцевими фахівцями. Уточніть доступ до будівлі та дії, якщо необхідну згоду не отримано.",
+            "Зафіксуйте години доступу членів і постачальників, транспорт та обмеження сусідства. Зіставте оголошення, документи й огляд."
+          ]
+        },
+        {
+          "heading": "Технічний стан і повна вартість",
+          "paragraphs": [
+            "За потреби доручіть кваліфікованим фахівцям перевірку навантаження підлоги, вентиляції, мереж, евакуації та доступності. Запишіть непідтверджені питання.",
+            "Порівняйте оренду, експлуатаційні платежі, комунальні послуги, податки, страхування, депозит, індексацію та адаптацію. Розгляньте затримку і долю вкладень при виході."
+          ]
+        },
+        {
+          "heading": "Договір і вихід",
+          "paragraphs": [
+            "Визначте роботи, погодження, обслуговування, передачу приміщення й усунення недоліків. Уточніть, хто фінансує зміни та що відбувається наприкінці оренди.",
+            "Обговоріть припинення, суборенду, забезпечення та відновлення приміщення з незалежним місцевим юристом. Ведіть переговори за письмовими сценаріями."
+          ]
+        }
+      ],
+      "checklist_title": "Список перед рішенням",
+      "checklist": [
+        "Призначення й години доступу підтверджено?",
+        "Хто оплачує утримання та адаптацію?",
+        "Як вирішуються затримки та доля вкладень?",
+        "Хто обслуговує і ремонтує системи?",
+        "Місцевий юрист перевірив умови виходу?"
+      ],
+      "faq": [
+        [
+          "Чи означає низька оренда низькі витрати?",
+          "Ні. Порівняйте повні витрати, доступ і невизначені роботи за однаковий період."
+        ],
+        [
+          "Чи гарантує договір можливість адаптації?",
+          "Не припускайте цього: до зобов’язань перевірте погодження й технічну здійсненність."
+        ]
+      ]
+    }
+  }
+}
