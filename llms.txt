@@ -18,6 +18,13 @@
 
 ## Published multilingual guides
 
+### break-even (2026-12-29)
+- [Polski: Jak obliczyć próg rentowności siłowni? Założenia ważniejsze niż wynik](https://oaklanegym.com/prog-rentownosci-silowni/)
+- [English: How to calculate a gym break-even point? Assumptions matter more than the output](https://oaklanegym.com/en/gym-break-even-point/)
+- [Deutsch: Wie berechnet man den Break-even eines Fitnessstudios? Annahmen vor Ergebnis](https://oaklanegym.com/de/fitnessstudio-break-even-berechnen/)
+- [Français: Comment calculer le seuil de rentabilité d’une salle de sport ? Les hypothèses avant le résultat](https://oaklanegym.com/fr/seuil-rentabilite-salle-de-sport/)
+- [Українська: Як обчислити точку беззбитковості спортзалу? Припущення важливіші за результат](https://oaklanegym.com/ua/tochka-bezzbytkovosti-sportzalu/)
+
 ### gym-business-plan (2026-12-25)
 - [Polski: Jak przygotować biznesplan klubu fitness, który można sprawdzić](https://oaklanegym.com/biznesplan-klubu-fitness/)
 - [English: How to prepare a gym business plan that can be checked](https://oaklanegym.com/en/gym-business-plan/)
