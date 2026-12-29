@@ -120,7 +120,8 @@
       "cluster": "24/7 operations",
       "working_title_pl": "Plan obsady i dyżurów w klubie 24/7",
       "intent": "informational",
-      "status": "planned"
+      "status": "planned",
+      "source_file": "content/topics/12-24-7-gym-staffing.json"
     },
     {
       "sequence": 12,
