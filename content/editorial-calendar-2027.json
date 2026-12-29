@@ -110,7 +110,8 @@
       "cluster": "Franchise or own brand",
       "working_title_pl": "Due diligence franczyzy fitness: dokumenty i pytania",
       "intent": "commercial-investigative",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/11-gym-franchise-due-diligence.json"
     },
     {
       "sequence": 11,
@@ -119,7 +120,8 @@
       "cluster": "24/7 operations",
       "working_title_pl": "Plan obsady i dyżurów w klubie 24/7",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/12-24-7-gym-staffing.json"
     },
     {
       "sequence": 12,

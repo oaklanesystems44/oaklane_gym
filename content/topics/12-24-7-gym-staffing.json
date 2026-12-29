@@ -1,0 +1,266 @@
+{
+  "id": "24-7-gym-staffing",
+  "publication_date": "2027-01-19",
+  "updated_date": "2026-12-29",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "unattended-gym",
+    "24-7-business-model",
+    "gym-business-plan"
+  ],
+  "sources": [
+    {
+      "name": "UK Health and Safety Executive: health and safety in leisure (UK)",
+      "url": "https://www.hse.gov.uk/entertainment/leisure/basics.htm"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "obsada-i-dyzury-w-silowni-24-7",
+      "title": "Obsada i dyżury w siłowni 24/7: jak rozdzielić zadania",
+      "meta": "Jak zaplanować role, dyżury, wsparcie i reakcję na zdarzenia w klubie fitness 24/7.",
+      "dek": "Brak stałej recepcji nie usuwa obowiązków. Plan powinien określać ludzi, zadania oraz sposób reagowania przez całą dobę.",
+      "category": "Poradnik inwestora",
+      "excerpt": "Brak stałej recepcji nie usuwa obowiązków. Plan powinien określać ludzi, zadania oraz sposób reagowania przez całą dobę.",
+      "read_minutes": 4,
+      "intro": "Brak stałej recepcji nie usuwa obowiązków. Plan powinien określać ludzi, zadania oraz sposób reagowania przez całą dobę.",
+      "sections": [
+        {
+          "heading": "Zacznij od zadań",
+          "paragraphs": [
+            "Wypisz obsługę klientów, sprzątanie, kontrole sprzętu, utrzymanie lokalu i obsługę płatności. Określ częstotliwość, kompetencje oraz zastępstwo. Oddziel czynności na miejscu od tych, które można wykonać zdalnie."
+          ]
+        },
+        {
+          "heading": "Zaplanuj kontakt i przekazanie spraw",
+          "paragraphs": [
+            "Dla każdej pory ustal kanał pomocy, osobę odpowiedzialną, możliwy czas reakcji i sposób przekazania nierozwiązanej sprawy. Nie obiecuj czasu, którego zespół nie potrafi zapewnić."
+          ]
+        },
+        {
+          "heading": "Przećwicz wyjątki",
+          "paragraphs": [
+            "Przygotuj scenariusze awarii wejścia, usterki sprzętu i zdarzenia wymagającego pomocy. Ustal, kiedy wyłączyć urządzenie, wezwać odpowiednie służby i zabezpieczyć miejsce. Rozwiązania sprawdź względem lokalnej oceny ryzyka i wymagań."
+          ]
+        },
+        {
+          "heading": "Sprawdzaj i aktualizuj plan",
+          "paragraphs": [
+            "Testuj kontakt, szkolenia i przekazanie dyżuru; zapisuj problemy oraz właściciela poprawki. Dostosuj obsadę do rzeczywistej działalności, obciążenia i lokalnych obowiązków. System może wspierać przekazywanie informacji, ale nie zastępuje odpowiedzialnego człowieka."
+          ]
+        }
+      ],
+      "checklist_title": "Lista kontroli",
+      "checklist": [
+        "Zadania i zastępstwa mają właścicieli.",
+        "Kanały pomocy są jasne dla klientów.",
+        "Scenariusze awarii przetestowano.",
+        "Plan jest regularnie aktualizowany."
+      ],
+      "faq": [
+        [
+          "Czy klub bez recepcji nie potrzebuje ludzi?",
+          "Nie. Zakres i dostępność personelu wynikają z zadań, ryzyk i lokalnych wymagań."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "24-7-gym-staffing-and-coverage",
+      "title": "24/7 gym staffing: planning roles and coverage",
+      "meta": "Plan gym roles, coverage, member support and incident response across a 24/7 operation.",
+      "dek": "An unattended reception does not remove responsibilities. Map people, tasks and response arrangements across the day.",
+      "category": "Investor guide",
+      "excerpt": "An unattended reception does not remove responsibilities. Map people, tasks and response arrangements across the day.",
+      "read_minutes": 4,
+      "intro": "An unattended reception does not remove responsibilities. Map people, tasks and response arrangements across the day.",
+      "sections": [
+        {
+          "heading": "Start with tasks",
+          "paragraphs": [
+            "List member support, cleaning, equipment checks, premises maintenance and payment issues. Assign frequency, competence and backup. Separate on-site tasks from work that can be handled remotely."
+          ]
+        },
+        {
+          "heading": "Plan contact and handovers",
+          "paragraphs": [
+            "For each period define a support channel, an accountable person, an achievable response expectation and a handover for unresolved issues. Do not promise a response the team cannot deliver."
+          ]
+        },
+        {
+          "heading": "Practise exceptions",
+          "paragraphs": [
+            "Plan for failed entry, faulty equipment and incidents needing assistance. Decide when equipment should be taken out of use, appropriate emergency services contacted and the area made safe. Check arrangements against local risk assessment and requirements."
+          ]
+        },
+        {
+          "heading": "Review and update",
+          "paragraphs": [
+            "Test contacts, training and shift handovers; record problems and an owner for each improvement. Adjust coverage to actual operations, workload and local duties. Software can support information sharing but does not replace an accountable person."
+          ]
+        }
+      ],
+      "checklist_title": "Coverage checklist",
+      "checklist": [
+        "Tasks and backups have owners.",
+        "Members know how to seek help.",
+        "Failure scenarios have been tested.",
+        "The plan is reviewed regularly."
+      ],
+      "faq": [
+        [
+          "Does an unattended gym need no people?",
+          "No. Staffing depends on tasks, risks and local requirements."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "personal-und-bereitschaft-fitnessstudio-24-7",
+      "title": "Personal und Bereitschaft im Fitnessstudio 24/7",
+      "meta": "Aufgaben, Erreichbarkeit, Unterstützung und Reaktion auf Vorfälle im 24/7-Studio planen.",
+      "dek": "Eine unbesetzte Rezeption beseitigt keine Verantwortung. Planen Sie Personen, Aufgaben und Reaktionen über den ganzen Tag.",
+      "category": "Investorenleitfaden",
+      "excerpt": "Eine unbesetzte Rezeption beseitigt keine Verantwortung. Planen Sie Personen, Aufgaben und Reaktionen über den ganzen Tag.",
+      "read_minutes": 4,
+      "intro": "Eine unbesetzte Rezeption beseitigt keine Verantwortung. Planen Sie Personen, Aufgaben und Reaktionen über den ganzen Tag.",
+      "sections": [
+        {
+          "heading": "Mit Aufgaben beginnen",
+          "paragraphs": [
+            "Erfassen Sie Mitgliederhilfe, Reinigung, Gerätekontrolle, Instandhaltung und Zahlungsfragen. Legen Sie Häufigkeit, Kompetenz und Vertretung fest. Trennen Sie Aufgaben vor Ort und aus der Ferne."
+          ]
+        },
+        {
+          "heading": "Kontakt und Übergabe planen",
+          "paragraphs": [
+            "Bestimmen Sie je Zeitraum Hilfekanal, verantwortliche Person, erreichbare Reaktionszeit und Übergabe offener Fälle. Versprechen Sie keine Reaktionszeit, die das Team nicht einhalten kann."
+          ]
+        },
+        {
+          "heading": "Ausnahmen üben",
+          "paragraphs": [
+            "Planen Sie Ausfälle beim Zutritt, defekte Geräte und Vorfälle mit Hilfebedarf. Legen Sie fest, wann Geräte gesperrt, zuständige Rettungsdienste gerufen und Bereiche gesichert werden. Prüfen Sie den Plan anhand lokaler Gefährdungsbeurteilung und Vorgaben."
+          ]
+        },
+        {
+          "heading": "Regelmäßig überprüfen",
+          "paragraphs": [
+            "Testen Sie Kontakte, Schulungen und Übergaben; dokumentieren Sie Probleme und Verantwortliche. Passen Sie die Besetzung an Betrieb, Belastung und lokale Pflichten an. Software unterstützt die Information, ersetzt aber keine verantwortliche Person."
+          ]
+        }
+      ],
+      "checklist_title": "Checkliste",
+      "checklist": [
+        "Aufgaben und Vertretungen sind zugewiesen.",
+        "Mitglieder kennen den Hilfekanal.",
+        "Ausfallszenarien wurden getestet.",
+        "Der Plan wird regelmäßig geprüft."
+      ],
+      "faq": [
+        [
+          "Braucht ein unbesetztes Studio keine Menschen?",
+          "Doch. Personalbedarf hängt von Aufgaben, Risiken und lokalen Vorgaben ab."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "personnel-et-astreinte-salle-de-sport-24-7",
+      "title": "Personnel et astreinte dans une salle ouverte 24 h/24",
+      "meta": "Planifier rôles, disponibilité, aide aux adhérents et réaction aux incidents dans un club 24 h/24.",
+      "dek": "Une réception sans personnel permanent ne supprime pas les responsabilités. Prévoyez les personnes, tâches et réactions sur toute la journée.",
+      "category": "Guide investisseur",
+      "excerpt": "Une réception sans personnel permanent ne supprime pas les responsabilités. Prévoyez les personnes, tâches et réactions sur toute la journée.",
+      "read_minutes": 4,
+      "intro": "Une réception sans personnel permanent ne supprime pas les responsabilités. Prévoyez les personnes, tâches et réactions sur toute la journée.",
+      "sections": [
+        {
+          "heading": "Commencer par les tâches",
+          "paragraphs": [
+            "Listez aide aux adhérents, nettoyage, contrôle des équipements, maintenance et questions de paiement. Précisez fréquence, compétences et remplacement. Distinguez les tâches sur place et à distance."
+          ]
+        },
+        {
+          "heading": "Prévoir contact et relais",
+          "paragraphs": [
+            "Pour chaque période, définissez le canal d’aide, le responsable, un délai réaliste et la transmission des dossiers non résolus. Ne promettez pas un délai que l’équipe ne peut tenir."
+          ]
+        },
+        {
+          "heading": "Tester les exceptions",
+          "paragraphs": [
+            "Préparez les cas de panne d’accès, équipement défectueux et incident nécessitant de l’aide. Définissez quand retirer un appareil, contacter les secours appropriés et sécuriser la zone. Vérifiez le dispositif selon l’analyse des risques et les exigences locales."
+          ]
+        },
+        {
+          "heading": "Réviser le dispositif",
+          "paragraphs": [
+            "Testez contacts, formation et passation ; consignez les problèmes et le responsable de chaque correction. Adaptez les effectifs à l’activité, à la charge et aux obligations locales. Un logiciel facilite le partage d’information mais ne remplace pas une personne responsable."
+          ]
+        }
+      ],
+      "checklist_title": "Checklist",
+      "checklist": [
+        "Tâches et remplacements attribués.",
+        "Canal d’aide connu des adhérents.",
+        "Scénarios de panne testés.",
+        "Plan régulièrement revu."
+      ],
+      "faq": [
+        [
+          "Une salle sans accueil permanent n’a-t-elle besoin de personne ?",
+          "Non. Les effectifs dépendent des tâches, des risques et des exigences locales."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "personal-i-cherhuvannia-sportzalu-24-7",
+      "title": "Персонал і чергування спортзалу 24/7",
+      "meta": "Плануйте ролі, доступність, допомогу клієнтам і реагування на інциденти у клубі 24/7.",
+      "dek": "Відсутність постійної рецепції не скасовує відповідальності. Визначте людей, завдання та порядок реагування протягом доби.",
+      "category": "Поради інвестору",
+      "excerpt": "Відсутність постійної рецепції не скасовує відповідальності. Визначте людей, завдання та порядок реагування протягом доби.",
+      "read_minutes": 4,
+      "intro": "Відсутність постійної рецепції не скасовує відповідальності. Визначте людей, завдання та порядок реагування протягом доби.",
+      "sections": [
+        {
+          "heading": "Почніть із завдань",
+          "paragraphs": [
+            "Перелічіть допомогу клієнтам, прибирання, перевірку обладнання, утримання приміщення та питання платежів. Визначте частоту, компетенції і заміну. Відокремте завдання на місці від дистанційних."
+          ]
+        },
+        {
+          "heading": "Сплануйте зв’язок і передачу справ",
+          "paragraphs": [
+            "Для кожного періоду визначте канал допомоги, відповідальну людину, реалістичний час реакції та передачу невирішених питань. Не обіцяйте строк, якого команда не може дотриматися."
+          ]
+        },
+        {
+          "heading": "Відпрацюйте винятки",
+          "paragraphs": [
+            "Підготуйте сценарії збою входу, несправності обладнання та інциденту, що потребує допомоги. Визначте, коли вивести обладнання з використання, викликати відповідні служби й убезпечити зону. Перевірте план за місцевою оцінкою ризиків і вимогами."
+          ]
+        },
+        {
+          "heading": "Переглядайте план",
+          "paragraphs": [
+            "Перевіряйте контакти, навчання й передачу чергування; фіксуйте проблеми та відповідальних за виправлення. Коригуйте склад команди відповідно до роботи, навантаження й місцевих обов’язків. Програма допомагає передавати інформацію, але не замінює відповідальну людину."
+          ]
+        }
+      ],
+      "checklist_title": "Контрольний список",
+      "checklist": [
+        "Завдання та заміни закріплено.",
+        "Клієнти знають канал допомоги.",
+        "Сценарії збоїв перевірено.",
+        "План регулярно переглядається."
+      ],
+      "faq": [
+        [
+          "Чи потрібні люди клубу без постійної рецепції?",
+          "Так. Склад команди залежить від завдань, ризиків та місцевих вимог."
+        ]
+      ]
+    }
+  }
+}
+
