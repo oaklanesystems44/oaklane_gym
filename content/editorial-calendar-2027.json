@@ -110,7 +110,8 @@
       "cluster": "Franchise or own brand",
       "working_title_pl": "Due diligence franczyzy fitness: dokumenty i pytania",
       "intent": "commercial-investigative",
-      "status": "planned"
+      "status": "planned",
+      "source_file": "content/topics/11-gym-franchise-due-diligence.json"
     },
     {
       "sequence": 11,
@@ -137,7 +138,8 @@
       "cluster": "Location and expansion",
       "working_title_pl": "Najem lokalu pod siłownię: pytania przed negocjacją umowy",
       "intent": "commercial-investigative",
-      "status": "planned"
+      "status": "planned",
+      "source_file": "content/topics/14-gym-lease-negotiation.json"
     },
     {
       "sequence": 14,
@@ -146,7 +148,8 @@
       "cluster": "Investment and opening budget",
       "working_title_pl": "Jak zaplanować wyposażenie klubu fitness według stref i przepływu",
       "intent": "informational",
-      "status": "planned"
+      "status": "planned",
+      "source_file": "content/topics/15-gym-equipment-planning.json"
     },
     {
       "sequence": 15,
