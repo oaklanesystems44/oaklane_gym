@@ -1,0 +1,266 @@
+{
+  "id": "gym-franchise-due-diligence",
+  "publication_date": "2027-01-15",
+  "updated_date": "2026-12-29",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "franchise-offer",
+    "franchise-or-independent",
+    "gym-business-plan"
+  ],
+  "sources": [
+    {
+      "name": "US Federal Trade Commission: buying a franchise (US)",
+      "url": "https://www.ftc.gov/business-guidance/resources/consumers-guide-buying-franchise"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "due-diligence-franczyzy-fitness",
+      "title": "Due diligence franczyzy fitness: dokumenty i pytania",
+      "meta": "Jak sprawdzić dokumenty franczyzy fitness, koszty, prawa i obowiązki przed podjęciem decyzji.",
+      "dek": "Przed zobowiązaniem zbierz dokumenty, zapisz pytania i omów je z niezależnymi doradcami właściwymi dla danego kraju.",
+      "category": "Poradnik inwestora",
+      "excerpt": "Przed zobowiązaniem zbierz dokumenty, zapisz pytania i omów je z niezależnymi doradcami właściwymi dla danego kraju.",
+      "read_minutes": 4,
+      "intro": "Przed zobowiązaniem zbierz dokumenty, zapisz pytania i omów je z niezależnymi doradcami właściwymi dla danego kraju.",
+      "sections": [
+        {
+          "heading": "Zbierz komplet dokumentów",
+          "paragraphs": [
+            "Poproś o aktualne projekty umowy, załączniki, wykaz opłat, standardy operacyjne oraz zasady korzystania z marki i systemów. Zapisz wersję i datę każdego dokumentu. Ustal, które informacje są propozycją, a które częścią wiążącej umowy."
+          ]
+        },
+        {
+          "heading": "Sprawdź koszty i zobowiązania",
+          "paragraphs": [
+            "Rozdziel opłaty wstępne, okresowe, zakupy obowiązkowe, koszty lokalu, technologii i usług. Zapytaj o zasady zmian cen, terminy i wyłączenia. Porównaj scenariusze przy różnych założeniach, bez traktowania ich jako prognozy."
+          ]
+        },
+        {
+          "heading": "Zbadaj prawa i ryzyka",
+          "paragraphs": [
+            "Omów terytorium, wyłączność, własność danych, obowiązki raportowania, czas trwania oraz warunki rozwiązania. Zapytaj, kto odpowiada za opóźnienie lokalu, awarię usług i koszty zmian standardu. Znaczenie postanowień zależy od umowy i lokalnego prawa."
+          ]
+        },
+        {
+          "heading": "Zweryfikuj dowody i zasięgnij porady",
+          "paragraphs": [
+            "Sprawdź źródła deklaracji, poproś o wyjaśnienie braków i, jeśli to możliwe, rozmawiaj z obecnymi oraz byłymi partnerami. W modelu przed pilotażem oddziel plan od doświadczenia operacyjnego. Prawnik i księgowy mogą pomóc ocenić dokumenty i założenia."
+          ]
+        }
+      ],
+      "checklist_title": "Lista kontroli",
+      "checklist": [
+        "Mam aktualną umowę i załączniki.",
+        "Porównałem pełny zakres opłat i wyłączeń.",
+        "Sprawdziłem prawa, obowiązki i warunki wyjścia.",
+        "Skonsultowałem ryzyka z niezależnymi doradcami."
+      ],
+      "faq": [
+        [
+          "Czy sama oferta wystarczy do oceny?",
+          "Nie. Trzeba porównać ją z dokumentami umowy i sprawdzić niejasności przed decyzją."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "fitness-franchise-due-diligence",
+      "title": "Fitness franchise due diligence: documents and questions",
+      "meta": "Review franchise documents, costs, rights and responsibilities before making a fitness investment decision.",
+      "dek": "Collect the documents, record open questions and consult independent advisers for the relevant market before committing.",
+      "category": "Investor guide",
+      "excerpt": "Collect the documents, record open questions and consult independent advisers for the relevant market before committing.",
+      "read_minutes": 4,
+      "intro": "Collect the documents, record open questions and consult independent advisers for the relevant market before committing.",
+      "sections": [
+        {
+          "heading": "Collect the complete documents",
+          "paragraphs": [
+            "Request current drafts of the agreement and schedules, fee list, operating standards, and brand and system terms. Record each version and date. Distinguish a proposal from obligations in a binding agreement."
+          ]
+        },
+        {
+          "heading": "Examine costs and commitments",
+          "paragraphs": [
+            "Separate initial and recurring fees, required purchases, premises, technology and service costs. Ask how prices change, when payments are due and what is excluded. Compare scenarios using your own assumptions, not as a forecast."
+          ]
+        },
+        {
+          "heading": "Review rights and risks",
+          "paragraphs": [
+            "Discuss territory, exclusivity, data, reporting, duration and termination. Ask who decides and pays if premises are delayed, services fail or standards change. The meaning of provisions depends on the agreement and local law."
+          ]
+        },
+        {
+          "heading": "Check evidence and seek advice",
+          "paragraphs": [
+            "Check the basis for representations, clarify gaps and, where possible, speak with current and former partners. For a pre-pilot concept, distinguish a plan from operating experience. A lawyer and accountant can help assess documents and assumptions."
+          ]
+        }
+      ],
+      "checklist_title": "Due diligence checklist",
+      "checklist": [
+        "I have the current agreement and schedules.",
+        "I compared fees, costs and exclusions.",
+        "I reviewed rights, responsibilities and exit terms.",
+        "I discussed risks with independent advisers."
+      ],
+      "faq": [
+        [
+          "Is a sales offer enough for a decision?",
+          "No. Compare it with the agreement and resolve unclear points before deciding."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "fitness-franchise-due-diligence",
+      "title": "Fitness-Franchise prüfen: Unterlagen und Fragen",
+      "meta": "Unterlagen, Kosten, Rechte und Pflichten vor einer Fitness-Franchise-Entscheidung prüfen.",
+      "dek": "Sammeln Sie Unterlagen, notieren Sie offene Fragen und ziehen Sie unabhängige Berater für den jeweiligen Markt hinzu.",
+      "category": "Investorenleitfaden",
+      "excerpt": "Sammeln Sie Unterlagen, notieren Sie offene Fragen und ziehen Sie unabhängige Berater für den jeweiligen Markt hinzu.",
+      "read_minutes": 4,
+      "intro": "Sammeln Sie Unterlagen, notieren Sie offene Fragen und ziehen Sie unabhängige Berater für den jeweiligen Markt hinzu.",
+      "sections": [
+        {
+          "heading": "Vollständige Unterlagen sammeln",
+          "paragraphs": [
+            "Fordern Sie aktuelle Vertragsentwürfe und Anlagen, Gebührenlisten, Betriebsstandards sowie Bedingungen für Marke und Systeme an. Notieren Sie Version und Datum. Trennen Sie Angebot und bindende Vertragsbestandteile."
+          ]
+        },
+        {
+          "heading": "Kosten und Pflichten prüfen",
+          "paragraphs": [
+            "Unterscheiden Sie Einstiegs- und laufende Gebühren, Pflichtkäufe sowie Kosten für Räume, Technik und Dienste. Fragen Sie nach Preisänderungen, Fälligkeit und Ausschlüssen. Vergleichen Sie eigene Szenarien ohne Ergebnisversprechen."
+          ]
+        },
+        {
+          "heading": "Rechte und Risiken klären",
+          "paragraphs": [
+            "Besprechen Sie Gebiet, Exklusivität, Daten, Berichtspflichten, Laufzeit und Kündigung. Wer entscheidet und trägt Kosten bei Standortverzögerung, Ausfall oder geänderten Standards? Die Bedeutung hängt von Vertrag und lokalem Recht ab."
+          ]
+        },
+        {
+          "heading": "Nachweise prüfen und beraten lassen",
+          "paragraphs": [
+            "Prüfen Sie die Grundlage von Aussagen, klären Sie Lücken und sprechen Sie möglichst mit aktuellen und ehemaligen Partnern. Bei einem Konzept vor dem Pilotbetrieb sind Plan und Betriebserfahrung zu unterscheiden. Rechts- und Steuerberatung helfen bei der Prüfung."
+          ]
+        }
+      ],
+      "checklist_title": "Checkliste",
+      "checklist": [
+        "Aktueller Vertrag und Anlagen liegen vor.",
+        "Gebühren, Kosten und Ausschlüsse sind verglichen.",
+        "Rechte, Pflichten und Ausstieg sind geprüft.",
+        "Risiken wurden unabhängig besprochen."
+      ],
+      "faq": [
+        [
+          "Reicht ein Verkaufsangebot für die Entscheidung?",
+          "Nein. Vergleichen Sie es mit den Vertragsunterlagen und klären Sie offene Punkte."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "due-diligence-franchise-fitness",
+      "title": "Due diligence d’une franchise fitness : documents et questions",
+      "meta": "Examiner documents, coûts, droits et obligations avant une décision de franchise fitness.",
+      "dek": "Réunissez les documents, notez les questions et consultez des conseillers indépendants adaptés au marché concerné.",
+      "category": "Guide investisseur",
+      "excerpt": "Réunissez les documents, notez les questions et consultez des conseillers indépendants adaptés au marché concerné.",
+      "read_minutes": 4,
+      "intro": "Réunissez les documents, notez les questions et consultez des conseillers indépendants adaptés au marché concerné.",
+      "sections": [
+        {
+          "heading": "Réunir les documents complets",
+          "paragraphs": [
+            "Demandez les projets de contrat et annexes à jour, les frais, les standards et les conditions d’usage de la marque et des systèmes. Notez version et date. Distinguez proposition commerciale et engagement contractuel."
+          ]
+        },
+        {
+          "heading": "Examiner coûts et engagements",
+          "paragraphs": [
+            "Séparez frais initiaux et récurrents, achats imposés, local, technologie et services. Demandez les modalités de changement de prix, échéances et exclusions. Comparez vos scénarios sans les présenter comme des prévisions."
+          ]
+        },
+        {
+          "heading": "Vérifier droits et risques",
+          "paragraphs": [
+            "Discutez territoire, exclusivité, données, obligations de reporting, durée et sortie. Qui décide et paie en cas de retard du local, panne ou changement de standard ? Le sens des clauses dépend du contrat et du droit local."
+          ]
+        },
+        {
+          "heading": "Contrôler les preuves et consulter",
+          "paragraphs": [
+            "Vérifiez les fondements des affirmations, demandez des précisions et échangez si possible avec des partenaires actuels et anciens. Avant un pilote, distinguez projet et expérience réelle. Un avocat et un comptable peuvent examiner documents et hypothèses."
+          ]
+        }
+      ],
+      "checklist_title": "Checklist",
+      "checklist": [
+        "Contrat et annexes à jour réunis.",
+        "Frais, coûts et exclusions comparés.",
+        "Droits, obligations et sortie examinés.",
+        "Risques discutés avec des conseillers indépendants."
+      ],
+      "faq": [
+        [
+          "Une offre commerciale suffit-elle pour décider ?",
+          "Non. Comparez-la au contrat et clarifiez les points ouverts avant de décider."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "perevirka-fitnes-franshyzy",
+      "title": "Перевірка фітнес-франшизи: документи та запитання",
+      "meta": "Перевірте документи, витрати, права та обов’язки перед рішенням щодо фітнес-франшизи.",
+      "dek": "Зберіть документи, запишіть відкриті питання та залучіть незалежних радників для відповідного ринку.",
+      "category": "Поради інвестору",
+      "excerpt": "Зберіть документи, запишіть відкриті питання та залучіть незалежних радників для відповідного ринку.",
+      "read_minutes": 4,
+      "intro": "Зберіть документи, запишіть відкриті питання та залучіть незалежних радників для відповідного ринку.",
+      "sections": [
+        {
+          "heading": "Зберіть повний комплект",
+          "paragraphs": [
+            "Попросіть актуальні проєкти договору й додатків, перелік платежів, стандарти роботи та умови використання бренду і систем. Запишіть версію та дату. Відокремте пропозицію від зобов’язань у договорі."
+          ]
+        },
+        {
+          "heading": "Оцініть витрати та зобов’язання",
+          "paragraphs": [
+            "Окремо врахуйте початкові й регулярні платежі, обов’язкові покупки, приміщення, технології та послуги. Запитайте про зміну цін, строки й винятки. Порівнюйте власні сценарії без обіцянки результату."
+          ]
+        },
+        {
+          "heading": "Перевірте права та ризики",
+          "paragraphs": [
+            "Обговоріть територію, ексклюзивність, дані, звітність, строк і припинення договору. Хто вирішує та оплачує затримку приміщення, збій послуг або зміну стандартів? Значення умов залежить від договору й місцевого права."
+          ]
+        },
+        {
+          "heading": "Перевірте докази та отримайте пораду",
+          "paragraphs": [
+            "З’ясуйте підстави тверджень, уточніть прогалини та, за можливості, поспілкуйтеся з чинними і колишніми партнерами. До пілотного запуску відрізняйте план від практичного досвіду. Юрист і бухгалтер допоможуть оцінити документи та припущення."
+          ]
+        }
+      ],
+      "checklist_title": "Контрольний список",
+      "checklist": [
+        "Актуальний договір і додатки зібрано.",
+        "Платежі, витрати й винятки порівняно.",
+        "Права, обов’язки та вихід перевірено.",
+        "Ризики обговорено з незалежними радниками."
+      ],
+      "faq": [
+        [
+          "Чи достатньо комерційної пропозиції для рішення?",
+          "Ні. Порівняйте її з договором і з’ясуйте незрозумілі умови до рішення."
+        ]
+      ]
+    }
+  }
+}
+
