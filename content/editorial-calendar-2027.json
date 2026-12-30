@@ -110,7 +110,7 @@
       "cluster": "Franchise or own brand",
       "working_title_pl": "Due diligence franczyzy fitness: dokumenty i pytania",
       "intent": "commercial-investigative",
-      "status": "planned",
+      "status": "scheduled",
       "source_file": "content/topics/11-gym-franchise-due-diligence.json"
     },
     {
@@ -120,7 +120,7 @@
       "cluster": "24/7 operations",
       "working_title_pl": "Plan obsady i dyżurów w klubie 24/7",
       "intent": "informational",
-      "status": "planned",
+      "status": "scheduled",
       "source_file": "content/topics/12-24-7-gym-staffing.json"
     },
     {
@@ -130,7 +130,8 @@
       "cluster": "Technology and automation",
       "working_title_pl": "Kontrola dostępu do siłowni: wymagania przed wyborem systemu",
       "intent": "commercial-investigative",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/13-gym-access-control.json"
     },
     {
       "sequence": 13,
@@ -139,7 +140,7 @@
       "cluster": "Location and expansion",
       "working_title_pl": "Najem lokalu pod siłownię: pytania przed negocjacją umowy",
       "intent": "commercial-investigative",
-      "status": "planned",
+      "status": "scheduled",
       "source_file": "content/topics/14-gym-lease-negotiation.json"
     },
     {
@@ -149,7 +150,7 @@
       "cluster": "Investment and opening budget",
       "working_title_pl": "Jak zaplanować wyposażenie klubu fitness według stref i przepływu",
       "intent": "informational",
-      "status": "planned",
+      "status": "scheduled",
       "source_file": "content/topics/15-gym-equipment-planning.json"
     },
     {
@@ -159,7 +160,8 @@
       "cluster": "Opening process",
       "working_title_pl": "Harmonogram przed otwarciem siłowni: zależności zamiast sztywnych obietnic",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/16-gym-preopening-timeline.json"
     },
     {
       "sequence": 16,
@@ -168,7 +170,8 @@
       "cluster": "Franchise or own brand",
       "working_title_pl": "Opłaty franczyzowe w fitness: co dokładnie warto ustalić",
       "intent": "commercial-investigative",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/17-franchise-fee-questions.json"
     },
     {
       "sequence": 17,

@@ -1,0 +1,374 @@
+{
+  "id": "gym-preopening-timeline",
+  "publication_date": "2027-02-02",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-business-plan",
+    "location-selection",
+    "gym-equipment-planning"
+  ],
+  "sources": [
+    {
+      "name": "Your Europe: registration, permits and licences (EU guidance)",
+      "url": "https://europa.eu/youreurope/business/lifecycle/starting/registration-permits-licences/index_en.htm"
+    },
+    {
+      "name": "U.S. Small Business Administration: launch your business (US guidance)",
+      "url": "https://www.sba.gov/counseling/launch-your-business/"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "harmonogram-przed-otwarciem-silowni",
+      "title": "Harmonogram przed otwarciem siłowni: zależności i odbiory",
+      "meta": "Jak zaplanować przygotowanie siłowni: lokal, projekt, zgody, wyposażenie, testy, odpowiedzialność i rezerwa czasu.",
+      "dek": "Zamiast obiecywać termin otwarcia, połącz zadania z decyzjami i dowodami gotowości.",
+      "category": "Przygotowanie otwarcia",
+      "excerpt": "Plan etapów, zależności i warunków odbioru przed otwarciem klubu fitness.",
+      "read_minutes": 3,
+      "keywords": [
+        "harmonogram otwarcia siłowni",
+        "przygotowanie klubu fitness",
+        "plan otwarcia siłowni"
+      ],
+      "intro": "Harmonogram przed otwarciem siłowni nie powinien być listą dat skopiowanych z innego projektu. Termin dostawy, możliwość rozpoczęcia prac i wymagane odbiory zależą od konkretnego lokalu, umów oraz rynku. Użyj planu do wykrywania zależności i niepewności, zanim podejmiesz zobowiązania.",
+      "notice": "Materiał edukacyjny, nie projekt budowlany ani porada prawna. Obowiązki, pozwolenia i kolejność formalności sprawdź z uprawnionymi specjalistami dla lokalizacji; wskazówki UE i USA dotyczą odrębnych jurysdykcji.",
+      "sections": [
+        {
+          "heading": "Ustal warunki wejścia w projekt",
+          "paragraphs": [
+            "Zacznij od rejestru decyzji: kto odpowiada za lokal, finansowanie, projekt, wykonawców i otwarcie. Dla każdej zapisz źródło, datę, właściciela oraz dowód potwierdzenia. Rozdziel warunki uzgodnione na piśmie od deklaracji, które dopiero należy sprawdzić.",
+            "Przed zobowiązaniem sprawdź z doradcami możliwość planowanego sposobu użytkowania, dokumentację techniczną, warunki najmu, budżet adaptacji i lokalne formalności. Wstępny harmonogram oznacz jako scenariusz; brak potwierdzonej zgody lub przyłącza pozostaje otwartą zależnością, a nie terminem gwarantowanym."
+          ]
+        },
+        {
+          "heading": "Połącz prace w logiczną kolejność",
+          "paragraphs": [
+            "Rozbij projekt na pakiety: projekt i formalności, prace budowlane i instalacyjne, dostawy, montaż, system dostępu, zatrudnienie i procedury oraz przygotowanie sprzedaży. Dla pakietu określ punkt startu, zakres, wykonawcę, szacowany czas i warunek zakończenia.",
+            "Przykładowa zależność do sprawdzenia: przed montażem urządzeń wykonawca potwierdza przygotowanie podłoża, drogę dostawy i gotowość instalacji; przed testem dostępu potrzebne są działające zasilanie i uzgodniony sposób obsługi awarii. To przykłady organizacyjne, a nie uniwersalny wymóg prawny.",
+            "Dla zadań na ścieżce krytycznej ustal datę potrzebną kolejnemu wykonawcy i wariant opóźnienia. Rezerwę czasu i środków oblicz dla własnego projektu; nie przenoś gotowych procentów ani terminów bez danych."
+          ]
+        },
+        {
+          "heading": "Zaplanuj odbiór i decyzję o otwarciu",
+          "paragraphs": [
+            "Zdefiniuj dowody gotowości: uzgodnione protokoły instalacji i montażu, dokumentację dostawców, instrukcje, szkolenie zespołu oraz sprawdzenie uprawnień, kontaktu z obsługą i scenariuszy awarii. Właściwe odbiory i dopuszczenia określają lokalni specjaliści oraz właściwe organy.",
+            "Przeprowadź próbny przebieg: wejście, zapis, kontakt po godzinach, zgłoszenie usterki, brak zasilania i ewakuacja — z zachowaniem bezpiecznych procedur oraz z użyciem fikcyjnych danych zamiast danych klientów. Zapisz błędy, właściciela naprawy i termin ponownego testu.",
+            "Wyznacz osobę podejmującą decyzję o gotowości oraz warunki, które wstrzymują otwarcie. Jeżeli kluczowy odbiór lub test pozostaje nierozstrzygnięty, skoryguj plan i komunikację zamiast oznaczać zadanie jako zakończone."
+          ]
+        },
+        {
+          "heading": "Utrzymuj jeden rejestr zmian",
+          "paragraphs": [
+            "Raz w ustalonym cyklu porównuj rzeczywisty postęp z planem: zakończone zadania, blokady, wpływ na budżet, właściciela kolejnej decyzji i termin odpowiedzi. Dokumentuj zmianę dostawcy, warunków lokalu lub zakresu robót wraz z oceną wpływu na pozostałe etapy.",
+            "Model Oaklane Gym jest na etapie przygotowania pilotażu. Harmonogram konkretnego klubu, odpowiedzialności i dostępność współpracy należy ustalić indywidualnie; niniejsza lista nie stanowi oferty ani obietnicy otwarcia."
+          ]
+        }
+      ],
+      "checklist_title": "Checklista harmonogramu",
+      "checklist": [
+        "Każdy pakiet ma właściciela, zależności i dowód zakończenia.",
+        "Formalności i sposób użytkowania sprawdzono dla danej lokalizacji.",
+        "Zidentyfikowano zadania krytyczne, rezerwę i scenariusz opóźnienia.",
+        "Testy, odbiory i usunięcie usterek mają odpowiedzialnych.",
+        "Decyzja o otwarciu zależy od potwierdzonej gotowości, nie samej daty."
+      ],
+      "faq": [
+        [
+          "Ile trwa otwarcie siłowni?",
+          "Nie ma jednego wiarygodnego terminu: zależy on od lokalu, prac, dostaw, formalności i gotowości operacyjnej. Zbuduj scenariusz na podstawie ofert oraz lokalnej weryfikacji."
+        ],
+        [
+          "Czy dostawa sprzętu oznacza gotowość do otwarcia?",
+          "Nie. Potrzebne są także właściwe odbiory, instrukcje, obsługa i testy odpowiednie dla projektu."
+        ],
+        [
+          "Kto zatwierdza harmonogram franczyzy?",
+          "Role i warunki należy ustalić w dokumentach właściwych dla konkretnej współpracy; przed pilotażem nie zakładaj gotowych warunków."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-pre-opening-timeline-dependencies",
+      "title": "Gym pre-opening timeline: dependencies and readiness",
+      "meta": "Plan a gym opening around the site, design, approvals, equipment, tests, owners and contingency.",
+      "dek": "Connect tasks to decisions and evidence instead of promising an opening date.",
+      "category": "Opening preparation",
+      "excerpt": "A practical sequence of dependencies, acceptance checks and opening decisions.",
+      "read_minutes": 3,
+      "keywords": [
+        "gym opening timeline",
+        "fitness club pre-opening checklist",
+        "gym opening project plan"
+      ],
+      "intro": "A gym pre-opening timeline is not a set of dates copied from another project. Delivery, permission to start work and acceptance checks depend on the premises, contracts and market. Use the plan to expose dependencies and uncertainty before making commitments.",
+      "notice": "Educational information, not construction, legal or financial advice. Qualified local specialists must establish the approvals and sequence for the site; EU and US sources cover different jurisdictions.",
+      "sections": [
+        {
+          "heading": "Set the conditions for starting",
+          "paragraphs": [
+            "Create a decision register for the site, funding, design, contractors and opening. Record the source, date, owner and evidence for each decision. Distinguish written terms from claims that remain to be checked.",
+            "Before committing, review the intended use, technical documents, lease, fit-out budget and local requirements with advisers. Treat the first schedule as a scenario: an unconfirmed permission or utility connection is an open dependency, not a guaranteed date."
+          ]
+        },
+        {
+          "heading": "Connect work packages in order",
+          "paragraphs": [
+            "Break the project into design and formalities, construction and services, deliveries, installation, access systems, staffing and procedures, and sales preparation. For each package define its start condition, scope, supplier, estimated duration and completion evidence.",
+            "One dependency to investigate: before equipment installation, the contractor confirms the floor, delivery route and service readiness; before an access test, power and an agreed fault-response method must be available. These are planning examples, not universal legal requirements.",
+            "For critical tasks, record when the next contractor needs the result and what happens if it is late. Calculate time and cost contingency for your own site rather than copying a standard percentage or promise."
+          ]
+        },
+        {
+          "heading": "Plan acceptance and the opening decision",
+          "paragraphs": [
+            "Define readiness evidence: agreed installation and handover records, supplier documents, instructions, staff training, and checks of permissions, support contacts and fault scenarios. Local specialists and authorities determine the applicable approvals and inspections.",
+            "Rehearse entry, registration, after-hours contact, incident reporting, loss of power and evacuation using safe procedures and fictitious data instead of real customer data. Record defects, the repair owner and a retest date.",
+            "Name the person who decides readiness and the conditions that stop opening. If a critical inspection or test remains unresolved, revise the plan and communications rather than marking it complete."
+          ]
+        },
+        {
+          "heading": "Maintain one change register",
+          "paragraphs": [
+            "At an agreed interval compare actual progress with the plan: completed work, blockers, budget impact, next decision owner and response date. Assess how changes to suppliers, premises or scope affect later work.",
+            "Oaklane Gym is preparing a pilot. A particular club's timetable, responsibilities and availability of cooperation must be agreed individually; this checklist is not an offer or opening promise."
+          ]
+        }
+      ],
+      "checklist_title": "Timeline checklist",
+      "checklist": [
+        "Each package has an owner, dependencies and completion evidence.",
+        "Intended use and formalities are checked for the site.",
+        "Critical tasks, contingency and delay scenarios are documented.",
+        "Tests, acceptance and remediation have owners.",
+        "Opening depends on verified readiness, not a date alone."
+      ],
+      "faq": [
+        [
+          "How long does opening a gym take?",
+          "There is no reliable universal duration: the site, works, supply, formalities and operational readiness differ. Build a scenario from quotations and local checks."
+        ],
+        [
+          "Does equipment delivery mean the gym is ready?",
+          "No. Applicable acceptance, instructions, support and project-specific tests also matter."
+        ],
+        [
+          "Who approves a franchise timeline?",
+          "Roles and conditions need to be established in the relevant documents for the individual arrangement; do not assume fixed pre-pilot terms."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "zeitplan-vor-der-eroeffnung-fitnessstudio",
+      "title": "Zeitplan vor der Studioeröffnung: Abhängigkeiten prüfen",
+      "meta": "Eröffnung eines Fitnessstudios planen: Standort, Entwurf, Genehmigungen, Ausstattung, Tests und Zeitreserve.",
+      "dek": "Aufgaben mit Entscheidungen und Nachweisen verbinden statt einen Eröffnungstermin zu versprechen.",
+      "category": "Eröffnungsvorbereitung",
+      "excerpt": "Arbeitspakete, Abhängigkeiten und Abnahmen vor der Fitnessstudio-Eröffnung.",
+      "read_minutes": 3,
+      "keywords": [
+        "Fitnessstudio Eröffnung Zeitplan",
+        "Fitnessstudio vorbereiten",
+        "Eröffnung Checkliste Fitnessstudio"
+      ],
+      "intro": "Ein Zeitplan vor der Studioeröffnung besteht nicht aus Daten eines anderen Projekts. Lieferungen, Arbeitsbeginn und Abnahmen hängen von Immobilie, Verträgen und Markt ab. Der Plan soll Abhängigkeiten und Unsicherheiten vor einer Bindung sichtbar machen.",
+      "notice": "Information zur Orientierung, keine Bau-, Rechts- oder Finanzberatung. Qualifizierte Fachleute müssen örtliche Anforderungen und Reihenfolge prüfen; EU- und US-Quellen betreffen unterschiedliche Rechtsräume.",
+      "sections": [
+        {
+          "heading": "Startbedingungen festlegen",
+          "paragraphs": [
+            "Führen Sie ein Entscheidungsregister für Standort, Finanzierung, Planung, Auftragnehmer und Eröffnung. Notieren Sie Quelle, Datum, Verantwortliche und Nachweis. Trennen Sie schriftlich vereinbarte Bedingungen von ungeprüften Aussagen.",
+            "Prüfen Sie vor einer Bindung mit Fachleuten die geplante Nutzung, technische Unterlagen, Mietbedingungen, Ausbaukosten und örtliche Formalitäten. Der erste Zeitplan ist ein Szenario: Eine nicht bestätigte Erlaubnis oder Versorgung bleibt eine offene Abhängigkeit."
+          ]
+        },
+        {
+          "heading": "Arbeitspakete verknüpfen",
+          "paragraphs": [
+            "Gliedern Sie in Planung und Formalitäten, Bau und Technik, Lieferungen, Montage, Zutrittssysteme, Personal und Abläufe sowie Vertriebsvorbereitung. Bestimmen Sie je Paket Startbedingung, Umfang, Anbieter, geschätzte Dauer und Abschlussnachweis.",
+            "Beispiel für eine zu prüfende Abhängigkeit: Vor der Gerätemontage bestätigt der Auftragnehmer Boden, Lieferweg und betriebsbereite Anschlüsse; für einen Zutrittstest braucht es Strom und einen vereinbarten Störungsablauf. Dies sind Planungsbeispiele, keine allgemeinen Rechtsvorgaben.",
+            "Dokumentieren Sie für kritische Aufgaben den Bedarfstermin des nächsten Gewerks und das Vorgehen bei Verzögerung. Ermitteln Sie Zeit- und Kostenreserve für Ihr Projekt statt fremde Prozentsätze zu übernehmen."
+          ]
+        },
+        {
+          "heading": "Abnahme und Eröffnungsentscheidung planen",
+          "paragraphs": [
+            "Definieren Sie Nachweise: vereinbarte Montage- und Übergabeprotokolle, Lieferantenunterlagen, Anleitungen, Schulung sowie Prüfung von Berechtigungen, Kontaktwegen und Störfällen. Zuständige Stellen und lokale Fachleute bestimmen die geltenden Abnahmen.",
+            "Erproben Sie Zugang, Anmeldung, Kontakt außerhalb betreuter Zeiten, Störungsmeldung, Stromausfall und Räumung mit sicheren Verfahren und mit fiktiven Daten statt echter Kundendaten. Erfassen Sie Mängel, Verantwortliche und Termin für den erneuten Test.",
+            "Benennen Sie die Entscheidungsperson und Bedingungen, die die Eröffnung stoppen. Ist eine kritische Abnahme oder Prüfung offen, passen Sie Plan und Kommunikation an statt die Aufgabe als erledigt zu markieren."
+          ]
+        },
+        {
+          "heading": "Änderungen gemeinsam dokumentieren",
+          "paragraphs": [
+            "Vergleichen Sie regelmäßig Fortschritt, Blockaden, Budgetwirkung, nächste Entscheidung und Antworttermin. Bewerten Sie Änderungen bei Anbietern, Immobilie und Leistungsumfang für die folgenden Arbeitspakete.",
+            "Oaklane Gym bereitet einen Pilot vor. Zeitplan, Zuständigkeiten und Verfügbarkeit einer konkreten Zusammenarbeit sind individuell zu vereinbaren; diese Liste ist weder Angebot noch Eröffnungsversprechen."
+          ]
+        }
+      ],
+      "checklist_title": "Checkliste Zeitplan",
+      "checklist": [
+        "Jedes Paket hat Verantwortung, Abhängigkeiten und Abschlussnachweis.",
+        "Nutzung und Formalitäten sind standortbezogen geprüft.",
+        "Kritische Aufgaben, Reserve und Verzögerungsszenario sind erfasst.",
+        "Tests, Abnahmen und Mängelbeseitigung haben Verantwortliche.",
+        "Die Eröffnung folgt bestätigter Bereitschaft, nicht nur einem Datum."
+      ],
+      "faq": [
+        [
+          "Wie lange dauert eine Studioeröffnung?",
+          "Eine allgemeingültige Dauer gibt es nicht. Standort, Arbeiten, Lieferungen, Formalitäten und Betriebsbereitschaft unterscheiden sich; planen Sie anhand von Angeboten und örtlicher Prüfung."
+        ],
+        [
+          "Bedeutet die Lieferung der Geräte Eröffnungsbereitschaft?",
+          "Nein. Auch passende Abnahmen, Anleitungen, Betreuung und Projekttests sind zu prüfen."
+        ],
+        [
+          "Wer genehmigt einen Franchise-Zeitplan?",
+          "Zuständigkeiten und Bedingungen sind in den Unterlagen der jeweiligen Zusammenarbeit festzulegen; feste Bedingungen vor dem Pilot dürfen nicht unterstellt werden."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "planning-avant-ouverture-salle-de-sport",
+      "title": "Planning avant ouverture d’une salle : dépendances et contrôles",
+      "meta": "Planifier l’ouverture d’une salle : local, conception, autorisations, équipements, essais et marge de temps.",
+      "dek": "Reliez les tâches aux décisions et aux preuves, sans promettre une date d’ouverture.",
+      "category": "Préparation de l’ouverture",
+      "excerpt": "Étapes, dépendances et conditions de réception avant l’ouverture d’un club fitness.",
+      "read_minutes": 3,
+      "keywords": [
+        "planning ouverture salle de sport",
+        "préparation club fitness",
+        "étapes ouverture salle de sport"
+      ],
+      "intro": "Un planning avant ouverture ne se résume pas aux dates copiées d’un autre projet. Livraisons, début des travaux et réceptions dépendent du local, des contrats et du marché. Le calendrier sert à rendre visibles les dépendances et incertitudes avant engagement.",
+      "notice": "Information pédagogique, et non conseil juridique, financier ou de construction. Faites vérifier les formalités et leur ordre par des professionnels locaux ; les sources UE et États-Unis concernent des juridictions distinctes.",
+      "sections": [
+        {
+          "heading": "Définir les conditions de départ",
+          "paragraphs": [
+            "Créez un registre de décisions pour le local, le financement, la conception, les entreprises et l’ouverture. Notez source, date, responsable et preuve ; distinguez conditions écrites et déclarations à confirmer.",
+            "Avant engagement, examinez l’usage prévu, les documents techniques, le bail, le budget d’aménagement et les formalités locales avec vos conseils. Le premier planning est un scénario : une autorisation ou un raccordement non confirmé reste une dépendance ouverte."
+          ]
+        },
+        {
+          "heading": "Relier les lots dans le bon ordre",
+          "paragraphs": [
+            "Séparez conception et formalités, travaux et installations, livraisons, montage, contrôle d’accès, personnel et procédures, puis préparation commerciale. Pour chaque lot, indiquez condition de départ, périmètre, prestataire, durée estimée et preuve de fin.",
+            "Exemple de dépendance à vérifier : avant l’installation des appareils, l’entreprise confirme le sol, le chemin de livraison et la disponibilité des installations ; avant le test d’accès, l’alimentation et la gestion des pannes doivent être convenues. Ce sont des exemples de planification, pas des obligations universelles.",
+            "Pour une tâche critique, notez quand le prestataire suivant attend le résultat et l’option en cas de retard. Calculez marge de temps et réserve financière pour votre projet, sans copier un pourcentage ou une promesse."
+          ]
+        },
+        {
+          "heading": "Prévoir réception et décision d’ouverture",
+          "paragraphs": [
+            "Définissez les preuves : procès-verbaux de montage et de remise convenus, documents fournisseurs, instructions, formation et vérification des droits d’accès, contacts et scénarios de panne. Les autorités et professionnels locaux déterminent les contrôles applicables.",
+            "Répétez l’entrée, l’inscription, le contact hors présence, le signalement d’incident, la perte d’alimentation et l’évacuation avec des procédures sûres et avec des données fictives plutôt que des données clients réelles. Notez anomalies, responsable et date de nouveau test.",
+            "Désignez la personne qui décide de la préparation et les conditions bloquant l’ouverture. Si une réception ou un test critique reste ouvert, révisez le planning et la communication au lieu de déclarer la tâche terminée."
+          ]
+        },
+        {
+          "heading": "Tenir un registre des changements",
+          "paragraphs": [
+            "À fréquence convenue, comparez avancement, blocages, impact budgétaire, responsable de la prochaine décision et échéance de réponse. Évaluez les effets des changements de prestataire, de local ou de périmètre sur les lots suivants.",
+            "Oaklane Gym prépare un pilote. Calendrier, responsabilités et disponibilité d’une collaboration pour un club donné doivent être convenus individuellement ; cette liste ne constitue ni une offre ni une promesse d’ouverture."
+          ]
+        }
+      ],
+      "checklist_title": "Checklist du planning",
+      "checklist": [
+        "Chaque lot a un responsable, des dépendances et une preuve de fin.",
+        "L’usage et les formalités sont vérifiés pour le local.",
+        "Tâches critiques, marge et scénario de retard sont documentés.",
+        "Tests, réceptions et corrections ont des responsables.",
+        "L’ouverture dépend d’une préparation vérifiée, pas seulement d’une date."
+      ],
+      "faq": [
+        [
+          "Combien de temps faut-il pour ouvrir une salle ?",
+          "Il n’existe pas de durée universelle fiable : local, travaux, livraison, formalités et préparation diffèrent. Établissez un scénario à partir de devis et vérifications locales."
+        ],
+        [
+          "La livraison des équipements signifie-t-elle que le club est prêt ?",
+          "Non. Réceptions applicables, instructions, assistance et tests propres au projet doivent aussi être vérifiés."
+        ],
+        [
+          "Qui valide le planning d’une franchise ?",
+          "Les rôles et conditions se déterminent dans les documents de la collaboration concernée ; ne supposez pas de conditions fixes avant le pilote."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "plan-pered-vidkryttiam-sportzalu",
+      "title": "План перед відкриттям спортзалу: залежності та перевірки",
+      "meta": "Як спланувати відкриття спортзалу: приміщення, проєкт, дозволи, обладнання, тести та резерв часу.",
+      "dek": "Пов’язуйте завдання з рішеннями та доказами готовності, а не обіцяйте дату відкриття.",
+      "category": "Підготовка до відкриття",
+      "excerpt": "Етапи, залежності та умови приймання перед відкриттям фітнес-клубу.",
+      "read_minutes": 3,
+      "keywords": [
+        "план відкриття спортзалу",
+        "підготовка фітнес клубу",
+        "етапи відкриття спортзалу"
+      ],
+      "intro": "План перед відкриттям спортзалу — це не дати, скопійовані з іншого проєкту. Доставка, початок робіт і приймання залежать від приміщення, договорів та ринку. План допомагає виявити залежності й невизначеність до взяття зобов’язань.",
+      "notice": "Освітній матеріал, а не будівельна, юридична чи фінансова консультація. Місцеві фахівці мають перевірити вимоги та послідовність для локації; джерела ЄС і США стосуються різних юрисдикцій.",
+      "sections": [
+        {
+          "heading": "Визначте умови початку",
+          "paragraphs": [
+            "Створіть реєстр рішень щодо приміщення, фінансування, проєкту, підрядників і відкриття. Для кожного запишіть джерело, дату, відповідального та доказ. Відокремте письмово погоджені умови від тверджень, які ще треба перевірити.",
+            "До зобов’язань перевірте з радниками заплановане використання, технічні документи, умови оренди, бюджет адаптації та місцеві формальності. Перший графік — сценарій: непідтверджений дозвіл або підключення залишається відкритою залежністю."
+          ]
+        },
+        {
+          "heading": "Пов’яжіть пакети робіт",
+          "paragraphs": [
+            "Розділіть проєкт на проєктування та формальності, будівельні й інженерні роботи, доставку, монтаж, систему доступу, персонал і процедури та підготовку продажів. Для кожного пакета визначте умову початку, обсяг, виконавця, орієнтовну тривалість і доказ завершення.",
+            "Приклад залежності для перевірки: до монтажу обладнання підрядник підтверджує готовність підлоги, маршруту доставки та інженерних мереж; для тесту доступу потрібні живлення і погоджений спосіб реагування на збій. Це приклади планування, а не універсальні правові вимоги.",
+            "Для критичних завдань запишіть, коли результат потрібний наступному виконавцю, і що робити при затримці. Резерв часу та коштів розраховуйте для власного проєкту, а не копіюйте відсоток чи обіцянку."
+          ]
+        },
+        {
+          "heading": "Заплануйте приймання і рішення про відкриття",
+          "paragraphs": [
+            "Визначте докази готовності: погоджені акти монтажу та передачі, документи постачальників, інструкції, навчання команди й перевірку прав доступу, контактів підтримки та сценаріїв збоїв. Необхідні перевірки визначають місцеві фахівці й компетентні органи.",
+            "Пройдіть пробний сценарій входу, реєстрації, зв’язку поза годинами присутності, повідомлення про несправність, відсутності живлення та евакуації за безпечними процедурами і з вигаданими даними замість реальних даних клієнтів. Зафіксуйте недоліки, відповідального та дату повторної перевірки.",
+            "Призначте особу, яка оцінює готовність, і визначте умови зупинки відкриття. Якщо критичне приймання або тест не завершено, перегляньте план і комунікацію, а не позначайте завдання виконаним."
+          ]
+        },
+        {
+          "heading": "Ведіть єдиний реєстр змін",
+          "paragraphs": [
+            "У погодженому циклі порівнюйте виконане, блокування, вплив на бюджет, відповідального за наступне рішення і строк відповіді. Оцінюйте, як зміни постачальника, приміщення чи обсягу робіт впливають на наступні пакети.",
+            "Oaklane Gym готує пілот. Графік, відповідальність і доступність співпраці для конкретного клубу узгоджують індивідуально; цей перелік не є пропозицією чи обіцянкою відкриття."
+          ]
+        }
+      ],
+      "checklist_title": "Чекліст графіка",
+      "checklist": [
+        "Кожен пакет має відповідального, залежності й доказ завершення.",
+        "Використання та формальності перевірені для локації.",
+        "Критичні завдання, резерв і сценарій затримки записані.",
+        "Тести, приймання й усунення недоліків мають відповідальних.",
+        "Відкриття залежить від підтвердженої готовності, а не лише дати."
+      ],
+      "faq": [
+        [
+          "Скільки триває відкриття спортзалу?",
+          "Єдиної надійної тривалості немає: приміщення, роботи, доставка, формальності й готовність різняться. Побудуйте сценарій за пропозиціями та місцевими перевірками."
+        ],
+        [
+          "Чи означає доставка обладнання готовність клубу?",
+          "Ні. Потрібно перевірити також відповідне приймання, інструкції, підтримку і тести конкретного проєкту."
+        ],
+        [
+          "Хто затверджує графік франшизи?",
+          "Ролі та умови визначають документи конкретної співпраці; до пілота не варто припускати сталі умови."
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "id": "gym-access-control",
+  "publication_date": "2027-01-22",
+  "updated_date": "2026-12-29",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "24-7-gym-staffing",
+    "unattended-gym",
+    "location-selection"
+  ],
+  "sources": [
+    {
+      "name": "UK National Cyber Security Centre: authorised access to data and functionality (UK guidance)",
+      "url": "https://www.ncsc.gov.uk/collection/technology-assurance/principles-product-design-and-functionality/2-only-authorised-users-should-have-access-to-data-and-functionality"
+    },
+    {
+      "name": "European Data Protection Board: data protection basics (EEA context)",
+      "url": "https://www.edpb.europa.eu/sme/learn-the-basics/data-protection-basics_en"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "kontrola-dostepu-do-silowni-wymagania",
+      "title": "Kontrola dostępu do siłowni: wymagania przed wyborem systemu",
+      "meta": "Jak porównać kontrolę dostępu do siłowni: uprawnienia, awarie, wyjście, dostępność, dane i odbiór systemu.",
+      "dek": "Porównuj nie tylko czytnik, lecz także odpowiedzialność, wyjątki i działanie całej drogi użytkownika.",
+      "category": "Technologia i dostęp",
+      "excerpt": "Lista wymagań i testów do rozmowy z dostawcą systemu wejść.",
+      "read_minutes": 4,
+      "intro": "Wybór kontroli dostępu zaczyna się przed decyzją o aplikacji, kodzie czy karcie. Operator powinien opisać, kto i kiedy może wejść, jak otrzyma pomoc oraz co dzieje się w razie awarii. Poniższe kryteria służą porównaniu ofert; nie opisują wdrożonych funkcji Oaklane Gym.",
+      "notice": "Materiał edukacyjny. Projekt wejścia, ewakuacji, ochrony danych i dostępności wymaga niezależnej oceny dla konkretnego obiektu i kraju.",
+      "sections": [
+        {
+          "heading": "Opisz uprawnienia przed porównaniem urządzeń",
+          "paragraphs": [
+            "Rozpisz osobno członków, pracowników, trenerów i serwis: obszary, dni, godziny, podstawę dostępu i osobę zatwierdzającą. Uwzględnij rozpoczęcie członkostwa, zawieszenie, zakończenie oraz czasowe uprawnienia podwykonawcy. Poproś dostawcę o demonstrację całego cyklu, łącznie z cofnięciem uprawnień.",
+            "Ustal, kto administruje systemem, jak oddzielane są role i kto może zmienić zasady wejścia. Poproś o opis zabezpieczeń kont uprzywilejowanych, historii zmian i przekazania obowiązków po odejściu pracownika. Nie zakładaj, że wszystkie funkcje są dostępne w każdym pakiecie."
+          ]
+        },
+        {
+          "heading": "Zaplanuj awarie, dostępność i wyjście",
+          "paragraphs": [
+            "Zapisz scenariusze: brak telefonu, niedziałający identyfikator, utrata sieci lub zasilania oraz błędna odmowa mimo ważnego uprawnienia. Dla każdego ustal instrukcję dla członka, kanał pomocy, osobę podejmującą decyzję i sposób udokumentowania wyjątku. Warunki działania offline i czas przywrócenia żądaj na piśmie, nie zakładaj ich z nazwy funkcji.",
+            "Wejście, wyjście i ewakuację oceniaj razem z właściwym projektantem oraz specjalistą bezpieczeństwa pożarowego. Nie przyjmuj, że reguły blokady wejścia określają dopuszczalny sposób opuszczenia obiektu. Przetestuj drogę także z osobami o różnych potrzebach dostępności; lokalne wymagania i rozwiązania zależą od obiektu."
+          ]
+        },
+        {
+          "heading": "Sprawdź dane, integracje i odpowiedzialność",
+          "paragraphs": [
+            "Poproś o mapę danych: jakie informacje i zdarzenia są zbierane, kto ma do nich dostęp, jak długo są przechowywane, jakie podmioty je przetwarzają i co dzieje się po zakończeniu współpracy. Jeżeli rozważasz biometrię lub kamery, oddzielną ocenę konieczności, podstaw i ryzyk przeprowadź z lokalnym specjalistą; podane źródło EROD dotyczy kontekstu EOG.",
+            "Porównaj integracje z członkostwami i płatnościami, zasady aktualizacji, wsparcie poza typowymi godzinami oraz sposób eksportu danych. Przy każdej deklaracji zażądaj zakresu odpowiedzialności, wyłączeń, kosztów i warunków zmiany dostawcy. Nie traktuj materiału marketingowego jako potwierdzenia czasu reakcji."
+          ]
+        },
+        {
+          "heading": "Ustal odbiór i sprawdzalne kryteria",
+          "paragraphs": [
+            "Przygotuj scenariusze odbioru z dostawcą i osobą prowadzącą obiekt: aktywacja członka, wejście w dozwolonej porze, odmowa z wyjaśnieniem, cofnięcie uprawnień, działanie w uzgodnionych warunkach awaryjnych i odzyskanie dostępu. Zapisz oczekiwany wynik, dowód, właściciela oraz sposób zamknięcia usterki.",
+            "Porównuj oferty według tych samych wymagań i kosztu całego okresu, a nie tylko ceny czytnika. Ponawiaj uzgodnione testy po istotnej zmianie oprogramowania, konfiguracji lub procedur, bez narażania ludzi i bez używania prawdziwych danych w testach."
+          ]
+        }
+      ],
+      "checklist_title": "Checklista porównania dostępu",
+      "checklist": [
+        "Spisałem role, okresy dostępu i proces cofnięcia uprawnień.",
+        "Mam ścieżkę pomocy dla członka i plan awarii sprawdzony z dostawcą.",
+        "Wejście, wyjście awaryjne i dostępność ocenia właściwy specjalista.",
+        "Znam zakres danych, odpowiedzialności i warunki zakończenia usługi.",
+        "Uzgodniłem scenariusze odbioru, dowody i właścicieli usterek."
+      ],
+      "faq": [
+        [
+          "Czy bramka wystarczy do bezpiecznej obsługi wejść?",
+          "Nie. Potrzebne są również zasady uprawnień, wsparcie, utrzymanie i odpowiednio zaprojektowane procedury."
+        ],
+        [
+          "Czy klub 24/7 musi stosować biometrię?",
+          "Nie należy tego zakładać. Porównaj alternatywy i sprawdź stosowne wymogi dotyczące danych w danym kraju."
+        ],
+        [
+          "Czy działanie offline jest standardem każdego systemu?",
+          "Nie. Zakres, ograniczenia i procedury awaryjne trzeba potwierdzić i przetestować z dostawcą."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-access-control-system-requirements",
+      "title": "Gym access control: requirements before choosing a system",
+      "meta": "Compare gym access control across permissions, outages, exit, accessibility, data and acceptance testing.",
+      "dek": "Compare the complete member journey, responsibilities and exceptions, not just a reader.",
+      "category": "Technology and access",
+      "excerpt": "A requirements and acceptance-test checklist for conversations with access-control suppliers.",
+      "read_minutes": 4,
+      "intro": "Access-control selection starts before the choice of an app, code or card. An operator needs to describe who can enter and when, how they get help and what happens during an outage. These criteria compare proposals; they do not describe deployed Oaklane Gym features.",
+      "notice": "Educational information. Entry, emergency exit, data protection and accessibility require independent review for the specific site and country.",
+      "sections": [
+        {
+          "heading": "Define permissions before comparing devices",
+          "paragraphs": [
+            "Map members, employees, trainers and contractors separately: permitted areas, days, hours, authorisation basis and approver. Include membership activation, suspension, expiry and temporary contractor access. Ask the supplier to demonstrate the whole lifecycle, including revocation.",
+            "Identify system administrators, role separation, permission changes and who approves them. Request an explanation of privileged-account protection, change history and handover when staff leave. Do not assume every package includes every feature."
+          ]
+        },
+        {
+          "heading": "Plan outages, accessibility and exit",
+          "paragraphs": [
+            "Document a lost phone, failed credential, network or power outage and an incorrect refusal of a valid member. For each, define member instructions, support channel, decision-maker and exception record. Request written offline limits and restoration terms rather than inferring them from a feature name.",
+            "Review entry, exit and evacuation with the appropriate building designer and fire-safety specialist. Entry restrictions do not establish an acceptable way to leave the premises. Test the route with people with differing accessibility needs; site-specific and local requirements vary."
+          ]
+        },
+        {
+          "heading": "Examine data, integrations and ownership",
+          "paragraphs": [
+            "Ask for a data map: records and events collected, who can access them, retention, processors and what happens at termination. If considering biometrics or cameras, have a local specialist independently assess necessity, lawful basis and risks; the cited EDPB resource addresses the EEA context.",
+            "Compare membership and payment integrations, update responsibilities, out-of-hours support and data export. For each claim request responsibilities, exclusions, cost and supplier-exit terms. Marketing material alone does not establish a response time."
+          ]
+        },
+        {
+          "heading": "Agree measurable acceptance tests",
+          "paragraphs": [
+            "Agree scenarios with the supplier and site operator: member activation, entry within permitted hours, a refusal with explanation, revocation, agreed outage operation and restored access. Record expected result, evidence, owner and defect resolution.",
+            "Compare proposals against the same requirements and whole-term costs, not the reader price alone. Repeat agreed tests after material software, configuration or procedure changes without endangering people or using real personal data."
+          ]
+        }
+      ],
+      "checklist_title": "Access-control comparison checklist",
+      "checklist": [
+        "Roles, access periods and revocation are documented.",
+        "Member support and outage arrangements are agreed with the supplier.",
+        "Qualified specialists review exit, evacuation and accessibility.",
+        "Data scope, responsibilities and exit terms are known.",
+        "Acceptance scenarios, evidence and defect owners are agreed."
+      ],
+      "faq": [
+        [
+          "Is a gate alone enough for safe access?",
+          "No. Permissions, support, maintenance and appropriate procedures also matter."
+        ],
+        [
+          "Must a 24/7 gym use biometrics?",
+          "Do not assume so. Compare alternatives and check the applicable local data requirements."
+        ],
+        [
+          "Is offline operation standard?",
+          "No. Confirm and test its scope, limitations and contingency procedures with the supplier."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "zutrittskontrolle-fitnessstudio-anforderungen",
+      "title": "Zutrittskontrolle im Fitnessstudio: Anforderungen vor der Auswahl",
+      "meta": "Zutrittskontrolle vergleichen: Berechtigungen, Ausfälle, Ausgang, Barrierefreiheit, Daten und Abnahme.",
+      "dek": "Vergleichen Sie Nutzerweg, Verantwortlichkeiten und Ausnahmen, nicht nur das Lesegerät.",
+      "category": "Technik und Zutritt",
+      "excerpt": "Anforderungen und Abnahmetests für Gespräche mit Zutrittsanbietern.",
+      "read_minutes": 4,
+      "intro": "Die Auswahl beginnt vor der Entscheidung für App, Code oder Karte. Beschreiben Sie, wer wann hinein darf, wie Hilfe erreichbar ist und was bei Ausfall passiert. Die Kriterien vergleichen Angebote und behaupten keine implementierten Funktionen von Oaklane Gym.",
+      "notice": "Information zur Orientierung. Zutritt, Fluchtwege, Datenschutz und Barrierefreiheit brauchen eine unabhängige Prüfung für Standort und Land.",
+      "sections": [
+        {
+          "heading": "Berechtigungen vor Geräten definieren",
+          "paragraphs": [
+            "Erfassen Sie Mitglieder, Beschäftigte, Trainer und Dienstleister getrennt nach Bereichen, Tagen, Zeiten, Berechtigungsgrund und Freigabe. Denken Sie an Aktivierung, Ruhen, Ende und befristeten Dienstleisterzutritt. Lassen Sie den gesamten Ablauf einschließlich Entzug vorführen.",
+            "Klären Sie Administration, Rollentrennung, Regeländerungen und Freigaben. Fragen Sie nach Schutz privilegierter Konten, Änderungshistorie und Übergabe beim Ausscheiden. Nicht jede Funktion ist in jedem Paket enthalten."
+          ]
+        },
+        {
+          "heading": "Ausfälle, Barrierefreiheit und Ausgang planen",
+          "paragraphs": [
+            "Dokumentieren Sie Telefonverlust, defektes Zugangsmittel, Netz- oder Stromausfall und die falsche Abweisung eines berechtigten Mitglieds. Legen Sie Anleitung, Hilfekanal, Entscheidung und Ausnahmedokumentation fest. Offline-Grenzen und Wiederherstellung schriftlich bestätigen lassen statt sie aus einem Funktionsnamen abzuleiten.",
+            "Prüfen Sie Zutritt, Ausgang und Evakuierung gemeinsam mit Fachplanung und Brandschutz. Zutrittsbeschränkungen bestimmen nicht automatisch den zulässigen Weg nach draußen. Testen Sie den Weg mit unterschiedlichen Zugänglichkeitsbedürfnissen; örtliche Vorgaben und bauliche Lösungen unterscheiden sich."
+          ]
+        },
+        {
+          "heading": "Daten, Schnittstellen und Zuständigkeit prüfen",
+          "paragraphs": [
+            "Fordern Sie eine Datenübersicht: erfasste Ereignisse, Zugriffsrechte, Aufbewahrung, Auftragsverarbeiter und Verfahren bei Vertragsende. Bei Biometrie oder Kameras sollten örtliche Fachleute Notwendigkeit, Rechtsgrundlage und Risiken gesondert beurteilen; die zitierte EDSA-Quelle betrifft den EWR.",
+            "Vergleichen Sie Mitglieder- und Zahlungsschnittstellen, Aktualisierungen, Unterstützung außerhalb üblicher Zeiten und Datenexport. Fordern Sie Verantwortlichkeiten, Ausschlüsse, Kosten und Wechselbedingungen an. Werbung allein belegt keine Reaktionszeit."
+          ]
+        },
+        {
+          "heading": "Messbare Abnahmetests vereinbaren",
+          "paragraphs": [
+            "Vereinbaren Sie Szenarien: Aktivierung, Einlass zur erlaubten Zeit, begründete Ablehnung, Entzug, vereinbarter Ausfallbetrieb und Wiederherstellung. Notieren Sie Soll-Ergebnis, Nachweis, Verantwortliche und Behebung.",
+            "Vergleichen Sie gleiche Anforderungen und Gesamtkosten über die Laufzeit statt nur den Leserpreis. Wiederholen Sie vereinbarte Tests nach wesentlichen Änderungen ohne Gefährdung von Menschen und ohne echte Personendaten."
+          ]
+        }
+      ],
+      "checklist_title": "Checkliste Zutritt",
+      "checklist": [
+        "Rollen, Zeiten und Entzug sind dokumentiert.",
+        "Mitgliederhilfe und Ausfallverfahren sind mit dem Anbieter vereinbart.",
+        "Fachleute prüfen Ausgang, Evakuierung und Barrierefreiheit.",
+        "Datenumfang, Verantwortung und Vertragsende sind geklärt.",
+        "Abnahmetests und Fehlerverantwortliche sind festgelegt."
+      ],
+      "faq": [
+        [
+          "Reicht eine Schranke für sicheren Zutritt?",
+          "Nein. Auch Berechtigungen, Hilfe, Wartung und geeignete Abläufe sind nötig."
+        ],
+        [
+          "Muss ein 24/7-Studio Biometrie nutzen?",
+          "Das ist nicht anzunehmen. Vergleichen Sie Alternativen und prüfen Sie lokale Datenanforderungen."
+        ],
+        [
+          "Ist Offline-Betrieb immer enthalten?",
+          "Nein. Umfang und Grenzen mit dem Anbieter bestätigen und testen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "controle-acces-salle-sport-criteres",
+      "title": "Contrôle d’accès en salle de sport : critères avant de choisir",
+      "meta": "Comparer contrôle d’accès : autorisations, pannes, sortie, accessibilité, données et tests de réception.",
+      "dek": "Comparez le parcours, les responsabilités et les exceptions, pas seulement le lecteur.",
+      "category": "Technologie et accès",
+      "excerpt": "Critères et tests de réception pour échanger avec un fournisseur de contrôle d’accès.",
+      "read_minutes": 4,
+      "intro": "Le choix commence avant l’application, le code ou la carte. Définissez qui entre et quand, comment obtenir de l’aide et quoi faire en cas de panne. Ces critères comparent des offres ; ils ne décrivent pas des fonctions déployées chez Oaklane Gym.",
+      "notice": "Information pédagogique. Entrée, évacuation, données et accessibilité nécessitent une analyse indépendante adaptée au lieu et au pays.",
+      "sections": [
+        {
+          "heading": "Définir les droits avant les appareils",
+          "paragraphs": [
+            "Distinguez adhérents, salariés, entraîneurs et prestataires : zones, jours, horaires, motif d’accès et personne autorisatrice. Intégrez activation, suspension, fin d’adhésion et accès temporaire d’un prestataire. Demandez une démonstration complète, y compris le retrait du droit.",
+            "Identifiez les administrateurs, la séparation des rôles et les personnes pouvant modifier les règles. Demandez comment protéger les comptes privilégiés, retracer les changements et transférer les responsabilités au départ d’un salarié. Toutes les fonctions ne figurent pas nécessairement dans chaque formule."
+          ]
+        },
+        {
+          "heading": "Prévoir panne, accessibilité et sortie",
+          "paragraphs": [
+            "Documentez téléphone perdu, identifiant défaillant, coupure réseau ou électrique et refus erroné d’un adhérent autorisé. Précisez consigne, canal d’aide, décideur et trace de l’exception. Faites confirmer par écrit les limites hors ligne et le rétablissement au lieu de les déduire d’un nom commercial.",
+            "Examinez entrée, sortie et évacuation avec la maîtrise d’œuvre et un spécialiste incendie. Les règles d’entrée ne déterminent pas à elles seules la sortie admissible. Testez le parcours avec différents besoins d’accessibilité ; les exigences varient selon le lieu et la réglementation locale."
+          ]
+        },
+        {
+          "heading": "Examiner données, intégrations et responsabilités",
+          "paragraphs": [
+            "Demandez une cartographie : données et événements collectés, accès, conservation, sous-traitants et sort des données en fin de contrat. Pour biométrie ou caméras, faites évaluer séparément nécessité, base légale et risques par un spécialiste local ; la source CEPD citée concerne l’EEE.",
+            "Comparez intégrations adhésions et paiements, mises à jour, assistance hors horaires habituels et export. Demandez responsabilités, exclusions, coûts et conditions de changement de fournisseur. Un document commercial ne prouve pas un délai de réponse."
+          ]
+        },
+        {
+          "heading": "Convenir de tests de réception",
+          "paragraphs": [
+            "Convenez avec fournisseur et exploitant de scénarios : activation, entrée à l’heure autorisée, refus expliqué, retrait, fonctionnement dégradé convenu et rétablissement. Consignez résultat attendu, preuve, responsable et correction.",
+            "Comparez les offres sur des critères identiques et le coût complet, pas seulement le lecteur. Répétez les tests convenus après une modification importante sans exposer de personnes au danger ni utiliser des données réelles."
+          ]
+        }
+      ],
+      "checklist_title": "Checklist contrôle d’accès",
+      "checklist": [
+        "Rôles, horaires et retrait sont documentés.",
+        "Aide aux adhérents et plan de panne sont convenus.",
+        "Des spécialistes vérifient sortie, évacuation et accessibilité.",
+        "Périmètre des données, responsabilités et sortie du contrat sont connus.",
+        "Tests, preuves et responsables des anomalies sont convenus."
+      ],
+      "faq": [
+        [
+          "Un portillon suffit-il à sécuriser l’accès ?",
+          "Non. Droits, assistance, maintenance et procédures adaptées comptent également."
+        ],
+        [
+          "Une salle 24 h/24 doit-elle utiliser la biométrie ?",
+          "Il ne faut pas le supposer. Comparez les alternatives et vérifiez les règles locales de protection des données."
+        ],
+        [
+          "Le mode hors ligne est-il toujours inclus ?",
+          "Non. Faites confirmer et tester son périmètre et ses limites avec le fournisseur."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "kontrol-dostupu-do-sportzalu-vymohy",
+      "title": "Контроль доступу до спортзалу: вимоги перед вибором",
+      "meta": "Порівняння контролю доступу: права, збої, вихід, доступність, дані та приймальні випробування.",
+      "dek": "Порівнюйте шлях учасника, відповідальність і винятки, а не лише зчитувач.",
+      "category": "Технології та доступ",
+      "excerpt": "Вимоги й приймальні тести для розмови з постачальником контролю доступу.",
+      "read_minutes": 4,
+      "intro": "Вибір починається до рішення про застосунок, код чи картку. Опишіть, хто і коли може увійти, як отримати допомогу і що робити при збої. Ці критерії порівнюють пропозиції, а не описують впроваджені функції Oaklane Gym.",
+      "notice": "Освітній матеріал. Вхід, евакуація, захист даних і доступність потребують незалежної оцінки для конкретного об’єкта та країни.",
+      "sections": [
+        {
+          "heading": "Визначте права до вибору обладнання",
+          "paragraphs": [
+            "Окремо опишіть учасників, працівників, тренерів і підрядників: зони, дні, години, підставу доступу та відповідального за дозвіл. Врахуйте активацію, призупинення, завершення членства і тимчасовий доступ сервісу. Попросіть показати весь цикл, включно зі скасуванням прав.",
+            "З’ясуйте адміністраторів, розподіл ролей і право змінювати правила. Запитайте про захист привілейованих облікових записів, історію змін і передачу обов’язків після звільнення. Не припускайте, що всі функції входять до кожного пакета."
+          ]
+        },
+        {
+          "heading": "Передбачте збої, доступність і вихід",
+          "paragraphs": [
+            "Опишіть втрату телефону, несправний ідентифікатор, збій мережі чи живлення та помилкову відмову учаснику з чинним правом. Визначте інструкцію, канал допомоги, відповідального за рішення і запис винятку. Попросіть письмові межі автономної роботи й умови відновлення, а не робіть висновок із назви функції.",
+            "Оцініть вхід, вихід та евакуацію разом із відповідним проєктувальником і фахівцем пожежної безпеки. Обмеження входу саме по собі не визначає допустимий вихід. Перевірте маршрут із людьми з різними потребами доступності; місцеві вимоги та рішення відрізняються."
+          ]
+        },
+        {
+          "heading": "Перевірте дані, інтеграції та обов’язки",
+          "paragraphs": [
+            "Попросіть карту даних: які записи й події збираються, хто має доступ, строк зберігання, обробники та порядок після завершення договору. Якщо розглядаєте біометрію чи камери, доручіть місцевому фахівцю окремо оцінити необхідність, правові підстави й ризики; наведене джерело EDPB стосується ЄЕЗ.",
+            "Порівняйте інтеграції членства й платежів, оновлення, підтримку поза звичними годинами та експорт даних. Попросіть відповідальність, виключення, витрати й умови зміни постачальника. Реклама сама не підтверджує строк реагування."
+          ]
+        },
+        {
+          "heading": "Узгодьте перевірювані приймальні тести",
+          "paragraphs": [
+            "Узгодьте з постачальником та оператором сценарії: активація, вхід у дозволений час, пояснена відмова, скасування прав, погоджена робота при збої та відновлення доступу. Запишіть очікуваний результат, доказ, відповідального й усунення недоліку.",
+            "Порівнюйте пропозиції за однаковими вимогами та повною вартістю строку, а не лише ціною зчитувача. Повторюйте узгоджені тести після суттєвих змін без небезпеки для людей і без реальних персональних даних."
+          ]
+        }
+      ],
+      "checklist_title": "Чекліст контролю доступу",
+      "checklist": [
+        "Ролі, години та скасування прав задокументовані.",
+        "Підтримка учасника і план збоїв узгоджені з постачальником.",
+        "Фахівці перевіряють вихід, евакуацію та доступність.",
+        "Обсяг даних, відповідальність та умови виходу з договору відомі.",
+        "Приймальні сценарії, докази та відповідальні узгоджені."
+      ],
+      "faq": [
+        [
+          "Чи достатньо турнікета для безпечного входу?",
+          "Ні. Потрібні також права доступу, підтримка, обслуговування та належні процедури."
+        ],
+        [
+          "Чи обов’язкова біометрія для клубу 24/7?",
+          "Такого припускати не слід. Порівняйте альтернативи й перевірте місцеві вимоги до даних."
+        ],
+        [
+          "Чи завжди є автономний режим?",
+          "Ні. Підтвердьте та перевірте його обсяг, межі й аварійні процедури з постачальником."
+        ]
+      ]
+    }
+  }
+}
