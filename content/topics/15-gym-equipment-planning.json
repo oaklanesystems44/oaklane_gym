@@ -11,7 +11,11 @@
   ],
   "sources": [
     {
-      "name": "U.S. Small Business Administration: plan your business (U.S. context)",
+      "name": "European Agency for Safety and Health at Work: Safe maintenance for employers (general workplace guidance)",
+      "url": "https://osha.europa.eu/sites/default/files/en_89.pdf"
+    },
+    {
+      "name": "U.S. Small Business Administration: Plan your business (US context)",
       "url": "https://www.sba.gov/counseling/plan-your-business/"
     }
   ],
@@ -22,9 +26,9 @@
       "meta": "Zaplanuj wyposażenie siłowni przez strefy, dostępność, bezpieczeństwo, serwis i rejestr założeń.",
       "dek": "Lista urządzeń ma wynikać z planowanych aktywności, ograniczeń lokalu i obsługi, a nie z katalogu.",
       "category": "Planowanie wyposażenia",
-      "excerpt": "Zaplanuj wyposażenie siłowni przez strefy, dostępność, bezpieczeństwo, serwis i rejestr założeń.",
-      "read_minutes": 4,
-      "intro": "Lista urządzeń ma wynikać z planowanych aktywności, ograniczeń lokalu i obsługi, a nie z katalogu.",
+      "excerpt": "Jak zebrać dane do planu stref, porównać dostawy oraz odebrać urządzenia i przygotować ich obsługę.",
+      "read_minutes": 3,
+      "intro": "Układ sprzętu wpływa na korzystanie z klubu, dostęp do serwisu i przygotowanie lokalu. Najpierw udokumentuj potrzeby użytkowników i ograniczenia obiektu, a dopiero potem porównuj konkretne urządzenia.",
       "sections": [
         {
           "heading": "Od funkcji do stref",
@@ -38,6 +42,13 @@
           "paragraphs": [
             "Przed wyborem modeli poproś właściwych specjalistów o sprawdzenie nośności, mediów, wentylacji, akustyki i dostępu podczas dostaw. Nie zakładaj, że oferta urządzeń potwierdza zgodność z lokalem.",
             "Zapisz wymagania montażu, szkolenia, przeglądów, czyszczenia i wycofania uszkodzonego sprzętu. Ustal odpowiedzialnego i dostępność części, serwisu oraz dokumentacji w lokalnym języku."
+          ]
+        },
+        {
+          "heading": "Od specyfikacji do odbioru",
+          "paragraphs": [
+            "Dla każdego urządzenia zapisz wymiary, masę i wymagane zasilanie z dokumentacji dostawcy, warunki instalacji, dostęp dla serwisu i sposób użytkowania. Zestaw te dane z trasą wniesienia, układem stref oraz oceną nośności i instalacji wykonaną przez kompetentne osoby. Nie przyjmuj jednej odległości jako uniwersalnej normy: weryfikuj instrukcje i lokalne wymagania.",
+            "Przed odbiorem uzgodnij listę modeli, dokumentów, szkolenia i sposób zgłaszania braków. Zapisz odpowiedzialność za uruchomienie, protokół odbioru oraz sposób wyłączenia i oznaczenia uszkodzonego urządzenia. Po naprawie osoba uprawniona powinna ocenić warunki bezpiecznego ponownego użycia zgodnie z instrukcjami i procedurą obiektu."
           ]
         },
         {
@@ -65,7 +76,8 @@
           "Czy podobne oferty zawsze obejmują ten sam serwis?",
           "Nie. Zakres, czas reakcji i wyłączenia należy porównać w dokumentach."
         ]
-      ]
+      ],
+      "notice": "Materiał edukacyjny, nie projekt techniczny ani porada prawna. Wymogi i warunki lokalu sprawdź z wykwalifikowanymi specjalistami na właściwym rynku."
     },
     "en": {
       "slug": "gym-equipment-planning-by-zone",
@@ -73,9 +85,9 @@
       "meta": "Plan gym equipment around zones, circulation, accessibility, servicing and documented assumptions.",
       "dek": "Start with intended activities, building limits and upkeep, not a supplier catalogue.",
       "category": "Equipment planning",
-      "excerpt": "Plan gym equipment around zones, circulation, accessibility, servicing and documented assumptions.",
-      "read_minutes": 4,
-      "intro": "Start with intended activities, building limits and upkeep, not a supplier catalogue.",
+      "excerpt": "Collect the information needed for zone planning, compare delivery scope and prepare equipment acceptance and upkeep.",
+      "read_minutes": 3,
+      "intro": "The equipment layout affects how people use a club, how technicians reach machines and what the premises need. Document member needs and site constraints before comparing individual machines.",
       "sections": [
         {
           "heading": "From activities to zones",
@@ -89,6 +101,13 @@
           "paragraphs": [
             "Before selecting models, ask qualified specialists to assess floor loading, utilities, ventilation, acoustics and delivery access. An equipment quote does not establish building suitability.",
             "Document installation, training, inspection, cleaning and removal-from-use procedures. Assign ownership and check parts, service availability and documentation in the relevant language."
+          ]
+        },
+        {
+          "heading": "From specifications to acceptance",
+          "paragraphs": [
+            "For each item, record supplier-documented dimensions, weight, electrical needs and installation conditions, along with service access and intended use. Compare these with the delivery route, zone layout and competent assessments of floor loading and utilities. Do not treat one clearance as a universal standard: check the manufacturer's instructions and local requirements.",
+            "Before acceptance, agree the model list, documentation, training and process for reporting missing items or defects. Record who commissions the equipment, how acceptance is documented and how a faulty machine is taken out of use and identified. After repair, a competent person should assess safe return to use against the instructions and the site's procedure."
           ]
         },
         {
@@ -116,7 +135,8 @@
           "Do similar quotes include the same service?",
           "Not necessarily. Compare scope, response times and exclusions in writing."
         ]
-      ]
+      ],
+      "notice": "Educational information, not an engineering specification or legal advice. Check site conditions and applicable requirements with qualified professionals in the relevant market."
     },
     "de": {
       "slug": "fitnessstudio-ausstattung-planen",
@@ -124,9 +144,9 @@
       "meta": "Fitnessgeräte nach Zonen, Wegen, Zugänglichkeit, Wartung und dokumentierten Annahmen planen.",
       "dek": "Ausgangspunkt sind Aktivitäten, Standortgrenzen und Betrieb – nicht der Produktkatalog.",
       "category": "Ausstattungsplanung",
-      "excerpt": "Fitnessgeräte nach Zonen, Wegen, Zugänglichkeit, Wartung und dokumentierten Annahmen planen.",
-      "read_minutes": 4,
-      "intro": "Ausgangspunkt sind Aktivitäten, Standortgrenzen und Betrieb – nicht der Produktkatalog.",
+      "excerpt": "Daten für Zonen, Lieferumfang, Geräteabnahme und laufende Betreuung strukturiert sammeln.",
+      "read_minutes": 3,
+      "intro": "Die Geräteanordnung beeinflusst Nutzung, Servicezugang und Anforderungen an das Gebäude. Dokumentieren Sie zunächst Bedürfnisse und Standortgrenzen, bevor Sie einzelne Modelle vergleichen.",
       "sections": [
         {
           "heading": "Von Aktivitäten zu Zonen",
@@ -140,6 +160,13 @@
           "paragraphs": [
             "Lassen Sie vor der Modellauswahl Tragfähigkeit, Anschlüsse, Lüftung, Akustik und Anlieferung durch qualifizierte Fachleute prüfen. Ein Geräteangebot bestätigt nicht die Eignung des Gebäudes.",
             "Dokumentieren Sie Montage, Einweisung, Prüfungen, Reinigung und Stilllegung defekter Geräte. Klären Sie Zuständigkeiten, Ersatzteile, Service und Dokumentation."
+          ]
+        },
+        {
+          "heading": "Von der Spezifikation zur Abnahme",
+          "paragraphs": [
+            "Notieren Sie je Gerät laut Lieferantendokumentation Maße, Gewicht, Strombedarf und Montagebedingungen sowie Servicezugang und Nutzung. Gleichen Sie diese Daten mit Anlieferweg, Zonenplan und fachlicher Prüfung von Tragfähigkeit und Anschlüssen ab. Verwenden Sie keinen einzelnen Abstand als allgemeingültige Norm: Prüfen Sie Herstellerangaben und örtliche Anforderungen.",
+            "Vereinbaren Sie vor der Abnahme Modellliste, Unterlagen, Einweisung und Meldung von Mängeln. Dokumentieren Sie Zuständigkeit für Inbetriebnahme, Abnahmeprotokoll sowie Stilllegung und Kennzeichnung defekter Geräte. Nach der Reparatur sollte eine fachkundige Person die sichere Wiederverwendung anhand der Anleitung und Standortverfahren beurteilen."
           ]
         },
         {
@@ -167,7 +194,8 @@
           "Enthalten ähnliche Angebote denselben Service?",
           "Nicht unbedingt. Umfang, Reaktionszeiten und Ausschlüsse schriftlich vergleichen."
         ]
-      ]
+      ],
+      "notice": "Information zur Orientierung, keine technische Planung oder Rechtsberatung. Standortbedingungen und geltende Anforderungen mit qualifizierten Fachleuten im jeweiligen Markt prüfen."
     },
     "fr": {
       "slug": "planifier-equipements-salle-sport-zones",
@@ -175,9 +203,9 @@
       "meta": "Planifier les équipements selon les zones, l’accessibilité, la maintenance et les hypothèses documentées.",
       "dek": "Partez des activités prévues, des limites du local et de l’entretien, non du catalogue.",
       "category": "Planification des équipements",
-      "excerpt": "Planifier les équipements selon les zones, l’accessibilité, la maintenance et les hypothèses documentées.",
-      "read_minutes": 4,
-      "intro": "Partez des activités prévues, des limites du local et de l’entretien, non du catalogue.",
+      "excerpt": "Recueillir les données de zonage, comparer la livraison et préparer réception et maintenance des équipements.",
+      "read_minutes": 3,
+      "intro": "L’implantation influence les usages, l’accès des techniciens et les contraintes du local. Documentez d’abord les besoins des adhérents et les limites du bâtiment avant de comparer les appareils.",
       "sections": [
         {
           "heading": "Des activités aux zones",
@@ -191,6 +219,13 @@
           "paragraphs": [
             "Avant de choisir les modèles, faites examiner charge du sol, réseaux, ventilation, acoustique et accès livraison par des professionnels qualifiés. Un devis ne prouve pas l’adéquation du local.",
             "Documentez installation, formation, contrôles, nettoyage et retrait d’un appareil défectueux. Désignez un responsable et vérifiez pièces, service et documentation."
+          ]
+        },
+        {
+          "heading": "De la fiche technique à la réception",
+          "paragraphs": [
+            "Pour chaque appareil, relevez dans la documentation du fournisseur dimensions, poids, alimentation et conditions d’installation, ainsi que l’accès de maintenance et l’usage prévu. Comparez ces données au trajet de livraison, au plan des zones et aux évaluations compétentes de la charge du sol et des réseaux. Ne transformez pas une distance unique en norme universelle : vérifiez les instructions du fabricant et les exigences locales.",
+            "Avant la réception, convenez de la liste des modèles, des documents, de la formation et du traitement des défauts ou éléments manquants. Désignez le responsable de mise en service, prévoyez un procès-verbal et une procédure de retrait et de signalement d’un appareil défectueux. Après réparation, une personne compétente doit apprécier le retour en service sûr selon la notice et la procédure du site."
           ]
         },
         {
@@ -218,7 +253,8 @@
           "Des devis semblables incluent-ils le même service ?",
           "Pas nécessairement. Comparez par écrit le périmètre, les délais et exclusions."
         ]
-      ]
+      ],
+      "notice": "Information pédagogique, sans étude technique ni conseil juridique. Faites vérifier les conditions du local et les exigences applicables par des professionnels qualifiés sur le marché concerné."
     },
     "uk": {
       "slug": "planuvannia-obladnannia-fitnes-klubu",
@@ -226,9 +262,9 @@
       "meta": "Плануйте обладнання за зонами, рухом, доступністю, сервісом і зафіксованими припущеннями.",
       "dek": "Почніть із запланованих занять, обмежень приміщення та обслуговування, а не каталогу.",
       "category": "Планування обладнання",
-      "excerpt": "Плануйте обладнання за зонами, рухом, доступністю, сервісом і зафіксованими припущеннями.",
-      "read_minutes": 4,
-      "intro": "Почніть із запланованих занять, обмежень приміщення та обслуговування, а не каталогу.",
+      "excerpt": "Як зібрати дані для зонування, порівняти доставку та підготувати приймання і обслуговування обладнання.",
+      "read_minutes": 3,
+      "intro": "Розміщення обладнання впливає на користування клубом, доступ сервісу та вимоги до приміщення. Спочатку зафіксуйте потреби учасників і обмеження будівлі, а потім порівнюйте конкретні моделі.",
       "sections": [
         {
           "heading": "Від занять до зон",
@@ -242,6 +278,13 @@
           "paragraphs": [
             "До вибору моделей залучіть кваліфікованих спеціалістів для оцінки навантаження підлоги, мереж, вентиляції, акустики та доступу доставки. Пропозиція обладнання не підтверджує придатність приміщення.",
             "Зафіксуйте монтаж, інструктаж, огляди, очищення та виведення несправного обладнання з використання. Призначте відповідальних, перевірте запчастини, сервіс і документацію."
+          ]
+        },
+        {
+          "heading": "Від специфікації до приймання",
+          "paragraphs": [
+            "Для кожного пристрою запишіть із документації постачальника розміри, масу, електроживлення й умови монтажу, а також сервісний доступ і призначення. Зіставте ці дані з маршрутом доставки, планом зон та фаховою оцінкою навантаження підлоги й мереж. Не вважайте одну відстань універсальною нормою: перевіряйте інструкції виробника та місцеві вимоги.",
+            "До приймання погодьте перелік моделей, документів, навчання і порядок повідомлення про недоліки. Зафіксуйте відповідального за введення в експлуатацію, акт приймання та порядок вилучення й позначення несправного пристрою. Після ремонту компетентна особа має оцінити безпечне повернення до використання за інструкцією та процедурою об’єкта."
           ]
         },
         {
@@ -269,8 +312,8 @@
           "Чи однаковий сервіс у схожих пропозиціях?",
           "Не обов’язково. Порівняйте письмово обсяг, строки реагування й виключення."
         ]
-      ]
+      ],
+      "notice": "Освітній матеріал, не технічний проєкт чи юридична консультація. Умови приміщення та застосовні вимоги перевіряйте з кваліфікованими фахівцями відповідного ринку."
     }
   }
 }
-
