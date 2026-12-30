@@ -130,7 +130,8 @@
       "cluster": "Technology and automation",
       "working_title_pl": "Kontrola dostępu do siłowni: wymagania przed wyborem systemu",
       "intent": "commercial-investigative",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/13-gym-access-control.json"
     },
     {
       "sequence": 13,
@@ -139,7 +140,8 @@
       "cluster": "Location and expansion",
       "working_title_pl": "Najem lokalu pod siłownię: pytania przed negocjacją umowy",
       "intent": "commercial-investigative",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/14-gym-lease-negotiation.json"
     },
     {
       "sequence": 14,
@@ -148,7 +150,8 @@
       "cluster": "Investment and opening budget",
       "working_title_pl": "Jak zaplanować wyposażenie klubu fitness według stref i przepływu",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/15-gym-equipment-planning.json"
     },
     {
       "sequence": 15,

@@ -5,9 +5,9 @@
   "status": "scheduled",
   "editorial_status": "approved",
   "related": [
+    "gym-access-control",
     "unattended-gym",
-    "24-7-business-model",
-    "gym-business-plan"
+    "24-7-business-model"
   ],
   "sources": [
     {
@@ -263,4 +263,3 @@
     }
   }
 }
-
