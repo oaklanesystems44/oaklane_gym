@@ -1,0 +1,230 @@
+{
+  "id": "gym-build-out-risk",
+  "publication_date": "2027-02-19",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-preopening-timeline",
+    "gym-equipment-planning",
+    "gym-site-feasibility"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "ryzyka-adaptacji-lokalu-silownia",
+      "title": "Ryzyka adaptacji lokalu pod siłownię: rejestr decyzji",
+      "meta": "Zapisz zależności, brakujące dane i odpowiedzialność przed rozpoczęciem adaptacji lokalu.",
+      "dek": "Zapisz zależności, brakujące dane i odpowiedzialność przed rozpoczęciem adaptacji lokalu.",
+      "category": "Planowanie klubu fitness",
+      "excerpt": "Zapisz zależności, brakujące dane i odpowiedzialność przed rozpoczęciem adaptacji lokalu.",
+      "read_minutes": 3,
+      "intro": "Zapisz zależności, brakujące dane i odpowiedzialność przed rozpoczęciem adaptacji lokalu.",
+      "notice": "Materiał edukacyjny oparty na założeniach do samodzielnej weryfikacji. Nie opisuje potwierdzonych wyników ani oferty Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Oddziel stan potwierdzony od założeń",
+          "paragraphs": [
+            "Zbierz dokumentację lokalu i wyniki oględzin. Nośność, akustykę, wentylację, media, dostępność oraz drogi wyjścia skieruj do właściwych specjalistów. Zapisz zakres, datę i ograniczenia każdej oceny. Istniejąca instalacja ani wcześniejszy sposób użytkowania nie potwierdzają przydatności do planowanego klubu."
+          ]
+        },
+        {
+          "heading": "Nadaj ryzykom właścicieli",
+          "paragraphs": [
+            "Dla każdego ryzyka zapisz przyczynę, możliwy skutek, sygnał ostrzegawczy, osobę odpowiedzialną i termin decyzji. Odróżnij problem już potwierdzony od zdarzenia możliwego. Przykład: brak potwierdzonego terminu dostawy wymaga odpowiedzi dostawcy i wariantu harmonogramu, a nie wpisania dowolnego zapasu dni."
+          ]
+        },
+        {
+          "heading": "Połącz zmianę z budżetem i odbiorem",
+          "paragraphs": [
+            "Ustal, kto akceptuje zmianę zakresu i jak sprawdzany jest jej wpływ na koszt, kolejne prace oraz odbiór. Potwierdź wyłączenia ofert i warunki prac dodatkowych. Zachowuj historię decyzji i dowody zamknięcia ryzyk. Gdy brakuje krytycznej oceny, wskaż wstrzymaną decyzję zamiast oznaczać gotowość."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Oddziel stan potwierdzony od założeń",
+        "Nadaj ryzykom właścicieli",
+        "Połącz zmianę z budżetem i odbiorem"
+      ],
+      "faq": [
+        [
+          "Czy ten model przewiduje wynik klubu?",
+          "Nie. Porządkuje dane i pytania; wynik zależy od zweryfikowanych założeń i rzeczywistych warunków."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-fit-out-risk-register",
+      "title": "Gym fit-out risks: maintain a decision register",
+      "meta": "Record missing evidence, dependencies and ownership before adapting a gym site.",
+      "dek": "Record missing evidence, dependencies and ownership before adapting a gym site.",
+      "category": "Fitness-club planning",
+      "excerpt": "Record missing evidence, dependencies and ownership before adapting a gym site.",
+      "read_minutes": 3,
+      "intro": "Record missing evidence, dependencies and ownership before adapting a gym site.",
+      "notice": "Educational guidance using assumptions for independent verification. It does not describe confirmed results or an Oaklane Gym offer.",
+      "sections": [
+        {
+          "heading": "Separate evidence from assumptions",
+          "paragraphs": [
+            "Collect building records and survey findings. Refer loading, acoustics, ventilation, utilities, accessibility and exit routes to qualified specialists. Record each review’s scope, date and limitations. Existing systems or previous use do not establish suitability for the proposed club."
+          ]
+        },
+        {
+          "heading": "Assign risk owners",
+          "paragraphs": [
+            "For each risk record cause, possible effect, warning signal, owner and decision date. Distinguish a confirmed problem from a possible event. An unconfirmed delivery date needs supplier clarification and a schedule alternative, not an arbitrary number of contingency days."
+          ]
+        },
+        {
+          "heading": "Link changes to cost and acceptance",
+          "paragraphs": [
+            "Define who approves scope changes and reviews cost, downstream work and acceptance. Confirm exclusions and variation terms. Keep decision history and closure evidence. If a critical assessment is missing, identify the blocked decision rather than marking the site ready."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Separate evidence from assumptions",
+        "Assign risk owners",
+        "Link changes to cost and acceptance"
+      ],
+      "faq": [
+        [
+          "Does this model predict a club’s results?",
+          "No. It organises evidence and questions; outcomes depend on verified assumptions and actual conditions."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "ausbau-risiken-fitnessstudio",
+      "title": "Ausbaurisiken im Fitnessstudio dokumentieren",
+      "meta": "Fehlende Nachweise, Abhängigkeiten und Zuständigkeit vor dem Ausbau erfassen.",
+      "dek": "Fehlende Nachweise, Abhängigkeiten und Zuständigkeit vor dem Ausbau erfassen.",
+      "category": "Fitnessstudio planen",
+      "excerpt": "Fehlende Nachweise, Abhängigkeiten und Zuständigkeit vor dem Ausbau erfassen.",
+      "read_minutes": 3,
+      "intro": "Fehlende Nachweise, Abhängigkeiten und Zuständigkeit vor dem Ausbau erfassen.",
+      "notice": "Information mit eigenständig zu prüfenden Annahmen. Keine bestätigten Ergebnisse und kein Angebot von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Nachweise von Annahmen trennen",
+          "paragraphs": [
+            "Sammeln Sie Gebäudeunterlagen und Begehungsergebnisse. Tragfähigkeit, Akustik, Lüftung, Anschlüsse, Barrierefreiheit und Fluchtwege prüfen Fachleute. Notieren Sie Umfang, Datum und Grenzen jeder Prüfung. Vorhandene Technik oder frühere Nutzung bestätigen keine Eignung."
+          ]
+        },
+        {
+          "heading": "Risiken Verantwortlichen zuordnen",
+          "paragraphs": [
+            "Erfassen Sie Ursache, mögliche Folge, Warnsignal, Zuständigkeit und Entscheidungstermin. Trennen Sie bestehende Probleme von möglichen Ereignissen. Ein unbestätigter Liefertermin braucht Klärung und eine Terminvariante statt willkürlicher Puffertage."
+          ]
+        },
+        {
+          "heading": "Änderungen mit Abnahme verbinden",
+          "paragraphs": [
+            "Legen Sie Freigaben und Prüfung von Kosten, Folgearbeiten und Abnahme fest. Bestätigen Sie Ausschlüsse und Nachtragsbedingungen. Bewahren Sie Entscheidungen und Erledigungsnachweise auf. Fehlt eine kritische Prüfung, benennen Sie die blockierte Entscheidung statt Bereitschaft zu bestätigen."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Nachweise von Annahmen trennen",
+        "Risiken Verantwortlichen zuordnen",
+        "Änderungen mit Abnahme verbinden"
+      ],
+      "faq": [
+        [
+          "Sagt dieses Modell das Studioergebnis voraus?",
+          "Nein. Es ordnet Nachweise und Fragen. Ergebnisse hängen von geprüften Annahmen und tatsächlichen Bedingungen ab."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "risques-amenagement-salle-sport",
+      "title": "Risques d’aménagement : tenir un registre de décisions",
+      "meta": "Documenter données manquantes, dépendances et responsabilités avant les travaux.",
+      "dek": "Documenter données manquantes, dépendances et responsabilités avant les travaux.",
+      "category": "Planification du club",
+      "excerpt": "Documenter données manquantes, dépendances et responsabilités avant les travaux.",
+      "read_minutes": 3,
+      "intro": "Documenter données manquantes, dépendances et responsabilités avant les travaux.",
+      "notice": "Guide pédagogique fondé sur des hypothèses à vérifier indépendamment. Il ne décrit ni résultats confirmés ni offre d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Distinguer preuve et hypothèse",
+          "paragraphs": [
+            "Rassemblez plans et résultats de visite. Faites examiner charges, acoustique, ventilation, réseaux, accessibilité et sorties par des spécialistes. Notez périmètre, date et limites des avis. Les installations existantes ou l’ancien usage ne prouvent pas l’adéquation du local."
+          ]
+        },
+        {
+          "heading": "Attribuer chaque risque",
+          "paragraphs": [
+            "Notez cause, effet possible, signal d’alerte, responsable et échéance. Distinguez problème établi et événement possible. Une livraison non confirmée exige clarification et variante de planning plutôt qu’une marge arbitraire."
+          ]
+        },
+        {
+          "heading": "Relier changements et réception",
+          "paragraphs": [
+            "Précisez qui valide les modifications et leurs effets sur coût, travaux suivants et réception. Confirmez exclusions et avenants. Conservez décisions et preuves de résolution. Une évaluation critique manquante doit bloquer la décision correspondante, sans déclarer le local prêt."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Distinguer preuve et hypothèse",
+        "Attribuer chaque risque",
+        "Relier changements et réception"
+      ],
+      "faq": [
+        [
+          "Ce modèle prédit-il les résultats du club ?",
+          "Non. Il organise preuves et questions ; les résultats dépendent des hypothèses vérifiées et des conditions réelles."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "ryzyky-adaptatsii-prymishchennia-sportzalu",
+      "title": "Ризики адаптації приміщення: реєстр рішень",
+      "meta": "Запишіть відсутні докази, залежності й відповідальних до початку робіт.",
+      "dek": "Запишіть відсутні докази, залежності й відповідальних до початку робіт.",
+      "category": "Планування клубу",
+      "excerpt": "Запишіть відсутні докази, залежності й відповідальних до початку робіт.",
+      "read_minutes": 3,
+      "intro": "Запишіть відсутні докази, залежності й відповідальних до початку робіт.",
+      "notice": "Освітній матеріал із припущеннями для незалежної перевірки. Він не описує підтверджених результатів або пропозиції Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Відокремте факти від припущень",
+          "paragraphs": [
+            "Зберіть документацію й результати огляду. Навантаження, акустику, вентиляцію, мережі, доступність і виходи перевіряють фахівці. Зафіксуйте обсяг, дату й обмеження оцінки. Наявні системи чи попереднє використання не підтверджують придатності клубу."
+          ]
+        },
+        {
+          "heading": "Призначте відповідальних",
+          "paragraphs": [
+            "Для кожного ризику запишіть причину, наслідок, сигнал, відповідального й дату рішення. Розрізняйте підтверджену проблему та можливу подію. Непідтверджена доставка потребує відповіді постачальника й альтернативи графіка, а не довільного запасу днів."
+          ]
+        },
+        {
+          "heading": "Поєднайте зміни з прийманням",
+          "paragraphs": [
+            "Визначте погодження змін та перевірку впливу на ціну, наступні роботи й приймання. Підтвердьте винятки пропозицій і додаткові роботи. Зберігайте рішення й докази закриття ризиків. Відсутня критична оцінка означає заблоковане рішення, а не готовність."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Відокремте факти від припущень",
+        "Призначте відповідальних",
+        "Поєднайте зміни з прийманням"
+      ],
+      "faq": [
+        [
+          "Чи прогнозує модель результат клубу?",
+          "Ні. Вона впорядковує докази й питання; результат залежить від перевірених припущень і фактичних умов."
+        ]
+      ]
+    }
+  }
+}

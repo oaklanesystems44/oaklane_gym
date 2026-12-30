@@ -1,0 +1,265 @@
+{
+  "id": "gym-member-pricing-model",
+  "publication_date": "2027-02-09",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-cash-flow-model",
+    "break-even",
+    "franchise-fee-questions"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "model-cen-karnetow-silowni",
+      "title": "Model cen karnetów: jak porównać warianty",
+      "meta": "Porównaj cenę, okres członkostwa i warunki karnetu przed wpisaniem przychodów do biznesplanu.",
+      "dek": "Porównaj cenę, okres członkostwa i warunki karnetu przed wpisaniem przychodów do biznesplanu.",
+      "category": "Planowanie klubu fitness",
+      "excerpt": "Porównaj cenę, okres członkostwa i warunki karnetu przed wpisaniem przychodów do biznesplanu.",
+      "read_minutes": 3,
+      "intro": "Porównaj cenę, okres członkostwa i warunki karnetu przed wpisaniem przychodów do biznesplanu.",
+      "notice": "Materiał edukacyjny oparty na założeniach do samodzielnej weryfikacji. Nie opisuje potwierdzonych wyników ani oferty Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Opisz produkt przed ustaleniem ceny",
+          "paragraphs": [
+            "Rozpisz, co obejmuje członkostwo: dostępne godziny, strefy, usługi dodatkowe i wsparcie. Oddziel cenę regularną, promocję oraz opłaty jednorazowe. Dwa karnety o tej samej cenie mogą oznaczać inny zakres usług i obowiązków operatora. Przy każdej wersji zapisz datę, grupę odbiorców i źródło założenia."
+          ]
+        },
+        {
+          "heading": "Policz spójny scenariusz",
+          "paragraphs": [
+            "Zapisz liczbę płacących członków, cenę dla każdego wariantu i okres obliczenia. Uwzględnij zawieszenia, zwroty, rabaty i nieudane płatności jako osobne założenia. Nie mnoż liczby wszystkich zapisanych osób przez cenę katalogową. Zasady podatkowe i sposób prezentacji kwot uzgodnij z księgowym dla właściwego rynku."
+          ]
+        },
+        {
+          "heading": "Porównaj zmianę, nie tylko wynik",
+          "paragraphs": [
+            "Zmień jedno założenie naraz: cenę, udział rabatów albo liczbę płacących osób. Zapisz wpływ na scenariusz przychodów i próg rentowności. Niższa cena nie dowodzi większego popytu, a deklaracja w ankiecie nie oznacza zakupu. Ustal sposób sprawdzenia hipotezy przed przyjęciem jej w budżecie."
+          ]
+        },
+        {
+          "heading": "Połącz cenę z płynnością",
+          "paragraphs": [
+            "Przedpłata za dłuższy okres zmienia termin wpływu pieniędzy, lecz wiąże się z usługą do wykonania. Przenieś terminy wpłat, możliwych zwrotów i kosztów obsługi do modelu przepływów. Warunki członkostwa wymagają osobnego przeglądu przed sprzedażą; obliczenie nie ustala ich zgodności ani wyniku klubu."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Opisz produkt przed ustaleniem ceny",
+        "Policz spójny scenariusz",
+        "Porównaj zmianę, nie tylko wynik",
+        "Połącz cenę z płynnością"
+      ],
+      "faq": [
+        [
+          "Czy ten model przewiduje wynik klubu?",
+          "Nie. Porządkuje dane i pytania; wynik zależy od zweryfikowanych założeń i rzeczywistych warunków."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-membership-pricing-model",
+      "title": "Gym membership pricing: compare the assumptions",
+      "meta": "Compare membership scope, discounts and payment timing before entering revenue in a business plan.",
+      "dek": "Compare membership scope, discounts and payment timing before entering revenue in a business plan.",
+      "category": "Fitness-club planning",
+      "excerpt": "Compare membership scope, discounts and payment timing before entering revenue in a business plan.",
+      "read_minutes": 3,
+      "intro": "Compare membership scope, discounts and payment timing before entering revenue in a business plan.",
+      "notice": "Educational guidance using assumptions for independent verification. It does not describe confirmed results or an Oaklane Gym offer.",
+      "sections": [
+        {
+          "heading": "Define the membership first",
+          "paragraphs": [
+            "Record access hours, training areas, extras and support included in each membership. Separate the regular price, promotional rate and one-off charges. Equal prices can represent different services and operator responsibilities. Date each version and identify its audience and evidence."
+          ]
+        },
+        {
+          "heading": "Use a consistent scenario",
+          "paragraphs": [
+            "Record paying members, the price for each plan and the calculation period. Treat freezes, refunds, discounts and failed payments as separate assumptions. Do not multiply every registered account by the headline price. Ask an accountant to establish consistent tax treatment for the relevant market."
+          ]
+        },
+        {
+          "heading": "Compare changes individually",
+          "paragraphs": [
+            "Change one input at a time: price, discount mix or paying membership. Record the effect on revenue assumptions and break-even. A lower price does not establish additional demand, and survey interest is not a purchase. Define how you will test each assumption before relying on it."
+          ]
+        },
+        {
+          "heading": "Connect pricing to cash flow",
+          "paragraphs": [
+            "Advance payment changes when cash arrives while leaving services to deliver. Transfer receipt dates, possible refunds and service costs into the cash-flow model. Review membership terms separately before selling; the calculation establishes neither legal compliance nor a club's future results."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Define the membership first",
+        "Use a consistent scenario",
+        "Compare changes individually",
+        "Connect pricing to cash flow"
+      ],
+      "faq": [
+        [
+          "Does this model predict a club’s results?",
+          "No. It organises evidence and questions; outcomes depend on verified assumptions and actual conditions."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "mitgliedsbeitraege-fitnessstudio-vergleichen",
+      "title": "Mitgliedsbeiträge im Fitnessstudio: Varianten vergleichen",
+      "meta": "Leistungsumfang, Rabatte und Zahlungszeitpunkte vor der Umsatzplanung vergleichen.",
+      "dek": "Leistungsumfang, Rabatte und Zahlungszeitpunkte vor der Umsatzplanung vergleichen.",
+      "category": "Fitnessstudio planen",
+      "excerpt": "Leistungsumfang, Rabatte und Zahlungszeitpunkte vor der Umsatzplanung vergleichen.",
+      "read_minutes": 3,
+      "intro": "Leistungsumfang, Rabatte und Zahlungszeitpunkte vor der Umsatzplanung vergleichen.",
+      "notice": "Information mit eigenständig zu prüfenden Annahmen. Keine bestätigten Ergebnisse und kein Angebot von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Zuerst die Mitgliedschaft beschreiben",
+          "paragraphs": [
+            "Erfassen Sie Zugangszeiten, Bereiche, Zusatzleistungen und Unterstützung je Tarif. Trennen Sie regulären Preis, Aktion und einmalige Gebühren. Gleiche Preise können unterschiedliche Leistungen bedeuten. Dokumentieren Sie Datum, Zielgruppe und Grundlage jeder Variante."
+          ]
+        },
+        {
+          "heading": "Einheitliche Szenarien rechnen",
+          "paragraphs": [
+            "Notieren Sie zahlende Mitglieder, Tarifpreise und Rechenzeitraum. Pausen, Erstattungen, Rabatte und fehlgeschlagene Zahlungen sind eigene Annahmen. Multiplizieren Sie nicht alle registrierten Konten mit dem Listenpreis. Die steuerliche Behandlung klären Sie für den Markt mit der Buchhaltung."
+          ]
+        },
+        {
+          "heading": "Änderungen einzeln prüfen",
+          "paragraphs": [
+            "Verändern Sie jeweils Preis, Rabattanteil oder zahlende Mitgliederzahl. Halten Sie Folgen für Umsatzannahmen und Gewinnschwelle fest. Niedrigere Preise belegen keine höhere Nachfrage. Interesse in einer Befragung ist kein Kauf. Legen Sie eine Prüfung der Annahmen fest."
+          ]
+        },
+        {
+          "heading": "Preise mit Liquidität verbinden",
+          "paragraphs": [
+            "Vorauszahlungen verändern den Geldeingang; die Leistung bleibt zu erbringen. Übertragen Sie Zahlungstermine, mögliche Erstattungen und Betreuungskosten in den Liquiditätsplan. Vertragsbedingungen sind vor Verkauf gesondert zu prüfen. Die Rechnung bestätigt weder Rechtmäßigkeit noch künftige Ergebnisse."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Zuerst die Mitgliedschaft beschreiben",
+        "Einheitliche Szenarien rechnen",
+        "Änderungen einzeln prüfen",
+        "Preise mit Liquidität verbinden"
+      ],
+      "faq": [
+        [
+          "Sagt dieses Modell das Studioergebnis voraus?",
+          "Nein. Es ordnet Nachweise und Fragen. Ergebnisse hängen von geprüften Annahmen und tatsächlichen Bedingungen ab."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "modele-tarifs-abonnements-salle-sport",
+      "title": "Tarifs des abonnements : comparer les hypothèses",
+      "meta": "Comparer prestations, remises et échéances avant de prévoir les recettes du club.",
+      "dek": "Comparer prestations, remises et échéances avant de prévoir les recettes du club.",
+      "category": "Planification du club",
+      "excerpt": "Comparer prestations, remises et échéances avant de prévoir les recettes du club.",
+      "read_minutes": 3,
+      "intro": "Comparer prestations, remises et échéances avant de prévoir les recettes du club.",
+      "notice": "Guide pédagogique fondé sur des hypothèses à vérifier indépendamment. Il ne décrit ni résultats confirmés ni offre d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Décrire l’abonnement",
+          "paragraphs": [
+            "Indiquez horaires, zones, services supplémentaires et assistance inclus. Séparez tarif normal, promotion et frais ponctuels. Un prix identique peut couvrir des prestations différentes. Datez chaque variante et notez public visé et sources."
+          ]
+        },
+        {
+          "heading": "Construire un scénario cohérent",
+          "paragraphs": [
+            "Notez adhérents payants, prix par formule et période. Traitez suspensions, remboursements, remises et échecs de paiement comme des hypothèses distinctes. Ne multipliez pas tous les comptes inscrits par le prix affiché. Faites préciser le traitement fiscal local par un comptable."
+          ]
+        },
+        {
+          "heading": "Comparer une modification à la fois",
+          "paragraphs": [
+            "Modifiez successivement prix, part des remises ou effectif payant. Documentez l’effet sur recettes et seuil de rentabilité. Un prix plus bas ne prouve pas une demande accrue. Une intention en enquête n’est pas un achat. Définissez comment vérifier chaque hypothèse."
+          ]
+        },
+        {
+          "heading": "Relier tarifs et trésorerie",
+          "paragraphs": [
+            "Le paiement anticipé avance l’encaissement mais laisse une prestation à fournir. Intégrez échéances, remboursements possibles et coûts de service au plan de trésorerie. Faites examiner les conditions d’adhésion avant commercialisation. Le calcul ne confirme ni conformité ni résultat futur."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Décrire l’abonnement",
+        "Construire un scénario cohérent",
+        "Comparer une modification à la fois",
+        "Relier tarifs et trésorerie"
+      ],
+      "faq": [
+        [
+          "Ce modèle prédit-il les résultats du club ?",
+          "Non. Il organise preuves et questions ; les résultats dépendent des hypothèses vérifiées et des conditions réelles."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "model-tsin-abonementiv-sportzalu",
+      "title": "Ціни абонементів: як порівняти варіанти",
+      "meta": "Порівнюйте послуги, знижки й строки оплати перед плануванням надходжень.",
+      "dek": "Порівнюйте послуги, знижки й строки оплати перед плануванням надходжень.",
+      "category": "Планування клубу",
+      "excerpt": "Порівнюйте послуги, знижки й строки оплати перед плануванням надходжень.",
+      "read_minutes": 3,
+      "intro": "Порівнюйте послуги, знижки й строки оплати перед плануванням надходжень.",
+      "notice": "Освітній матеріал із припущеннями для незалежної перевірки. Він не описує підтверджених результатів або пропозиції Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Спочатку опишіть абонемент",
+          "paragraphs": [
+            "Запишіть години доступу, зони, додаткові послуги й підтримку. Розділіть звичайну ціну, акцію та разові платежі. Однакова ціна може означати різний обсяг послуг. Для кожної версії зазначте дату, аудиторію та джерело припущень."
+          ]
+        },
+        {
+          "heading": "Побудуйте узгоджений сценарій",
+          "paragraphs": [
+            "Вкажіть кількість платних учасників, ціну кожного тарифу й період. Замороження, повернення, знижки та невдалі платежі враховуйте окремо. Не множте всі зареєстровані облікові записи на прайсову ціну. Податковий підхід для відповідного ринку погодьте з бухгалтером."
+          ]
+        },
+        {
+          "heading": "Змінюйте одне припущення",
+          "paragraphs": [
+            "По черзі змінюйте ціну, частку знижок або кількість платних учасників. Фіксуйте вплив на надходження й точку беззбитковості. Нижча ціна не доводить вищого попиту. Інтерес в опитуванні не є покупкою. Визначте спосіб перевірки припущень."
+          ]
+        },
+        {
+          "heading": "Поєднайте ціну з грошовим потоком",
+          "paragraphs": [
+            "Передплата змінює дату надходження, але послугу ще потрібно надати. Перенесіть строки платежів, можливі повернення й витрати обслуговування до моделі потоків. Умови членства перевірте до продажу. Розрахунок не підтверджує правомірність або майбутній результат."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Спочатку опишіть абонемент",
+        "Побудуйте узгоджений сценарій",
+        "Змінюйте одне припущення",
+        "Поєднайте ціну з грошовим потоком"
+      ],
+      "faq": [
+        [
+          "Чи прогнозує модель результат клубу?",
+          "Ні. Вона впорядковує докази й питання; результат залежить від перевірених припущень і фактичних умов."
+        ]
+      ]
+    }
+  }
+}

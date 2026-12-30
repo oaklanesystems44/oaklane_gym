@@ -1,0 +1,265 @@
+{
+  "id": "gym-cash-flow-model",
+  "publication_date": "2027-02-12",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-member-pricing-model",
+    "gym-operating-costs",
+    "gym-preopening-timeline"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "przeplywy-pieniezne-klubu-fitness",
+      "title": "Przepływy pieniężne klubu fitness: model krok po kroku",
+      "meta": "Zaplanuj daty wpływów i wydatków, saldo gotówki oraz scenariusz opóźnienia otwarcia.",
+      "dek": "Zaplanuj daty wpływów i wydatków, saldo gotówki oraz scenariusz opóźnienia otwarcia.",
+      "category": "Planowanie klubu fitness",
+      "excerpt": "Zaplanuj daty wpływów i wydatków, saldo gotówki oraz scenariusz opóźnienia otwarcia.",
+      "read_minutes": 3,
+      "intro": "Zaplanuj daty wpływów i wydatków, saldo gotówki oraz scenariusz opóźnienia otwarcia.",
+      "notice": "Materiał edukacyjny oparty na założeniach do samodzielnej weryfikacji. Nie opisuje potwierdzonych wyników ani oferty Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Zacznij od dostępnej gotówki",
+          "paragraphs": [
+            "Zapisz saldo początkowe i oddziel środki dostępne od finansowania, które dopiero wymaga decyzji lub spełnienia warunków. Wskaż daty możliwego uruchomienia finansowania i dokument potwierdzający założenie. Niezatwierdzony kredyt nie powinien automatycznie pokrywać ujemnego salda."
+          ]
+        },
+        {
+          "heading": "Umieszczaj płatności w terminach",
+          "paragraphs": [
+            "Rozpisz kaucję, zaliczki, faktury za adaptację, wyposażenie, najem i obsługę według dat płatności. Przychody wpisuj według oczekiwanego otrzymania pieniędzy. Rozdziel sprzedaż, wystawienie dokumentu i wpływ na rachunek. Podatki oraz rozliczenia finansowania zweryfikuj z księgowym."
+          ]
+        },
+        {
+          "heading": "Sprawdź saldo każdego okresu",
+          "paragraphs": [
+            "Saldo końcowe to saldo początkowe powiększone o wpływy i pomniejszone o wydatki. Przenieś wynik na następny okres. W fazie otwarcia sprawdzaj krótsze przedziały, jeśli duże płatności przypadają przed wpływami. Dodatni wynik miesiąca może ukrywać wcześniejszy brak gotówki."
+          ]
+        },
+        {
+          "heading": "Przetestuj opóźnienie i reakcję",
+          "paragraphs": [
+            "Przesuń datę otwarcia i sprawdź, które koszty pozostają płatne, a które wpływy przesuwają się razem ze startem. Dodaj scenariusz niższych wpływów i kosztów nieprzewidzianych. Ustal próg reakcji, osobę decyzyjną i źródło rezerwy. Model pokazuje zależności, nie zapewnia finansowania."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Zacznij od dostępnej gotówki",
+        "Umieszczaj płatności w terminach",
+        "Sprawdź saldo każdego okresu",
+        "Przetestuj opóźnienie i reakcję"
+      ],
+      "faq": [
+        [
+          "Czy ten model przewiduje wynik klubu?",
+          "Nie. Porządkuje dane i pytania; wynik zależy od zweryfikowanych założeń i rzeczywistych warunków."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-cash-flow-planning",
+      "title": "Gym cash flow: build a dated planning model",
+      "meta": "Map receipts, payment dates, cash balances and a delayed-opening scenario.",
+      "dek": "Map receipts, payment dates, cash balances and a delayed-opening scenario.",
+      "category": "Fitness-club planning",
+      "excerpt": "Map receipts, payment dates, cash balances and a delayed-opening scenario.",
+      "read_minutes": 3,
+      "intro": "Map receipts, payment dates, cash balances and a delayed-opening scenario.",
+      "notice": "Educational guidance using assumptions for independent verification. It does not describe confirmed results or an Oaklane Gym offer.",
+      "sections": [
+        {
+          "heading": "Establish available cash",
+          "paragraphs": [
+            "Record opening cash and distinguish available funds from finance still subject to approval or conditions. Date potential drawdowns and identify the evidence. An unapproved loan should not automatically fill a negative balance."
+          ]
+        },
+        {
+          "heading": "Schedule actual payments",
+          "paragraphs": [
+            "Map deposits, advances, fit-out invoices, equipment, rent and support to payment dates. Enter receipts when cash is expected to arrive. Separate sales, invoicing and bank receipts. Review tax payments and financing treatment with an accountant."
+          ]
+        },
+        {
+          "heading": "Check each period’s balance",
+          "paragraphs": [
+            "Closing cash equals opening cash plus receipts less payments. Carry it into the next period. Around opening, use shorter intervals where large payments precede receipts. A positive month-end balance can conceal an earlier cash shortage."
+          ]
+        },
+        {
+          "heading": "Test delays and responses",
+          "paragraphs": [
+            "Move the opening date and check which payments remain due and which receipts move with launch. Add lower receipts and unexpected expenditure. Assign response thresholds, decision ownership and contingency funding. A model explains dependencies; it does not secure finance."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Establish available cash",
+        "Schedule actual payments",
+        "Check each period’s balance",
+        "Test delays and responses"
+      ],
+      "faq": [
+        [
+          "Does this model predict a club’s results?",
+          "No. It organises evidence and questions; outcomes depend on verified assumptions and actual conditions."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "liquiditaetsplan-fitnessstudio",
+      "title": "Liquiditätsplan für ein Fitnessstudio erstellen",
+      "meta": "Einzahlungen, Zahlungstermine, Bestände und eine verspätete Eröffnung modellieren.",
+      "dek": "Einzahlungen, Zahlungstermine, Bestände und eine verspätete Eröffnung modellieren.",
+      "category": "Fitnessstudio planen",
+      "excerpt": "Einzahlungen, Zahlungstermine, Bestände und eine verspätete Eröffnung modellieren.",
+      "read_minutes": 3,
+      "intro": "Einzahlungen, Zahlungstermine, Bestände und eine verspätete Eröffnung modellieren.",
+      "notice": "Information mit eigenständig zu prüfenden Annahmen. Keine bestätigten Ergebnisse und kein Angebot von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Verfügbare Mittel bestimmen",
+          "paragraphs": [
+            "Erfassen Sie den Anfangsbestand und trennen Sie vorhandene Mittel von noch bedingter Finanzierung. Notieren Sie mögliche Auszahlungstermine und Nachweise. Ein unbewilligtes Darlehen darf einen Fehlbetrag nicht automatisch schließen."
+          ]
+        },
+        {
+          "heading": "Zahlungen zeitlich zuordnen",
+          "paragraphs": [
+            "Ordnen Sie Kaution, Anzahlungen, Ausbau, Geräte, Miete und Betreuung nach Fälligkeit. Einzahlungen gehören zum erwarteten Geldeingang. Trennen Sie Verkauf, Rechnung und Zahlung. Steuern und Finanzierung prüfen Sie mit der Buchhaltung."
+          ]
+        },
+        {
+          "heading": "Jeden Zeitraum prüfen",
+          "paragraphs": [
+            "Endbestand ist Anfangsbestand plus Einzahlungen minus Auszahlungen. Übernehmen Sie ihn in die nächste Periode. Nutzen Sie vor Eröffnung kürzere Intervalle bei großen vorgezogenen Zahlungen. Ein positiver Monatsendbestand kann vorherige Engpässe verdecken."
+          ]
+        },
+        {
+          "heading": "Verspätungen und Reaktionen testen",
+          "paragraphs": [
+            "Verschieben Sie die Eröffnung und prüfen Sie weiterhin fällige Kosten sowie verschobene Einnahmen. Ergänzen Sie geringere Einzahlungen und ungeplante Ausgaben. Definieren Sie Reaktionsschwellen, Zuständigkeit und Reserve. Ein Modell sichert keine Finanzierung."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Verfügbare Mittel bestimmen",
+        "Zahlungen zeitlich zuordnen",
+        "Jeden Zeitraum prüfen",
+        "Verspätungen und Reaktionen testen"
+      ],
+      "faq": [
+        [
+          "Sagt dieses Modell das Studioergebnis voraus?",
+          "Nein. Es ordnet Nachweise und Fragen. Ergebnisse hängen von geprüften Annahmen und tatsächlichen Bedingungen ab."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "plan-tresorerie-club-fitness",
+      "title": "Construire le plan de trésorerie d’un club fitness",
+      "meta": "Dater encaissements, décaissements et soldes, puis tester un report d’ouverture.",
+      "dek": "Dater encaissements, décaissements et soldes, puis tester un report d’ouverture.",
+      "category": "Planification du club",
+      "excerpt": "Dater encaissements, décaissements et soldes, puis tester un report d’ouverture.",
+      "read_minutes": 3,
+      "intro": "Dater encaissements, décaissements et soldes, puis tester un report d’ouverture.",
+      "notice": "Guide pédagogique fondé sur des hypothèses à vérifier indépendamment. Il ne décrit ni résultats confirmés ni offre d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Identifier les fonds disponibles",
+          "paragraphs": [
+            "Notez le solde initial et distinguez fonds disponibles et financements soumis à accord ou conditions. Datez les déblocages possibles et leurs justificatifs. Un prêt non accordé ne comble pas automatiquement un solde négatif."
+          ]
+        },
+        {
+          "heading": "Dater les paiements",
+          "paragraphs": [
+            "Positionnez dépôt, acomptes, travaux, équipements, loyer et assistance selon les échéances. Placez les recettes à leur encaissement attendu. Séparez vente, facture et arrivée bancaire. Faites vérifier fiscalité et financement par un comptable."
+          ]
+        },
+        {
+          "heading": "Contrôler chaque période",
+          "paragraphs": [
+            "Le solde final égale le solde initial augmenté des encaissements et diminué des décaissements. Reportez-le sur la période suivante. Utilisez des intervalles courts avant ouverture si de gros paiements précèdent les recettes. Un solde mensuel positif peut masquer un manque intermédiaire."
+          ]
+        },
+        {
+          "heading": "Tester le retard et la réponse",
+          "paragraphs": [
+            "Décalez l’ouverture et distinguez coûts restant dus et recettes reportées. Ajoutez recettes inférieures et dépenses imprévues. Définissez seuil d’alerte, décideur et réserve mobilisable. Le modèle décrit les dépendances sans garantir un financement."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Identifier les fonds disponibles",
+        "Dater les paiements",
+        "Contrôler chaque période",
+        "Tester le retard et la réponse"
+      ],
+      "faq": [
+        [
+          "Ce modèle prédit-il les résultats du club ?",
+          "Non. Il organise preuves et questions ; les résultats dépendent des hypothèses vérifiées et des conditions réelles."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "model-hroshovykh-potokiv-fitnes-klubu",
+      "title": "Модель грошових потоків фітнес-клубу",
+      "meta": "Розпишіть дати надходжень і платежів та перевірте сценарій затримки відкриття.",
+      "dek": "Розпишіть дати надходжень і платежів та перевірте сценарій затримки відкриття.",
+      "category": "Планування клубу",
+      "excerpt": "Розпишіть дати надходжень і платежів та перевірте сценарій затримки відкриття.",
+      "read_minutes": 3,
+      "intro": "Розпишіть дати надходжень і платежів та перевірте сценарій затримки відкриття.",
+      "notice": "Освітній матеріал із припущеннями для незалежної перевірки. Він не описує підтверджених результатів або пропозиції Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Визначте доступні кошти",
+          "paragraphs": [
+            "Запишіть початковий залишок і відокремте наявні кошти від фінансування, яке потребує погодження чи виконання умов. Зазначте можливі дати отримання та підтвердження. Несхвалений кредит не має автоматично покривати дефіцит."
+          ]
+        },
+        {
+          "heading": "Розмістіть платежі за датами",
+          "paragraphs": [
+            "Розпишіть депозит, аванси, ремонт, обладнання, оренду й підтримку за строками оплати. Надходження враховуйте на очікувану дату отримання. Розрізняйте продаж, рахунок і кошти на банківському рахунку. Податки й фінансування перевірте з бухгалтером."
+          ]
+        },
+        {
+          "heading": "Перевірте кожний період",
+          "paragraphs": [
+            "Кінцевий залишок дорівнює початковому плюс надходження мінус виплати. Перенесіть його до наступного періоду. Перед відкриттям використовуйте коротші інтервали, якщо великі платежі передують надходженням. Позитивний місячний підсумок може приховувати проміжний дефіцит."
+          ]
+        },
+        {
+          "heading": "Змоделюйте затримку та реакцію",
+          "paragraphs": [
+            "Перенесіть відкриття й перевірте, які витрати залишаються, а які надходження відкладаються. Додайте нижчі надходження й непередбачені витрати. Визначте поріг реакції, відповідального й резерв. Модель показує залежності, але не забезпечує фінансування."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Визначте доступні кошти",
+        "Розмістіть платежі за датами",
+        "Перевірте кожний період",
+        "Змоделюйте затримку та реакцію"
+      ],
+      "faq": [
+        [
+          "Чи прогнозує модель результат клубу?",
+          "Ні. Вона впорядковує докази й питання; результат залежить від перевірених припущень і фактичних умов."
+        ]
+      ]
+    }
+  }
+}
