@@ -7,9 +7,21 @@
   "related": [
     "gym-member-pricing-model",
     "gym-operating-costs",
-    "gym-preopening-timeline"
+    "gym-preopening-timeline",
+    "gym-business-plan",
+    "break-even",
+    "opening-cost"
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "British Business Bank: How to create a cash flow forecast (UK guidance)",
+      "url": "https://www.british-business-bank.co.uk/businesses/business-guidance/guidance-articles/finance/how-to-create-a-cash-flow-forecast-in-4-steps"
+    },
+    {
+      "name": "U.S. Small Business Administration: Budgets and forecasts (US context)",
+      "url": "https://www.sba.gov/blog/2019/2019-07/5-classic-fails-budgets-forecasts/"
+    }
+  ],
   "locales": {
     "pl": {
       "slug": "przeplywy-pieniezne-klubu-fitness",
@@ -19,8 +31,8 @@
       "category": "Planowanie klubu fitness",
       "excerpt": "Zaplanuj daty wpływów i wydatków, saldo gotówki oraz scenariusz opóźnienia otwarcia.",
       "read_minutes": 3,
-      "intro": "Zaplanuj daty wpływów i wydatków, saldo gotówki oraz scenariusz opóźnienia otwarcia.",
-      "notice": "Materiał edukacyjny oparty na założeniach do samodzielnej weryfikacji. Nie opisuje potwierdzonych wyników ani oferty Oaklane Gym.",
+      "intro": "Zaplanuj daty wpływów i wydatków, saldo gotówki oraz scenariusz opóźnienia otwarcia. Biznesplan i próg rentowności pokazują ważne zależności, ale nie zawsze moment, w którym pieniądze rzeczywiście wpływają na konto. Zysk księgowy nie jest saldem gotówki: sprzedaż z odroczoną płatnością nie oznacza jeszcze wpływu. Model przepływów pomaga rozpoznać okresy, w których płatności mogą przypaść wcześniej niż wpływy.",
+      "notice": "Materiał edukacyjny oparty na założeniach do samodzielnej weryfikacji. Nie opisuje potwierdzonych wyników ani oferty Oaklane Gym. Zasady podatkowe i warunki konsumenckie zweryfikuj z niezależnym doradcą właściwym dla kraju.",
       "sections": [
         {
           "heading": "Zacznij od dostępnej gotówki",
@@ -31,19 +43,23 @@
         {
           "heading": "Umieszczaj płatności w terminach",
           "paragraphs": [
-            "Rozpisz kaucję, zaliczki, faktury za adaptację, wyposażenie, najem i obsługę według dat płatności. Przychody wpisuj według oczekiwanego otrzymania pieniędzy. Rozdziel sprzedaż, wystawienie dokumentu i wpływ na rachunek. Podatki oraz rozliczenia finansowania zweryfikuj z księgowym."
+            "Rozpisz kaucję, zaliczki, faktury za adaptację, wyposażenie, najem i obsługę według dat płatności. Wpływy pieniężne wpisuj według oczekiwanej daty otrzymania środków. Rozdziel sprzedaż, wystawienie dokumentu i wpływ na rachunek. Podatki oraz rozliczenia finansowania zweryfikuj z księgowym.",
+            "Osobno zaplanuj wpływy od członków po rozliczeniu przez operatora płatności, inne wpływy i potwierdzone finansowanie. Potwierdzony kredyt ujmij jako przyszły wpływ w planowanej dacie wypłaty, a nie gotówkę już otrzymaną ani przychód ze sprzedaży. Zapisz opóźnienia, zwroty, zniżki i niewykonane płatności jako założenia; deklarowane zainteresowanie nie jest wpłatą. Jeżeli wpływ operatora jest podany netto, nie odejmuj ponownie opłat i zwrotów już potrąconych w rozliczeniu.",
+            "Spłata kapitału jest wypływem pieniężnym odrębnym od kosztów odsetkowych; nie licz tej samej płatności dwukrotnie."
           ]
         },
         {
           "heading": "Sprawdź saldo każdego okresu",
           "paragraphs": [
-            "Saldo końcowe to saldo początkowe powiększone o wpływy i pomniejszone o wydatki. Przenieś wynik na następny okres. W fazie otwarcia sprawdzaj krótsze przedziały, jeśli duże płatności przypadają przed wpływami. Dodatni wynik miesiąca może ukrywać wcześniejszy brak gotówki."
+            "Saldo końcowe to saldo początkowe powiększone o wpływy i pomniejszone o wydatki. Przenieś wynik na następny okres. W fazie otwarcia sprawdzaj krótsze przedziały, jeśli duże płatności przypadają przed wpływami. Dodatni wynik miesiąca może ukrywać wcześniejszy brak gotówki.",
+            "Zaznacz najniższe planowane saldo oraz termin, kiedy może spaść poniżej przyjętej rezerwy. Jeśli pojawia się luka, zapisz jej wysokość i datę oraz możliwe działania do oceny; nie zakładaj dostępności kredytu ani nie traktuj planowanego finansowania jako otrzymanego."
           ]
         },
         {
           "heading": "Przetestuj opóźnienie i reakcję",
           "paragraphs": [
-            "Przesuń datę otwarcia i sprawdź, które koszty pozostają płatne, a które wpływy przesuwają się razem ze startem. Dodaj scenariusz niższych wpływów i kosztów nieprzewidzianych. Ustal próg reakcji, osobę decyzyjną i źródło rezerwy. Model pokazuje zależności, nie zapewnia finansowania."
+            "Przesuń datę otwarcia i sprawdź, które koszty pozostają płatne, a które wpływy przesuwają się razem ze startem. Dodaj scenariusz niższych wpływów i kosztów nieprzewidzianych. Ustal próg reakcji, osobę decyzyjną i źródło rezerwy. Model pokazuje zależności, nie zapewnia finansowania.",
+            "W ustalonym cyklu porównuj harmonogram z wyciągiem i zobowiązaniami: co wpłynęło, co zapłacono, co przesunięto i dlaczego. Aktualizuj przyszłe okresy, zachowując poprzednią wersję oraz listę nierozstrzygniętych kwot."
           ]
         }
       ],
@@ -58,6 +74,18 @@
         [
           "Czy ten model przewiduje wynik klubu?",
           "Nie. Porządkuje dane i pytania; wynik zależy od zweryfikowanych założeń i rzeczywistych warunków."
+        ],
+        [
+          "Czy osiągnięcie progu rentowności oznacza dodatnie saldo?",
+          "Nie. Koszty i wpływy mogą wystąpić w różnych terminach; próg i przepływy odpowiadają na różne pytania."
+        ],
+        [
+          "Czy planowany kredyt mogę wpisać jako dostępny?",
+          "Pokaż go jako osobne założenie, a nie otrzymaną gotówkę; przed decyzją sprawdź warunki i dostępność."
+        ],
+        [
+          "Jak często aktualizować model?",
+          "Wybierz cykl odpowiedni do projektu i aktualizuj go także po istotnej zmianie terminów lub kosztów."
         ]
       ]
     },
@@ -69,8 +97,8 @@
       "category": "Fitness-club planning",
       "excerpt": "Map receipts, payment dates, cash balances and a delayed-opening scenario.",
       "read_minutes": 3,
-      "intro": "Map receipts, payment dates, cash balances and a delayed-opening scenario.",
-      "notice": "Educational guidance using assumptions for independent verification. It does not describe confirmed results or an Oaklane Gym offer.",
+      "intro": "Map receipts, payment dates, cash balances and a delayed-opening scenario. A business plan and break-even calculation answer important questions, but may not show when money reaches the bank. Accounting profit is not a cash balance: a sale on credit does not mean cash has arrived. A cash-flow model highlights periods when payments can fall due before receipts arrive.",
+      "notice": "Educational guidance using assumptions for independent verification. It does not describe confirmed results or an Oaklane Gym offer. Have tax treatment and consumer terms reviewed by an independent adviser for the relevant country.",
       "sections": [
         {
           "heading": "Establish available cash",
@@ -81,19 +109,23 @@
         {
           "heading": "Schedule actual payments",
           "paragraphs": [
-            "Map deposits, advances, fit-out invoices, equipment, rent and support to payment dates. Enter receipts when cash is expected to arrive. Separate sales, invoicing and bank receipts. Review tax payments and financing treatment with an accountant."
+            "Map deposits, advances, fit-out invoices, equipment, rent and support to payment dates. Enter receipts when cash is expected to arrive. Separate sales, invoicing and bank receipts. Review tax payments and financing treatment with an accountant.",
+            "Separately schedule member receipts after payment-processor settlement, other receipts and confirmed funding. Record a confirmed loan as a future inflow on its planned drawdown date, not cash already received or sales revenue. Treat settlement delays, refunds, discounts and failed payments as assumptions; expressed customer interest is not cash received. If a processor's settlement is net, do not deduct fees and refunds already withheld in that settlement again.",
+            "Principal repayment is a cash outflow separate from interest expense; do not count a payment twice."
           ]
         },
         {
           "heading": "Check each period’s balance",
           "paragraphs": [
-            "Closing cash equals opening cash plus receipts less payments. Carry it into the next period. Around opening, use shorter intervals where large payments precede receipts. A positive month-end balance can conceal an earlier cash shortage."
+            "Closing cash equals opening cash plus receipts less payments. Carry it into the next period. Around opening, use shorter intervals where large payments precede receipts. A positive month-end balance can conceal an earlier cash shortage.",
+            "Identify the lowest expected balance and when it may fall below your reserve. If there is a gap, record its amount and date and options for assessment; do not assume credit is available or count planned finance as received."
           ]
         },
         {
           "heading": "Test delays and responses",
           "paragraphs": [
-            "Move the opening date and check which payments remain due and which receipts move with launch. Add lower receipts and unexpected expenditure. Assign response thresholds, decision ownership and contingency funding. A model explains dependencies; it does not secure finance."
+            "Move the opening date and check which payments remain due and which receipts move with launch. Add lower receipts and unexpected expenditure. Assign response thresholds, decision ownership and contingency funding. A model explains dependencies; it does not secure finance.",
+            "At an agreed interval compare the schedule with bank activity and commitments: receipts, payments, movements and their reasons. Update future periods while keeping the previous version and a list of unresolved amounts."
           ]
         }
       ],
@@ -108,6 +140,18 @@
         [
           "Does this model predict a club’s results?",
           "No. It organises evidence and questions; outcomes depend on verified assumptions and actual conditions."
+        ],
+        [
+          "Does reaching break-even guarantee cash on hand?",
+          "No. Costs and receipts can occur at different times; break-even and cash flow answer different questions."
+        ],
+        [
+          "Can I treat a planned loan as available cash?",
+          "Show it separately as an assumption, not received cash; verify terms and availability before deciding."
+        ],
+        [
+          "How often should I update the model?",
+          "Choose a cycle appropriate to the project and update it after material changes in timing or cost."
         ]
       ]
     },
@@ -119,8 +163,8 @@
       "category": "Fitnessstudio planen",
       "excerpt": "Einzahlungen, Zahlungstermine, Bestände und eine verspätete Eröffnung modellieren.",
       "read_minutes": 3,
-      "intro": "Einzahlungen, Zahlungstermine, Bestände und eine verspätete Eröffnung modellieren.",
-      "notice": "Information mit eigenständig zu prüfenden Annahmen. Keine bestätigten Ergebnisse und kein Angebot von Oaklane Gym.",
+      "intro": "Einzahlungen, Zahlungstermine, Bestände und eine verspätete Eröffnung modellieren. Businessplan und Break-even-Rechnung beantworten wichtige Fragen, zeigen aber nicht immer, wann Geld auf dem Konto ankommt. Buchhalterischer Gewinn ist nicht der Kassenbestand: Ein Verkauf auf Kredit bedeutet noch keinen Geldeingang. Ein Liquiditätsmodell macht Zeiträume sichtbar, in denen Zahlungen vor den Einnahmen fällig werden können.",
+      "notice": "Information mit eigenständig zu prüfenden Annahmen. Keine bestätigten Ergebnisse und kein Angebot von Oaklane Gym. Steuern und Verbraucherbedingungen im jeweiligen Markt unabhängig prüfen lassen.",
       "sections": [
         {
           "heading": "Verfügbare Mittel bestimmen",
@@ -131,19 +175,23 @@
         {
           "heading": "Zahlungen zeitlich zuordnen",
           "paragraphs": [
-            "Ordnen Sie Kaution, Anzahlungen, Ausbau, Geräte, Miete und Betreuung nach Fälligkeit. Einzahlungen gehören zum erwarteten Geldeingang. Trennen Sie Verkauf, Rechnung und Zahlung. Steuern und Finanzierung prüfen Sie mit der Buchhaltung."
+            "Ordnen Sie Kaution, Anzahlungen, Ausbau, Geräte, Miete und Betreuung nach Fälligkeit. Einzahlungen gehören zum erwarteten Geldeingang. Trennen Sie Verkauf, Rechnung und Zahlung. Steuern und Finanzierung prüfen Sie mit der Buchhaltung.",
+            "Planen Sie Mitgliedszahlungen nach Abrechnung durch den Zahlungsanbieter, andere Einzahlungen und bestätigte Finanzierung getrennt. Ein bestätigtes Darlehen ist ein künftiger Zufluss zum geplanten Auszahlungsdatum, weder bereits erhaltenes Geld noch Umsatz. Dokumentieren Sie Verzögerungen, Rückerstattungen, Rabatte und Ausfälle als Annahmen; bekundetes Interesse ist keine Einzahlung. Ist die Anbieterabrechnung netto, ziehen Sie bereits einbehaltene Gebühren und Erstattungen nicht erneut ab.",
+            "Die Tilgung ist ein Geldabfluss getrennt vom Zinsaufwand; zählen Sie Zahlungen nicht doppelt."
           ]
         },
         {
           "heading": "Jeden Zeitraum prüfen",
           "paragraphs": [
-            "Endbestand ist Anfangsbestand plus Einzahlungen minus Auszahlungen. Übernehmen Sie ihn in die nächste Periode. Nutzen Sie vor Eröffnung kürzere Intervalle bei großen vorgezogenen Zahlungen. Ein positiver Monatsendbestand kann vorherige Engpässe verdecken."
+            "Endbestand ist Anfangsbestand plus Einzahlungen minus Auszahlungen. Übernehmen Sie ihn in die nächste Periode. Nutzen Sie vor Eröffnung kürzere Intervalle bei großen vorgezogenen Zahlungen. Ein positiver Monatsendbestand kann vorherige Engpässe verdecken.",
+            "Markieren Sie den niedrigsten geplanten Bestand und den Zeitpunkt unterhalb der Reserve. Erfassen Sie bei einer Lücke Betrag, Datum und zu prüfende Optionen; setzen Sie weder Kreditverfügbarkeit voraus noch eine geplante Finanzierung als erhalten an."
           ]
         },
         {
           "heading": "Verspätungen und Reaktionen testen",
           "paragraphs": [
-            "Verschieben Sie die Eröffnung und prüfen Sie weiterhin fällige Kosten sowie verschobene Einnahmen. Ergänzen Sie geringere Einzahlungen und ungeplante Ausgaben. Definieren Sie Reaktionsschwellen, Zuständigkeit und Reserve. Ein Modell sichert keine Finanzierung."
+            "Verschieben Sie die Eröffnung und prüfen Sie weiterhin fällige Kosten sowie verschobene Einnahmen. Ergänzen Sie geringere Einzahlungen und ungeplante Ausgaben. Definieren Sie Reaktionsschwellen, Zuständigkeit und Reserve. Ein Modell sichert keine Finanzierung.",
+            "Vergleichen Sie regelmäßig Plan, Kontobewegungen und Verpflichtungen: Was ging ein, was wurde bezahlt und weshalb verschob sich etwas? Aktualisieren Sie spätere Zeiträume und bewahren Sie Vorversion und offene Beträge auf."
           ]
         }
       ],
@@ -158,6 +206,18 @@
         [
           "Sagt dieses Modell das Studioergebnis voraus?",
           "Nein. Es ordnet Nachweise und Fragen. Ergebnisse hängen von geprüften Annahmen und tatsächlichen Bedingungen ab."
+        ],
+        [
+          "Garantiert der Break-even einen positiven Kontostand?",
+          "Nein. Ein- und Auszahlungen können zeitlich auseinanderfallen; beide Rechnungen beantworten unterschiedliche Fragen."
+        ],
+        [
+          "Ist ein geplanter Kredit verfügbares Geld?",
+          "Zeigen Sie ihn als Annahme, nicht als erhaltene Zahlung; prüfen Sie Bedingungen und Verfügbarkeit."
+        ],
+        [
+          "Wie oft aktualisieren?",
+          "Wählen Sie einen passenden Rhythmus und aktualisieren Sie bei wesentlichen Termin- oder Kostenänderungen."
         ]
       ]
     },
@@ -169,8 +229,8 @@
       "category": "Planification du club",
       "excerpt": "Dater encaissements, décaissements et soldes, puis tester un report d’ouverture.",
       "read_minutes": 3,
-      "intro": "Dater encaissements, décaissements et soldes, puis tester un report d’ouverture.",
-      "notice": "Guide pédagogique fondé sur des hypothèses à vérifier indépendamment. Il ne décrit ni résultats confirmés ni offre d’Oaklane Gym.",
+      "intro": "Dater encaissements, décaissements et soldes, puis tester un report d’ouverture. Le business plan et le seuil de rentabilité répondent à des questions importantes, sans toujours montrer quand l’argent arrive sur le compte. Le bénéfice comptable n’est pas le solde de trésorerie : une vente à crédit ne signifie pas encore un encaissement. Un modèle de trésorerie repère les périodes où des paiements peuvent précéder les encaissements.",
+      "notice": "Guide pédagogique fondé sur des hypothèses à vérifier indépendamment. Il ne décrit ni résultats confirmés ni offre d’Oaklane Gym. Faites vérifier la fiscalité et les conditions de consommation par un conseiller indépendant du pays concerné.",
       "sections": [
         {
           "heading": "Identifier les fonds disponibles",
@@ -181,19 +241,23 @@
         {
           "heading": "Dater les paiements",
           "paragraphs": [
-            "Positionnez dépôt, acomptes, travaux, équipements, loyer et assistance selon les échéances. Placez les recettes à leur encaissement attendu. Séparez vente, facture et arrivée bancaire. Faites vérifier fiscalité et financement par un comptable."
+            "Positionnez dépôt, acomptes, travaux, équipements, loyer et assistance selon les échéances. Placez les recettes à leur encaissement attendu. Séparez vente, facture et arrivée bancaire. Faites vérifier fiscalité et financement par un comptable.",
+            "Planifiez séparément les paiements des adhérents après règlement du prestataire, les autres encaissements et les financements confirmés. Inscrivez un prêt confirmé comme encaissement futur à sa date de déblocage prévue, et non comme argent déjà reçu ni chiffre d’affaires. Documentez retards, remboursements, remises et échecs comme hypothèses ; un intérêt exprimé n’est pas un versement. Si le règlement du prestataire est net, ne déduisez pas une seconde fois les frais et remboursements déjà retenus.",
+            "Le remboursement du capital est une sortie de trésorerie distincte des intérêts ; ne comptez pas une même sortie deux fois."
           ]
         },
         {
           "heading": "Contrôler chaque période",
           "paragraphs": [
-            "Le solde final égale le solde initial augmenté des encaissements et diminué des décaissements. Reportez-le sur la période suivante. Utilisez des intervalles courts avant ouverture si de gros paiements précèdent les recettes. Un solde mensuel positif peut masquer un manque intermédiaire."
+            "Le solde final égale le solde initial augmenté des encaissements et diminué des décaissements. Reportez-le sur la période suivante. Utilisez des intervalles courts avant ouverture si de gros paiements précèdent les recettes. Un solde mensuel positif peut masquer un manque intermédiaire.",
+            "Repérez le solde le plus bas et la date d’un éventuel passage sous la réserve. Pour un manque, notez montant, date et options à examiner ; ne supposez ni disponibilité d’un crédit ni encaissement d’un financement simplement envisagé."
           ]
         },
         {
           "heading": "Tester le retard et la réponse",
           "paragraphs": [
-            "Décalez l’ouverture et distinguez coûts restant dus et recettes reportées. Ajoutez recettes inférieures et dépenses imprévues. Définissez seuil d’alerte, décideur et réserve mobilisable. Le modèle décrit les dépendances sans garantir un financement."
+            "Décalez l’ouverture et distinguez coûts restant dus et recettes reportées. Ajoutez recettes inférieures et dépenses imprévues. Définissez seuil d’alerte, décideur et réserve mobilisable. Le modèle décrit les dépendances sans garantir un financement.",
+            "À fréquence convenue, comparez le planning aux mouvements bancaires et engagements : sommes reçues, payées, reportées et raisons. Actualisez les périodes futures en conservant la version précédente et les montants à éclaircir."
           ]
         }
       ],
@@ -208,6 +272,18 @@
         [
           "Ce modèle prédit-il les résultats du club ?",
           "Non. Il organise preuves et questions ; les résultats dépendent des hypothèses vérifiées et des conditions réelles."
+        ],
+        [
+          "Atteindre le seuil de rentabilité garantit-il une trésorerie positive ?",
+          "Non. Dépenses et encaissements peuvent survenir à des dates différentes ; les deux calculs répondent à des questions distinctes."
+        ],
+        [
+          "Un prêt envisagé est-il de la trésorerie disponible ?",
+          "Présentez-le comme hypothèse distincte, pas comme somme reçue ; vérifiez conditions et disponibilité."
+        ],
+        [
+          "À quelle fréquence mettre à jour le modèle ?",
+          "Choisissez un rythme adapté et actualisez-le après toute modification importante des délais ou coûts."
         ]
       ]
     },
@@ -219,8 +295,8 @@
       "category": "Планування клубу",
       "excerpt": "Розпишіть дати надходжень і платежів та перевірте сценарій затримки відкриття.",
       "read_minutes": 3,
-      "intro": "Розпишіть дати надходжень і платежів та перевірте сценарій затримки відкриття.",
-      "notice": "Освітній матеріал із припущеннями для незалежної перевірки. Він не описує підтверджених результатів або пропозиції Oaklane Gym.",
+      "intro": "Розпишіть дати надходжень і платежів та перевірте сценарій затримки відкриття. Бізнес-план і точка беззбитковості відповідають на важливі запитання, але не завжди показують момент надходження коштів на рахунок. Бухгалтерський прибуток не дорівнює залишку грошей: продаж із відстрочкою платежу ще не означає надходження. Модель потоків допомагає виявити періоди, коли виплати можуть настати раніше за надходження.",
+      "notice": "Освітній матеріал із припущеннями для незалежної перевірки. Він не описує підтверджених результатів або пропозиції Oaklane Gym. Податкові та споживчі умови перевірте з незалежним радником для відповідної країни.",
       "sections": [
         {
           "heading": "Визначте доступні кошти",
@@ -231,19 +307,23 @@
         {
           "heading": "Розмістіть платежі за датами",
           "paragraphs": [
-            "Розпишіть депозит, аванси, ремонт, обладнання, оренду й підтримку за строками оплати. Надходження враховуйте на очікувану дату отримання. Розрізняйте продаж, рахунок і кошти на банківському рахунку. Податки й фінансування перевірте з бухгалтером."
+            "Розпишіть депозит, аванси, ремонт, обладнання, оренду й підтримку за строками оплати. Надходження враховуйте на очікувану дату отримання. Розрізняйте продаж, рахунок і кошти на банківському рахунку. Податки й фінансування перевірте з бухгалтером.",
+            "Окремо заплануйте надходження від учасників після розрахунку платіжним оператором, інші надходження та підтверджене фінансування. Підтверджений кредит показуйте як майбутнє надходження на заплановану дату видачі, а не як уже отримані кошти чи дохід від продажу. Затримки, повернення, знижки й невдалі платежі залишаються припущеннями; заявлена зацікавленість не є оплатою. Якщо оператор перераховує чисту суму, не віднімайте повторно комісії та повернення, вже утримані в розрахунку.",
+            "Погашення основної суми — це виплата коштів окремо від витрат на відсотки; не рахуйте одну виплату двічі."
           ]
         },
         {
           "heading": "Перевірте кожний період",
           "paragraphs": [
-            "Кінцевий залишок дорівнює початковому плюс надходження мінус виплати. Перенесіть його до наступного періоду. Перед відкриттям використовуйте коротші інтервали, якщо великі платежі передують надходженням. Позитивний місячний підсумок може приховувати проміжний дефіцит."
+            "Кінцевий залишок дорівнює початковому плюс надходження мінус виплати. Перенесіть його до наступного періоду. Перед відкриттям використовуйте коротші інтервали, якщо великі платежі передують надходженням. Позитивний місячний підсумок може приховувати проміжний дефіцит.",
+            "Позначте найнижчий очікуваний залишок і дату можливого падіння нижче резерву. Якщо виникає нестача, запишіть суму, дату та варіанти для оцінювання; не припускайте доступність кредиту й не вважайте заплановане фінансування отриманим."
           ]
         },
         {
           "heading": "Змоделюйте затримку та реакцію",
           "paragraphs": [
-            "Перенесіть відкриття й перевірте, які витрати залишаються, а які надходження відкладаються. Додайте нижчі надходження й непередбачені витрати. Визначте поріг реакції, відповідального й резерв. Модель показує залежності, але не забезпечує фінансування."
+            "Перенесіть відкриття й перевірте, які витрати залишаються, а які надходження відкладаються. Додайте нижчі надходження й непередбачені витрати. Визначте поріг реакції, відповідального й резерв. Модель показує залежності, але не забезпечує фінансування.",
+            "У визначеному циклі порівнюйте графік із рухом коштів і зобов’язаннями: що отримано, сплачено, перенесено і чому. Оновлюйте майбутні періоди, зберігаючи попередню версію та список невідомих сум."
           ]
         }
       ],
@@ -258,6 +338,18 @@
         [
           "Чи прогнозує модель результат клубу?",
           "Ні. Вона впорядковує докази й питання; результат залежить від перевірених припущень і фактичних умов."
+        ],
+        [
+          "Чи гарантує точка беззбитковості додатний залишок?",
+          "Ні. Надходження і виплати можуть виникати в різний час; ці розрахунки відповідають на різні запитання."
+        ],
+        [
+          "Чи є запланований кредит доступними коштами?",
+          "Покажіть його окремим припущенням, а не отриманими грошима; перевірте умови та доступність."
+        ],
+        [
+          "Як часто оновлювати модель?",
+          "Оберіть відповідний цикл і оновлюйте її після суттєвих змін строків або витрат."
         ]
       ]
     }
