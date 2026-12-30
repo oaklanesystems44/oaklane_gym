@@ -180,7 +180,8 @@
       "cluster": "Business plan and finance",
       "working_title_pl": "Model cen członkostwa: jak porównać warianty bez prognozowania wyniku",
       "intent": "informational",
-      "status": "planned"
+      "status": "planned",
+      "source_file": "content/topics/18-gym-member-pricing-model.json"
     },
     {
       "sequence": 18,
@@ -189,7 +190,8 @@
       "cluster": "Business plan and finance",
       "working_title_pl": "Model przepływów pieniężnych dla klubu fitness: założenia do sprawdzenia",
       "intent": "informational",
-      "status": "planned"
+      "status": "planned",
+      "source_file": "content/topics/19-gym-cash-flow-model.json"
     },
     {
       "sequence": 19,
