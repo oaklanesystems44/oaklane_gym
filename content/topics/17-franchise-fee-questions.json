@@ -1,0 +1,339 @@
+{
+  "id": "franchise-fee-questions",
+  "publication_date": "2027-02-05",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "franchise-offer",
+    "gym-franchise-due-diligence",
+    "gym-business-plan"
+  ],
+  "sources": [
+    {
+      "name": "U.S. Federal Trade Commission: A Consumer’s Guide to Buying a Franchise (US context)",
+      "url": "https://www.ftc.gov/business-guidance/resources/consumers-guide-buying-franchise"
+    },
+    {
+      "name": "European Commission: Your Europe — information for businesses (EU context)",
+      "url": "https://europa.eu/youreurope/business/index_en.htm"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "oplaty-franczyzowe-fitness-pytania",
+      "title": "Opłaty franczyzowe fitness: co warto ustalić?",
+      "meta": "Jak porównać opłaty franczyzy fitness: koszt wejścia, podstawę rozliczenia, marketing, zmiany i koszty wyjścia.",
+      "dek": "Porównuj nie tylko stawkę, ale też jej podstawę, termin i zakres świadczeń.",
+      "category": "Analiza kosztów franczyzy",
+      "excerpt": "Praktyczna karta pytań o mechanikę opłat i pełny koszt zobowiązań.",
+      "read_minutes": 3,
+      "intro": "Dwie oferty z tą samą opłatą początkową mogą obejmować inne usługi i prowadzić do różnych płatności w kolejnych latach. Rozpisanie mechaniki kosztów pomaga zadać pytania przed podpisaniem umowy; samo nie przewiduje wyniku klubu.",
+      "notice": "Materiał edukacyjny, nie oferta ani porada prawna, podatkowa lub inwestycyjna. Zasady zależą od umowy i kraju. Przed zobowiązaniem poproś o niezależną analizę lokalnego prawnika i księgowego. Źródło FTC dotyczy USA.",
+      "sections": [
+        {
+          "heading": "Oddziel opłatę wejściową od całego budżetu",
+          "paragraphs": [
+            "W jednej tabeli porównawczej zapisz opłatę początkową, depozyty i ewentualne szkolenie, a osobno lokal, adaptację, wyposażenie, ubezpieczenie, finansowanie oraz kapitał na początkowe koszty działania. Oznacz, które pozycje są jednorazowe, zwrotne lub warunkowe i w jakiej dacie trzeba je zapłacić.",
+            "Przy każdej pozycji zapytaj: kto wystawia dokument, co obejmuje kwota, czego nie obejmuje, jakie podatki lub koszty dostawy należy osobno zweryfikować oraz co dzieje się, gdy otwarcie się opóźnia. Nie wpisuj nieznanej wartości jako zera; zachowaj ją jako otwartą pozycję z właścicielem odpowiedzi."
+          ]
+        },
+        {
+          "heading": "Rozczytaj podstawę i terminy opłat bieżących",
+          "paragraphs": [
+            "Poproś o opis opłat za korzystanie z marki, marketing, technologię i inne usługi: kwota stała czy procent, okres naliczenia, termin płatności, waluta oraz czy występuje minimum albo limit. Jeżeli umowa przewiduje procent i minimum, ustal, czy stosuje się wyższą kwotę, czy obie; nie zakładaj tego bez zapisu.",
+            "Dla opłaty procentowej sprawdź definicję podstawy: które przychody wchodzą do obliczenia oraz jak traktowane są zwroty, rabaty, podatki i korekty. Uzgodnij sposób rozliczenia niepełnego okresu, dowody w raporcie i procedurę wyjaśniania rozbieżności."
+          ]
+        },
+        {
+          "heading": "Porównaj zakres, zmiany i wyjście",
+          "paragraphs": [
+            "Sprawdź, co faktycznie obejmują opłaty: wdrożenie, dostęp do systemów, wsparcie, kampanie i przeglądy. Oddziel świadczenia gwarantowane umową od planowanych. Dla budżetu marketingowego zapytaj o zasady wydatków, raportowanie i możliwość dodatkowych kosztów lokalnych; nie zakładaj konkretnego podziału.",
+            "Zapisz warunki podwyżki lub indeksacji, dodatkowe opłaty za zmianę standardu albo dostawcy, przedłużenie, przeniesienie praw oraz zakończenie współpracy. Jeżeli kwota zależy od przyszłej decyzji, oznacz niepewność i sprawdź procedurę oraz ewentualny limit w projekcie umowy."
+          ]
+        },
+        {
+          "heading": "Przetestuj własny scenariusz i dokumenty",
+          "paragraphs": [
+            "Porównaj oferty na tej samej osi czasu. W scenariuszu opłatę stałą dodaj do procentowej tylko wtedy, gdy taki jest mechanizm umowny; uwzględnij terminy, okres przed otwarciem i wolniejsze pozyskiwanie członków. Tabela pokazuje konsekwencje przyjętych założeń, a nie prognozę sprzedaży czy obietnicę zwrotu.",
+            "Zachowaj wersje dokumentów i pytaj o pisemne wyjaśnienie braków. FTC opisuje dokumenty i przykładowe koszty w kontekście amerykańskim; nie przenoś wymogów USA na inne państwa. Oaklane Gym przygotowuje pilotaż — dostępność współpracy i warunki dla konkretnego rynku wymagają indywidualnego potwierdzenia."
+          ]
+        }
+      ],
+      "checklist_title": "Karta pytań o opłaty",
+      "checklist": [
+        "Mam listę opłat, kosztów poza franczyzą i dat płatności.",
+        "Znam podstawę, okres i sposób rozliczania każdej opłaty procentowej.",
+        "Sprawdzam minimum, limity, wyłączenia i zmiany w projekcie umowy.",
+        "Porównuję zakres wsparcia oraz koszty przedłużenia i wyjścia.",
+        "Nieznane kwoty oznaczam jako luki i konsultuję z niezależnymi doradcami."
+      ],
+      "faq": [
+        [
+          "Czy opłata wejściowa to pełny koszt otwarcia?",
+          "Nie musi nim być. Sprawdź również lokal, adaptację, sprzęt, finansowanie, rezerwę i pozostałe wydatki."
+        ],
+        [
+          "Czy procent zawsze liczy się od zysku?",
+          "Nie należy tego zakładać. Podstawę i sposób korekt trzeba odczytać z konkretnych dokumentów."
+        ],
+        [
+          "Czy są już znane stawki Oaklane Gym?",
+          "Ten materiał nie podaje stawek. Warunki dla rynku i ewentualna dostępność współpracy wymagają osobnego potwierdzenia."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "fitness-franchise-fees-questions",
+      "title": "Fitness franchise fees: what should you clarify?",
+      "meta": "Compare fitness franchise fees: initial costs, calculation basis, marketing, changes and exit costs.",
+      "dek": "Compare the basis, timing and services behind a fee, not just its headline rate.",
+      "category": "Franchise cost review",
+      "excerpt": "A practical question sheet for fee mechanics and the wider commitment.",
+      "read_minutes": 3,
+      "intro": "Two offers with the same initial fee may include different services and produce different later payments. Mapping the mechanics helps an investor ask informed questions; it does not predict the club’s results.",
+      "notice": "Educational information, not an offer or legal, tax or investment advice. Terms depend on the agreement and jurisdiction. Obtain independent local legal and accounting advice before committing. The FTC source concerns the US.",
+      "sections": [
+        {
+          "heading": "Separate the initial fee from the full budget",
+          "paragraphs": [
+            "In one comparison sheet list the initial fee, deposits and any training, separately from premises, fit-out, equipment, insurance, financing and cash for early operating costs. Mark each item as one-off, refundable or conditional and record when payment is due.",
+            "For each item ask who invoices it, what is included or excluded, which taxes or delivery charges require separate checking and what happens if opening is delayed. Do not enter an unknown amount as zero: keep it as an open item with an owner."
+          ]
+        },
+        {
+          "heading": "Read the basis and timing of ongoing fees",
+          "paragraphs": [
+            "Request the terms for brand, marketing, technology and other services: fixed amount or percentage, calculation period, payment date, currency and any minimum or cap. If an agreement has both a percentage and a minimum, establish whether the larger amount or both apply; do not infer the rule.",
+            "For a percentage, examine the defined base: which revenue is included and how refunds, discounts, taxes and corrections are handled. Agree how partial periods are calculated, what the report shows and how discrepancies are resolved."
+          ]
+        },
+        {
+          "heading": "Compare scope, changes and exit",
+          "paragraphs": [
+            "Check what the fees actually cover: onboarding, system access, support, campaigns and reviews. Separate contractual commitments from planned services. For a marketing fund ask how spending is governed and reported and whether local marketing is additional; do not assume a particular allocation.",
+            "Record any increase or indexation terms, costs triggered by standard or supplier changes, renewal, transfer and termination. Where a future decision determines an amount, record the uncertainty and check the approval process and any cap in the draft agreement."
+          ]
+        },
+        {
+          "heading": "Test your own scenario against the documents",
+          "paragraphs": [
+            "Compare offers over the same timeline. Add a fixed fee to a percentage fee only if that is the contractual mechanism; include payment dates, the pre-opening period and slower member acquisition. The table shows the consequences of assumptions, not a sales forecast or promise of returns.",
+            "Keep document versions and ask for written clarification of gaps. The FTC source describes documents and examples in the US; do not apply US disclosure rules to other countries. Oaklane Gym is preparing a pilot; availability and terms for a particular market require individual confirmation."
+          ]
+        }
+      ],
+      "checklist_title": "Fee questions checklist",
+      "checklist": [
+        "I have fees, non-franchise costs and payment dates.",
+        "I know the base, period and corrections for percentage fees.",
+        "I review minimums, caps, exclusions and changes in the draft.",
+        "I compare support, renewal and exit costs.",
+        "Unknowns remain open and are reviewed with independent advisers."
+      ],
+      "faq": [
+        [
+          "Is the initial fee the full opening cost?",
+          "Not necessarily. Check the premises, fit-out, equipment, finance, contingency and other costs too."
+        ],
+        [
+          "Is a percentage always based on profit?",
+          "Do not assume it. Read the base and adjustment terms in the actual documents."
+        ],
+        [
+          "Are Oaklane Gym fee rates already known?",
+          "This guide states no rates. Terms and availability for a market require separate confirmation."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "fitness-franchisegebuehren-fragen",
+      "title": "Fitness-Franchisegebühren: Was sollte man klären?",
+      "meta": "Fitness-Franchisegebühren vergleichen: Einstieg, Berechnungsbasis, Marketing, Änderungen und Ausstiegskosten.",
+      "dek": "Vergleichen Sie Berechnungsbasis, Fälligkeit und Leistungen statt nur eines Satzes.",
+      "category": "Franchisekosten prüfen",
+      "excerpt": "Eine Fragenliste zur Gebührenmechanik und zum gesamten finanziellen Engagement.",
+      "read_minutes": 3,
+      "intro": "Zwei Angebote mit gleicher Anfangsgebühr können andere Leistungen enthalten und später unterschiedliche Zahlungen auslösen. Eine Kostenübersicht hilft bei den Fragen vor dem Vertrag; sie sagt kein Studioergebnis voraus.",
+      "notice": "Information zur Orientierung, kein Angebot und keine Rechts-, Steuer- oder Anlageberatung. Bedingungen hängen von Vertrag und Land ab. Vor einer Bindung unabhängige lokale Rechts- und Steuerberatung hinzuziehen. Die FTC-Quelle betrifft die USA.",
+      "sections": [
+        {
+          "heading": "Einstiegsgebühr vom Gesamtbudget trennen",
+          "paragraphs": [
+            "Erfassen Sie in einer Vergleichstabelle Anfangsgebühr, Kautionen und mögliche Schulung getrennt von Standort, Ausbau, Ausstattung, Versicherung, Finanzierung und Mitteln für anfängliche Betriebskosten. Markieren Sie einmalige, erstattbare oder bedingte Posten und ihre Fälligkeit.",
+            "Fragen Sie je Posten nach Rechnungssteller, Leistungsumfang, Ausschlüssen, separat zu prüfenden Steuern oder Lieferkosten und den Folgen einer verspäteten Eröffnung. Unbekannte Beträge sind keine Nullwerte: notieren Sie offene Fragen und Verantwortliche."
+          ]
+        },
+        {
+          "heading": "Basis und Fälligkeit laufender Gebühren prüfen",
+          "paragraphs": [
+            "Fordern Sie Bedingungen für Marke, Marketing, Technik und weitere Leistungen an: Fixbetrag oder Prozentsatz, Abrechnungszeitraum, Zahlungsdatum, Währung sowie Mindestbetrag oder Obergrenze. Bei Prozentsatz und Minimum klären Sie, ob der höhere Betrag oder beide gelten; nicht ohne Vertrag annehmen.",
+            "Prüfen Sie bei Prozentgebühren die definierte Basis: welche Einnahmen zählen und wie Erstattungen, Rabatte, Steuern und Korrekturen behandelt werden. Vereinbaren Sie die Behandlung anteiliger Zeiträume, Belege und Klärung von Abweichungen."
+          ]
+        },
+        {
+          "heading": "Leistungen, Änderungen und Ausstieg vergleichen",
+          "paragraphs": [
+            "Prüfen Sie, ob Einführung, Systemzugang, Betreuung, Kampagnen und Prüfungen tatsächlich enthalten sind. Trennen Sie vertragliche Zusagen von Planungen. Fragen Sie beim Marketingfonds nach Ausgabenregeln, Berichten und zusätzlichen lokalen Kosten; eine Verteilung nicht voraussetzen.",
+            "Dokumentieren Sie Erhöhung oder Indexierung, mögliche Kosten bei Standard- oder Anbieterwechsel, Verlängerung, Übertragung und Beendigung. Wenn eine spätere Entscheidung den Betrag bestimmt, notieren Sie die Unsicherheit und prüfen Verfahren und mögliche Grenzen."
+          ]
+        },
+        {
+          "heading": "Eigene Szenarien mit Unterlagen abgleichen",
+          "paragraphs": [
+            "Vergleichen Sie Angebote über denselben Zeitraum. Addieren Sie Fixbetrag und Prozent nur, wenn der Vertrag dies vorsieht; berücksichtigen Sie Fälligkeiten, die Zeit vor Eröffnung und langsameren Mitgliederaufbau. Die Tabelle zeigt Annahmen, keine Umsatzprognose oder Renditezusage.",
+            "Bewahren Sie Dokumentversionen auf und bitten Sie um schriftliche Klärung von Lücken. Die FTC behandelt Unterlagen und Beispiele im US-Kontext; US-Offenlegungsvorgaben gelten nicht automatisch anderswo. Oaklane Gym bereitet einen Pilot vor; Verfügbarkeit und Bedingungen je Markt müssen gesondert bestätigt werden."
+          ]
+        }
+      ],
+      "checklist_title": "Gebühren-Checkliste",
+      "checklist": [
+        "Gebühren, übrige Kosten und Fälligkeiten sind erfasst.",
+        "Basis, Zeitraum und Korrekturen von Prozentgebühren sind bekannt.",
+        "Minimum, Grenzen, Ausschlüsse und Änderungen sind geprüft.",
+        "Betreuung sowie Verlängerungs- und Ausstiegskosten sind verglichen.",
+        "Unbekanntes bleibt offen und wird unabhängig geprüft."
+      ],
+      "faq": [
+        [
+          "Ist die Einstiegsgebühr der gesamte Eröffnungsaufwand?",
+          "Nicht unbedingt. Auch Standort, Ausbau, Geräte, Finanzierung, Reserve und weitere Kosten prüfen."
+        ],
+        [
+          "Bezieht sich ein Prozentsatz immer auf Gewinn?",
+          "Nicht annehmen. Die Berechnungsbasis und Korrekturen stehen in den konkreten Unterlagen."
+        ],
+        [
+          "Sind Oaklane-Gym-Gebührensätze bereits bekannt?",
+          "Dieser Beitrag nennt keine Sätze. Verfügbarkeit und Bedingungen je Markt benötigen eine gesonderte Bestätigung."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "frais-franchise-fitness-questions",
+      "title": "Frais de franchise fitness : que faut-il clarifier ?",
+      "meta": "Comparer les frais de franchise fitness : entrée, base de calcul, marketing, évolutions et sortie.",
+      "dek": "Comparez l’assiette, les échéances et les services, pas seulement un taux affiché.",
+      "category": "Analyse des coûts de franchise",
+      "excerpt": "Une grille de questions sur le calcul des frais et l’engagement global.",
+      "read_minutes": 3,
+      "intro": "Deux offres avec le même droit d’entrée peuvent couvrir des services différents et entraîner des paiements ultérieurs distincts. Décrire le mécanisme des frais aide à poser les bonnes questions ; cela ne prédit pas le résultat du club.",
+      "notice": "Information pédagogique, ni offre ni conseil juridique, fiscal ou d’investissement. Les conditions dépendent du contrat et du pays. Consultez des conseils juridique et comptable locaux indépendants avant engagement. La source FTC concerne les États-Unis.",
+      "sections": [
+        {
+          "heading": "Séparer droit d’entrée et budget complet",
+          "paragraphs": [
+            "Dans un même tableau, indiquez droit d’entrée, dépôts et éventuelle formation, séparément du local, des travaux, équipements, assurances, financement et fonds nécessaires aux premiers coûts d’exploitation. Précisez si chaque montant est unique, remboursable ou conditionnel, ainsi que son échéance.",
+            "Pour chaque poste, demandez qui facture, ce qui est inclus ou exclu, les taxes ou frais de livraison à vérifier séparément et la conséquence d’un retard d’ouverture. Une somme inconnue n’est pas zéro : conservez-la comme point ouvert avec un responsable."
+          ]
+        },
+        {
+          "heading": "Lire l’assiette et l’échéance des frais récurrents",
+          "paragraphs": [
+            "Demandez les conditions des frais de marque, marketing, technologie et autres services : montant fixe ou pourcentage, période de calcul, date de paiement, monnaie, minimum et plafond éventuels. En présence d’un pourcentage et d’un minimum, demandez si le plus élevé ou les deux s’appliquent ; ne le supposez pas.",
+            "Pour un pourcentage, examinez l’assiette définie : revenus inclus et traitement des remboursements, remises, taxes et corrections. Clarifiez le calcul d’une période incomplète, les justificatifs et la procédure en cas d’écart."
+          ]
+        },
+        {
+          "heading": "Comparer services, évolutions et sortie",
+          "paragraphs": [
+            "Vérifiez ce que couvrent réellement les frais : intégration, accès aux systèmes, assistance, campagnes et contrôles. Distinguez engagements contractuels et services prévus. Pour le fonds marketing, demandez les règles de dépense, les rapports et les éventuels frais locaux supplémentaires, sans présumer une répartition.",
+            "Notez les conditions d’augmentation ou d’indexation, frais liés aux changements de standards ou fournisseurs, renouvellement, transfert et fin de contrat. Si une décision future fixe le montant, consignez l’incertitude et vérifiez la procédure et un éventuel plafond."
+          ]
+        },
+        {
+          "heading": "Tester son scénario et les documents",
+          "paragraphs": [
+            "Comparez les offres sur une même durée. N’ajoutez frais fixes et pourcentage que si le contrat le prévoit ; intégrez échéances, période avant ouverture et acquisition plus lente d’adhérents. Le tableau montre l’effet des hypothèses, sans prévision de ventes ni promesse de rendement.",
+            "Conservez les versions et demandez une clarification écrite des points manquants. La FTC décrit documents et exemples américains ; ses règles de divulgation ne s’appliquent pas automatiquement ailleurs. Oaklane Gym prépare un pilote : disponibilité et conditions par marché doivent être confirmées individuellement."
+          ]
+        }
+      ],
+      "checklist_title": "Questions sur les frais",
+      "checklist": [
+        "Frais, coûts hors franchise et échéances sont listés.",
+        "L’assiette, la période et les corrections sont comprises.",
+        "Minimums, plafonds, exclusions et changements sont vérifiés.",
+        "Assistance, renouvellement et sortie sont comparés.",
+        "Les inconnues restent ouvertes et sont examinées indépendamment."
+      ],
+      "faq": [
+        [
+          "Le droit d’entrée couvre-t-il toute l’ouverture ?",
+          "Pas nécessairement. Vérifiez aussi local, travaux, équipements, financement, réserve et autres coûts."
+        ],
+        [
+          "Un pourcentage porte-t-il toujours sur le bénéfice ?",
+          "Ne le supposez pas. Lisez l’assiette et les corrections dans les documents applicables."
+        ],
+        [
+          "Les taux d’Oaklane Gym sont-ils déjà connus ?",
+          "Ce guide ne présente aucun taux. Conditions et disponibilité par marché nécessitent une confirmation séparée."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "platezhi-fitnes-franshyzy-pytannia",
+      "title": "Платежі фітнес-франшизи: що варто з’ясувати?",
+      "meta": "Як порівняти платежі фітнес-франшизи: початкові витрати, базу розрахунку, маркетинг, зміни та вихід.",
+      "dek": "Порівнюйте не лише ставку, а й базу, строки та перелік послуг.",
+      "category": "Аналіз витрат франшизи",
+      "excerpt": "Практичний перелік питань про механіку платежів і повний обсяг зобов’язань.",
+      "read_minutes": 3,
+      "intro": "Дві пропозиції з однаковим початковим платежем можуть включати різні послуги і вимагати різних подальших витрат. Опис механіки допомагає поставити питання до підписання, але не прогнозує результат клубу.",
+      "notice": "Освітній матеріал, не пропозиція і не юридична, податкова чи інвестиційна консультація. Умови залежать від договору та країни. Перед зобов’язаннями зверніться до незалежних місцевих юриста і бухгалтера. Джерело FTC стосується США.",
+      "sections": [
+        {
+          "heading": "Відокремте стартовий платіж від повного бюджету",
+          "paragraphs": [
+            "В одній таблиці порівняння запишіть початковий платіж, депозити і можливе навчання окремо від приміщення, адаптації, обладнання, страхування, фінансування та коштів на початкові операційні витрати. Позначте одноразові, поворотні чи умовні суми та строки оплати.",
+            "Для кожної позиції з’ясуйте, хто виставляє рахунок, що входить і не входить, які податки чи доставку потрібно перевірити окремо та що станеться при затримці відкриття. Невідома сума не дорівнює нулю: залиште питання відкритим із відповідальним."
+          ]
+        },
+        {
+          "heading": "Перевірте базу та строки регулярних платежів",
+          "paragraphs": [
+            "Попросіть умови оплати бренду, маркетингу, технології та інших послуг: фіксована сума чи відсоток, період розрахунку, дата оплати, валюта, можливий мінімум і межа. Якщо є відсоток і мінімум, уточніть, чи застосовується більша сума чи обидві; не припускайте механізм.",
+            "Для відсотка перевірте визначену базу: які доходи враховуються та як обробляються повернення, знижки, податки і коригування. Узгодьте неповний період, документи звіту і порядок пояснення розбіжностей."
+          ]
+        },
+        {
+          "heading": "Порівняйте послуги, зміни та вихід",
+          "paragraphs": [
+            "З’ясуйте, що справді охоплюють платежі: впровадження, доступ до систем, підтримку, кампанії та перевірки. Відокремте договірні зобов’язання від планів. Для маркетингового фонду запитайте про витрати, звітність і додаткові місцеві витрати; не припускайте конкретний розподіл.",
+            "Запишіть умови підвищення чи індексації, додаткові витрати через зміну стандарту або постачальника, продовження, передачу прав і завершення співпраці. Якщо сума залежить від майбутнього рішення, зафіксуйте невизначеність і перевірте процедуру та можливе обмеження."
+          ]
+        },
+        {
+          "heading": "Перевірте власний сценарій і документи",
+          "paragraphs": [
+            "Порівнюйте пропозиції за однаковий період. Додавайте фіксований платіж до відсоткового лише тоді, коли це передбачено договором; врахуйте строки, період до відкриття та повільніше залучення учасників. Таблиця показує наслідки припущень, а не прогноз продажів чи обіцянку доходу.",
+            "Зберігайте версії документів і просіть письмові роз’яснення прогалин. FTC описує документи й приклади для США; не переносіть американські вимоги розкриття на інші країни. Oaklane Gym готує пілот: доступність та умови для конкретного ринку потребують окремого підтвердження."
+          ]
+        }
+      ],
+      "checklist_title": "Питання про платежі",
+      "checklist": [
+        "Маю платежі, витрати поза франшизою та дати оплати.",
+        "Розумію базу, період і коригування відсоткових платежів.",
+        "Перевіряю мінімум, межі, виключення та зміни.",
+        "Порівнюю підтримку, продовження та витрати виходу.",
+        "Невідоме залишається відкритим і перевіряється незалежно."
+      ],
+      "faq": [
+        [
+          "Чи є початковий платіж повною вартістю відкриття?",
+          "Не обов’язково. Перевірте приміщення, адаптацію, обладнання, фінансування, резерв та інші витрати."
+        ],
+        [
+          "Чи відсоток завжди нараховують від прибутку?",
+          "Не припускайте цього. Перевірте базу й коригування у конкретних документах."
+        ],
+        [
+          "Чи відомі вже ставки Oaklane Gym?",
+          "Цей матеріал не називає ставок. Умови та доступність на ринку потребують окремого підтвердження."
+        ]
+      ]
+    }
+  }
+}

@@ -160,7 +160,8 @@
       "cluster": "Opening process",
       "working_title_pl": "Harmonogram przed otwarciem siłowni: zależności zamiast sztywnych obietnic",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/16-gym-preopening-timeline.json"
     },
     {
       "sequence": 16,
@@ -169,7 +170,8 @@
       "cluster": "Franchise or own brand",
       "working_title_pl": "Opłaty franczyzowe w fitness: co dokładnie warto ustalić",
       "intent": "commercial-investigative",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/17-franchise-fee-questions.json"
     },
     {
       "sequence": 17,
