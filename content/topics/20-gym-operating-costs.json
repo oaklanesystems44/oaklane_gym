@@ -1,0 +1,230 @@
+{
+  "id": "gym-operating-costs",
+  "publication_date": "2027-02-16",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-cash-flow-model",
+    "break-even",
+    "24-7-gym-staffing"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "koszty-operacyjne-silowni",
+      "title": "Koszty operacyjne siłowni: jak zbudować rejestr",
+      "meta": "Uporządkuj najem, media, personel, serwis i opłaty systemowe w sprawdzalnym budżecie.",
+      "dek": "Uporządkuj najem, media, personel, serwis i opłaty systemowe w sprawdzalnym budżecie.",
+      "category": "Planowanie klubu fitness",
+      "excerpt": "Uporządkuj najem, media, personel, serwis i opłaty systemowe w sprawdzalnym budżecie.",
+      "read_minutes": 3,
+      "intro": "Uporządkuj najem, media, personel, serwis i opłaty systemowe w sprawdzalnym budżecie.",
+      "notice": "Materiał edukacyjny oparty na założeniach do samodzielnej weryfikacji. Nie opisuje potwierdzonych wyników ani oferty Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Zbuduj listę według procesów",
+          "paragraphs": [
+            "Przejdź przez dzień działania klubu: wejścia, trening, sprzątanie, wsparcie i zamknięcie zgłoszeń. Do każdego procesu przypisz dostawców i wydatki. Uwzględnij najem, media, obsługę, serwis, oprogramowanie, płatności, marketing i ubezpieczenie. Rozdziel wydatki otwarcia od kosztów powtarzalnych, aby nie policzyć tej samej pozycji dwukrotnie."
+          ]
+        },
+        {
+          "heading": "Opisz podstawę każdej kwoty",
+          "paragraphs": [
+            "Zapisz jednostkę, liczbę jednostek, stawkę, okres i datę oferty. Oznacz koszt stały, zależny od użycia, sezonowy lub warunkowy. Kwota nieznana pozostaje pytaniem z właścicielem odpowiedzi. Porównuj jednolity zakres podatkowy; minimalne opłaty, limity i indeksację sprawdź w dokumentach dostawcy."
+          ]
+        },
+        {
+          "heading": "Połącz budżet z decyzją",
+          "paragraphs": [
+            "Koszt miesięczny i termin zapłaty to różne informacje. Opłatę roczną pokaż w budżecie oraz w odpowiednim miesiącu przepływów, bez podwójnego odejmowania. Sprawdź zmianę zużycia, cen i liczby zgłoszeń. Ustal częstotliwość przeglądu oraz reakcję na odchylenia. Rezerwa nie zastępuje brakującego zakresu oferty."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Zbuduj listę według procesów",
+        "Opisz podstawę każdej kwoty",
+        "Połącz budżet z decyzją"
+      ],
+      "faq": [
+        [
+          "Czy ten model przewiduje wynik klubu?",
+          "Nie. Porządkuje dane i pytania; wynik zależy od zweryfikowanych założeń i rzeczywistych warunków."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-operating-cost-register",
+      "title": "Gym operating costs: build a checkable register",
+      "meta": "Organise rent, utilities, staffing, maintenance and systems into a documented budget.",
+      "dek": "Organise rent, utilities, staffing, maintenance and systems into a documented budget.",
+      "category": "Fitness-club planning",
+      "excerpt": "Organise rent, utilities, staffing, maintenance and systems into a documented budget.",
+      "read_minutes": 3,
+      "intro": "Organise rent, utilities, staffing, maintenance and systems into a documented budget.",
+      "notice": "Educational guidance using assumptions for independent verification. It does not describe confirmed results or an Oaklane Gym offer.",
+      "sections": [
+        {
+          "heading": "List costs by process",
+          "paragraphs": [
+            "Walk through access, training, cleaning, support and incident resolution. Assign suppliers and expenditure to each process. Include rent, utilities, staffing, maintenance, software, payments, marketing and insurance. Separate opening expenditure from recurring operations to avoid double counting."
+          ]
+        },
+        {
+          "heading": "Document every amount",
+          "paragraphs": [
+            "Record unit, quantity, rate, period and quotation date. Mark fixed, usage-based, seasonal and conditional costs. Keep unknown amounts as questions with owners. Use consistent tax treatment and check minimum fees, limits and indexation against supplier documents."
+          ]
+        },
+        {
+          "heading": "Connect costs to decisions",
+          "paragraphs": [
+            "Monthly expense and payment date are different facts. Reflect annual charges in the budget and the appropriate cash-flow period without subtracting twice. Test usage, price and support-volume changes. Set a review cadence and response to variances. Contingency cannot replace an undefined quotation scope."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "List costs by process",
+        "Document every amount",
+        "Connect costs to decisions"
+      ],
+      "faq": [
+        [
+          "Does this model predict a club’s results?",
+          "No. It organises evidence and questions; outcomes depend on verified assumptions and actual conditions."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "betriebskosten-fitnessstudio-erfassen",
+      "title": "Betriebskosten im Fitnessstudio systematisch erfassen",
+      "meta": "Miete, Energie, Personal, Wartung und Systeme in einem prüfbaren Budget ordnen.",
+      "dek": "Miete, Energie, Personal, Wartung und Systeme in einem prüfbaren Budget ordnen.",
+      "category": "Fitnessstudio planen",
+      "excerpt": "Miete, Energie, Personal, Wartung und Systeme in einem prüfbaren Budget ordnen.",
+      "read_minutes": 3,
+      "intro": "Miete, Energie, Personal, Wartung und Systeme in einem prüfbaren Budget ordnen.",
+      "notice": "Information mit eigenständig zu prüfenden Annahmen. Keine bestätigten Ergebnisse und kein Angebot von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Kosten nach Abläufen erfassen",
+          "paragraphs": [
+            "Gehen Sie Zutritt, Training, Reinigung, Hilfe und Störungsbearbeitung durch. Ordnen Sie Anbieter und Ausgaben zu. Erfassen Sie Miete, Energie, Personal, Wartung, Software, Zahlungen, Werbung und Versicherung. Trennen Sie Eröffnung und laufenden Betrieb gegen Doppelzählungen."
+          ]
+        },
+        {
+          "heading": "Jeden Betrag belegen",
+          "paragraphs": [
+            "Notieren Sie Einheit, Menge, Satz, Zeitraum und Angebotsdatum. Kennzeichnen Sie fixe, nutzungsabhängige, saisonale und bedingte Kosten. Unbekannte Beträge bleiben offene Fragen mit Zuständigen. Prüfen Sie Steuern einheitlich sowie Mindestgebühren, Grenzen und Indexierung anhand der Unterlagen."
+          ]
+        },
+        {
+          "heading": "Budget und Entscheidungen verbinden",
+          "paragraphs": [
+            "Monatlicher Aufwand und Zahlungstermin sind verschieden. Jahresgebühren gehören ins Budget und in den passenden Zahlungszeitraum, ohne doppelte Abzüge. Prüfen Sie Verbrauchs-, Preis- und Supportänderungen. Legen Sie Überprüfung und Reaktion bei Abweichungen fest. Eine Reserve ersetzt keinen klaren Leistungsumfang."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Kosten nach Abläufen erfassen",
+        "Jeden Betrag belegen",
+        "Budget und Entscheidungen verbinden"
+      ],
+      "faq": [
+        [
+          "Sagt dieses Modell das Studioergebnis voraus?",
+          "Nein. Es ordnet Nachweise und Fragen. Ergebnisse hängen von geprüften Annahmen und tatsächlichen Bedingungen ab."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "couts-exploitation-salle-sport",
+      "title": "Coûts d’exploitation : établir un registre vérifiable",
+      "meta": "Organiser loyer, énergie, personnel, maintenance et logiciels dans un budget documenté.",
+      "dek": "Organiser loyer, énergie, personnel, maintenance et logiciels dans un budget documenté.",
+      "category": "Planification du club",
+      "excerpt": "Organiser loyer, énergie, personnel, maintenance et logiciels dans un budget documenté.",
+      "read_minutes": 3,
+      "intro": "Organiser loyer, énergie, personnel, maintenance et logiciels dans un budget documenté.",
+      "notice": "Guide pédagogique fondé sur des hypothèses à vérifier indépendamment. Il ne décrit ni résultats confirmés ni offre d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Recenser par processus",
+          "paragraphs": [
+            "Parcourez accès, entraînement, nettoyage, assistance et résolution d’incidents. Affectez fournisseurs et dépenses. Incluez loyer, énergie, personnel, entretien, logiciels, paiements, marketing et assurance. Séparez ouverture et exploitation récurrente pour éviter les doublons."
+          ]
+        },
+        {
+          "heading": "Justifier les montants",
+          "paragraphs": [
+            "Notez unité, quantité, tarif, période et date du devis. Distinguez coûts fixes, variables, saisonniers et conditionnels. Un montant inconnu reste une question attribuée. Harmonisez le traitement fiscal et vérifiez minima, plafonds et indexation dans les documents."
+          ]
+        },
+        {
+          "heading": "Relier budget et décisions",
+          "paragraphs": [
+            "Charge mensuelle et date de paiement diffèrent. Intégrez les frais annuels au budget et à la bonne période de trésorerie sans double déduction. Testez consommation, prix et volume d’assistance. Fixez revue et réaction aux écarts. Une réserve ne remplace pas un devis précisément défini."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Recenser par processus",
+        "Justifier les montants",
+        "Relier budget et décisions"
+      ],
+      "faq": [
+        [
+          "Ce modèle prédit-il les résultats du club ?",
+          "Non. Il organise preuves et questions ; les résultats dépendent des hypothèses vérifiées et des conditions réelles."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "operatsiini-vytraty-sportzalu",
+      "title": "Операційні витрати спортзалу: реєстр бюджету",
+      "meta": "Упорядкуйте оренду, енергію, персонал, сервіс і системи у перевірному бюджеті.",
+      "dek": "Упорядкуйте оренду, енергію, персонал, сервіс і системи у перевірному бюджеті.",
+      "category": "Планування клубу",
+      "excerpt": "Упорядкуйте оренду, енергію, персонал, сервіс і системи у перевірному бюджеті.",
+      "read_minutes": 3,
+      "intro": "Упорядкуйте оренду, енергію, персонал, сервіс і системи у перевірному бюджеті.",
+      "notice": "Освітній матеріал із припущеннями для незалежної перевірки. Він не описує підтверджених результатів або пропозиції Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Складіть перелік за процесами",
+          "paragraphs": [
+            "Пройдіть доступ, тренування, прибирання, підтримку й усунення інцидентів. Призначте постачальників і витрати. Врахуйте оренду, мережі, персонал, сервіс, програми, платежі, маркетинг і страхування. Розділіть відкриття та регулярну роботу, щоб уникнути подвійного обліку."
+          ]
+        },
+        {
+          "heading": "Обґрунтуйте кожну суму",
+          "paragraphs": [
+            "Запишіть одиницю, кількість, ставку, період і дату пропозиції. Позначте постійні, змінні, сезонні й умовні витрати. Невідома сума залишається питанням із відповідальним. Узгодьте податковий підхід, перевірте мінімальні платежі, ліміти та індексацію."
+          ]
+        },
+        {
+          "heading": "Поєднайте бюджет із рішенням",
+          "paragraphs": [
+            "Місячні витрати й дата платежу відрізняються. Річні збори відобразіть у бюджеті та відповідному періоді потоків без подвійного віднімання. Перевірте зміни споживання, цін і звернень. Визначте перегляд та реакцію на відхилення. Резерв не замінює чіткого обсягу пропозиції."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Складіть перелік за процесами",
+        "Обґрунтуйте кожну суму",
+        "Поєднайте бюджет із рішенням"
+      ],
+      "faq": [
+        [
+          "Чи прогнозує модель результат клубу?",
+          "Ні. Вона впорядковує докази й питання; результат залежить від перевірених припущень і фактичних умов."
+        ]
+      ]
+    }
+  }
+}

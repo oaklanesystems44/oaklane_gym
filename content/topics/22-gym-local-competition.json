@@ -1,0 +1,230 @@
+{
+  "id": "gym-local-competition",
+  "publication_date": "2027-02-23",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-market-research",
+    "gym-member-pricing-model",
+    "gym-site-feasibility"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "analiza-lokalnej-konkurencji-silowni",
+      "title": "Jak analizować lokalną konkurencję klubów fitness",
+      "meta": "Porównaj dostępność, ofertę i warunki członkostwa, dokumentując źródła i ograniczenia danych.",
+      "dek": "Porównaj dostępność, ofertę i warunki członkostwa, dokumentując źródła i ograniczenia danych.",
+      "category": "Planowanie klubu fitness",
+      "excerpt": "Porównaj dostępność, ofertę i warunki członkostwa, dokumentując źródła i ograniczenia danych.",
+      "read_minutes": 3,
+      "intro": "Porównaj dostępność, ofertę i warunki członkostwa, dokumentując źródła i ograniczenia danych.",
+      "notice": "Materiał edukacyjny oparty na założeniach do samodzielnej weryfikacji. Nie opisuje potwierdzonych wyników ani oferty Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Zdefiniuj obszar porównania",
+          "paragraphs": [
+            "Wyjdź od tras potencjalnych klientów do planowanego lokalu, a nie od dowolnego promienia na mapie. Uwzględnij kluby o innym formacie, zajęcia i alternatywne sposoby treningu. Zapisz, dlaczego dany obiekt jest porównywalny i jakie bariery dojazdu zmieniają jego znaczenie."
+          ]
+        },
+        {
+          "heading": "Zbieraj porównywalne informacje",
+          "paragraphs": [
+            "Dla każdego miejsca zapisz datę, źródło, godziny, zakres usług i pełne dostępne warunki ceny. Oddziel promocję od stawki regularnej i informację potwierdzoną od braku danych. Publiczne opinie mogą wskazywać tematy do rozmów, lecz nie są reprezentatywnym pomiarem jakości. Obserwacja ruchu nie ustala liczby członków ani zysku konkurenta."
+          ]
+        },
+        {
+          "heading": "Zamień porównanie w hipotezę",
+          "paragraphs": [
+            "Zamiast kopiować najniższą cenę, wskaż potrzebę, którą planowany klub miałby obsłużyć, i dowód jej istnienia. Sprawdź ją rozmowami z różnymi grupami odbiorców. Zapisz koszt proponowanej różnicy i wpływ na model działania. Jeśli dowody są słabe, pozostaw hipotezę otwartą i uwzględnij ją w ocenie wykonalności."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Zdefiniuj obszar porównania",
+        "Zbieraj porównywalne informacje",
+        "Zamień porównanie w hipotezę"
+      ],
+      "faq": [
+        [
+          "Czy ten model przewiduje wynik klubu?",
+          "Nie. Porządkuje dane i pytania; wynik zależy od zweryfikowanych założeń i rzeczywistych warunków."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "local-gym-competition-analysis",
+      "title": "How to analyse local gym competition",
+      "meta": "Compare access, services and membership terms while recording evidence and its limits.",
+      "dek": "Compare access, services and membership terms while recording evidence and its limits.",
+      "category": "Fitness-club planning",
+      "excerpt": "Compare access, services and membership terms while recording evidence and its limits.",
+      "read_minutes": 3,
+      "intro": "Compare access, services and membership terms while recording evidence and its limits.",
+      "notice": "Educational guidance using assumptions for independent verification. It does not describe confirmed results or an Oaklane Gym offer.",
+      "sections": [
+        {
+          "heading": "Define the comparison area",
+          "paragraphs": [
+            "Start with prospective members’ journeys to the site, not an arbitrary map radius. Include other club formats, classes and training alternatives. Explain why each option is comparable and how travel barriers affect its relevance."
+          ]
+        },
+        {
+          "heading": "Collect comparable evidence",
+          "paragraphs": [
+            "Record date, source, hours, services and available full pricing terms. Separate promotions from regular rates and confirmed information from missing data. Reviews can suggest interview topics but are not a representative quality measure. Observed footfall does not establish membership or profit."
+          ]
+        },
+        {
+          "heading": "Turn comparisons into hypotheses",
+          "paragraphs": [
+            "Instead of copying the lowest price, identify a customer need and evidence for it. Test it with different audience groups. Record the cost of the proposed difference and its operational implications. Keep weakly supported assumptions open in the feasibility assessment."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Define the comparison area",
+        "Collect comparable evidence",
+        "Turn comparisons into hypotheses"
+      ],
+      "faq": [
+        [
+          "Does this model predict a club’s results?",
+          "No. It organises evidence and questions; outcomes depend on verified assumptions and actual conditions."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "lokale-konkurrenz-fitnessstudio-analysieren",
+      "title": "Lokale Fitnessstudio-Konkurrenz analysieren",
+      "meta": "Zugang, Leistungen und Mitgliedschaftsbedingungen mit Quellen und Datengrenzen vergleichen.",
+      "dek": "Zugang, Leistungen und Mitgliedschaftsbedingungen mit Quellen und Datengrenzen vergleichen.",
+      "category": "Fitnessstudio planen",
+      "excerpt": "Zugang, Leistungen und Mitgliedschaftsbedingungen mit Quellen und Datengrenzen vergleichen.",
+      "read_minutes": 3,
+      "intro": "Zugang, Leistungen und Mitgliedschaftsbedingungen mit Quellen und Datengrenzen vergleichen.",
+      "notice": "Information mit eigenständig zu prüfenden Annahmen. Keine bestätigten Ergebnisse und kein Angebot von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Vergleichsgebiet definieren",
+          "paragraphs": [
+            "Beginnen Sie mit Wegen möglicher Mitglieder statt einem beliebigen Radius. Beziehen Sie andere Studioformate, Kurse und Trainingsalternativen ein. Begründen Sie Vergleichbarkeit und die Wirkung von Verkehrsbarrieren."
+          ]
+        },
+        {
+          "heading": "Vergleichbare Informationen sammeln",
+          "paragraphs": [
+            "Notieren Sie Datum, Quelle, Öffnungszeiten, Leistungen und vollständige verfügbare Preisbedingungen. Trennen Sie Aktion und Regelpreis sowie Nachweise und Datenlücken. Bewertungen liefern Gesprächsthemen, aber keine repräsentative Qualitätsmessung. Beobachteter Verkehr belegt weder Mitgliederzahl noch Gewinn."
+          ]
+        },
+        {
+          "heading": "Hypothesen ableiten",
+          "paragraphs": [
+            "Kopieren Sie nicht einfach den niedrigsten Preis. Benennen Sie ein Kundenbedürfnis und dessen Nachweise. Prüfen Sie es mit unterschiedlichen Gruppen. Dokumentieren Sie Kosten und betriebliche Folgen der geplanten Abgrenzung. Schwach belegte Annahmen bleiben in der Machbarkeitsprüfung offen."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Vergleichsgebiet definieren",
+        "Vergleichbare Informationen sammeln",
+        "Hypothesen ableiten"
+      ],
+      "faq": [
+        [
+          "Sagt dieses Modell das Studioergebnis voraus?",
+          "Nein. Es ordnet Nachweise und Fragen. Ergebnisse hängen von geprüften Annahmen und tatsächlichen Bedingungen ab."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "analyser-concurrence-locale-fitness",
+      "title": "Analyser la concurrence locale des clubs fitness",
+      "meta": "Comparer accès, prestations et contrats en documentant sources et limites.",
+      "dek": "Comparer accès, prestations et contrats en documentant sources et limites.",
+      "category": "Planification du club",
+      "excerpt": "Comparer accès, prestations et contrats en documentant sources et limites.",
+      "read_minutes": 3,
+      "intro": "Comparer accès, prestations et contrats en documentant sources et limites.",
+      "notice": "Guide pédagogique fondé sur des hypothèses à vérifier indépendamment. Il ne décrit ni résultats confirmés ni offre d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Définir la zone de comparaison",
+          "paragraphs": [
+            "Partez des trajets des adhérents potentiels plutôt que d’un rayon arbitraire. Incluez autres formats, cours et alternatives d’entraînement. Justifiez la comparabilité et l’effet des obstacles de transport."
+          ]
+        },
+        {
+          "heading": "Recueillir des informations comparables",
+          "paragraphs": [
+            "Notez date, source, horaires, prestations et conditions tarifaires complètes disponibles. Distinguez promotion, tarif normal et données manquantes. Les avis suggèrent des sujets d’entretien sans mesurer représentativement la qualité. Le passage observé ne révèle ni effectif ni bénéfice."
+          ]
+        },
+        {
+          "heading": "Formuler une hypothèse",
+          "paragraphs": [
+            "Au lieu de copier le prix minimal, identifiez un besoin et ses preuves. Interrogez différents publics. Notez le coût de la différence envisagée et ses conséquences opérationnelles. Conservez les hypothèses fragiles parmi les points ouverts de l’étude de faisabilité."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Définir la zone de comparaison",
+        "Recueillir des informations comparables",
+        "Formuler une hypothèse"
+      ],
+      "faq": [
+        [
+          "Ce modèle prédit-il les résultats du club ?",
+          "Non. Il organise preuves et questions ; les résultats dépendent des hypothèses vérifiées et des conditions réelles."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "analiz-mistsevykh-konkurentiv-fitnes",
+      "title": "Як аналізувати місцевих конкурентів фітнес-клубу",
+      "meta": "Порівнюйте доступ, послуги й умови членства з джерелами та обмеженнями даних.",
+      "dek": "Порівнюйте доступ, послуги й умови членства з джерелами та обмеженнями даних.",
+      "category": "Планування клубу",
+      "excerpt": "Порівнюйте доступ, послуги й умови членства з джерелами та обмеженнями даних.",
+      "read_minutes": 3,
+      "intro": "Порівнюйте доступ, послуги й умови членства з джерелами та обмеженнями даних.",
+      "notice": "Освітній матеріал із припущеннями для незалежної перевірки. Він не описує підтверджених результатів або пропозиції Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Визначте зону порівняння",
+          "paragraphs": [
+            "Почніть із маршрутів потенційних учасників, а не довільного радіуса. Врахуйте інші формати, заняття й альтернативи тренування. Поясніть порівнюваність і вплив транспортних перешкод."
+          ]
+        },
+        {
+          "heading": "Збирайте зіставні дані",
+          "paragraphs": [
+            "Запишіть дату, джерело, години, послуги й повні доступні цінові умови. Розділіть акції, звичайні ціни й відсутні дані. Відгуки підказують теми розмов, але не репрезентативну оцінку якості. Спостереження потоку не визначає кількості учасників або прибутку."
+          ]
+        },
+        {
+          "heading": "Сформулюйте гіпотезу",
+          "paragraphs": [
+            "Замість копіювання найнижчої ціни визначте потребу клієнта та її докази. Перевірте її серед різних груп. Запишіть вартість запланованої відмінності та операційні наслідки. Слабкі припущення залишайте відкритими в оцінці здійсненності."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Визначте зону порівняння",
+        "Збирайте зіставні дані",
+        "Сформулюйте гіпотезу"
+      ],
+      "faq": [
+        [
+          "Чи прогнозує модель результат клубу?",
+          "Ні. Вона впорядковує докази й питання; результат залежить від перевірених припущень і фактичних умов."
+        ]
+      ]
+    }
+  }
+}

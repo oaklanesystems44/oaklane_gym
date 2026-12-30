@@ -180,7 +180,7 @@
       "cluster": "Business plan and finance",
       "working_title_pl": "Model cen członkostwa: jak porównać warianty bez prognozowania wyniku",
       "intent": "informational",
-      "status": "planned",
+      "status": "scheduled",
       "source_file": "content/topics/18-gym-member-pricing-model.json"
     },
     {
@@ -190,7 +190,7 @@
       "cluster": "Business plan and finance",
       "working_title_pl": "Model przepływów pieniężnych dla klubu fitness: założenia do sprawdzenia",
       "intent": "informational",
-      "status": "planned",
+      "status": "scheduled",
       "source_file": "content/topics/19-gym-cash-flow-model.json"
     },
     {
@@ -200,7 +200,8 @@
       "cluster": "Business plan and finance",
       "working_title_pl": "Koszty operacyjne siłowni: jak zbudować listę kategorii",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/20-gym-operating-costs.json"
     },
     {
       "sequence": 20,
@@ -209,7 +210,8 @@
       "cluster": "Investment and opening budget",
       "working_title_pl": "Ryzyka adaptacji lokalu pod siłownię i jak je rejestrować",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/21-gym-build-out-risk.json"
     },
     {
       "sequence": 21,
@@ -218,7 +220,8 @@
       "cluster": "Location and expansion",
       "working_title_pl": "Jak analizować lokalną konkurencję klubów fitness",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/22-gym-local-competition.json"
     },
     {
       "sequence": 22,
@@ -227,7 +230,8 @@
       "cluster": "Location and expansion",
       "working_title_pl": "Ocena wykonalności lokalizacji pod klub fitness",
       "intent": "commercial-investigative",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/23-gym-site-feasibility.json"
     },
     {
       "sequence": 23,

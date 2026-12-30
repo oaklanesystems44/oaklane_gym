@@ -1,0 +1,265 @@
+{
+  "id": "gym-site-feasibility",
+  "publication_date": "2027-02-26",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-local-competition",
+    "gym-build-out-risk",
+    "gym-cash-flow-model"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "ocena-wykonalnosci-lokalizacji-silownia",
+      "title": "Ocena wykonalności lokalizacji pod klub fitness",
+      "meta": "Połącz dowody popytu, warunki lokalu, harmonogram i finansowanie przed decyzją o lokalizacji.",
+      "dek": "Połącz dowody popytu, warunki lokalu, harmonogram i finansowanie przed decyzją o lokalizacji.",
+      "category": "Planowanie klubu fitness",
+      "excerpt": "Połącz dowody popytu, warunki lokalu, harmonogram i finansowanie przed decyzją o lokalizacji.",
+      "read_minutes": 3,
+      "intro": "Połącz dowody popytu, warunki lokalu, harmonogram i finansowanie przed decyzją o lokalizacji.",
+      "notice": "Materiał edukacyjny oparty na założeniach do samodzielnej weryfikacji. Nie opisuje potwierdzonych wyników ani oferty Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Zbierz cztery rodzaje dowodów",
+          "paragraphs": [
+            "W jednym zestawieniu połącz analizę klientów i konkurencji, ocenę techniczną lokalu, warunki korzystania z nieruchomości oraz scenariusz finansowy. Przy każdym dokumencie zapisz datę, autora, zakres i niewiadome. Dobry wynik jednej części nie zastępuje krytycznej luki w innej."
+          ]
+        },
+        {
+          "heading": "Ustal warunki decyzji",
+          "paragraphs": [
+            "Dla kluczowych punktów określ wymagany dowód, osobę sprawdzającą oraz termin. Oddziel warunki konieczne od preferencji. Nie twórz średniej punktowej, która ukrywa brak możliwości spełnienia istotnego wymagania. Wymogi obiektu i umów powinny ocenić właściwe osoby dla danego rynku."
+          ]
+        },
+        {
+          "heading": "Porównaj warianty i zależności",
+          "paragraphs": [
+            "Przygotuj wariant bazowy, opóźniony i z większym kosztem adaptacji. Przenieś zmiany dat oraz kwot do przepływów pieniężnych. Porównaj lokal z alternatywą lub odłożeniem projektu. Wskaż zobowiązania, które powstałyby przed rozstrzygnięciem pozostałych pytań."
+          ]
+        },
+        {
+          "heading": "Zapisz decyzję i jej ograniczenia",
+          "paragraphs": [
+            "Wynik może oznaczać dalszą analizę, zgodę pod warunkami lub rezygnację. Zapisz przesłanki, brakujące dowody, właścicieli działań i moment ponownego przeglądu. Sama analiza nie jest zgodą administracyjną, technicznym odbiorem ani potwierdzeniem przyjęcia lokalizacji do Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Zbierz cztery rodzaje dowodów",
+        "Ustal warunki decyzji",
+        "Porównaj warianty i zależności",
+        "Zapisz decyzję i jej ograniczenia"
+      ],
+      "faq": [
+        [
+          "Czy ten model przewiduje wynik klubu?",
+          "Nie. Porządkuje dane i pytania; wynik zależy od zweryfikowanych założeń i rzeczywistych warunków."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-site-feasibility-assessment",
+      "title": "Gym site feasibility: combine the evidence",
+      "meta": "Bring demand, building conditions, timing and funding together before a site decision.",
+      "dek": "Bring demand, building conditions, timing and funding together before a site decision.",
+      "category": "Fitness-club planning",
+      "excerpt": "Bring demand, building conditions, timing and funding together before a site decision.",
+      "read_minutes": 3,
+      "intro": "Bring demand, building conditions, timing and funding together before a site decision.",
+      "notice": "Educational guidance using assumptions for independent verification. It does not describe confirmed results or an Oaklane Gym offer.",
+      "sections": [
+        {
+          "heading": "Collect four evidence groups",
+          "paragraphs": [
+            "Combine customer and competitor research, technical site review, property-use terms and financial scenarios. Date each document and identify author, scope and unknowns. Strength in one area cannot substitute for a critical gap elsewhere."
+          ]
+        },
+        {
+          "heading": "Set decision conditions",
+          "paragraphs": [
+            "Assign required evidence, reviewer and deadline to each essential question. Separate mandatory conditions from preferences. Do not use an average score to conceal failure of a critical requirement. Appropriate local professionals should assess building and contractual obligations."
+          ]
+        },
+        {
+          "heading": "Compare options and dependencies",
+          "paragraphs": [
+            "Model the base case, delay and higher fit-out expenditure. Transfer dates and costs to cash flow. Compare an alternative site or postponement. Identify commitments that would arise before unresolved questions can be answered."
+          ]
+        },
+        {
+          "heading": "Document the decision’s limits",
+          "paragraphs": [
+            "The outcome may be further research, conditional progress or rejection. Record reasons, missing evidence, action owners and review triggers. The assessment is not permission, technical acceptance or confirmation that Oaklane Gym has accepted the site."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Collect four evidence groups",
+        "Set decision conditions",
+        "Compare options and dependencies",
+        "Document the decision’s limits"
+      ],
+      "faq": [
+        [
+          "Does this model predict a club’s results?",
+          "No. It organises evidence and questions; outcomes depend on verified assumptions and actual conditions."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "machbarkeit-fitnessstudio-standort",
+      "title": "Machbarkeit eines Fitnessstudio-Standorts prüfen",
+      "meta": "Nachfrage, Gebäude, Zeitplan und Finanzierung vor der Standortentscheidung zusammenführen.",
+      "dek": "Nachfrage, Gebäude, Zeitplan und Finanzierung vor der Standortentscheidung zusammenführen.",
+      "category": "Fitnessstudio planen",
+      "excerpt": "Nachfrage, Gebäude, Zeitplan und Finanzierung vor der Standortentscheidung zusammenführen.",
+      "read_minutes": 3,
+      "intro": "Nachfrage, Gebäude, Zeitplan und Finanzierung vor der Standortentscheidung zusammenführen.",
+      "notice": "Information mit eigenständig zu prüfenden Annahmen. Keine bestätigten Ergebnisse und kein Angebot von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Vier Nachweisgruppen bündeln",
+          "paragraphs": [
+            "Verbinden Sie Kunden- und Wettbewerbsanalyse, technische Prüfung, Nutzungsbedingungen und Finanzszenarien. Erfassen Sie Datum, Verfasser, Umfang und offene Fragen. Eine starke Teilbewertung ersetzt keine kritische Lücke."
+          ]
+        },
+        {
+          "heading": "Entscheidungsbedingungen festlegen",
+          "paragraphs": [
+            "Bestimmen Sie Nachweis, Prüfer und Termin für wesentliche Fragen. Trennen Sie notwendige Bedingungen von Wünschen. Ein Durchschnittswert darf unerfüllte kritische Anforderungen nicht verdecken. Gebäude- und Vertragspflichten prüfen geeignete örtliche Fachleute."
+          ]
+        },
+        {
+          "heading": "Varianten und Abhängigkeiten prüfen",
+          "paragraphs": [
+            "Rechnen Sie Basisfall, Verzögerung und teureren Ausbau. Übertragen Sie Termine und Beträge in die Liquidität. Vergleichen Sie Alternativstandort oder Aufschub. Benennen Sie Verpflichtungen, die vor Klärung offener Fragen entstehen."
+          ]
+        },
+        {
+          "heading": "Entscheidung mit Grenzen dokumentieren",
+          "paragraphs": [
+            "Das Ergebnis kann weitere Prüfung, bedingtes Fortfahren oder Absage sein. Halten Sie Gründe, fehlende Nachweise, Zuständige und Prüfanlässe fest. Die Analyse ist weder Genehmigung noch technische Abnahme oder Standortzusage durch Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Vier Nachweisgruppen bündeln",
+        "Entscheidungsbedingungen festlegen",
+        "Varianten und Abhängigkeiten prüfen",
+        "Entscheidung mit Grenzen dokumentieren"
+      ],
+      "faq": [
+        [
+          "Sagt dieses Modell das Studioergebnis voraus?",
+          "Nein. Es ordnet Nachweise und Fragen. Ergebnisse hängen von geprüften Annahmen und tatsächlichen Bedingungen ab."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "faisabilite-emplacement-club-fitness",
+      "title": "Évaluer la faisabilité d’un emplacement fitness",
+      "meta": "Réunir demande, contraintes du local, calendrier et financement avant de décider.",
+      "dek": "Réunir demande, contraintes du local, calendrier et financement avant de décider.",
+      "category": "Planification du club",
+      "excerpt": "Réunir demande, contraintes du local, calendrier et financement avant de décider.",
+      "read_minutes": 3,
+      "intro": "Réunir demande, contraintes du local, calendrier et financement avant de décider.",
+      "notice": "Guide pédagogique fondé sur des hypothèses à vérifier indépendamment. Il ne décrit ni résultats confirmés ni offre d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Réunir quatre groupes de preuves",
+          "paragraphs": [
+            "Combinez recherche clients et concurrence, examen technique, conditions d’usage du local et scénarios financiers. Datez documents, auteurs, périmètres et inconnues. Un bon résultat partiel ne compense pas une lacune critique."
+          ]
+        },
+        {
+          "heading": "Fixer les conditions de décision",
+          "paragraphs": [
+            "Définissez preuve, examinateur et échéance pour les questions essentielles. Séparez conditions impératives et préférences. Une moyenne ne doit pas masquer une exigence critique non satisfaite. Faites examiner bâtiment et contrats par des professionnels locaux compétents."
+          ]
+        },
+        {
+          "heading": "Comparer variantes et dépendances",
+          "paragraphs": [
+            "Modélisez base, retard et travaux plus coûteux. Reportez dates et montants en trésorerie. Comparez autre local ou report du projet. Identifiez les engagements pris avant résolution des questions ouvertes."
+          ]
+        },
+        {
+          "heading": "Documenter les limites de la décision",
+          "paragraphs": [
+            "Le résultat peut être analyse supplémentaire, poursuite conditionnelle ou abandon. Notez raisons, preuves manquantes, responsables et déclencheurs de revue. L’étude ne vaut ni autorisation, ni réception technique, ni acceptation du local par Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Réunir quatre groupes de preuves",
+        "Fixer les conditions de décision",
+        "Comparer variantes et dépendances",
+        "Documenter les limites de la décision"
+      ],
+      "faq": [
+        [
+          "Ce modèle prédit-il les résultats du club ?",
+          "Non. Il organise preuves et questions ; les résultats dépendent des hypothèses vérifiées et des conditions réelles."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "otsinka-zdiisnennosti-lokatsii-fitnes",
+      "title": "Оцінка здійсненності локації фітнес-клубу",
+      "meta": "Поєднайте попит, умови приміщення, графік і фінансування перед рішенням.",
+      "dek": "Поєднайте попит, умови приміщення, графік і фінансування перед рішенням.",
+      "category": "Планування клубу",
+      "excerpt": "Поєднайте попит, умови приміщення, графік і фінансування перед рішенням.",
+      "read_minutes": 3,
+      "intro": "Поєднайте попит, умови приміщення, графік і фінансування перед рішенням.",
+      "notice": "Освітній матеріал із припущеннями для незалежної перевірки. Він не описує підтверджених результатів або пропозиції Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Зберіть чотири групи доказів",
+          "paragraphs": [
+            "Поєднайте дослідження клієнтів і конкурентів, технічну оцінку, умови використання та фінансові сценарії. Запишіть дату, автора, обсяг і невідомі питання документів. Сильна частина не компенсує критичної прогалини в іншій."
+          ]
+        },
+        {
+          "heading": "Визначте умови рішення",
+          "paragraphs": [
+            "Для ключових питань вкажіть доказ, перевіряльника й строк. Відокремте обов’язкові умови від побажань. Середня оцінка не повинна приховувати невиконану критичну вимогу. Будівлю й договори оцінюють відповідні місцеві фахівці."
+          ]
+        },
+        {
+          "heading": "Порівняйте варіанти й залежності",
+          "paragraphs": [
+            "Змоделюйте базовий випадок, затримку та дорожчу адаптацію. Перенесіть дати й суми до потоків. Порівняйте інше приміщення або відкладення. Вкажіть зобов’язання, що виникнуть до закриття питань."
+          ]
+        },
+        {
+          "heading": "Зафіксуйте межі рішення",
+          "paragraphs": [
+            "Результат може означати додаткове дослідження, умовне продовження або відмову. Запишіть причини, відсутні докази, відповідальних і умови перегляду. Оцінка не є дозволом, технічним прийманням або підтвердженням прийняття локації Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Зберіть чотири групи доказів",
+        "Визначте умови рішення",
+        "Порівняйте варіанти й залежності",
+        "Зафіксуйте межі рішення"
+      ],
+      "faq": [
+        [
+          "Чи прогнозує модель результат клубу?",
+          "Ні. Вона впорядковує докази й питання; результат залежить від перевірених припущень і фактичних умов."
+        ]
+      ]
+    }
+  }
+}
