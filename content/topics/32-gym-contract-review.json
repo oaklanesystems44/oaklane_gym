@@ -1,0 +1,260 @@
+{
+  "id": "gym-contract-review",
+  "publication_date": "2027-03-30",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-lease-negotiation",
+    "gym-automation-vendor-checklist",
+    "gym-data-protection"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "lista-umow-otwarcie-klubu-fitness",
+      "title": "Lista umów do otwarcia klubu fitness: jak ją przygotować",
+      "meta": "Zbierz umowy, załączniki, terminy i zależności potrzebne do przeglądu projektu otwarcia.",
+      "dek": "Rejestr umów pomaga zauważyć zobowiązania rozrzucone między wynajmującym, wykonawcami i dostawcami usług. Jest narzędziem przygotowania do analizy z doradcą, a nie wzorem umowy.",
+      "category": "Przygotowanie otwarcia",
+      "excerpt": "Zbierz umowy, załączniki, terminy i zależności potrzebne do przeglądu projektu otwarcia.",
+      "read_minutes": 2,
+      "intro": "Rejestr umów pomaga zauważyć zobowiązania rozrzucone między wynajmującym, wykonawcami i dostawcami usług. Jest narzędziem przygotowania do analizy z doradcą, a nie wzorem umowy.",
+      "notice": "Materiał edukacyjny do przygotowania pytań i procedur. Zakres obowiązków oraz rozwiązania dla obiektu i kraju wymagają właściwej oceny specjalistycznej. Nie opisuje wdrożonych funkcji ani potwierdzonych wyników Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Wyjdź od planowanych procesów",
+          "paragraphs": [
+            "Zestaw najem, adaptację, wyposażenie, systemy, płatności, sprzątanie, serwis i współpracę zespołu. Uwzględnij warunki członkostwa oraz dokumenty dotyczące danych. Sprawdź, czy umowa odsyła do regulaminu, cennika lub załącznika. Brakujący załącznik pozostaje otwartą kwestią, a nie domyślną zgodą na zakres."
+          ]
+        },
+        {
+          "heading": "Zapisz metrykę i właściciela",
+          "paragraphs": [
+            "Dla dokumentu wskaż strony, wersję, status podpisu, osobę prowadzącą, rozpoczęcie, odnowienie i zakończenie. Oddziel projekt, ofertę i podpisaną umowę. Zanotuj kwoty, zależności od warunków oraz terminy wymagające działania. Pełne znaczenie zobowiązań powinien ocenić prawnik właściwy dla danego rynku."
+          ]
+        },
+        {
+          "heading": "Sprawdź połączenia między umowami",
+          "paragraphs": [
+            "Porównaj datę dostępności lokalu z dostawą, instalacją i uruchomieniem systemu. Wskaż, kto odpowiada za gotowość przyłącza, odbiór i usterki na styku dostawców. Jeśli dwie strony zakładają działanie drugiej, zapisz lukę do wyjaśnienia. Przenieś związane płatności do harmonogramu gotówki."
+          ]
+        },
+        {
+          "heading": "Przygotuj pakiet do decyzji",
+          "paragraphs": [
+            "Do przeglądu dołącz aktualne dokumenty, otwarte pytania, wymagane decyzje i terminy. Wyznacz osobę potwierdzającą zamknięcie kwestii oraz miejsce przechowywania obowiązującej wersji. Ogranicz dostęp do dokumentów zawierających dane lub poufne warunki. Rejestr aktualizuj po każdej uzgodnionej zmianie zakresu."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Umowy mają komplet załączników i wersję.",
+        "Daty oraz obowiązki mają właścicieli.",
+        "Zależności między dostawcami są wyjaśnione."
+      ],
+      "faq": [
+        [
+          "Czy rejestr umów zastępuje analizę prawną?",
+          "Nie. Pomaga zebrać materiały i pytania do oceny konkretnych zobowiązań przez właściwego doradcę."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-opening-contract-register",
+      "title": "Preparing a contract register for a gym opening",
+      "meta": "Collect agreements, schedules, dates and dependencies for an opening-project review.",
+      "dek": "A register reveals commitments spread across landlord, contractors and service providers. It prepares a review with an adviser rather than supplying a contract template.",
+      "category": "Opening preparation",
+      "excerpt": "Collect agreements, schedules, dates and dependencies for an opening-project review.",
+      "read_minutes": 2,
+      "intro": "A register reveals commitments spread across landlord, contractors and service providers. It prepares a review with an adviser rather than supplying a contract template.",
+      "notice": "Educational guidance for preparing questions and procedures. Site-specific and national obligations and solutions need appropriate professional review. It does not describe deployed features or confirmed Oaklane Gym results.",
+      "sections": [
+        {
+          "heading": "Start from planned processes",
+          "paragraphs": [
+            "List premises, fit-out, equipment, systems, payments, cleaning, maintenance and team arrangements. Include membership terms and data-related documents. Check references to policies, price lists and schedules. A missing attachment remains an open question, not assumed agreement on scope."
+          ]
+        },
+        {
+          "heading": "Record metadata and ownership",
+          "paragraphs": [
+            "Identify parties, version, signature state, owner, start, renewal and termination. Distinguish draft, quotation and signed agreement. Record amounts, conditions and dates requiring action. A lawyer for the relevant market should assess the full commitments."
+          ]
+        },
+        {
+          "heading": "Check links between agreements",
+          "paragraphs": [
+            "Compare premises availability with delivery, installation and system launch. Identify who owns utilities readiness, acceptance and defects between suppliers. If both assume the other will act, record the gap. Transfer linked payments to cash-flow timing."
+          ]
+        },
+        {
+          "heading": "Prepare a decision pack",
+          "paragraphs": [
+            "Include current documents, unanswered questions, decisions and deadlines. Assign closure confirmation and a location for the authoritative version. Restrict access to personal or confidential material. Update the register after every agreed scope change."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Agreements include current attachments.",
+        "Dates and duties have owners.",
+        "Supplier dependencies are clarified."
+      ],
+      "faq": [
+        [
+          "Does the register replace legal review?",
+          "No. It organises documents and questions for assessment of specific commitments by an appropriate adviser."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "vertragsliste-eroeffnung-fitnessstudio",
+      "title": "Vertragsliste zur Fitnessstudio-Eröffnung vorbereiten",
+      "meta": "Verträge, Anlagen, Termine und Abhängigkeiten für die Projektprüfung sammeln.",
+      "dek": "Ein Register macht verteilte Verpflichtungen gegenüber Vermietung, Bau und Diensten sichtbar. Es bereitet die Beratung vor und ist keine Vertragsvorlage.",
+      "category": "Eröffnung vorbereiten",
+      "excerpt": "Verträge, Anlagen, Termine und Abhängigkeiten für die Projektprüfung sammeln.",
+      "read_minutes": 2,
+      "intro": "Ein Register macht verteilte Verpflichtungen gegenüber Vermietung, Bau und Diensten sichtbar. Es bereitet die Beratung vor und ist keine Vertragsvorlage.",
+      "notice": "Information zur Vorbereitung von Fragen und Abläufen. Pflichten und Lösungen für Standort und Land erfordern die passende Fachprüfung. Keine Aussage über implementierte Funktionen oder bestätigte Ergebnisse von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Von Prozessen ausgehen",
+          "paragraphs": [
+            "Erfassen Sie Miete, Ausbau, Geräte, Systeme, Zahlungen, Reinigung, Wartung und Team. Ergänzen Sie Mitgliedsbedingungen und Datenunterlagen. Prüfen Sie Verweise auf Regeln, Preise und Anlagen. Fehlende Anhänge bleiben offene Fragen statt angenommener Leistungszusagen."
+          ]
+        },
+        {
+          "heading": "Metadaten und Zuständigkeit festhalten",
+          "paragraphs": [
+            "Notieren Sie Parteien, Version, Unterschriftenstand, Zuständige, Beginn, Verlängerung und Ende. Trennen Sie Entwurf, Angebot und Vertrag. Erfassen Sie Beträge, Bedingungen und Handlungstermine. Die Verpflichtungen beurteilt eine für den Markt geeignete Rechtsberatung."
+          ]
+        },
+        {
+          "heading": "Vertragsabhängigkeiten prüfen",
+          "paragraphs": [
+            "Vergleichen Sie Raumverfügbarkeit mit Lieferung, Montage und Systemstart. Klären Sie Anschlüsse, Abnahme und Mängel an Anbietergrenzen. Nehmen beide Seiten die andere in der Pflicht an, dokumentieren Sie die Lücke. Zahlungen gehören zeitlich in den Liquiditätsplan."
+          ]
+        },
+        {
+          "heading": "Entscheidungspaket vorbereiten",
+          "paragraphs": [
+            "Sammeln Sie aktuelle Unterlagen, Fragen, Entscheidungen und Fristen. Benennen Sie Abschlussbestätigung und Ablage der gültigen Version. Beschränken Sie Zugriff auf personenbezogene oder vertrauliche Inhalte. Aktualisieren Sie nach vereinbarten Umfangsänderungen."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Verträge enthalten aktuelle Anlagen.",
+        "Termine und Pflichten haben Zuständige.",
+        "Anbieterabhängigkeiten sind geklärt."
+      ],
+      "faq": [
+        [
+          "Ersetzt das Register die Rechtsprüfung?",
+          "Nein. Es ordnet Unterlagen und Fragen zur Bewertung konkreter Verpflichtungen durch geeignete Beratung."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "liste-contrats-ouverture-club-fitness",
+      "title": "Préparer la liste des contrats d’ouverture du club",
+      "meta": "Rassembler accords, annexes, dates et dépendances pour l’examen du projet.",
+      "dek": "Le registre révèle les engagements répartis entre bailleur, travaux et services. Il prépare l’examen avec un conseiller sans constituer un modèle de contrat.",
+      "category": "Préparation de l’ouverture",
+      "excerpt": "Rassembler accords, annexes, dates et dépendances pour l’examen du projet.",
+      "read_minutes": 2,
+      "intro": "Le registre révèle les engagements répartis entre bailleur, travaux et services. Il prépare l’examen avec un conseiller sans constituer un modèle de contrat.",
+      "notice": "Guide pédagogique pour préparer questions et procédures. Obligations et solutions propres au site et au pays nécessitent un examen compétent. Il ne décrit ni fonctions déployées ni résultats confirmés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Partir des processus",
+          "paragraphs": [
+            "Listez bail, travaux, équipements, systèmes, paiements, nettoyage, maintenance et équipe. Incluez adhésion et documents relatifs aux données. Vérifiez renvois aux règlements, tarifs et annexes. Une annexe absente reste une question ouverte, sans périmètre supposé."
+          ]
+        },
+        {
+          "heading": "Noter références et responsables",
+          "paragraphs": [
+            "Identifiez parties, version, signature, responsable, début, renouvellement et fin. Distinguez projet, devis et accord signé. Consignez montants, conditions et dates d’action. Faites examiner les engagements par un juriste compétent pour le marché."
+          ]
+        },
+        {
+          "heading": "Examiner les dépendances",
+          "paragraphs": [
+            "Comparez disponibilité du local, livraison, installation et démarrage. Clarifiez réseaux, réception et défauts entre prestataires. Si chacun attend l’autre, notez la lacune. Reportez les paiements liés dans le calendrier de trésorerie."
+          ]
+        },
+        {
+          "heading": "Préparer le dossier de décision",
+          "paragraphs": [
+            "Réunissez documents actuels, questions, décisions et échéances. Attribuez confirmation de clôture et emplacement de la version de référence. Restreignez l’accès aux données personnelles ou conditions confidentielles. Actualisez après toute modification convenue."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Les contrats ont leurs annexes actuelles.",
+        "Dates et obligations sont attribuées.",
+        "Les dépendances sont clarifiées."
+      ],
+      "faq": [
+        [
+          "Le registre remplace-t-il l’examen juridique ?",
+          "Non. Il organise pièces et questions pour l’évaluation des engagements par un conseiller compétent."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "perelik-dohovoriv-vidkryttia-fitnes-klubu",
+      "title": "Перелік договорів для відкриття фітнес-клубу",
+      "meta": "Зберіть договори, додатки, строки й залежності для перевірки проєкту.",
+      "dek": "Реєстр показує зобов’язання перед орендодавцем, підрядниками й сервісами. Він готує аналіз із радником, а не є шаблоном договору.",
+      "category": "Підготовка відкриття",
+      "excerpt": "Зберіть договори, додатки, строки й залежності для перевірки проєкту.",
+      "read_minutes": 2,
+      "intro": "Реєстр показує зобов’язання перед орендодавцем, підрядниками й сервісами. Він готує аналіз із радником, а не є шаблоном договору.",
+      "notice": "Освітній матеріал для підготовки питань і процедур. Обов’язки та рішення для об’єкта й країни потребують належної фахової оцінки. Не описує впроваджених функцій або підтверджених результатів Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Почніть із процесів",
+          "paragraphs": [
+            "Перелічіть оренду, ремонт, обладнання, системи, платежі, прибирання, сервіс і команду. Додайте умови членства й документи даних. Перевірте посилання на правила, прайси та додатки. Відсутній додаток залишається питанням, а не припущенням обсягу."
+          ]
+        },
+        {
+          "heading": "Запишіть метадані й власника",
+          "paragraphs": [
+            "Вкажіть сторони, версію, підписання, відповідального, початок, поновлення й завершення. Розділіть проєкт, пропозицію та підписаний договір. Зафіксуйте суми, умови й дати дій. Зобов’язання оцінює юрист відповідного ринку."
+          ]
+        },
+        {
+          "heading": "Перевірте залежності",
+          "paragraphs": [
+            "Зіставте доступність приміщення з доставкою, монтажем і запуском. Визначте готовність мереж, приймання й дефекти між постачальниками. Якщо обидва очікують дії іншого, запишіть прогалину. Перенесіть платежі до графіка потоків."
+          ]
+        },
+        {
+          "heading": "Підготуйте пакет рішення",
+          "paragraphs": [
+            "Зберіть актуальні документи, питання, рішення й строки. Призначте підтвердження закриття та місце чинної версії. Обмежте доступ до персональних або конфіденційних матеріалів. Оновлюйте реєстр після погоджених змін."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Договори мають актуальні додатки.",
+        "Строки й обов’язки мають відповідальних.",
+        "Залежності постачальників з’ясовані."
+      ],
+      "faq": [
+        [
+          "Чи замінює реєстр правовий аналіз?",
+          "Ні. Він упорядковує матеріали й питання для оцінки зобов’язань належним радником."
+        ]
+      ]
+    }
+  }
+}

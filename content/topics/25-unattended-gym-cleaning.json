@@ -1,0 +1,269 @@
+{
+  "id": "unattended-gym-cleaning",
+  "publication_date": "2027-03-05",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "24-7-gym-security",
+    "24-7-gym-staffing",
+    "gym-operating-costs"
+  ],
+  "sources": [
+    {
+      "name": "EU-OSHA OiRA: risk assessment at work — occupational context; local requirements need separate review",
+      "url": "https://oira.osha.europa.eu/en/how-carry-out-risk-assessment-"
+    },
+    {
+      "name": "EU-OSHA OiRA: roles and responsibilities in occupational risk assessment",
+      "url": "https://oira.osha.europa.eu/en/roles-and-responsibilities"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "sprzatanie-kontrole-silownia-bez-recepcji",
+      "title": "Sprzątanie i kontrole w klubie bez stałej recepcji",
+      "meta": "Jak rozpisać strefy, zadania, odbiór usługi i zgłoszenia usterek w klubie dostępnym przez całą dobę.",
+      "dek": "Sprzątanie klubu 24/7 wymaga uzgodnienia dostępu wykonawcy i zasad pracy przy obecności członków. Harmonogram powinien pokazywać efekt do sprawdzenia, a nie tylko godzinę wizyty.",
+      "category": "Operacje 24/7",
+      "excerpt": "Jak rozpisać strefy, zadania, odbiór usługi i zgłoszenia usterek w klubie dostępnym przez całą dobę.",
+      "read_minutes": 2,
+      "intro": "Sprzątanie klubu 24/7 wymaga uzgodnienia dostępu wykonawcy i zasad pracy przy obecności członków. Harmonogram powinien pokazywać efekt do sprawdzenia, a nie tylko godzinę wizyty.",
+      "notice": "Materiał edukacyjny do przygotowania pytań i procedur. Zakres obowiązków oraz rozwiązania dla obiektu i kraju wymagają właściwej oceny specjalistycznej. Nie opisuje wdrożonych funkcji ani potwierdzonych wyników Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Podziel klub na strefy i zadania",
+          "paragraphs": [
+            "Rozpisz wejście, sale treningowe, szatnie, sanitariaty i zaplecze. Dla każdej strefy wskaż czynności, warunki wyłączenia z użycia i sposób sprawdzenia. Częstotliwości oprzyj na ocenie ryzyka, użytkowaniu i instrukcjach; jeden uniwersalny interwał dla całego klubu ukrywa różnice."
+          ]
+        },
+        {
+          "heading": "Uzgodnij pracę z dostawcą",
+          "paragraphs": [
+            "Zapisz zakres, materiały, przechowywanie środków, dostęp serwisowy i zastępstwo. Stosowanie produktów oraz urządzeń powinno wynikać z ich instrukcji i właściwej oceny pracy. Oddziel prace sprzątające od napraw. Wykonawca ma zgłosić uszkodzenie sprzętu, a nie samodzielnie potwierdzać jego bezpieczeństwo techniczne."
+          ]
+        },
+        {
+          "heading": "Połącz wykonanie ze zgłoszeniem",
+          "paragraphs": [
+            "W karcie zadania zapisz datę, strefę, wykonawcę, wynik i wyjątek. Dla mokrej podłogi lub niedostępnego pomieszczenia określ uzgodniony sposób oznaczenia oraz osobę decydującą o ponownym udostępnieniu. Nie żądaj fotografii zawierających członków ani ich rzeczy jako rutynowego dowodu."
+          ]
+        },
+        {
+          "heading": "Odbieraj usługę i aktualizuj plan",
+          "paragraphs": [
+            "Ustal, kto sprawdza wykonanie, co oznacza brak odbioru i jak działa zastępstwo. Porównuj zgłoszenia i powracające braki z harmonogramem oraz budżetem. Po zmianie ruchu lub wyposażenia przejrzyj zakres z wykonawcą. Podpis na karcie nie zastępuje usunięcia wykrytego problemu."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Każda strefa ma zakres i kryterium odbioru.",
+        "Umowa obejmuje zastępstwo oraz zgłoszenia usterek.",
+        "Dowody wykonania nie ujawniają danych członków."
+      ],
+      "faq": [
+        [
+          "Czy sprzątanie zastępuje przegląd techniczny?",
+          "Nie. Usterki należy przekazać osobie odpowiedzialnej za ocenę techniczną i dalsze działania."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "cleaning-checks-reception-free-gym",
+      "title": "Cleaning and checks in a reception-free gym",
+      "meta": "Define zones, task acceptance and fault reporting for a club accessible around the clock.",
+      "dek": "A 24/7 cleaning plan needs contractor access and arrangements for work while members are present. It should specify an observable result rather than just a visit time.",
+      "category": "24/7 operations",
+      "excerpt": "Define zones, task acceptance and fault reporting for a club accessible around the clock.",
+      "read_minutes": 2,
+      "intro": "A 24/7 cleaning plan needs contractor access and arrangements for work while members are present. It should specify an observable result rather than just a visit time.",
+      "notice": "Educational guidance for preparing questions and procedures. Site-specific and national obligations and solutions need appropriate professional review. It does not describe deployed features or confirmed Oaklane Gym results.",
+      "sections": [
+        {
+          "heading": "Divide the club into task zones",
+          "paragraphs": [
+            "List entry, training floors, changing areas, washrooms and back-of-house spaces. Define tasks, any agreed restrictions and acceptance criteria for each. Set frequency using risk assessment, usage and instructions; one interval for the entire club conceals differences."
+          ]
+        },
+        {
+          "heading": "Agree the contractor’s scope",
+          "paragraphs": [
+            "Record tasks, materials, product storage, service access and backup cover. Product and equipment use should follow their instructions and appropriate task assessment. Separate cleaning from repairs. A cleaner reports a damaged machine rather than independently certifying its technical safety."
+          ]
+        },
+        {
+          "heading": "Connect completion to reporting",
+          "paragraphs": [
+            "Record date, zone, worker, result and exception. For wet floors or unavailable rooms, agree marking and who authorises reopening. Do not routinely request photographs showing members or their possessions as proof of completion."
+          ]
+        },
+        {
+          "heading": "Accept the service and review",
+          "paragraphs": [
+            "Define who checks work, what failed acceptance means and how backup operates. Compare recurring complaints with scope and budget. Review after changes in use or equipment. A signed checklist does not resolve an observed defect."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Zones have defined scope and acceptance criteria.",
+        "Backup and fault reporting are agreed.",
+        "Completion evidence avoids member information."
+      ],
+      "faq": [
+        [
+          "Does cleaning replace technical inspection?",
+          "No. Refer defects to the person responsible for technical assessment and action."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "reinigung-kontrollen-studio-ohne-rezeption",
+      "title": "Reinigung und Kontrollen im Studio ohne Rezeption",
+      "meta": "Bereiche, Leistungsabnahme und Mängelmeldungen im rund um die Uhr zugänglichen Club planen.",
+      "dek": "Ein Reinigungsplan braucht Dienstleisterzugang und Regeln bei anwesenden Mitgliedern. Er beschreibt ein prüfbares Ergebnis statt nur eine Besuchszeit.",
+      "category": "24/7-Betrieb",
+      "excerpt": "Bereiche, Leistungsabnahme und Mängelmeldungen im rund um die Uhr zugänglichen Club planen.",
+      "read_minutes": 2,
+      "intro": "Ein Reinigungsplan braucht Dienstleisterzugang und Regeln bei anwesenden Mitgliedern. Er beschreibt ein prüfbares Ergebnis statt nur eine Besuchszeit.",
+      "notice": "Information zur Vorbereitung von Fragen und Abläufen. Pflichten und Lösungen für Standort und Land erfordern die passende Fachprüfung. Keine Aussage über implementierte Funktionen oder bestätigte Ergebnisse von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Bereiche und Aufgaben trennen",
+          "paragraphs": [
+            "Erfassen Sie Eingang, Training, Umkleiden, Sanitär- und Nebenräume. Legen Sie Aufgaben, vereinbarte Sperrungen und Abnahmekriterien fest. Häufigkeiten folgen Gefährdungsbeurteilung, Nutzung und Anleitungen; ein Intervall für alle Räume verdeckt Unterschiede."
+          ]
+        },
+        {
+          "heading": "Leistungsumfang vereinbaren",
+          "paragraphs": [
+            "Dokumentieren Sie Tätigkeiten, Materialien, Lagerung, Zugang und Vertretung. Produkte und Geräte werden nach Anleitung und geeigneter Arbeitsbeurteilung eingesetzt. Trennen Sie Reinigung von Reparaturen. Beschädigte Trainingsgeräte werden gemeldet statt durch Reinigungskräfte technisch freigegeben."
+          ]
+        },
+        {
+          "heading": "Erledigung und Meldung verbinden",
+          "paragraphs": [
+            "Erfassen Sie Datum, Bereich, Ausführende, Ergebnis und Ausnahme. Vereinbaren Sie Kennzeichnung nasser Böden oder gesperrter Räume und die Freigabezuständigkeit. Fotos mit Mitgliedern oder deren Eigentum sind kein routinemäßig anzufordernder Nachweis."
+          ]
+        },
+        {
+          "heading": "Abnehmen und nachsteuern",
+          "paragraphs": [
+            "Bestimmen Sie Prüfer, Folgen mangelhafter Abnahme und Ersatz. Vergleichen Sie wiederkehrende Meldungen mit Umfang und Budget. Prüfen Sie Änderungen der Nutzung oder Ausstattung. Eine Unterschrift beseitigt keinen festgestellten Mangel."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Bereiche haben Umfang und Abnahmekriterien.",
+        "Vertretung und Mängelmeldungen sind geregelt.",
+        "Nachweise vermeiden Mitgliederdaten."
+      ],
+      "faq": [
+        [
+          "Ersetzt Reinigung eine technische Prüfung?",
+          "Nein. Mängel gehen an die für technische Bewertung und Maßnahmen zuständige Person."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "nettoyage-controles-club-sans-reception",
+      "title": "Nettoyage et contrôles d’un club sans réception",
+      "meta": "Définir zones, réception du service et signalement des défauts dans un club accessible 24 h/24.",
+      "dek": "Le planning prévoit l’accès du prestataire et le travail en présence d’adhérents. Il décrit un résultat vérifiable plutôt qu’un simple horaire de passage.",
+      "category": "Exploitation 24 h/24",
+      "excerpt": "Définir zones, réception du service et signalement des défauts dans un club accessible 24 h/24.",
+      "read_minutes": 2,
+      "intro": "Le planning prévoit l’accès du prestataire et le travail en présence d’adhérents. Il décrit un résultat vérifiable plutôt qu’un simple horaire de passage.",
+      "notice": "Guide pédagogique pour préparer questions et procédures. Obligations et solutions propres au site et au pays nécessitent un examen compétent. Il ne décrit ni fonctions déployées ni résultats confirmés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Découper le club en zones",
+          "paragraphs": [
+            "Listez entrée, salles, vestiaires, sanitaires et locaux annexes. Précisez tâches, restrictions convenues et critères de réception. Fixez la fréquence selon évaluation des risques, usage et instructions ; un intervalle unique masque les différences."
+          ]
+        },
+        {
+          "heading": "Convenir du périmètre",
+          "paragraphs": [
+            "Notez tâches, matériels, stockage des produits, accès et remplacement. L’emploi des produits et appareils suit leurs instructions et l’évaluation du travail. Séparez nettoyage et réparation. Le prestataire signale un appareil endommagé sans en certifier la sécurité technique."
+          ]
+        },
+        {
+          "heading": "Relier exécution et signalement",
+          "paragraphs": [
+            "Consignez date, zone, intervenant, résultat et exception. Pour sol humide ou pièce indisponible, convenez du balisage et de la personne autorisant la réouverture. N’exigez pas couramment des photos montrant adhérents ou effets personnels comme preuve."
+          ]
+        },
+        {
+          "heading": "Réceptionner et revoir",
+          "paragraphs": [
+            "Désignez le contrôleur, les suites d’un refus et le remplacement. Comparez défauts récurrents, périmètre et budget. Revoyez après changement d’usage ou d’équipement. Une signature ne corrige pas un défaut constaté."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Chaque zone a un périmètre et des critères.",
+        "Remplacement et signalement sont convenus.",
+        "Les preuves évitent les informations des adhérents."
+      ],
+      "faq": [
+        [
+          "Le nettoyage remplace-t-il un contrôle technique ?",
+          "Non. Transmettez les défauts au responsable de l’évaluation technique et des actions."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "prybyrannia-kontroli-klub-bez-retseptsii",
+      "title": "Прибирання й перевірки в клубі без рецепції",
+      "meta": "Як визначити зони, приймання роботи та повідомлення про несправності в клубі 24/7.",
+      "dek": "План прибирання має передбачати доступ підрядника та роботу за присутності учасників. Він описує перевірний результат, а не лише час візиту.",
+      "category": "Робота 24/7",
+      "excerpt": "Як визначити зони, приймання роботи та повідомлення про несправності в клубі 24/7.",
+      "read_minutes": 2,
+      "intro": "План прибирання має передбачати доступ підрядника та роботу за присутності учасників. Він описує перевірний результат, а не лише час візиту.",
+      "notice": "Освітній матеріал для підготовки питань і процедур. Обов’язки та рішення для об’єкта й країни потребують належної фахової оцінки. Не описує впроваджених функцій або підтверджених результатів Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Розділіть клуб на зони",
+          "paragraphs": [
+            "Перелічіть вхід, тренувальні зали, роздягальні, санвузли й службові приміщення. Вкажіть завдання, погоджені обмеження та приймання. Частоту визначайте за оцінкою ризиків, використанням та інструкціями; один інтервал для всіх зон приховує відмінності."
+          ]
+        },
+        {
+          "heading": "Погодьте обсяг із підрядником",
+          "paragraphs": [
+            "Запишіть роботи, матеріали, зберігання засобів, доступ і заміну. Використання засобів та пристроїв має відповідати інструкціям і належній оцінці роботи. Розділіть прибирання й ремонт. Пошкоджений тренажер потрібно повідомити, а не самостійно підтверджувати його технічну безпеку."
+          ]
+        },
+        {
+          "heading": "Поєднайте виконання та звернення",
+          "paragraphs": [
+            "Запишіть дату, зону, виконавця, результат і виняток. Для мокрої підлоги чи закритої кімнати погодьте позначення й відповідального за відкриття. Не вимагайте як звичайний доказ фото з учасниками або їхніми речами."
+          ]
+        },
+        {
+          "heading": "Приймайте та переглядайте",
+          "paragraphs": [
+            "Визначте перевіряльника, наслідки неприймання й заміну. Порівнюйте повторні недоліки з обсягом і бюджетом. Переглядайте план після змін використання чи обладнання. Підпис у списку не усуває виявленої проблеми."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Зони мають обсяг і критерії приймання.",
+        "Заміна й повідомлення про несправності погоджені.",
+        "Докази не розкривають даних учасників."
+      ],
+      "faq": [
+        [
+          "Чи замінює прибирання технічний огляд?",
+          "Ні. Несправності передають відповідальному за технічну оцінку та подальші дії."
+        ]
+      ]
+    }
+  }
+}

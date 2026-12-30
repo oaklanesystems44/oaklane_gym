@@ -1,0 +1,260 @@
+{
+  "id": "gym-automation-vendor-checklist",
+  "publication_date": "2027-03-16",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-access-failure-plan",
+    "gym-crm-selection",
+    "gym-contract-review"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "checklista-dostawcy-automatyzacji-silowni",
+      "title": "Checklista dostawcy automatyzacji dla siłowni",
+      "meta": "Porównaj zakres, integracje, wsparcie, odbiór i warunki zmiany dostawcy automatyzacji klubu.",
+      "dek": "Dostawcę łatwiej porównać, kiedy otrzymuje te same scenariusze i musi wskazać, które funkcje są dostępne teraz. Demonstracja produktu powinna odpowiadać na pytania operatora, a nie zastępować opis zakresu.",
+      "category": "Technologia i procesy",
+      "excerpt": "Porównaj zakres, integracje, wsparcie, odbiór i warunki zmiany dostawcy automatyzacji klubu.",
+      "read_minutes": 2,
+      "intro": "Dostawcę łatwiej porównać, kiedy otrzymuje te same scenariusze i musi wskazać, które funkcje są dostępne teraz. Demonstracja produktu powinna odpowiadać na pytania operatora, a nie zastępować opis zakresu.",
+      "notice": "Materiał edukacyjny do przygotowania pytań i procedur. Zakres obowiązków oraz rozwiązania dla obiektu i kraju wymagają właściwej oceny specjalistycznej. Nie opisuje wdrożonych funkcji ani potwierdzonych wyników Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Przygotuj wspólną kartę wymagań",
+          "paragraphs": [
+            "Zapisz proces, oczekiwany efekt, użytkownika i priorytet. Oddziel wymaganie konieczne od preferencji i pomysłu na później. Dla każdej odpowiedzi poproś o oznaczenie: standard, płatny dodatek, integracja zewnętrzna albo plan rozwoju. Funkcja na mapie rozwoju nie powinna bezwarunkowo spełniać wymagania otwarcia."
+          ]
+        },
+        {
+          "heading": "Sprawdź granice integracji",
+          "paragraphs": [
+            "Poproś o pokazanie aktywacji członkostwa, zmiany statusu, płatności i cofnięcia dostępu na danych testowych. Zapisz, który system jest źródłem prawdy oraz kto obsługuje błędy synchronizacji. Ustal odpowiedzialność między dostawcami; sformułowanie „mamy API” nie określa zakresu gotowego połączenia ani kosztu jego utrzymania."
+          ]
+        },
+        {
+          "heading": "Porównaj wsparcie i pełny koszt",
+          "paragraphs": [
+            "Zestaw wdrożenie, sprzęt, licencje, limity, integracje, szkolenie, wsparcie i eksport. Potwierdź godziny oraz rozróżnienie między przyjęciem zgłoszenia a rozwiązaniem. Poproś o procedurę zmian i zgłaszania przerw. Uwzględnij koszty pracy operatora, który będzie wyjaśniał wyjątki."
+          ]
+        },
+        {
+          "heading": "Uzgodnij odbiór i zakończenie",
+          "paragraphs": [
+            "Przed decyzją określ scenariusze odbioru, dowody, usterki blokujące i osobę akceptującą. Poproś o przykładowy eksport oraz plan przekazania danych i konfiguracji po zakończeniu współpracy. Wynik porównania przenieś do przeglądu umowy. Karta wymagań nie zastępuje potwierdzonych zobowiązań dostawcy."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Odpowiedzi rozróżniają dostępność i plan rozwoju.",
+        "Integracje mają wskazanych właścicieli.",
+        "Koszt obejmuje wdrożenie, utrzymanie i wyjście."
+      ],
+      "faq": [
+        [
+          "Czy prezentacja dowodzi gotowości integracji?",
+          "Nie. Potrzebne są uzgodniony zakres, testy, odpowiedzialność i warunki utrzymania."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-automation-vendor-checklist",
+      "title": "Gym automation suppliers: a comparison checklist",
+      "meta": "Compare scope, integrations, support, acceptance and supplier-exit arrangements.",
+      "dek": "Comparison works best when suppliers receive identical scenarios and distinguish available functions from future plans. A demonstration should answer operational questions rather than replace a scope statement.",
+      "category": "Technology and processes",
+      "excerpt": "Compare scope, integrations, support, acceptance and supplier-exit arrangements.",
+      "read_minutes": 2,
+      "intro": "Comparison works best when suppliers receive identical scenarios and distinguish available functions from future plans. A demonstration should answer operational questions rather than replace a scope statement.",
+      "notice": "Educational guidance for preparing questions and procedures. Site-specific and national obligations and solutions need appropriate professional review. It does not describe deployed features or confirmed Oaklane Gym results.",
+      "sections": [
+        {
+          "heading": "Use a shared requirements card",
+          "paragraphs": [
+            "Record process, expected outcome, user and priority. Separate essentials, preferences and later ideas. Ask whether each response is standard functionality, a paid add-on, external integration or roadmap item. Future functionality should not unconditionally satisfy an opening requirement."
+          ]
+        },
+        {
+          "heading": "Examine integration boundaries",
+          "paragraphs": [
+            "Demonstrate activation, status changes, payment and access revocation using test data. Identify the authoritative system and owner of synchronisation errors. Allocate responsibility between suppliers. Having an API does not define a finished integration or its maintenance cost."
+          ]
+        },
+        {
+          "heading": "Compare support and total costs",
+          "paragraphs": [
+            "Include deployment, hardware, licences, limits, integrations, training, support and export. Confirm coverage and the difference between acknowledging and resolving a case. Request change and outage notification arrangements. Budget operator effort spent resolving exceptions."
+          ]
+        },
+        {
+          "heading": "Agree acceptance and exit",
+          "paragraphs": [
+            "Define test scenarios, evidence, blocking defects and acceptance ownership. Request a sample export and handover plan for data and configuration at termination. Transfer comparison results into contract review. A requirements card alone creates no confirmed supplier commitment."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Answers separate availability from roadmap.",
+        "Integration responsibilities are explicit.",
+        "Costs include deployment, upkeep and exit."
+      ],
+      "faq": [
+        [
+          "Does a demo prove an integration is ready?",
+          "No. Agree scope, tests, ownership and maintenance terms."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "checkliste-automatisierungsanbieter-fitnessstudio",
+      "title": "Automatisierungsanbieter fürs Studio vergleichen",
+      "meta": "Umfang, Schnittstellen, Unterstützung, Abnahme und Anbieterwechsel prüfen.",
+      "dek": "Ein Vergleich braucht gleiche Szenarien und eine Trennung verfügbarer Funktionen von Plänen. Eine Vorführung beantwortet Betriebsfragen, ersetzt aber keine Leistungsbeschreibung.",
+      "category": "Technik und Abläufe",
+      "excerpt": "Umfang, Schnittstellen, Unterstützung, Abnahme und Anbieterwechsel prüfen.",
+      "read_minutes": 2,
+      "intro": "Ein Vergleich braucht gleiche Szenarien und eine Trennung verfügbarer Funktionen von Plänen. Eine Vorführung beantwortet Betriebsfragen, ersetzt aber keine Leistungsbeschreibung.",
+      "notice": "Information zur Vorbereitung von Fragen und Abläufen. Pflichten und Lösungen für Standort und Land erfordern die passende Fachprüfung. Keine Aussage über implementierte Funktionen oder bestätigte Ergebnisse von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Gemeinsame Anforderungskarte nutzen",
+          "paragraphs": [
+            "Notieren Sie Prozess, Ergebnis, Nutzer und Priorität. Trennen Sie Muss, Wunsch und spätere Idee. Antworten unterscheiden Standard, Zusatzmodul, Fremdintegration und Entwicklungsplan. Geplante Funktionen erfüllen eine Eröffnungsanforderung nicht vorbehaltlos."
+          ]
+        },
+        {
+          "heading": "Schnittstellengrenzen prüfen",
+          "paragraphs": [
+            "Lassen Sie Aktivierung, Statuswechsel, Zahlung und Zutrittsentzug mit Testdaten zeigen. Bestimmen Sie führendes System und Zuständige für Synchronisationsfehler. Regeln Sie Verantwortung zwischen Anbietern. Eine API beschreibt weder fertige Verbindung noch Wartungskosten."
+          ]
+        },
+        {
+          "heading": "Betreuung und Gesamtkosten vergleichen",
+          "paragraphs": [
+            "Erfassen Sie Einführung, Geräte, Lizenzen, Grenzen, Schnittstellen, Schulung, Hilfe und Export. Bestätigen Sie Zeiten und Unterschied zwischen Annahme und Lösung. Fragen Sie nach Änderungs- und Ausfallmeldungen. Planen Sie Betreiberaufwand für Ausnahmen ein."
+          ]
+        },
+        {
+          "heading": "Abnahme und Wechsel vereinbaren",
+          "paragraphs": [
+            "Definieren Sie Szenarien, Nachweise, blockierende Mängel und Abnahmezuständigkeit. Fordern Sie Beispiel-Export und Übergabe von Daten und Konfiguration bei Vertragsende. Übertragen Sie Ergebnisse in die Vertragsprüfung. Anforderungen allein sind keine bestätigte Zusage."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Verfügbarkeit und Entwicklungsplan sind getrennt.",
+        "Schnittstellen haben Zuständige.",
+        "Kosten erfassen Einführung, Betrieb und Wechsel."
+      ],
+      "faq": [
+        [
+          "Beweist die Vorführung eine fertige Integration?",
+          "Nein. Umfang, Tests, Verantwortung und Wartung sind zu vereinbaren."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "checklist-fournisseur-automatisation-fitness",
+      "title": "Comparer les fournisseurs d’automatisation fitness",
+      "meta": "Examiner périmètre, intégrations, assistance, réception et changement de fournisseur.",
+      "dek": "La comparaison exige des scénarios identiques et la distinction entre fonctions disponibles et projets. Une démonstration répond aux questions d’exploitation sans remplacer le périmètre écrit.",
+      "category": "Technologie et processus",
+      "excerpt": "Examiner périmètre, intégrations, assistance, réception et changement de fournisseur.",
+      "read_minutes": 2,
+      "intro": "La comparaison exige des scénarios identiques et la distinction entre fonctions disponibles et projets. Une démonstration répond aux questions d’exploitation sans remplacer le périmètre écrit.",
+      "notice": "Guide pédagogique pour préparer questions et procédures. Obligations et solutions propres au site et au pays nécessitent un examen compétent. Il ne décrit ni fonctions déployées ni résultats confirmés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Utiliser une fiche commune",
+          "paragraphs": [
+            "Notez processus, résultat, utilisateur et priorité. Séparez indispensable, préférence et idée future. Faites distinguer standard, option payante, intégration externe et feuille de route. Une fonction future ne satisfait pas sans réserve un besoin d’ouverture."
+          ]
+        },
+        {
+          "heading": "Examiner les limites d’intégration",
+          "paragraphs": [
+            "Faites démontrer activation, changement de statut, paiement et retrait d’accès avec des données d’essai. Identifiez système de référence et responsable des erreurs. Répartissez les rôles entre fournisseurs. Une API ne définit ni connexion prête ni maintenance."
+          ]
+        },
+        {
+          "heading": "Comparer assistance et coût complet",
+          "paragraphs": [
+            "Incluez déploiement, matériel, licences, limites, intégrations, formation, assistance et export. Confirmez horaires et distinction entre prise en compte et résolution. Demandez information des changements et pannes. Budgétez l’effort d’exploitation consacré aux exceptions."
+          ]
+        },
+        {
+          "heading": "Convenir de réception et sortie",
+          "paragraphs": [
+            "Fixez scénarios, preuves, anomalies bloquantes et responsable de réception. Demandez exemple d’export et transmission des données et réglages en fin de contrat. Reportez les résultats dans l’examen contractuel. La fiche seule ne vaut pas engagement confirmé."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Disponibilité et projets sont distingués.",
+        "Les intégrations ont des responsables.",
+        "Le coût inclut déploiement, entretien et sortie."
+      ],
+      "faq": [
+        [
+          "Une démonstration prouve-t-elle l’intégration ?",
+          "Non. Il faut convenir du périmètre, des tests, des responsabilités et de la maintenance."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "cheklist-postachalnyka-avtomatyzatsii-sportzalu",
+      "title": "Чекліст постачальника автоматизації спортзалу",
+      "meta": "Порівняйте обсяг, інтеграції, підтримку, приймання та зміну постачальника.",
+      "dek": "Порівняння потребує однакових сценаріїв і розмежування готових функцій та планів. Демонстрація відповідає на операційні питання, але не замінює опису обсягу.",
+      "category": "Технології та процеси",
+      "excerpt": "Порівняйте обсяг, інтеграції, підтримку, приймання та зміну постачальника.",
+      "read_minutes": 2,
+      "intro": "Порівняння потребує однакових сценаріїв і розмежування готових функцій та планів. Демонстрація відповідає на операційні питання, але не замінює опису обсягу.",
+      "notice": "Освітній матеріал для підготовки питань і процедур. Обов’язки та рішення для об’єкта й країни потребують належної фахової оцінки. Не описує впроваджених функцій або підтверджених результатів Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Підготуйте спільну картку вимог",
+          "paragraphs": [
+            "Запишіть процес, результат, користувача й пріоритет. Розділіть необхідне, бажане та майбутні ідеї. Нехай відповідь позначає стандарт, платний модуль, зовнішню інтеграцію чи план. Майбутня функція не задовольняє безумовно вимогу відкриття."
+          ]
+        },
+        {
+          "heading": "Перевірте межі інтеграцій",
+          "paragraphs": [
+            "Покажіть активацію, статуси, платіж і скасування доступу на тестових даних. Визначте головну систему й відповідального за помилки синхронізації. Розділіть обов’язки постачальників. Наявність API не визначає готового зв’язку чи його підтримки."
+          ]
+        },
+        {
+          "heading": "Порівняйте підтримку й повну ціну",
+          "paragraphs": [
+            "Врахуйте впровадження, обладнання, ліцензії, ліміти, інтеграції, навчання, підтримку й експорт. Розрізняйте прийняття та розв’язання заявки. Попросіть порядок змін і повідомлень про збої. Врахуйте працю оператора з винятками."
+          ]
+        },
+        {
+          "heading": "Погодьте приймання й завершення",
+          "paragraphs": [
+            "Визначте сценарії, докази, блокувальні дефекти й відповідального. Попросіть приклад експорту та передачу даних і налаштувань після завершення. Перенесіть висновки до перевірки договору. Картка вимог сама не є підтвердженим зобов’язанням."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Відповіді розрізняють готовність і плани.",
+        "Інтеграції мають відповідальних.",
+        "Ціна охоплює впровадження, роботу й вихід."
+      ],
+      "faq": [
+        [
+          "Чи доводить демонстрація готовність інтеграції?",
+          "Ні. Потрібні погоджені обсяг, тести, відповідальність і підтримка."
+        ]
+      ]
+    }
+  }
+}

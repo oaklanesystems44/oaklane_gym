@@ -1,0 +1,269 @@
+{
+  "id": "24-7-gym-security",
+  "publication_date": "2027-03-02",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-access-control",
+    "24-7-gym-staffing",
+    "unattended-gym-cleaning"
+  ],
+  "sources": [
+    {
+      "name": "EU-OSHA OiRA: risk assessment at work — occupational context; local requirements need separate review",
+      "url": "https://oira.osha.europa.eu/en/how-carry-out-risk-assessment-"
+    },
+    {
+      "name": "EU-OSHA OiRA: roles and responsibilities in occupational risk assessment",
+      "url": "https://oira.osha.europa.eu/en/roles-and-responsibilities"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "bezpieczenstwo-silowni-24-7",
+      "title": "Bezpieczeństwo w siłowni 24/7: role, procedury i testy",
+      "meta": "Jak przygotować podział odpowiedzialności, rejestr zagrożeń i ćwiczenia procedur przed otwarciem klubu 24/7.",
+      "dek": "Dostęp do klubu przez całą dobę wymaga planu, który łączy lokal, ludzi i obsługę zdarzeń. Lista urządzeń nie pokazuje jeszcze, kto odbierze zgłoszenie i podejmie decyzję.",
+      "category": "Operacje 24/7",
+      "excerpt": "Jak przygotować podział odpowiedzialności, rejestr zagrożeń i ćwiczenia procedur przed otwarciem klubu 24/7.",
+      "read_minutes": 2,
+      "intro": "Dostęp do klubu przez całą dobę wymaga planu, który łączy lokal, ludzi i obsługę zdarzeń. Lista urządzeń nie pokazuje jeszcze, kto odbierze zgłoszenie i podejmie decyzję.",
+      "notice": "Materiał edukacyjny do przygotowania pytań i procedur. Zakres obowiązków oraz rozwiązania dla obiektu i kraju wymagają właściwej oceny specjalistycznej. Nie opisuje wdrożonych funkcji ani potwierdzonych wyników Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Opisz scenariusze i osoby narażone",
+          "paragraphs": [
+            "Przejdź przez wejście, trening, szatnie, sprzątanie i prace serwisowe. Zapisz możliwe zagrożenia dla członków, zespołu i wykonawców oraz istniejące środki kontroli. Uwzględnij godziny bez stałej obecności obsługi. Ocenę obiektu i dobór środków powierz osobom mającym właściwe kompetencje; plan ogólny nie zastępuje oceny lokalnej."
+          ]
+        },
+        {
+          "heading": "Przypisz decyzje i zastępstwa",
+          "paragraphs": [
+            "Dla każdego scenariusza wskaż osobę przyjmującą zgłoszenie, decydenta i zastępstwo. Oddziel pomoc członkowi od interwencji technicznej i sytuacji nagłej. Zapisz godziny dostępności oraz sposób eskalacji przy braku odpowiedzi. Samo wysłanie alertu nie jest dowodem, że sprawę przejęła osoba uprawniona do działania."
+          ]
+        },
+        {
+          "heading": "Sprawdź procedury bez narażania ludzi",
+          "paragraphs": [
+            "Przeprowadź ćwiczenie przy stole: utrata łączności, niedostępny dyżurny, zgłoszenie zagrożenia i konieczność wyłączenia części obiektu. Nie wywołuj rzeczywistej awarii zabezpieczeń. Zapisz oczekiwane działania, kanał komunikacji i niewyjaśnione zależności. Zasady ewakuacji oraz sytuacji nagłych uzgodnij oddzielnie z właściwymi specjalistami."
+          ]
+        },
+        {
+          "heading": "Zamykaj działania i wracaj do oceny",
+          "paragraphs": [
+            "Po ćwiczeniu przydziel poprawki z terminem i dowodem wykonania. Zaplanuj przegląd po zmianie lokalu, wyposażenia, dostawcy lub godzin obsługi. Prowadź krótki rejestr zdarzeń i działań korygujących, z dostępem odpowiednim do danych. Plan bezpieczeństwa nie potwierdza jeszcze gotowości konkretnego klubu do otwarcia."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Scenariusze obejmują członków, zespół i wykonawców.",
+        "Każda decyzja ma właściciela oraz zastępstwo.",
+        "Ćwiczenia mają zapisane wyniki i poprawki."
+      ],
+      "faq": [
+        [
+          "Czy monitoring zastępuje plan reakcji?",
+          "Nie. Trzeba określić, kto reaguje, w jakich godzinach i z jakim zakresem uprawnień."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "24-7-gym-safety-roles-and-tests",
+      "title": "24/7 gym safety: roles, procedures and exercises",
+      "meta": "Map responsibilities, hazards and procedure exercises before opening a round-the-clock gym.",
+      "dek": "Round-the-clock access needs a plan connecting the premises, people and incident handling. An equipment list does not establish who receives a report or makes the next decision.",
+      "category": "24/7 operations",
+      "excerpt": "Map responsibilities, hazards and procedure exercises before opening a round-the-clock gym.",
+      "read_minutes": 2,
+      "intro": "Round-the-clock access needs a plan connecting the premises, people and incident handling. An equipment list does not establish who receives a report or makes the next decision.",
+      "notice": "Educational guidance for preparing questions and procedures. Site-specific and national obligations and solutions need appropriate professional review. It does not describe deployed features or confirmed Oaklane Gym results.",
+      "sections": [
+        {
+          "heading": "Map scenarios and people exposed",
+          "paragraphs": [
+            "Walk through entry, training, changing areas, cleaning and maintenance. Record potential hazards affecting members, staff and contractors, along with existing controls. Include periods without continuous staffing. Use competent professionals for site assessment and control selection; a general plan cannot replace local assessment."
+          ]
+        },
+        {
+          "heading": "Assign decisions and backup cover",
+          "paragraphs": [
+            "For each scenario name the report recipient, decision-maker and backup. Distinguish member support, technical intervention and emergencies. Record coverage hours and escalation when no one answers. Sending an alert alone does not demonstrate that an authorised person has accepted responsibility."
+          ]
+        },
+        {
+          "heading": "Exercise procedures without creating danger",
+          "paragraphs": [
+            "Use a tabletop exercise covering lost connectivity, an unavailable duty contact, a reported hazard and a proposed area closure. Do not create real safety-system failures. Record expected actions, communication routes and unresolved dependencies. Agree emergency and evacuation arrangements separately with competent specialists."
+          ]
+        },
+        {
+          "heading": "Close actions and review changes",
+          "paragraphs": [
+            "Assign corrective actions, deadlines and completion evidence. Review after changes to premises, equipment, suppliers or coverage. Keep an appropriately restricted incident and action log. A safety plan alone does not establish that a specific gym is ready to open."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Scenarios cover members, staff and contractors.",
+        "Decisions have owners and backups.",
+        "Exercises produce documented corrective actions."
+      ],
+      "faq": [
+        [
+          "Does monitoring replace a response plan?",
+          "No. Define who responds, when they are available and what they are authorised to do."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "sicherheit-fitnessstudio-24-7-rollen-tests",
+      "title": "Sicherheit im 24/7-Studio: Rollen, Abläufe und Übungen",
+      "meta": "Zuständigkeiten, Gefährdungen und Verfahrensübungen vor der Studioeröffnung ordnen.",
+      "dek": "Dauerhafter Zugang braucht einen Plan für Gebäude, Menschen und Vorfälle. Eine Geräteliste zeigt noch nicht, wer Meldungen annimmt und Entscheidungen trifft.",
+      "category": "24/7-Betrieb",
+      "excerpt": "Zuständigkeiten, Gefährdungen und Verfahrensübungen vor der Studioeröffnung ordnen.",
+      "read_minutes": 2,
+      "intro": "Dauerhafter Zugang braucht einen Plan für Gebäude, Menschen und Vorfälle. Eine Geräteliste zeigt noch nicht, wer Meldungen annimmt und Entscheidungen trifft.",
+      "notice": "Information zur Vorbereitung von Fragen und Abläufen. Pflichten und Lösungen für Standort und Land erfordern die passende Fachprüfung. Keine Aussage über implementierte Funktionen oder bestätigte Ergebnisse von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Szenarien und Betroffene erfassen",
+          "paragraphs": [
+            "Gehen Sie Zutritt, Training, Umkleiden, Reinigung und Wartung durch. Dokumentieren Sie mögliche Gefährdungen für Mitglieder, Beschäftigte und Auftragnehmer sowie vorhandene Maßnahmen. Berücksichtigen Sie Zeiten ohne ständige Besetzung. Fachkundige Personen beurteilen Standort und Maßnahmen; ein allgemeiner Plan ersetzt keine örtliche Prüfung."
+          ]
+        },
+        {
+          "heading": "Entscheidungen und Vertretung festlegen",
+          "paragraphs": [
+            "Benennen Sie je Szenario Meldungsempfänger, Entscheidungsbefugte und Vertretung. Trennen Sie Mitgliederhilfe, technischen Einsatz und Notfall. Notieren Sie Verfügbarkeit und Eskalation bei ausbleibender Antwort. Ein versandter Alarm belegt noch keine Übernahme durch eine befugte Person."
+          ]
+        },
+        {
+          "heading": "Abläufe gefahrlos üben",
+          "paragraphs": [
+            "Besprechen Sie Verbindungsausfall, unerreichbare Bereitschaft, Gefahrenmeldung und mögliche Bereichssperrung als Planspiel. Lösen Sie keine echten Ausfälle von Schutzeinrichtungen aus. Halten Sie Schritte, Kommunikation und offene Abhängigkeiten fest. Notfall- und Evakuierungsverfahren stimmen Sie gesondert mit Fachleuten ab."
+          ]
+        },
+        {
+          "heading": "Maßnahmen abschließen und prüfen",
+          "paragraphs": [
+            "Vergeben Sie Korrekturen mit Termin und Nachweis. Überprüfen Sie den Plan bei Änderungen an Räumen, Geräten, Anbietern oder Besetzung. Führen Sie ein angemessen zugriffsbeschränktes Vorfallsprotokoll. Ein Sicherheitsplan bestätigt allein keine Eröffnungsbereitschaft."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Szenarien erfassen alle betroffenen Gruppen.",
+        "Entscheidungen haben Zuständige und Vertretung.",
+        "Übungen führen zu dokumentierten Korrekturen."
+      ],
+      "faq": [
+        [
+          "Ersetzt Überwachung einen Reaktionsplan?",
+          "Nein. Zuständigkeit, Verfügbarkeit und Entscheidungsbefugnisse müssen feststehen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "securite-salle-sport-24-7-procedures",
+      "title": "Sécurité d’un club 24 h/24 : rôles et exercices",
+      "meta": "Préparer responsabilités, situations à risque et exercices avant l’ouverture du club.",
+      "dek": "L’accès permanent demande un plan reliant locaux, personnes et traitement des incidents. Une liste d’équipements ne désigne ni destinataire d’un signalement ni décideur.",
+      "category": "Exploitation 24 h/24",
+      "excerpt": "Préparer responsabilités, situations à risque et exercices avant l’ouverture du club.",
+      "read_minutes": 2,
+      "intro": "L’accès permanent demande un plan reliant locaux, personnes et traitement des incidents. Une liste d’équipements ne désigne ni destinataire d’un signalement ni décideur.",
+      "notice": "Guide pédagogique pour préparer questions et procédures. Obligations et solutions propres au site et au pays nécessitent un examen compétent. Il ne décrit ni fonctions déployées ni résultats confirmés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Recenser situations et personnes exposées",
+          "paragraphs": [
+            "Parcourez entrée, entraînement, vestiaires, nettoyage et maintenance. Notez dangers possibles pour adhérents, salariés et prestataires, ainsi que mesures existantes. Incluez les heures sans présence continue. Confiez l’évaluation du site et le choix des mesures à des personnes compétentes ; un plan général ne remplace pas l’examen local."
+          ]
+        },
+        {
+          "heading": "Attribuer décisions et remplacements",
+          "paragraphs": [
+            "Désignez pour chaque situation réceptionnaire, décideur et remplaçant. Distinguez assistance, intervention technique et urgence. Précisez horaires et escalade en l’absence de réponse. Envoyer une alerte ne prouve pas sa prise en charge par une personne habilitée."
+          ]
+        },
+        {
+          "heading": "Répéter sans créer de danger",
+          "paragraphs": [
+            "Simulez sur table coupure réseau, astreinte injoignable, danger signalé et fermeture éventuelle d’une zone. Ne provoquez pas de panne réelle des protections. Consignez actions attendues, communication et dépendances ouvertes. Faites examiner séparément urgence et évacuation par les spécialistes compétents."
+          ]
+        },
+        {
+          "heading": "Clore les actions puis réexaminer",
+          "paragraphs": [
+            "Attribuez corrections, échéances et preuves. Revoyez le plan après changement de locaux, d’équipements, de prestataires ou de couverture. Restreignez correctement l’accès au registre d’incidents. Le plan ne prouve pas à lui seul qu’un club précis est prêt à ouvrir."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Les scénarios couvrent tous les publics exposés.",
+        "Chaque décision a un responsable et un remplaçant.",
+        "Les exercices produisent des corrections documentées."
+      ],
+      "faq": [
+        [
+          "La surveillance remplace-t-elle un plan de réaction ?",
+          "Non. Il faut définir intervenant, disponibilité et pouvoir de décision."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "bezpeka-sportzalu-24-7-roli-protsedury",
+      "title": "Безпека спортзалу 24/7: ролі, процедури й перевірки",
+      "meta": "Як підготувати відповідальних, перелік ризиків і тренування процедур перед відкриттям.",
+      "dek": "Цілодобовий доступ потребує плану, який поєднує приміщення, людей і реагування. Перелік обладнання ще не визначає, хто прийме повідомлення й ухвалить рішення.",
+      "category": "Робота 24/7",
+      "excerpt": "Як підготувати відповідальних, перелік ризиків і тренування процедур перед відкриттям.",
+      "read_minutes": 2,
+      "intro": "Цілодобовий доступ потребує плану, який поєднує приміщення, людей і реагування. Перелік обладнання ще не визначає, хто прийме повідомлення й ухвалить рішення.",
+      "notice": "Освітній матеріал для підготовки питань і процедур. Обов’язки та рішення для об’єкта й країни потребують належної фахової оцінки. Не описує впроваджених функцій або підтверджених результатів Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Опишіть сценарії та людей під ризиком",
+          "paragraphs": [
+            "Пройдіть вхід, тренування, роздягальні, прибирання й сервіс. Зафіксуйте можливі небезпеки для учасників, команди й підрядників та наявні заходи. Врахуйте години без постійного персоналу. Оцінку об’єкта й вибір заходів доручіть компетентним фахівцям; загальний план не замінює місцевої оцінки."
+          ]
+        },
+        {
+          "heading": "Призначте рішення й заміну",
+          "paragraphs": [
+            "Для кожного сценарію вкажіть отримувача звернення, уповноваженого на рішення та заміну. Розділіть підтримку, технічне втручання й надзвичайну ситуацію. Запишіть години та ескалацію за відсутності відповіді. Надісланий сигнал не доводить прийняття відповідальності уповноваженою особою."
+          ]
+        },
+        {
+          "heading": "Тренуйте процедури без небезпеки",
+          "paragraphs": [
+            "Проведіть настільне обговорення втрати зв’язку, недоступного чергового, повідомлення про загрозу та можливого закриття зони. Не створюйте справжніх збоїв захисту. Запишіть дії, комунікацію й відкриті залежності. Евакуацію та надзвичайні процедури окремо погодьте з фахівцями."
+          ]
+        },
+        {
+          "heading": "Закривайте дії та переглядайте план",
+          "paragraphs": [
+            "Призначте виправлення зі строками й доказами. Переглядайте план після змін приміщення, обладнання, постачальника або чергувань. Обмежте доступ до журналу подій відповідно до даних. План сам по собі не підтверджує готовності конкретного клубу."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Сценарії охоплюють усі групи людей.",
+        "Рішення мають відповідального й заміну.",
+        "Тренування завершуються зафіксованими виправленнями."
+      ],
+      "faq": [
+        [
+          "Чи замінює спостереження план реагування?",
+          "Ні. Потрібно визначити відповідального, години доступності та повноваження."
+        ]
+      ]
+    }
+  }
+}

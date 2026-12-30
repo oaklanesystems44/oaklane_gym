@@ -1,0 +1,260 @@
+{
+  "id": "gym-access-failure-plan",
+  "publication_date": "2027-03-09",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-access-control",
+    "24-7-gym-security",
+    "gym-automation-vendor-checklist"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "awaria-dostepu-silownia-plan-reakcji",
+      "title": "Awaria dostępu do siłowni: jak przygotować plan reakcji",
+      "meta": "Rozpisz kontakt, odpowiedzialność, komunikację i przywrócenie usługi przy problemach z wejściem do klubu.",
+      "dek": "Plan awarii powinien dać członkowi jasny następny krok, a obsłudze informacje potrzebne do przekazania sprawy. Nie powinien opierać się na udostępnianiu wspólnych kodów ani wyłączaniu zabezpieczeń.",
+      "category": "Operacje 24/7",
+      "excerpt": "Rozpisz kontakt, odpowiedzialność, komunikację i przywrócenie usługi przy problemach z wejściem do klubu.",
+      "read_minutes": 2,
+      "intro": "Plan awarii powinien dać członkowi jasny następny krok, a obsłudze informacje potrzebne do przekazania sprawy. Nie powinien opierać się na udostępnianiu wspólnych kodów ani wyłączaniu zabezpieczeń.",
+      "notice": "Materiał edukacyjny do przygotowania pytań i procedur. Zakres obowiązków oraz rozwiązania dla obiektu i kraju wymagają właściwej oceny specjalistycznej. Nie opisuje wdrożonych funkcji ani potwierdzonych wyników Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Rozróżnij rodzaje zgłoszeń",
+          "paragraphs": [
+            "Osobno opisz problem pojedynczego członka, awarię czytnika, brak łączności i szerszą niedostępność usługi. Zbierz czas, lokalizację, widoczny komunikat i skalę problemu. Nie proś o hasło, pełne dane płatnicze ani zdjęcia dokumentów w zwykłym zgłoszeniu. Weryfikację tożsamości uzgodnij w zatwierdzonej procedurze."
+          ]
+        },
+        {
+          "heading": "Ustal kontakt i przejęcie sprawy",
+          "paragraphs": [
+            "Wskaż kanał dostępny również bez zalogowania do aplikacji, dyżurnego i zastępstwo. Opisz, kiedy sprawa trafia do dostawcy i kto informuje członka. Odróżnij zgłoszenie problemu wejścia od sytuacji zagrożenia życia lub zdrowia, dla której obowiązuje osobna procedura lokalna."
+          ]
+        },
+        {
+          "heading": "Uzgodnij działanie w czasie przerwy",
+          "paragraphs": [
+            "Z dostawcą i operatorem określ dopuszczalne opcje, warunki ich użycia oraz osobę zatwierdzającą. Nie traktuj trybu offline jako funkcji gwarantowanej w każdej ofercie. Brak wejścia nie może być podstawą do samodzielnej zmiany zasad wyjścia awaryjnego. Nie publikuj szczegółów pozwalających obejść kontrolę."
+          ]
+        },
+        {
+          "heading": "Potwierdź przywrócenie i zamknij zgłoszenie",
+          "paragraphs": [
+            "Uprawniona osoba sprawdza uzgodniony scenariusz, stan integracji i komunikat dla członków. Zapisz czas przywrócenia, pozostałe ograniczenia i osobę akceptującą. Porównaj przebieg z warunkami wsparcia dostawcy, przydziel poprawki i aktualizuj plan. Samo zniknięcie alertu nie jest potwierdzeniem rozwiązania."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Istnieje kanał pomocy poza aplikacją.",
+        "Zgłoszenie ma właściciela i zastępstwo.",
+        "Przywrócenie usługi wymaga sprawdzenia."
+      ],
+      "faq": [
+        [
+          "Czy plan awarii ma zawierać uniwersalny kod wejścia?",
+          "Nie. Dostęp awaryjny wymaga zatwierdzonych zasad; wspólne kody mogą osłabiać kontrolę i rozliczalność."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-access-outage-response-plan",
+      "title": "Gym access outages: prepare a response plan",
+      "meta": "Define support, ownership, member updates and service restoration for entry problems.",
+      "dek": "An outage plan gives members a clear next step and staff enough context to route a case. It should not depend on shared entry codes or disabled safeguards.",
+      "category": "24/7 operations",
+      "excerpt": "Define support, ownership, member updates and service restoration for entry problems.",
+      "read_minutes": 2,
+      "intro": "An outage plan gives members a clear next step and staff enough context to route a case. It should not depend on shared entry codes or disabled safeguards.",
+      "notice": "Educational guidance for preparing questions and procedures. Site-specific and national obligations and solutions need appropriate professional review. It does not describe deployed features or confirmed Oaklane Gym results.",
+      "sections": [
+        {
+          "heading": "Distinguish report types",
+          "paragraphs": [
+            "Separate a single-member issue, reader failure, connectivity loss and wider service outage. Collect time, site, displayed message and scope. Do not request passwords, full payment details or identity-document photographs in routine tickets. Agree identity checks in an approved procedure."
+          ]
+        },
+        {
+          "heading": "Assign contact and case ownership",
+          "paragraphs": [
+            "Provide a contact route usable without signing into the app, a duty contact and backup. Define supplier escalation and member updates. Distinguish an entry problem from an immediate threat to life or health, which follows a separate local emergency procedure."
+          ]
+        },
+        {
+          "heading": "Agree interruption arrangements",
+          "paragraphs": [
+            "With supplier and operator, document permitted options, conditions and authorisation. Do not assume offline operation is included in every proposal. Entry failure does not authorise changing emergency-exit arrangements. Keep operational details that could bypass controls out of public instructions."
+          ]
+        },
+        {
+          "heading": "Verify recovery before closing",
+          "paragraphs": [
+            "An authorised person checks the agreed scenario, integration state and member message. Record restoration time, remaining limits and acceptance owner. Review support commitments, assign improvements and update the plan. A cleared alert alone does not demonstrate resolution."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Support is reachable outside the app.",
+        "Each case has an owner and backup.",
+        "Restoration requires verification."
+      ],
+      "faq": [
+        [
+          "Should a plan include a universal entry code?",
+          "No. Contingency access needs approved arrangements; shared codes can undermine control and accountability."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "zutrittsstoerung-fitnessstudio-reaktionsplan",
+      "title": "Zutrittsstörung im Fitnessstudio: Reaktionsplan",
+      "meta": "Kontakt, Zuständigkeit, Mitgliederinformation und Wiederherstellung bei Einlassproblemen planen.",
+      "dek": "Der Plan gibt Mitgliedern einen nächsten Schritt und der Betreuung Angaben zur Weiterleitung. Gemeinsame Zugangscodes oder abgeschaltete Schutzmaßnahmen sind keine Grundlage.",
+      "category": "24/7-Betrieb",
+      "excerpt": "Kontakt, Zuständigkeit, Mitgliederinformation und Wiederherstellung bei Einlassproblemen planen.",
+      "read_minutes": 2,
+      "intro": "Der Plan gibt Mitgliedern einen nächsten Schritt und der Betreuung Angaben zur Weiterleitung. Gemeinsame Zugangscodes oder abgeschaltete Schutzmaßnahmen sind keine Grundlage.",
+      "notice": "Information zur Vorbereitung von Fragen und Abläufen. Pflichten und Lösungen für Standort und Land erfordern die passende Fachprüfung. Keine Aussage über implementierte Funktionen oder bestätigte Ergebnisse von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Meldungen unterscheiden",
+          "paragraphs": [
+            "Trennen Sie Einzelproblem, Leserdefekt, Verbindungs- und Dienstausfall. Erfassen Sie Zeit, Standort, Meldung und Umfang. Fordern Sie im normalen Ticket keine Passwörter, vollständigen Zahlungsdaten oder Ausweisfotos an. Identitätsprüfung gehört in ein freigegebenes Verfahren."
+          ]
+        },
+        {
+          "heading": "Kontakt und Übernahme regeln",
+          "paragraphs": [
+            "Ein Hilfekanal muss ohne App-Anmeldung erreichbar sein. Benennen Sie Bereitschaft und Vertretung, Anbietereskalation und Mitgliederinformation. Unterscheiden Sie Einlassprobleme von unmittelbarer Gefahr für Menschen mit eigenem örtlichem Notfallverfahren."
+          ]
+        },
+        {
+          "heading": "Unterbrechungsbetrieb vereinbaren",
+          "paragraphs": [
+            "Dokumentieren Sie mit Anbieter und Betrieb zulässige Optionen, Bedingungen und Freigabe. Offline-Betrieb ist nicht immer enthalten. Einlassausfall erlaubt keine eigenmächtige Änderung von Notausgängen. Veröffentlichen Sie keine Details zum Umgehen der Kontrolle."
+          ]
+        },
+        {
+          "heading": "Wiederherstellung bestätigen",
+          "paragraphs": [
+            "Befugte prüfen vereinbartes Szenario, Schnittstellenstatus und Kommunikation. Erfassen Sie Zeitpunkt, Grenzen und Abnahme. Prüfen Sie Unterstützungszusagen und vergeben Sie Verbesserungen. Ein verschwundener Alarm allein bestätigt keine Behebung."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Hilfe ist außerhalb der App erreichbar.",
+        "Fälle haben Zuständige und Vertretung.",
+        "Wiederherstellung wird geprüft."
+      ],
+      "faq": [
+        [
+          "Gehört ein allgemeiner Zutrittscode in den Plan?",
+          "Nein. Ersatzverfahren brauchen Freigaben; gemeinsame Codes können Kontrolle und Nachvollziehbarkeit schwächen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "panne-acces-salle-sport-plan-reponse",
+      "title": "Panne d’accès au club : préparer la réponse",
+      "meta": "Définir contact, prise en charge, information et rétablissement lors d’un problème d’entrée.",
+      "dek": "Le plan donne une prochaine étape à l’adhérent et un contexte à l’assistance. Il ne doit pas reposer sur un code partagé ou la désactivation de protections.",
+      "category": "Exploitation 24 h/24",
+      "excerpt": "Définir contact, prise en charge, information et rétablissement lors d’un problème d’entrée.",
+      "read_minutes": 2,
+      "intro": "Le plan donne une prochaine étape à l’adhérent et un contexte à l’assistance. Il ne doit pas reposer sur un code partagé ou la désactivation de protections.",
+      "notice": "Guide pédagogique pour préparer questions et procédures. Obligations et solutions propres au site et au pays nécessitent un examen compétent. Il ne décrit ni fonctions déployées ni résultats confirmés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Distinguer les signalements",
+          "paragraphs": [
+            "Séparez cas individuel, lecteur défaillant, coupure réseau et panne générale. Relevez heure, site, message et périmètre. Ne demandez ni mot de passe, ni données complètes de paiement, ni photo d’identité dans un ticket courant. La vérification d’identité suit une procédure approuvée."
+          ]
+        },
+        {
+          "heading": "Attribuer la prise en charge",
+          "paragraphs": [
+            "Prévoyez un contact accessible sans connexion à l’application, une astreinte et un remplaçant. Définissez escalade fournisseur et information de l’adhérent. Une menace immédiate pour les personnes relève d’une procédure d’urgence locale distincte."
+          ]
+        },
+        {
+          "heading": "Convenir du fonctionnement dégradé",
+          "paragraphs": [
+            "Documentez options permises, conditions et validation avec fournisseur et exploitant. Ne présumez pas un mode hors ligne. Une panne d’entrée n’autorise pas à modifier les sorties de secours. Ne publiez pas de détails permettant de contourner le contrôle."
+          ]
+        },
+        {
+          "heading": "Vérifier le rétablissement",
+          "paragraphs": [
+            "Une personne habilitée contrôle scénario convenu, intégrations et message aux adhérents. Notez heure, limites et acceptation. Examinez engagements de support et corrections. La disparition d’une alerte seule ne prouve pas la résolution."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Le contact existe hors application.",
+        "Le dossier a un responsable et un remplaçant.",
+        "Le rétablissement est contrôlé."
+      ],
+      "faq": [
+        [
+          "Faut-il prévoir un code d’entrée universel ?",
+          "Non. L’accès de secours nécessite des règles approuvées ; un code partagé peut affaiblir contrôle et traçabilité."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "zbii-dostupu-sportzal-plan-reahuvannia",
+      "title": "Збій доступу до клубу: план реагування",
+      "meta": "Визначте контакт, відповідальність, повідомлення учасникам і відновлення входу.",
+      "dek": "План дає учаснику наступний крок, а підтримці — дані для передачі справи. Він не має спиратися на спільні коди або вимкнення захисту.",
+      "category": "Робота 24/7",
+      "excerpt": "Визначте контакт, відповідальність, повідомлення учасникам і відновлення входу.",
+      "read_minutes": 2,
+      "intro": "План дає учаснику наступний крок, а підтримці — дані для передачі справи. Він не має спиратися на спільні коди або вимкнення захисту.",
+      "notice": "Освітній матеріал для підготовки питань і процедур. Обов’язки та рішення для об’єкта й країни потребують належної фахової оцінки. Не описує впроваджених функцій або підтверджених результатів Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Розділіть типи звернень",
+          "paragraphs": [
+            "Окремо опишіть проблему учасника, зчитувача, зв’язку та загальну недоступність. Зберіть час, локацію, повідомлення й масштаб. Не просіть пароль, повні платіжні дані чи фото документів у звичайній заявці. Перевірку особи визначає затверджена процедура."
+          ]
+        },
+        {
+          "heading": "Визначте контакт і прийняття",
+          "paragraphs": [
+            "Передбачте канал без входу до застосунку, чергового й заміну. Опишіть ескалацію постачальнику та повідомлення учаснику. Безпосередня загроза людям має окрему місцеву надзвичайну процедуру."
+          ]
+        },
+        {
+          "heading": "Погодьте дії під час перерви",
+          "paragraphs": [
+            "Із постачальником та оператором запишіть дозволені варіанти, умови й погодження. Не вважайте автономний режим гарантованим. Збій входу не дозволяє самостійно змінювати аварійні виходи. Не публікуйте деталей обходу контролю."
+          ]
+        },
+        {
+          "heading": "Перевірте відновлення",
+          "paragraphs": [
+            "Уповноважена особа перевіряє сценарій, інтеграції й повідомлення. Запишіть час, обмеження та приймання. Порівняйте підтримку з умовами й призначте виправлення. Зникнення сигналу саме по собі не доводить розв’язання."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Допомога доступна поза застосунком.",
+        "Заявка має відповідального й заміну.",
+        "Відновлення перевіряють."
+      ],
+      "faq": [
+        [
+          "Чи потрібен універсальний код входу?",
+          "Ні. Резервний доступ потребує погоджених правил; спільні коди послаблюють контроль і відповідальність."
+        ]
+      ]
+    }
+  }
+}

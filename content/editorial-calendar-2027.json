@@ -240,7 +240,8 @@
       "cluster": "24/7 operations",
       "working_title_pl": "Bezpieczeństwo w siłowni 24/7: role, procedury i testy",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/24-24-7-gym-security.json"
     },
     {
       "sequence": 24,
@@ -249,7 +250,8 @@
       "cluster": "24/7 operations",
       "working_title_pl": "Sprzątanie i kontrole w klubie bez stałej recepcji",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/25-unattended-gym-cleaning.json"
     },
     {
       "sequence": 25,
@@ -258,7 +260,8 @@
       "cluster": "Technology and automation",
       "working_title_pl": "Co zrobić przy awarii dostępu do klubu fitness: plan reakcji",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/26-gym-access-failure-plan.json"
     },
     {
       "sequence": 26,
@@ -267,7 +270,8 @@
       "cluster": "24/7 operations",
       "working_title_pl": "Onboarding członka klubu 24/7: komunikacja, dostęp i wsparcie",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/27-gym-member-onboarding.json"
     },
     {
       "sequence": 27,
@@ -276,7 +280,8 @@
       "cluster": "Technology and automation",
       "working_title_pl": "Checklista dostawcy automatyzacji dla siłowni",
       "intent": "commercial-investigative",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/28-gym-automation-vendor-checklist.json"
     },
     {
       "sequence": 28,
@@ -285,7 +290,8 @@
       "cluster": "Technology and automation",
       "working_title_pl": "Wybór CRM dla klubu fitness: wymagania i integracje",
       "intent": "commercial-investigative",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/29-gym-crm-selection.json"
     },
     {
       "sequence": 29,
@@ -294,7 +300,8 @@
       "cluster": "Technology and automation",
       "working_title_pl": "System płatności dla klubu fitness: pytania o procesy i wyjątki",
       "intent": "commercial-investigative",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/30-gym-payment-systems.json"
     },
     {
       "sequence": 30,
@@ -303,7 +310,8 @@
       "cluster": "Technology and automation",
       "working_title_pl": "Dane członków klubu fitness: mapa procesów przed wdrożeniem",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/31-gym-data-protection.json"
     },
     {
       "sequence": 31,
@@ -312,7 +320,8 @@
       "cluster": "Opening process",
       "working_title_pl": "Jak przygotować listę umów do otwarcia klubu fitness",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/32-gym-contract-review.json"
     },
     {
       "sequence": 32,

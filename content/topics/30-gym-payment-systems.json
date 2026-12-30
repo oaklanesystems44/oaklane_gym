@@ -1,0 +1,265 @@
+{
+  "id": "gym-payment-systems",
+  "publication_date": "2027-03-23",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-member-pricing-model",
+    "gym-cash-flow-model",
+    "gym-crm-selection"
+  ],
+  "sources": [
+    {
+      "name": "PCI Security Standards Council: merchant resources for payment-data security",
+      "url": "https://www.pcisecuritystandards.org/merchants/"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "system-platnosci-klub-fitness",
+      "title": "System płatności dla klubu fitness: procesy i wyjątki",
+      "meta": "Porównaj przyjęcie płatności, rozliczenie, zwroty, błędy i powiązanie ze statusem członkostwa.",
+      "dek": "Wybór płatności nie kończy się na prowizji. Operator potrzebuje uzgodnionego sposobu sprawdzenia, co zapłacono, kiedy środki trafią na rachunek i kto wyjaśni rozbieżność.",
+      "category": "Technologia i procesy",
+      "excerpt": "Porównaj przyjęcie płatności, rozliczenie, zwroty, błędy i powiązanie ze statusem członkostwa.",
+      "read_minutes": 2,
+      "intro": "Wybór płatności nie kończy się na prowizji. Operator potrzebuje uzgodnionego sposobu sprawdzenia, co zapłacono, kiedy środki trafią na rachunek i kto wyjaśni rozbieżność.",
+      "notice": "Materiał edukacyjny do przygotowania pytań i procedur. Zakres obowiązków oraz rozwiązania dla obiektu i kraju wymagają właściwej oceny specjalistycznej. Nie opisuje wdrożonych funkcji ani potwierdzonych wyników Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Rozrysuj drogę płatności",
+          "paragraphs": [
+            "Oddziel zlecenie, potwierdzenie, rozliczenie z dostawcą i wpływ na rachunek. Zapisz identyfikator łączący operację z właściwym członkostwem. Wskaż system będący źródłem statusu finansowego. Komunikat w przeglądarce ani zmiana ekranu aplikacji nie powinny samodzielnie przesądzać o rozliczeniu."
+          ]
+        },
+        {
+          "heading": "Sprawdź wyjątki na danych próbnych",
+          "paragraphs": [
+            "Przetestuj przerwanie procesu, odmowę, opóźnione potwierdzenie, ponowienie i zwrot. Ustal, jak obsługa rozpoznaje próbę od wykonanej operacji i zapobiega podwójnemu rozliczeniu sprawy. Nie opisuj każdej odmowy jako długu ani automatycznie nie zmieniaj dostępu bez uzgodnionej reguły i przeglądu warunków członkostwa."
+          ]
+        },
+        {
+          "heading": "Porównaj rozliczenia i koszt",
+          "paragraphs": [
+            "Poproś o przykładowy raport pokazujący kwotę, opłatę, zwrot i wypłatę. Zestaw prowizję, opłaty stałe, koszty zwrotów, spornych transakcji i integracji. Terminy oraz ewentualne wstrzymanie wypłat przenieś do scenariusza gotówki. Sposób księgowania uzgodnij z księgowym."
+          ]
+        },
+        {
+          "heading": "Ustal granice danych i odpowiedzialności",
+          "paragraphs": [
+            "Z dostawcą określ, gdzie wprowadzane są dane płatnicze i jakie informacje wracają do klubu. Nie proś członków o pełne dane karty w zgłoszeniach. Zakres obowiązków ochrony danych płatniczych potwierdź z dostawcą i właściwym podmiotem rozliczającym; sam wybór zewnętrznego formularza nie rozstrzyga wszystkich obowiązków."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Etapy płatności mają rozróżnione statusy.",
+        "Testy obejmują opóźnienia, ponowienia i zwroty.",
+        "Raport można uzgodnić z wypłatą na rachunek."
+      ],
+      "faq": [
+        [
+          "Czy potwierdzenie zakupu oznacza wpływ na rachunek klubu?",
+          "Nie zawsze. Terminy i stany rozliczenia należy odróżnić oraz potwierdzić w raportach dostawcy."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-payment-systems-processes-exceptions",
+      "title": "Gym payment systems: processes and exceptions",
+      "meta": "Compare payment acceptance, settlement, refunds, errors and membership-state integration.",
+      "dek": "The choice goes beyond transaction fees. Operators need to establish what was paid, when funds arrive and who investigates a discrepancy.",
+      "category": "Technology and processes",
+      "excerpt": "Compare payment acceptance, settlement, refunds, errors and membership-state integration.",
+      "read_minutes": 2,
+      "intro": "The choice goes beyond transaction fees. Operators need to establish what was paid, when funds arrive and who investigates a discrepancy.",
+      "notice": "Educational guidance for preparing questions and procedures. Site-specific and national obligations and solutions need appropriate professional review. It does not describe deployed features or confirmed Oaklane Gym results.",
+      "sections": [
+        {
+          "heading": "Map the payment journey",
+          "paragraphs": [
+            "Separate initiation, confirmation, provider settlement and bank receipt. Record an identifier linking the transaction to the membership. Identify the authoritative financial status. A browser message or app screen alone should not establish settlement."
+          ]
+        },
+        {
+          "heading": "Test exceptions with sample data",
+          "paragraphs": [
+            "Exercise interruption, decline, delayed confirmation, retry and refund. Define how staff distinguish attempts from completed transactions and avoid handling a case twice. Do not equate every decline with debt or automatically change access without agreed rules and reviewed membership terms."
+          ]
+        },
+        {
+          "heading": "Compare reconciliation and cost",
+          "paragraphs": [
+            "Request a sample report showing amounts, fees, refunds and payouts. Compare transaction charges, fixed fees, refund and dispute costs and integration. Put payout timing and possible holds into cash-flow scenarios. Agree accounting treatment with an accountant."
+          ]
+        },
+        {
+          "heading": "Define data and responsibility boundaries",
+          "paragraphs": [
+            "Establish where payment details are entered and what the club receives. Do not request full card details in support tickets. Confirm payment-data responsibilities with the provider and appropriate acquiring party; an external payment form alone does not settle every obligation."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Payment stages have distinct statuses.",
+        "Tests cover delays, retries and refunds.",
+        "Reports reconcile to bank payouts."
+      ],
+      "faq": [
+        [
+          "Does purchase confirmation mean cash reached the club?",
+          "Not necessarily. Distinguish settlement states and dates using provider reports."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "zahlungssystem-fitnessstudio-prozesse",
+      "title": "Zahlungssysteme fürs Studio: Abläufe und Ausnahmen",
+      "meta": "Annahme, Abrechnung, Erstattung, Fehler und Mitgliedsstatus vergleichen.",
+      "dek": "Die Auswahl geht über Gebühren hinaus. Der Betrieb muss Zahlung, Geldeingang und Zuständigkeit bei Abweichungen nachvollziehen können.",
+      "category": "Technik und Abläufe",
+      "excerpt": "Annahme, Abrechnung, Erstattung, Fehler und Mitgliedsstatus vergleichen.",
+      "read_minutes": 2,
+      "intro": "Die Auswahl geht über Gebühren hinaus. Der Betrieb muss Zahlung, Geldeingang und Zuständigkeit bei Abweichungen nachvollziehen können.",
+      "notice": "Information zur Vorbereitung von Fragen und Abläufen. Pflichten und Lösungen für Standort und Land erfordern die passende Fachprüfung. Keine Aussage über implementierte Funktionen oder bestätigte Ergebnisse von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Zahlungsweg abbilden",
+          "paragraphs": [
+            "Trennen Sie Auftrag, Bestätigung, Anbieterabrechnung und Bankeingang. Verknüpfen Sie Vorgang und Mitgliedschaft über eine Kennung. Bestimmen Sie den maßgeblichen Finanzstatus. Eine Browsermeldung allein bestätigt keine Abrechnung."
+          ]
+        },
+        {
+          "heading": "Ausnahmen mit Testdaten prüfen",
+          "paragraphs": [
+            "Prüfen Sie Abbruch, Ablehnung, späte Bestätigung, Wiederholung und Erstattung. Unterscheiden Sie Versuche und ausgeführte Vorgänge gegen Doppelbearbeitung. Nicht jede Ablehnung ist eine Schuld. Zutrittsfolgen brauchen vereinbarte Regeln und geprüfte Vertragsbedingungen."
+          ]
+        },
+        {
+          "heading": "Abgleich und Kosten vergleichen",
+          "paragraphs": [
+            "Fordern Sie einen Bericht mit Beträgen, Gebühren, Erstattungen und Auszahlungen. Erfassen Sie fixe und variable Gebühren, Rückzahlungen, Streitfälle und Integration. Übertragen Sie Termine und mögliche Auszahlungssperren in die Liquidität. Buchung mit der Buchhaltung abstimmen."
+          ]
+        },
+        {
+          "heading": "Daten und Verantwortung abgrenzen",
+          "paragraphs": [
+            "Klären Sie Eingabeort der Zahlungsdaten und Rückmeldungen ans Studio. Fordern Sie keine vollständigen Kartendaten in Tickets an. Bestätigen Sie Verantwortlichkeiten mit Anbieter und zuständigem Zahlungsabwickler; ein externes Formular klärt nicht alle Pflichten."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Zahlungsstufen haben getrennte Status.",
+        "Tests umfassen Verzögerungen und Erstattungen.",
+        "Berichte lassen sich mit Auszahlungen abgleichen."
+      ],
+      "faq": [
+        [
+          "Bedeutet Kaufbestätigung bereits Geldeingang?",
+          "Nicht unbedingt. Status und Termine anhand der Anbieterberichte unterscheiden."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "systeme-paiement-club-fitness",
+      "title": "Paiements d’un club fitness : processus et exceptions",
+      "meta": "Comparer acceptation, règlement, remboursements et lien avec l’adhésion.",
+      "dek": "Le choix dépasse la commission. L’exploitant doit savoir ce qui est payé, quand les fonds arrivent et qui examine une différence.",
+      "category": "Technologie et processus",
+      "excerpt": "Comparer acceptation, règlement, remboursements et lien avec l’adhésion.",
+      "read_minutes": 2,
+      "intro": "Le choix dépasse la commission. L’exploitant doit savoir ce qui est payé, quand les fonds arrivent et qui examine une différence.",
+      "notice": "Guide pédagogique pour préparer questions et procédures. Obligations et solutions propres au site et au pays nécessitent un examen compétent. Il ne décrit ni fonctions déployées ni résultats confirmés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Tracer le parcours du paiement",
+          "paragraphs": [
+            "Séparez initiation, confirmation, règlement fournisseur et réception bancaire. Reliez opération et adhésion par un identifiant. Désignez le statut financier de référence. Un message du navigateur seul ne confirme pas le règlement."
+          ]
+        },
+        {
+          "heading": "Tester les exceptions",
+          "paragraphs": [
+            "Sur données fictives, testez interruption, refus, confirmation tardive, nouvelle tentative et remboursement. Distinguez tentatives et opérations réalisées pour éviter les doubles traitements. Un refus ne prouve pas une dette ; ses conséquences sur l’accès exigent règles convenues et conditions examinées."
+          ]
+        },
+        {
+          "heading": "Comparer rapprochement et coût",
+          "paragraphs": [
+            "Demandez un rapport avec montants, frais, remboursements et versements. Comparez frais fixes, variables, litiges et intégrations. Reportez délais et blocages éventuels des versements dans la trésorerie. Convenez du traitement comptable avec le comptable."
+          ]
+        },
+        {
+          "heading": "Délimiter données et responsabilités",
+          "paragraphs": [
+            "Précisez où sont saisis les moyens de paiement et ce que reçoit le club. Ne réclamez pas de données complètes de carte dans les tickets. Confirmez responsabilités avec prestataire et acquéreur concerné ; un formulaire externe ne règle pas toutes les obligations."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Les étapes ont des statuts distincts.",
+        "Les tests incluent retards et remboursements.",
+        "Les rapports se rapprochent des versements."
+      ],
+      "faq": [
+        [
+          "Confirmation d’achat signifie-t-elle fonds reçus ?",
+          "Pas nécessairement. Distinguez états et dates grâce aux rapports du prestataire."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "systema-platezhiv-fitnes-klubu",
+      "title": "Платежі фітнес-клубу: процеси й винятки",
+      "meta": "Порівняйте прийняття, розрахунок, повернення та зв’язок зі статусом членства.",
+      "dek": "Вибір не завершується комісією. Оператор має розуміти, що сплачено, коли кошти надійдуть і хто з’ясує розбіжність.",
+      "category": "Технології та процеси",
+      "excerpt": "Порівняйте прийняття, розрахунок, повернення та зв’язок зі статусом членства.",
+      "read_minutes": 2,
+      "intro": "Вибір не завершується комісією. Оператор має розуміти, що сплачено, коли кошти надійдуть і хто з’ясує розбіжність.",
+      "notice": "Освітній матеріал для підготовки питань і процедур. Обов’язки та рішення для об’єкта й країни потребують належної фахової оцінки. Не описує впроваджених функцій або підтверджених результатів Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Розпишіть шлях платежу",
+          "paragraphs": [
+            "Розділіть ініціювання, підтвердження, розрахунок постачальника й надходження. Пов’яжіть операцію з членством ідентифікатором. Визначте головний фінансовий статус. Повідомлення браузера саме не підтверджує розрахунку."
+          ]
+        },
+        {
+          "heading": "Протестуйте винятки",
+          "paragraphs": [
+            "На пробних даних перевірте переривання, відмову, запізніле підтвердження, повтор і повернення. Розрізняйте спробу й виконану операцію проти подвійної обробки. Відмова не доводить боргу; вплив на доступ потребує погоджених правил і перевірених умов."
+          ]
+        },
+        {
+          "heading": "Порівняйте звіряння й ціну",
+          "paragraphs": [
+            "Попросіть звіт із сумами, комісіями, поверненнями й виплатами. Порівняйте постійні, змінні витрати, спори та інтеграцію. Перенесіть строки й можливі затримання виплат до потоків. Облік погодьте з бухгалтером."
+          ]
+        },
+        {
+          "heading": "Визначте дані й обов’язки",
+          "paragraphs": [
+            "Уточніть місце введення платіжних даних і відомості клубу. Не просіть повних даних картки в заявках. Підтвердьте обов’язки з постачальником і відповідним еквайром; зовнішня форма не вирішує всіх вимог."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Етапи мають окремі статуси.",
+        "Тести охоплюють затримки й повернення.",
+        "Звіти узгоджуються з виплатами."
+      ],
+      "faq": [
+        [
+          "Чи означає підтвердження покупки надходження коштів?",
+          "Не завжди. Розрізняйте стани й дати за звітами постачальника."
+        ]
+      ]
+    }
+  }
+}

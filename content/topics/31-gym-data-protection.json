@@ -1,0 +1,273 @@
+{
+  "id": "gym-data-protection",
+  "publication_date": "2027-03-26",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-crm-selection",
+    "gym-member-onboarding",
+    "gym-contract-review"
+  ],
+  "sources": [
+    {
+      "name": "EDPB: data protection basics — GDPR context",
+      "url": "https://www.edpb.europa.eu/sme/learn-the-basics/data-protection-basics_en"
+    },
+    {
+      "name": "EDPB: securing personal data — GDPR context",
+      "url": "https://www.edpb.europa.eu/sme/be-compliant/secure-personal-data_en"
+    },
+    {
+      "name": "Your Europe: data protection under GDPR — EU context",
+      "url": "https://europa.eu/youreurope/business/governance-and-sustainability/digital-and-data-compliance/data-protection-gdpr/index_en.htm"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "dane-czlonkow-klubu-fitness-mapa-procesow",
+      "title": "Dane członków klubu fitness: mapa procesów przed wdrożeniem",
+      "meta": "Zmapuj cele, systemy, odbiorców i odpowiedzialność za dane przed uruchomieniem narzędzi klubu.",
+      "dek": "Mapa danych pomaga przygotować konkretne pytania do dostawców i osoby odpowiedzialnej za ochronę danych. Nie jest sama w sobie dokumentacją potwierdzającą zgodność z prawem.",
+      "category": "Technologia i procesy",
+      "excerpt": "Zmapuj cele, systemy, odbiorców i odpowiedzialność za dane przed uruchomieniem narzędzi klubu.",
+      "read_minutes": 2,
+      "intro": "Mapa danych pomaga przygotować konkretne pytania do dostawców i osoby odpowiedzialnej za ochronę danych. Nie jest sama w sobie dokumentacją potwierdzającą zgodność z prawem.",
+      "notice": "Materiał edukacyjny do przygotowania pytań i procedur. Zakres obowiązków oraz rozwiązania dla obiektu i kraju wymagają właściwej oceny specjalistycznej. Nie opisuje wdrożonych funkcji ani potwierdzonych wyników Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Śledź proces, nie tylko formularz",
+          "paragraphs": [
+            "Zapisz, gdzie pojawiają się dane: zapytanie, zakup, członkostwo, wejście, pomoc i rozliczenie. Uwzględnij eksporty, wiadomości i notatki zespołu. Dla każdej operacji wskaż cel, zakres danych, system i odpowiedzialną osobę. Numer członkowski nie oznacza automatycznie anonimowości."
+          ]
+        },
+        {
+          "heading": "Przygotuj decyzje do przeglądu",
+          "paragraphs": [
+            "Poproś właściwego specjalistę o ocenę podstaw przetwarzania, informacji dla członków i okresów przechowywania. Nie traktuj jednej zgody jako rozwiązania wszystkich celów. Dane zdrowotne, biometria i monitoring wymagają osobnego rozpoznania przed ich zbieraniem. Źródła EROD dotyczą RODO; zastosowanie przepisów trzeba ocenić dla działalności i rynku."
+          ]
+        },
+        {
+          "heading": "Ustal granice dostępu i dostawców",
+          "paragraphs": [
+            "Zaznacz, kto widzi dane, komu są przekazywane, gdzie działają usługi i kto obsługuje podwykonawców. Poproś o opis uprawnień, eksportu, kopii oraz zakończenia usługi. Zestaw role deklarowane w umowie z faktycznym procesem. Sam zakup systemu reklamowanego jako zgodny nie zamyka oceny operatora."
+          ]
+        },
+        {
+          "heading": "Przećwicz obsługę sprawy",
+          "paragraphs": [
+            "Na danych fikcyjnych przejdź prośbę o korektę lub dostęp, zmianę uprawnień pracownika i zgłoszenie podejrzenia incydentu. Zapisz sposób rozpoznania, przekazania i potwierdzenia zakończenia. Terminy i obowiązki ustal w właściwej procedurze prawnej. Nie usuwaj automatycznie wszystkich zapisów bez oceny celu i wymaganego przechowywania."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Mapa obejmuje kopie, eksporty i notatki.",
+        "Cele oraz przechowywanie podlegają przeglądowi.",
+        "Zespół zna właściciela spraw dotyczących danych."
+      ],
+      "faq": [
+        [
+          "Czy CRM oznaczony jako zgodny rozstrzyga obowiązki klubu?",
+          "Nie. Trzeba ocenić rzeczywiste użycie, role, cele i procesy konkretnego operatora."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-member-data-process-map",
+      "title": "Gym member data: map processes before implementation",
+      "meta": "Map purposes, systems, recipients and ownership before deploying club tools.",
+      "dek": "A data map supports concrete questions for suppliers and the data-protection owner. It does not itself establish legal compliance.",
+      "category": "Technology and processes",
+      "excerpt": "Map purposes, systems, recipients and ownership before deploying club tools.",
+      "read_minutes": 2,
+      "intro": "A data map supports concrete questions for suppliers and the data-protection owner. It does not itself establish legal compliance.",
+      "notice": "Educational guidance for preparing questions and procedures. Site-specific and national obligations and solutions need appropriate professional review. It does not describe deployed features or confirmed Oaklane Gym results.",
+      "sections": [
+        {
+          "heading": "Trace processes beyond forms",
+          "paragraphs": [
+            "Follow enquiries, purchases, membership, entry, support and billing. Include exports, messages and staff notes. For each operation record purpose, data scope, system and owner. A membership number does not automatically make a record anonymous."
+          ]
+        },
+        {
+          "heading": "Prepare decisions for review",
+          "paragraphs": [
+            "Ask an appropriate specialist to assess legal grounds, member information and retention. Do not treat one consent as covering every purpose. Assess health data, biometrics and monitoring separately before collection. EDPB sources concern GDPR; applicability depends on the activity and market."
+          ]
+        },
+        {
+          "heading": "Map access and suppliers",
+          "paragraphs": [
+            "Identify who sees data, recipients, service locations and subcontractor handling. Request descriptions of permissions, export, copies and termination. Match contractual roles to actual processing. Buying software marketed as compliant does not complete the operator’s assessment."
+          ]
+        },
+        {
+          "heading": "Exercise case handling",
+          "paragraphs": [
+            "Use fictional data for correction or access requests, staff permission changes and suspected-incident reports. Record identification, routing and closure. Establish deadlines and duties in the appropriate legal procedure. Do not indiscriminately erase records without assessing purpose and required retention."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Maps include copies, exports and notes.",
+        "Purpose and retention receive review.",
+        "Staff know who owns data cases."
+      ],
+      "faq": [
+        [
+          "Does a compliant-labelled CRM settle the club’s duties?",
+          "No. Review the operator’s actual uses, roles, purposes and processes."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "mitgliederdaten-fitnessstudio-prozesskarte",
+      "title": "Mitgliederdaten: Prozesse vor der Einführung erfassen",
+      "meta": "Zwecke, Systeme, Empfänger und Zuständigkeit vor dem Einsatz von Studiowerkzeugen erfassen.",
+      "dek": "Eine Datenkarte bereitet Fragen an Anbieter und Datenschutzverantwortliche vor. Sie bestätigt allein keine Rechtskonformität.",
+      "category": "Technik und Abläufe",
+      "excerpt": "Zwecke, Systeme, Empfänger und Zuständigkeit vor dem Einsatz von Studiowerkzeugen erfassen.",
+      "read_minutes": 2,
+      "intro": "Eine Datenkarte bereitet Fragen an Anbieter und Datenschutzverantwortliche vor. Sie bestätigt allein keine Rechtskonformität.",
+      "notice": "Information zur Vorbereitung von Fragen und Abläufen. Pflichten und Lösungen für Standort und Land erfordern die passende Fachprüfung. Keine Aussage über implementierte Funktionen oder bestätigte Ergebnisse von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Prozesse über Formulare hinaus verfolgen",
+          "paragraphs": [
+            "Erfassen Sie Anfragen, Kauf, Mitgliedschaft, Zutritt, Hilfe und Abrechnung einschließlich Exporten, Nachrichten und Notizen. Ordnen Sie Zweck, Datenumfang, System und Zuständige zu. Eine Mitgliedsnummer macht Daten nicht automatisch anonym."
+          ]
+        },
+        {
+          "heading": "Entscheidungen zur Prüfung vorbereiten",
+          "paragraphs": [
+            "Lassen Sie Rechtsgrundlagen, Informationen und Aufbewahrung fachlich beurteilen. Eine Einwilligung deckt nicht automatisch alle Zwecke. Gesundheitsdaten, Biometrie und Überwachung vor Erhebung gesondert bewerten lassen. EDSA-Quellen betreffen die DSGVO; Anwendbarkeit hängt von Tätigkeit und Markt ab."
+          ]
+        },
+        {
+          "heading": "Zugriff und Dienstleister abbilden",
+          "paragraphs": [
+            "Benennen Sie Zugriffsberechtigte, Empfänger, Dienststandorte und Unterauftragnehmer. Fragen Sie nach Rechten, Export, Kopien und Vertragsende. Gleichen Sie Vertragsrollen mit tatsächlicher Verarbeitung ab. Als konform beworbene Software beendet keine Betreiberprüfung."
+          ]
+        },
+        {
+          "heading": "Fallbearbeitung üben",
+          "paragraphs": [
+            "Testen Sie mit erfundenen Daten Berichtigung, Auskunft, Rechteänderung und Verdachtsmeldung. Dokumentieren Sie Erkennung, Weiterleitung und Abschluss. Fristen und Pflichten gehören in das passende Rechtsverfahren. Löschen Sie nicht pauschal ohne Prüfung von Zweck und Aufbewahrung."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Karte erfasst Kopien, Exporte und Notizen.",
+        "Zwecke und Aufbewahrung werden geprüft.",
+        "Zuständigkeit für Datenfälle ist bekannt."
+      ],
+      "faq": [
+        [
+          "Klärt ein als konform beworbenes CRM alle Pflichten?",
+          "Nein. Tatsächliche Nutzung, Rollen, Zwecke und Prozesse des Betreibers sind zu prüfen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "donnees-adherents-fitness-cartographie",
+      "title": "Données des adhérents : cartographier les processus",
+      "meta": "Identifier finalités, systèmes, destinataires et responsabilités avant le déploiement.",
+      "dek": "La cartographie prépare des questions aux fournisseurs et au responsable des données. Elle ne prouve pas seule la conformité juridique.",
+      "category": "Technologie et processus",
+      "excerpt": "Identifier finalités, systèmes, destinataires et responsabilités avant le déploiement.",
+      "read_minutes": 2,
+      "intro": "La cartographie prépare des questions aux fournisseurs et au responsable des données. Elle ne prouve pas seule la conformité juridique.",
+      "notice": "Guide pédagogique pour préparer questions et procédures. Obligations et solutions propres au site et au pays nécessitent un examen compétent. Il ne décrit ni fonctions déployées ni résultats confirmés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Suivre les processus au-delà des formulaires",
+          "paragraphs": [
+            "Recensez demandes, achats, adhésion, entrée, assistance et facturation, avec exports, messages et notes. Associez finalité, données, système et responsable. Un numéro d’adhérent ne rend pas automatiquement la fiche anonyme."
+          ]
+        },
+        {
+          "heading": "Préparer les décisions à examiner",
+          "paragraphs": [
+            "Faites évaluer bases juridiques, information et conservation par un spécialiste compétent. Un consentement unique ne couvre pas automatiquement tous les usages. Santé, biométrie et surveillance demandent un examen distinct avant collecte. Les sources CEPD concernent le RGPD ; son application dépend de l’activité et du marché."
+          ]
+        },
+        {
+          "heading": "Cartographier accès et prestataires",
+          "paragraphs": [
+            "Identifiez personnes habilitées, destinataires, lieux des services et sous-traitants. Demandez droits, export, copies et fin de service. Comparez rôles contractuels et traitement réel. Un logiciel vendu comme conforme ne clôt pas l’évaluation de l’exploitant."
+          ]
+        },
+        {
+          "heading": "Exercer le traitement des demandes",
+          "paragraphs": [
+            "Sur données fictives, testez correction, accès, modification des droits et signalement d’incident suspecté. Notez identification, transmission et clôture. Délais et obligations relèvent de la procédure juridique adaptée. Évitez l’effacement indifférencié sans examiner finalité et conservation."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "La carte inclut copies, exports et notes.",
+        "Finalités et conservation sont examinées.",
+        "Les responsabilités sont connues de l’équipe."
+      ],
+      "faq": [
+        [
+          "Un CRM présenté comme conforme suffit-il ?",
+          "Non. Il faut examiner usages, rôles, finalités et processus réels de l’exploitant."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "dani-uchasnykiv-fitnes-klubu-mapa",
+      "title": "Дані учасників клубу: карта процесів до впровадження",
+      "meta": "Визначте цілі, системи, отримувачів і відповідальних до запуску інструментів.",
+      "dek": "Карта даних допомагає підготувати питання постачальникам і відповідальному за захист. Сама вона не підтверджує правової відповідності.",
+      "category": "Технології та процеси",
+      "excerpt": "Визначте цілі, системи, отримувачів і відповідальних до запуску інструментів.",
+      "read_minutes": 2,
+      "intro": "Карта даних допомагає підготувати питання постачальникам і відповідальному за захист. Сама вона не підтверджує правової відповідності.",
+      "notice": "Освітній матеріал для підготовки питань і процедур. Обов’язки та рішення для об’єкта й країни потребують належної фахової оцінки. Не описує впроваджених функцій або підтверджених результатів Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Простежте процеси поза формами",
+          "paragraphs": [
+            "Перелічіть запити, купівлю, членство, вхід, допомогу й облік, включно з експортами, листами та нотатками. Для операції вкажіть мету, дані, систему й відповідального. Номер учасника не робить запис автоматично анонімним."
+          ]
+        },
+        {
+          "heading": "Підготуйте рішення до перевірки",
+          "paragraphs": [
+            "Залучіть фахівця для оцінки правових підстав, інформування та строків зберігання. Одна згода не покриває автоматично всі цілі. Здоров’я, біометрію та спостереження оцініть окремо до збору. Джерела EDPB стосуються GDPR; застосовність залежить від діяльності й ринку."
+          ]
+        },
+        {
+          "heading": "Позначте доступ і постачальників",
+          "paragraphs": [
+            "Вкажіть користувачів даних, отримувачів, місця послуг і субпідрядників. Попросіть опис прав, експорту, копій і завершення. Зіставте договірні ролі з фактичними процесами. Рекламована відповідність програми не завершує оцінки оператора."
+          ]
+        },
+        {
+          "heading": "Протестуйте опрацювання справ",
+          "paragraphs": [
+            "На вигаданих даних пройдіть виправлення, доступ, зміну прав і повідомлення про підозру інциденту. Запишіть визначення, передачу й завершення. Строки та обов’язки встановлює відповідна правова процедура. Не видаляйте всі записи без оцінки мети й зберігання."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Карта охоплює копії, експорт і нотатки.",
+        "Цілі та зберігання перевіряють.",
+        "Команда знає відповідального за дані."
+      ],
+      "faq": [
+        [
+          "Чи вирішує відповідна CRM всі обов’язки клубу?",
+          "Ні. Потрібно перевірити фактичне використання, ролі, цілі й процеси оператора."
+        ]
+      ]
+    }
+  }
+}

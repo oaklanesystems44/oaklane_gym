@@ -1,0 +1,260 @@
+{
+  "id": "gym-member-onboarding",
+  "publication_date": "2027-03-12",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-access-failure-plan",
+    "gym-crm-selection",
+    "gym-member-pricing-model"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "wdrozenie-czlonka-klubu-24-7",
+      "title": "Wdrożenie członka klubu 24/7: od zapisu do pierwszej wizyty",
+      "meta": "Zaprojektuj potwierdzenie członkostwa, pierwszy dostęp, informacje dla członka i przekazanie problemu obsłudze.",
+      "dek": "Pierwsza wizyta zaczyna się przed drzwiami klubu. Nowy członek potrzebuje potwierdzenia, co kupił, kiedy może wejść i jak uzyska pomoc, jeśli któryś krok nie zadziała.",
+      "category": "Operacje 24/7",
+      "excerpt": "Zaprojektuj potwierdzenie członkostwa, pierwszy dostęp, informacje dla członka i przekazanie problemu obsłudze.",
+      "read_minutes": 2,
+      "intro": "Pierwsza wizyta zaczyna się przed drzwiami klubu. Nowy członek potrzebuje potwierdzenia, co kupił, kiedy może wejść i jak uzyska pomoc, jeśli któryś krok nie zadziała.",
+      "notice": "Materiał edukacyjny do przygotowania pytań i procedur. Zakres obowiązków oraz rozwiązania dla obiektu i kraju wymagają właściwej oceny specjalistycznej. Nie opisuje wdrożonych funkcji ani potwierdzonych wyników Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Rozpisz etapy zamiast jednej wiadomości",
+          "paragraphs": [
+            "Oddziel wybór karnetu, przyjęcie warunków, płatność, aktywację i pierwszy dostęp. Przy każdym kroku wskaż system będący źródłem statusu oraz osobę odpowiedzialną za wyjątek. Potwierdzenie wpłaty nie powinno być automatycznie utożsamiane z zakończeniem wszystkich pozostałych etapów."
+          ]
+        },
+        {
+          "heading": "Przekaż informacje w odpowiednim momencie",
+          "paragraphs": [
+            "Przed wizytą pokaż lokalizację wejścia, godziny wynikające z karnetu, zasady pierwszego użycia i kanał pomocy. W klubie zapewnij zrozumiałe oznaczenia oraz właściwe instrukcje. Nie ukrywaj istotnych informacji wyłącznie w aplikacji. Sprawdź język i dostępność komunikacji z osobami spoza zespołu."
+          ]
+        },
+        {
+          "heading": "Obsłuż sytuacje niedokończone",
+          "paragraphs": [
+            "Zaprojektuj brak wiadomości, błędny adres kontaktowy, płatność oczekującą i odmowę wejścia. Komunikat powinien wyjaśniać stan oraz następny krok, bez ujawniania wrażliwych szczegółów na ekranie wspólnym. Ustal, kto sprawdzi rozbieżność między członkostwem, płatnością i dostępem."
+          ]
+        },
+        {
+          "heading": "Zmierz ukończenie ścieżki",
+          "paragraphs": [
+            "Testuj na kontach próbnych i zapisuj, gdzie uczestnik potrzebuje pomocy. Oddziel wysłanie wiadomości od jej skutecznego dostarczenia oraz pierwsze wejście od satysfakcji. Poprawiaj instrukcje na podstawie powtarzalnych pytań. Nie uruchamiaj automatycznych wiadomości sprzedażowych bez osobnego ustalenia celu i zasad komunikacji."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Każdy etap ma źródło statusu.",
+        "Członek zna kanał pomocy przed wizytą.",
+        "Niedokończone procesy mają właściciela."
+      ],
+      "faq": [
+        [
+          "Czy wysłanie powitania kończy wdrożenie?",
+          "Nie. Trzeba sprawdzić, czy członek rozumie warunki, potrafi skorzystać z dostępu i wie, gdzie szukać pomocy."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "24-7-gym-member-onboarding",
+      "title": "24/7 gym onboarding: from sign-up to first visit",
+      "meta": "Design confirmation, first access, member information and support handovers.",
+      "dek": "The first visit starts before the club door. A member needs to know what they bought, when access begins and how to get help if a step fails.",
+      "category": "24/7 operations",
+      "excerpt": "Design confirmation, first access, member information and support handovers.",
+      "read_minutes": 2,
+      "intro": "The first visit starts before the club door. A member needs to know what they bought, when access begins and how to get help if a step fails.",
+      "notice": "Educational guidance for preparing questions and procedures. Site-specific and national obligations and solutions need appropriate professional review. It does not describe deployed features or confirmed Oaklane Gym results.",
+      "sections": [
+        {
+          "heading": "Map stages, not one message",
+          "paragraphs": [
+            "Separate plan selection, terms acceptance, payment, activation and first access. Name the source system for each status and the owner of exceptions. Payment confirmation should not automatically mean every other stage is complete."
+          ]
+        },
+        {
+          "heading": "Provide information when needed",
+          "paragraphs": [
+            "Before arrival show the entrance, plan-specific access hours, first-use guidance and support route. Provide understandable signs and appropriate instructions on site. Do not hide essential information solely in an app. Test language and accessibility with people outside the project team."
+          ]
+        },
+        {
+          "heading": "Handle incomplete journeys",
+          "paragraphs": [
+            "Plan missing messages, incorrect contact details, pending payments and refused entry. Explain state and next steps without exposing sensitive details on shared screens. Assign reconciliation of membership, payment and access records."
+          ]
+        },
+        {
+          "heading": "Measure completion",
+          "paragraphs": [
+            "Use test accounts and record where help is needed. Distinguish message dispatch from delivery and first entry from satisfaction. Improve guidance using recurring questions. Define purpose and communication requirements separately before adding automated sales messages."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Every stage has an authoritative status.",
+        "Members know support before arrival.",
+        "Incomplete journeys have owners."
+      ],
+      "faq": [
+        [
+          "Does a welcome message complete onboarding?",
+          "No. Check understanding, usable access and knowledge of support routes."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "mitglieder-onboarding-fitnessstudio-24-7",
+      "title": "Mitglieder im 24/7-Studio einführen",
+      "meta": "Bestätigung, ersten Zutritt, Informationen und Übergabe an die Betreuung gestalten.",
+      "dek": "Der erste Besuch beginnt vor der Tür. Mitglieder müssen wissen, was sie gekauft haben, wann Zugang besteht und wie sie bei Problemen Hilfe erhalten.",
+      "category": "24/7-Betrieb",
+      "excerpt": "Bestätigung, ersten Zutritt, Informationen und Übergabe an die Betreuung gestalten.",
+      "read_minutes": 2,
+      "intro": "Der erste Besuch beginnt vor der Tür. Mitglieder müssen wissen, was sie gekauft haben, wann Zugang besteht und wie sie bei Problemen Hilfe erhalten.",
+      "notice": "Information zur Vorbereitung von Fragen und Abläufen. Pflichten und Lösungen für Standort und Land erfordern die passende Fachprüfung. Keine Aussage über implementierte Funktionen oder bestätigte Ergebnisse von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Schritte statt Einzelmail planen",
+          "paragraphs": [
+            "Trennen Sie Tarifwahl, Annahme der Bedingungen, Zahlung, Aktivierung und Erstzutritt. Bestimmen Sie je Status das führende System und Zuständige für Ausnahmen. Zahlungsbestätigung bedeutet nicht automatisch Abschluss aller Schritte."
+          ]
+        },
+        {
+          "heading": "Informationen passend bereitstellen",
+          "paragraphs": [
+            "Zeigen Sie vor Ankunft Eingang, Tarifzeiten, Anleitung und Hilfekanal. Vor Ort braucht es verständliche Hinweise und geeignete Anweisungen. Wesentliches darf nicht nur in einer App stehen. Testen Sie Sprache und Zugänglichkeit mit Außenstehenden."
+          ]
+        },
+        {
+          "heading": "Unvollständige Abläufe behandeln",
+          "paragraphs": [
+            "Planen Sie fehlende Nachrichten, falsche Kontaktdaten, offene Zahlung und verweigerten Zutritt. Erklären Sie Zustand und nächsten Schritt ohne sensible Angaben auf gemeinsam sichtbaren Bildschirmen. Klären Sie Zuständigkeit für widersprüchliche Systemstände."
+          ]
+        },
+        {
+          "heading": "Abschluss messen",
+          "paragraphs": [
+            "Testen Sie mit Probekonten und erfassen Sie Hilfebedarf. Versand ist nicht Zustellung; erster Zutritt ist nicht Zufriedenheit. Verbessern Sie Hinweise anhand wiederkehrender Fragen. Automatische Verkaufsnachrichten brauchen gesonderte Zweck- und Regelprüfung."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Schritte haben eine maßgebliche Statusquelle.",
+        "Hilfe ist vor Ankunft bekannt.",
+        "Offene Abläufe haben Zuständige."
+      ],
+      "faq": [
+        [
+          "Schließt die Willkommensnachricht das Onboarding ab?",
+          "Nein. Verständnis, nutzbarer Zugang und bekannte Hilfewege müssen geprüft werden."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "accueil-adherent-club-24-7",
+      "title": "Accueillir un adhérent dans un club 24 h/24",
+      "meta": "Préparer confirmation, premier accès, informations et relais vers l’assistance.",
+      "dek": "La première visite commence avant la porte. L’adhérent doit savoir ce qu’il a acheté, quand il peut entrer et comment obtenir de l’aide.",
+      "category": "Exploitation 24 h/24",
+      "excerpt": "Préparer confirmation, premier accès, informations et relais vers l’assistance.",
+      "read_minutes": 2,
+      "intro": "La première visite commence avant la porte. L’adhérent doit savoir ce qu’il a acheté, quand il peut entrer et comment obtenir de l’aide.",
+      "notice": "Guide pédagogique pour préparer questions et procédures. Obligations et solutions propres au site et au pays nécessitent un examen compétent. Il ne décrit ni fonctions déployées ni résultats confirmés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Décomposer le parcours",
+          "paragraphs": [
+            "Séparez formule, acceptation des conditions, paiement, activation et première entrée. Désignez système de référence et responsable des exceptions. Une confirmation de paiement ne signifie pas que toutes les étapes sont achevées."
+          ]
+        },
+        {
+          "heading": "Informer au bon moment",
+          "paragraphs": [
+            "Avant l’arrivée, indiquez entrée, horaires liés à la formule, consignes initiales et contact. Sur place, prévoyez signalétique compréhensible et instructions adaptées. Ne réservez pas l’essentiel à une application. Testez langue et accessibilité avec des personnes extérieures au projet."
+          ]
+        },
+        {
+          "heading": "Traiter les parcours inachevés",
+          "paragraphs": [
+            "Prévoyez message absent, coordonnées incorrectes, paiement en attente et accès refusé. Expliquez état et suite sans exposer de détails sensibles sur un écran partagé. Attribuez la résolution des divergences entre adhésion, paiement et accès."
+          ]
+        },
+        {
+          "heading": "Mesurer l’achèvement",
+          "paragraphs": [
+            "Utilisez des comptes d’essai et relevez les besoins d’aide. Envoi n’est pas livraison ; première entrée n’est pas satisfaction. Améliorez selon les questions récurrentes. Définissez séparément finalité et règles avant tout message commercial automatisé."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Les étapes ont un statut de référence.",
+        "L’aide est connue avant l’arrivée.",
+        "Les parcours inachevés sont attribués."
+      ],
+      "faq": [
+        [
+          "Le message de bienvenue suffit-il ?",
+          "Non. Vérifiez compréhension, accès utilisable et connaissance de l’assistance."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "adaptatsiia-uchasnyka-klubu-24-7",
+      "title": "Впровадження учасника клубу 24/7: перший візит",
+      "meta": "Сплануйте підтвердження, перший доступ, інформацію та передачу проблем підтримці.",
+      "dek": "Перший візит починається до дверей. Учаснику потрібно знати, що він придбав, коли може увійти й де отримати допомогу.",
+      "category": "Робота 24/7",
+      "excerpt": "Сплануйте підтвердження, перший доступ, інформацію та передачу проблем підтримці.",
+      "read_minutes": 2,
+      "intro": "Перший візит починається до дверей. Учаснику потрібно знати, що він придбав, коли може увійти й де отримати допомогу.",
+      "notice": "Освітній матеріал для підготовки питань і процедур. Обов’язки та рішення для об’єкта й країни потребують належної фахової оцінки. Не описує впроваджених функцій або підтверджених результатів Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Розпишіть етапи",
+          "paragraphs": [
+            "Розділіть вибір тарифу, прийняття умов, платіж, активацію та перший вхід. Для статусів визначте головну систему й відповідального за винятки. Підтвердження платежу не означає завершення всіх етапів."
+          ]
+        },
+        {
+          "heading": "Інформуйте вчасно",
+          "paragraphs": [
+            "До візиту покажіть вхід, години тарифу, початкові інструкції та канал допомоги. На місці потрібні зрозумілі позначення й належні інструкції. Не залишайте головне лише в застосунку. Перевірте мову й доступність зі сторонніми людьми."
+          ]
+        },
+        {
+          "heading": "Опрацюйте незавершені шляхи",
+          "paragraphs": [
+            "Передбачте відсутній лист, помилкові контакти, очікування платежу та відмову входу. Пояснюйте стан і наступний крок без чутливих деталей на спільному екрані. Призначте узгодження розбіжностей членства, платежу й доступу."
+          ]
+        },
+        {
+          "heading": "Вимірюйте завершення",
+          "paragraphs": [
+            "Тестуйте пробними записами й фіксуйте потребу в допомозі. Відправлення не дорівнює доставці, перший вхід — задоволенню. Поліпшуйте інструкції за питаннями. Мету й правила рекламних повідомлень визначайте окремо до автоматизації."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Етапи мають головне джерело статусу.",
+        "Допомога відома до прибуття.",
+        "Незавершені процеси мають відповідального."
+      ],
+      "faq": [
+        [
+          "Чи завершує привітання впровадження?",
+          "Ні. Перевірте розуміння, робочий доступ і знання каналу допомоги."
+        ]
+      ]
+    }
+  }
+}
