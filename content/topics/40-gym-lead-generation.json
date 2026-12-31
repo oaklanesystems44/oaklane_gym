@@ -1,0 +1,290 @@
+{
+  "id": "gym-lead-generation",
+  "publication_date": "2027-04-27",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-community-launch",
+    "gym-crm-selection",
+    "gym-data-protection"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "pozyskiwanie-zapytan-przed-otwarciem-klubu",
+      "title": "Pozyskiwanie zapytań przed otwarciem klubu fitness",
+      "meta": "Połącz cel strony, źródło zapytania, odpowiedź i ocenę jakości kontaktu przed uruchomieniem kampanii.",
+      "dek": "Zebrany adres nie jest sprzedanym członkostwem. Model pozyskiwania zapytań powinien pokazać, kto pyta, o co, skąd trafił i jaki uzgodniony następny krok może otrzymać.",
+      "intro": "Zebrany adres nie jest sprzedanym członkostwem. Model pozyskiwania zapytań powinien pokazać, kto pyta, o co, skąd trafił i jaki uzgodniony następny krok może otrzymać.",
+      "category": "Przygotowanie klubu fitness",
+      "excerpt": "Połącz cel strony, źródło zapytania, odpowiedź i ocenę jakości kontaktu przed uruchomieniem kampanii.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do przygotowania pytań i procedur. Wymogi i rozwiązania dla obiektu oraz kraju wymagają właściwej oceny specjalistycznej. Nie opisuje wdrożonych funkcji ani wyników Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Zdefiniuj pojedynczy cel",
+          "paragraphs": [
+            "Rozróżnij prośbę o informację, zapis na aktualizacje, rozmowę i zakup. Dla strony wybierz cel oraz komunikat zgodny z etapem projektu. Jeśli oferta lub data nie są gotowe, wyjaśnij status. Nie przedstawiaj listy zainteresowanych jako rezerwacji miejsca ani umowy."
+          ]
+        },
+        {
+          "heading": "Połącz kanał z obsługą",
+          "paragraphs": [
+            "Oznacz źródło zapytania i przypisz osobę odpowiadającą. Ustal sposób zastępstwa, czas pracy obsługi i obsługę duplikatów. Testuj formularz na danych fikcyjnych od wysłania do odebrania sprawy. Sam ekran z podziękowaniem nie dowodzi dostarczenia zgłoszenia."
+          ]
+        },
+        {
+          "heading": "Mierz porównywalne etapy",
+          "paragraphs": [
+            "Osobno licz wizyty, skuteczne wysłania, unikalne zapytania i rozmowy. Koszt zapytania to wydatek przypisany do okresu i kanału podzielony przez przyjętą liczbę zapytań; dokumentuj definicję oraz duplikaty. Bez danych nie deklaruj kosztu pozyskania członka ani konwersji."
+          ]
+        },
+        {
+          "heading": "Zadbaj o dalszy kontakt",
+          "paragraphs": [
+            "Zbieraj tylko dane potrzebne do ustalonego celu. Informacje i zasady kontaktu, podstawy przetwarzania oraz wymogi kanału sprawdź z właściwą osobą. Nie traktuj prośby o jedną odpowiedź jako automatycznego uprawnienia do wszystkich kampanii. Wnioski zapisuj jako hipotezy do poprawy treści i obsługi."
+          ]
+        },
+        {
+          "heading": "Przykład do wykorzystania w planie",
+          "paragraphs": [
+            "Przykład edukacyjny: 300 jednostek wydatku i 12 unikalnych zapytań dają 25 jednostek na zapytanie. Jeśli część zgłoszeń była duplikatami, mianownik wymaga korekty. To nie jest benchmark, wynik kampanii Oaklane Gym ani koszt członka. Zapisz okres i regułę liczenia, zanim porównasz kanały."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Cel kontaktu jest jednoznaczny.",
+        "Formularz i przekazanie są przetestowane.",
+        "Wskaźniki mają definicję i okres."
+      ],
+      "faq": [
+        [
+          "Czy koszt zapytania jest kosztem pozyskania członka?",
+          "Nie. Zapytanie i zawarcie członkostwa to różne etapy wymagające osobnego pomiaru."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-preopening-enquiries",
+      "title": "Generating enquiries before a gym opens",
+      "meta": "Connect page purpose, enquiry source, response and contact quality before a campaign.",
+      "dek": "A collected address is not a sold membership. Track what the person asked, where they came from and the next step you can actually provide.",
+      "intro": "A collected address is not a sold membership. Track what the person asked, where they came from and the next step you can actually provide.",
+      "category": "Fitness-club preparation",
+      "excerpt": "Connect page purpose, enquiry source, response and contact quality before a campaign.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for preparing questions and procedures. Site-specific and national requirements need appropriate professional review. It does not describe deployed features or confirmed Oaklane Gym results.",
+      "sections": [
+        {
+          "heading": "Define one purpose",
+          "paragraphs": [
+            "Distinguish information requests, updates, conversations and purchases. Choose a page goal matching project readiness. Explain unconfirmed dates or offers. Do not present an interest list as a reserved place or contract."
+          ]
+        },
+        {
+          "heading": "Connect channels to support",
+          "paragraphs": [
+            "Record source and assign a responder, backup and support hours. Define duplicate handling. Test the form through case receipt using fictional data. A thank-you screen alone does not establish successful delivery."
+          ]
+        },
+        {
+          "heading": "Measure comparable stages",
+          "paragraphs": [
+            "Separate visits, successful submissions, unique enquiries and conversations. Cost per enquiry divides attributed period/channel spend by the defined enquiry count. Document duplicates and definitions. Do not claim membership acquisition cost or conversion without evidence."
+          ]
+        },
+        {
+          "heading": "Plan follow-up",
+          "paragraphs": [
+            "Collect only information needed for the purpose. Review notices, processing grounds and channel requirements with an appropriate specialist. One request for a reply does not automatically authorise every campaign. Treat findings as hypotheses for improving content and service."
+          ]
+        },
+        {
+          "heading": "A practical planning example",
+          "paragraphs": [
+            "Illustrative arithmetic: 300 currency units and 12 unique enquiries give 25 per enquiry. Duplicates change the denominator. This is not a benchmark, an Oaklane Gym campaign result or membership acquisition cost. Record period and counting rules before comparing channels."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Contact purpose is clear.",
+        "The form and handover are tested.",
+        "Metrics have definitions and periods."
+      ],
+      "faq": [
+        [
+          "Is enquiry cost membership acquisition cost?",
+          "No. Enquiry and completed membership are different stages requiring separate measurement."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "anfragen-vor-studioeroeffnung",
+      "title": "Anfragen vor der Studioeröffnung gewinnen",
+      "meta": "Seitenziel, Herkunft, Antwort und Kontaktqualität vor Kampagnen verbinden.",
+      "dek": "Eine Adresse ist keine verkaufte Mitgliedschaft. Erfassen Sie Frage, Herkunft und einen tatsächlich möglichen nächsten Schritt.",
+      "intro": "Eine Adresse ist keine verkaufte Mitgliedschaft. Erfassen Sie Frage, Herkunft und einen tatsächlich möglichen nächsten Schritt.",
+      "category": "Fitnessstudio vorbereiten",
+      "excerpt": "Seitenziel, Herkunft, Antwort und Kontaktqualität vor Kampagnen verbinden.",
+      "read_minutes": 2,
+      "notice": "Information zur Vorbereitung von Fragen und Abläufen. Anforderungen für Standort und Land erfordern die passende Fachprüfung. Keine Aussage über implementierte Funktionen oder Ergebnisse von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Ein Ziel bestimmen",
+          "paragraphs": [
+            "Trennen Sie Information, Updates, Gespräch und Kauf. Das Seitenziel passt zum Projektstand. Unbestätigte Termine und Angebote werden erklärt. Eine Interessenliste ist keine Platzreservierung und kein Vertrag."
+          ]
+        },
+        {
+          "heading": "Kanäle mit Betreuung verbinden",
+          "paragraphs": [
+            "Erfassen Sie Quelle, Antwortzuständige, Vertretung und Zeiten. Regeln Sie Dubletten. Testen Sie Formular und Eingang mit erfundenen Daten. Eine Dankeseite beweist keine Zustellung."
+          ]
+        },
+        {
+          "heading": "Vergleichbar messen",
+          "paragraphs": [
+            "Trennen Sie Besuche, erfolgreiche Sendungen, eindeutige Anfragen und Gespräche. Kosten je Anfrage sind zugeordnete Perioden- und Kanalkosten geteilt durch definierte Anfragen. Dokumentieren Sie Dubletten. Keine Mitgliederkosten oder Konversionszusagen ohne Nachweise."
+          ]
+        },
+        {
+          "heading": "Folgekontakt planen",
+          "paragraphs": [
+            "Erheben Sie nur Zwecknotwendiges. Prüfen Sie Information, Grundlagen und Kanalregeln fachkundig. Eine Antwortanfrage erlaubt nicht automatisch jede Kampagne. Erkenntnisse bleiben Hypothesen zur Verbesserung."
+          ]
+        },
+        {
+          "heading": "Ein Beispiel für die Planung",
+          "paragraphs": [
+            "Rechenbeispiel: 300 Kosteneinheiten bei 12 eindeutigen Anfragen ergeben 25 je Anfrage. Dubletten verändern den Nenner. Kein Benchmark, Oaklane-Gym-Ergebnis oder Mitgliederpreis. Zeitraum und Zählregeln vor Kanalvergleichen festlegen."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Kontaktzweck ist klar.",
+        "Formular und Übergabe sind geprüft.",
+        "Kennzahlen haben Definition und Zeitraum."
+      ],
+      "faq": [
+        [
+          "Sind Anfragekosten Mitgliedergewinnungskosten?",
+          "Nein. Anfrage und Mitgliedschaft sind getrennt zu messen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "demandes-avant-ouverture-fitness",
+      "title": "Obtenir des demandes avant l’ouverture",
+      "meta": "Relier objectif, provenance, réponse et qualité du contact avant campagne.",
+      "dek": "Une adresse collectée n’est pas une adhésion vendue. Identifiez demande, provenance et prochaine étape réellement disponible.",
+      "intro": "Une adresse collectée n’est pas une adhésion vendue. Identifiez demande, provenance et prochaine étape réellement disponible.",
+      "category": "Préparation du club fitness",
+      "excerpt": "Relier objectif, provenance, réponse et qualité du contact avant campagne.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour préparer questions et procédures. Les exigences du site et du pays nécessitent un examen compétent. Il ne décrit ni fonctions déployées ni résultats confirmés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Définir un objectif",
+          "paragraphs": [
+            "Distinguez information, actualités, entretien et achat. Adaptez la page au projet. Expliquez offres et dates non confirmées. La liste d’intérêt n’est ni réservation ni contrat."
+          ]
+        },
+        {
+          "heading": "Relier canaux et assistance",
+          "paragraphs": [
+            "Notez source, répondant, remplacement et horaires. Gérez les doublons. Testez formulaire et réception sur données fictives. Un remerciement à l’écran ne prouve pas la livraison."
+          ]
+        },
+        {
+          "heading": "Mesurer les étapes",
+          "paragraphs": [
+            "Séparez visites, envois réussis, demandes uniques et entretiens. Le coût par demande divise dépenses attribuées à la période et au canal par le nombre défini. Documentez doublons et règles. N’annoncez pas de coût d’acquisition d’adhérent sans données."
+          ]
+        },
+        {
+          "heading": "Préparer la suite",
+          "paragraphs": [
+            "Ne collectez que le nécessaire. Faites vérifier information, bases et règles du canal. Une demande de réponse n’autorise pas automatiquement toute campagne. Utilisez les résultats comme hypothèses d’amélioration."
+          ]
+        },
+        {
+          "heading": "Un exemple pour la préparation",
+          "paragraphs": [
+            "Exemple : 300 unités de dépense et 12 demandes uniques donnent 25 par demande. Les doublons modifient le dénominateur. Ce n’est ni référence de marché, ni résultat Oaklane Gym, ni coût d’un adhérent. Documentez période et comptage."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "L’objectif est clair.",
+        "Formulaire et relais sont testés.",
+        "Les mesures ont définition et période."
+      ],
+      "faq": [
+        [
+          "Le coût d’une demande est-il celui d’un adhérent ?",
+          "Non. Demande et adhésion sont des étapes à mesurer séparément."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "zapyty-do-vidkryttia-fitnes-klubu",
+      "title": "Залучення запитів до відкриття клубу",
+      "meta": "Поєднайте мету, джерело, відповідь і якість контакту до кампанії.",
+      "dek": "Зібрана адреса не є проданим членством. Визначте питання, джерело й реально доступний наступний крок.",
+      "intro": "Зібрана адреса не є проданим членством. Визначте питання, джерело й реально доступний наступний крок.",
+      "category": "Підготовка фітнес-клубу",
+      "excerpt": "Поєднайте мету, джерело, відповідь і якість контакту до кампанії.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для підготовки питань і процедур. Вимоги об’єкта й країни потребують належної фахової оцінки. Не описує впроваджених функцій або результатів Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Оберіть мету",
+          "paragraphs": [
+            "Розділіть інформацію, оновлення, розмову й покупку. Узгодьте сторінку зі станом проєкту. Пояснюйте непідтверджені дати й пропозиції. Список інтересу не є бронюванням або договором."
+          ]
+        },
+        {
+          "heading": "Поєднайте канали й підтримку",
+          "paragraphs": [
+            "Вкажіть джерело, відповідального, заміну й години. Опишіть дублікати. Протестуйте форму та отримання на вигаданих даних. Подяка на екрані не доводить доставки."
+          ]
+        },
+        {
+          "heading": "Вимірюйте етапи",
+          "paragraphs": [
+            "Розділіть відвідування, успішні надсилання, унікальні запити й розмови. Ціна запиту — віднесені витрати періоду й каналу, поділені на визначену кількість. Документуйте дублікати. Не заявляйте ціну учасника чи конверсію без даних."
+          ]
+        },
+        {
+          "heading": "Підготуйте продовження",
+          "paragraphs": [
+            "Збирайте лише потрібне для мети. Інформування, підстави й правила каналу перевірте з фахівцем. Прохання відповісти не дозволяє всі кампанії. Висновки використовуйте як гіпотези покращення."
+          ]
+        },
+        {
+          "heading": "Приклад для планування",
+          "paragraphs": [
+            "Приклад: 300 одиниць витрат і 12 унікальних запитів дають 25 за запит. Дублікати змінюють знаменник. Це не ринковий орієнтир, результат Oaklane Gym чи ціна учасника. Запишіть період і правила."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Мета зрозуміла.",
+        "Форма й передача перевірені.",
+        "Метрики мають визначення та період."
+      ],
+      "faq": [
+        [
+          "Чи ціна запиту є ціною залучення учасника?",
+          "Ні. Запит і членство — різні етапи з окремим виміром."
+        ]
+      ]
+    }
+  }
+}

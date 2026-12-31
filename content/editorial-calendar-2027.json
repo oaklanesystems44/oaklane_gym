@@ -330,7 +330,8 @@
       "cluster": "Opening process",
       "working_title_pl": "Ubezpieczenia klubu fitness: pytania do brokera i doradcy",
       "intent": "commercial-investigative",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/33-gym-insurance-checklist.json"
     },
     {
       "sequence": 33,
@@ -339,7 +340,8 @@
       "cluster": "24/7 operations",
       "working_title_pl": "Plan bezpieczeństwa i higieny w klubie fitness",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/34-gym-health-safety-plan.json"
     },
     {
       "sequence": 34,
@@ -348,7 +350,8 @@
       "cluster": "Location and expansion",
       "working_title_pl": "Dostępność klubu fitness: pytania projektowe przed adaptacją",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/35-gym-accessibility-design.json"
     },
     {
       "sequence": 35,
@@ -357,7 +360,8 @@
       "cluster": "Business plan and finance",
       "working_title_pl": "Energia i media w modelu klubu fitness: jak dokumentować założenia",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/36-gym-energy-costs.json"
     },
     {
       "sequence": 36,
@@ -366,7 +370,8 @@
       "cluster": "24/7 operations",
       "working_title_pl": "Plan serwisu i konserwacji wyposażenia siłowni",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/37-gym-maintenance-plan.json"
     },
     {
       "sequence": 37,
@@ -375,7 +380,8 @@
       "cluster": "24/7 operations",
       "working_title_pl": "Szkolenie zespołu przed otwarciem klubu 24/7",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/38-gym-staff-training.json"
     },
     {
       "sequence": 38,
@@ -384,7 +390,8 @@
       "cluster": "Opening process",
       "working_title_pl": "Komunikacja z lokalną społecznością przed otwarciem klubu",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/39-gym-community-launch.json"
     },
     {
       "sequence": 39,
@@ -393,7 +400,8 @@
       "cluster": "Acquisition and conversion",
       "working_title_pl": "Pozyskiwanie zapytań przed otwarciem klubu fitness bez deklaracji wyniku",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/40-gym-lead-generation.json"
     },
     {
       "sequence": 40,
@@ -402,7 +410,8 @@
       "cluster": "Opening process",
       "working_title_pl": "Checklista dnia otwarcia klubu fitness",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/41-gym-open-day-checklist.json"
     },
     {
       "sequence": 41,

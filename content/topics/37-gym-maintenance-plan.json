@@ -1,0 +1,295 @@
+{
+  "id": "gym-maintenance-plan",
+  "publication_date": "2027-04-16",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-equipment-planning",
+    "gym-energy-costs",
+    "gym-staff-training"
+  ],
+  "sources": [
+    {
+      "name": "EU-OSHA: safe maintenance with contractors — occupational context",
+      "url": "https://osha.europa.eu/sites/default/files/62_maintenance-working-with-contractors.pdf"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "plan-serwisu-konserwacji-silowni",
+      "title": "Plan serwisu i konserwacji wyposażenia siłowni",
+      "meta": "Połącz rejestr urządzeń, instrukcje, zgłoszenia i odbiór napraw w planie utrzymania.",
+      "dek": "Numer telefonu do serwisu nie mówi, kto zgłosi problem, ograniczy użycie zgodnie z procedurą i potwierdzi powrót urządzenia. Te zadania trzeba połączyć przed otwarciem.",
+      "intro": "Numer telefonu do serwisu nie mówi, kto zgłosi problem, ograniczy użycie zgodnie z procedurą i potwierdzi powrót urządzenia. Te zadania trzeba połączyć przed otwarciem.",
+      "category": "Przygotowanie klubu fitness",
+      "excerpt": "Połącz rejestr urządzeń, instrukcje, zgłoszenia i odbiór napraw w planie utrzymania.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do przygotowania pytań i procedur. Wymogi i rozwiązania dla obiektu oraz kraju wymagają właściwej oceny specjalistycznej. Nie opisuje wdrożonych funkcji ani wyników Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Zbuduj rejestr urządzeń",
+          "paragraphs": [
+            "Nadaj identyfikator, zapisz model, lokalizację, dostawcę, dokumentację i gwarancję. Przypisz zadania wynikające z właściwych wymagań i instrukcji producenta. Nie stosuj jednego interwału dla wszystkich maszyn. Brak dokumentacji oznacz jako zadanie, nie jako dowód braku wymagań."
+          ]
+        },
+        {
+          "heading": "Rozdziel obserwację i naprawę",
+          "paragraphs": [
+            "Określ, co zgłasza zespół, a co wykonuje kompetentny lub uprawniony serwis. Zaplanuj dostęp i uzgodnione ograniczenie strefy. Instrukcja obsługi nie powinna polecać samodzielnych napraw ani obchodzenia osłon. Czyszczenie nie zastępuje technicznego potwierdzenia stanu."
+          ]
+        },
+        {
+          "heading": "Zamykaj dowodem",
+          "paragraphs": [
+            "W zgłoszeniu zapisz objaw, identyfikator, czas, decyzję według procedury i kontakt. Po pracy zbierz opis czynności, ograniczenia i potwierdzenie właściwej osoby. Powrót do użytkowania powinien mieć wskazaną podstawę. Usunięcie zgłoszenia z systemu nie jest odbiorem naprawy."
+          ]
+        },
+        {
+          "heading": "Przeglądaj koszty i dostępność",
+          "paragraphs": [
+            "Zestaw wizyty, awarie, części i okresy niedostępności. Ustal zastępstwo dostawcy oraz warunki wsparcia z dokumentów. W budżecie oddziel utrzymanie planowe od kosztów nieznanych. Przy zmianie modelu lub ustawienia sprawdź wpływ na plan i szkolenia."
+          ]
+        },
+        {
+          "heading": "Przykład do wykorzystania w planie",
+          "paragraphs": [
+            "Przykład: ten sam objaw pojawia się ponownie po naprawie. Połącz nowe zgłoszenie z identyfikatorem i historią urządzenia, przekaż informację serwisowi i zastosuj uzgodnioną procedurę użytkowania. Nie kasuj poprzedniego wpisu tylko dlatego, że sprawa wróciła; historia pomaga ocenić dalsze działania."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Urządzenia mają identyfikatory i instrukcje.",
+        "Obsługa i serwis mają odrębne zadania.",
+        "Powrót do użycia jest udokumentowany."
+      ],
+      "faq": [
+        [
+          "Czy zamknięty bilet potwierdza gotowość sprzętu?",
+          "Nie. Potrzebny jest odbiór odpowiedni do pracy i procedury, z ograniczeniami i odpowiedzialnością."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-equipment-maintenance-plan",
+      "title": "A maintenance plan for gym equipment",
+      "meta": "Connect equipment records, instructions, fault reports and repair acceptance.",
+      "dek": "A service number does not define who reports a fault, restricts use under the procedure or accepts return to service. Connect these tasks before opening.",
+      "intro": "A service number does not define who reports a fault, restricts use under the procedure or accepts return to service. Connect these tasks before opening.",
+      "category": "Fitness-club preparation",
+      "excerpt": "Connect equipment records, instructions, fault reports and repair acceptance.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for preparing questions and procedures. Site-specific and national requirements need appropriate professional review. It does not describe deployed features or confirmed Oaklane Gym results.",
+      "sections": [
+        {
+          "heading": "Register equipment",
+          "paragraphs": [
+            "Assign ID, model, location, supplier, documents and warranty. Link tasks to applicable requirements and manufacturer instructions. Avoid one interval for every machine. Missing documentation is an open task, not evidence that no requirements exist."
+          ]
+        },
+        {
+          "heading": "Separate observation and repair",
+          "paragraphs": [
+            "Define staff reporting and work requiring competent or authorised service. Plan access and agreed area restrictions. Staff guidance should not prescribe improvised repairs or bypassing guards. Cleaning does not establish technical fitness."
+          ]
+        },
+        {
+          "heading": "Close with evidence",
+          "paragraphs": [
+            "Record symptom, ID, time, procedural decision and contact. Collect work description, limits and appropriate acceptance. Return to use needs an identified basis. Deleting a ticket is not repair acceptance."
+          ]
+        },
+        {
+          "heading": "Review cost and availability",
+          "paragraphs": [
+            "Track visits, failures, parts and downtime. Confirm backup suppliers and documented support. Separate planned maintenance and uncertain costs. Revisit plan and training after model or layout changes."
+          ]
+        },
+        {
+          "heading": "A practical planning example",
+          "paragraphs": [
+            "Example: a symptom returns after repair. Link the new case to the asset and its service history, inform the provider and follow the agreed use procedure. Keep the earlier record; repeated faults need a history rather than a reset ticket count."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Assets have IDs and instructions.",
+        "Staff and service tasks are distinct.",
+        "Return to use is documented."
+      ],
+      "faq": [
+        [
+          "Does a closed ticket prove readiness?",
+          "No. Use acceptance appropriate to the work and procedure, including limits and ownership."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "wartungsplan-fitnessgeraete",
+      "title": "Wartungsplan für Fitnessgeräte erstellen",
+      "meta": "Register, Anleitungen, Störungen und Reparaturabnahme verbinden.",
+      "dek": "Eine Servicenummer klärt nicht Meldung, verfahrensgerechte Einschränkung oder Freigabe. Verbinden Sie diese Aufgaben vor Eröffnung.",
+      "intro": "Eine Servicenummer klärt nicht Meldung, verfahrensgerechte Einschränkung oder Freigabe. Verbinden Sie diese Aufgaben vor Eröffnung.",
+      "category": "Fitnessstudio vorbereiten",
+      "excerpt": "Register, Anleitungen, Störungen und Reparaturabnahme verbinden.",
+      "read_minutes": 2,
+      "notice": "Information zur Vorbereitung von Fragen und Abläufen. Anforderungen für Standort und Land erfordern die passende Fachprüfung. Keine Aussage über implementierte Funktionen oder Ergebnisse von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Geräte erfassen",
+          "paragraphs": [
+            "Vergeben Sie Kennung, Modell, Standort, Anbieter, Unterlagen und Garantie. Aufgaben folgen Anforderungen und Herstellerangaben. Kein Einheitsintervall für alle Geräte. Fehlende Unterlagen bleiben eine Aufgabe, nicht fehlende Anforderungen."
+          ]
+        },
+        {
+          "heading": "Beobachtung und Reparatur trennen",
+          "paragraphs": [
+            "Definieren Sie Teammeldungen und Facharbeiten. Planen Sie Zugang und Bereichseinschränkungen. Keine improvisierten Reparaturen oder Umgehung von Schutzvorrichtungen in Teamanweisungen. Reinigung bestätigt keine technische Eignung."
+          ]
+        },
+        {
+          "heading": "Mit Nachweis abschließen",
+          "paragraphs": [
+            "Erfassen Sie Symptom, Kennung, Zeitpunkt, Verfahrensentscheidung und Kontakt. Sammeln Sie Arbeit, Grenzen und passende Abnahme. Wiederverwendung braucht eine Grundlage; Ticketlöschung ersetzt keine Abnahme."
+          ]
+        },
+        {
+          "heading": "Kosten und Verfügbarkeit prüfen",
+          "paragraphs": [
+            "Dokumentieren Sie Termine, Ausfälle, Teile und Stillstand. Bestätigen Sie Ersatzdienst und Unterstützung. Trennen Sie planbare und unsichere Kosten. Änderungen an Modell und Aufstellung brauchen Plan- und Schulungsprüfung."
+          ]
+        },
+        {
+          "heading": "Ein Beispiel für die Planung",
+          "paragraphs": [
+            "Beispiel: Ein Symptom kehrt nach Reparatur zurück. Verknüpfen Sie Meldung und Gerätehistorie, informieren Sie den Dienst und folgen Sie dem Nutzungsverfahren. Frühere Einträge bleiben erhalten; Wiederholungen brauchen nachvollziehbare Geschichte."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Geräte haben Kennungen und Anleitungen.",
+        "Aufgaben sind getrennt.",
+        "Freigabe ist dokumentiert."
+      ],
+      "faq": [
+        [
+          "Belegt ein geschlossenes Ticket Bereitschaft?",
+          "Nein. Abnahme, Grenzen und Zuständigkeit müssen zur Arbeit und Prozedur passen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "plan-maintenance-equipements-fitness",
+      "title": "Préparer la maintenance des équipements",
+      "meta": "Relier inventaire, notices, signalements et réception des réparations.",
+      "dek": "Le numéro de maintenance ne définit ni signalement, ni restriction d’usage, ni remise en service. Reliez ces tâches avant ouverture.",
+      "intro": "Le numéro de maintenance ne définit ni signalement, ni restriction d’usage, ni remise en service. Reliez ces tâches avant ouverture.",
+      "category": "Préparation du club fitness",
+      "excerpt": "Relier inventaire, notices, signalements et réception des réparations.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour préparer questions et procédures. Les exigences du site et du pays nécessitent un examen compétent. Il ne décrit ni fonctions déployées ni résultats confirmés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Inventorier le matériel",
+          "paragraphs": [
+            "Attribuez identifiant, modèle, emplacement, fournisseur, notices et garantie. Reliez tâches aux exigences et instructions. Évitez un intervalle unique. Une notice manquante reste à obtenir, sans présumer l’absence d’exigences."
+          ]
+        },
+        {
+          "heading": "Distinguer observation et réparation",
+          "paragraphs": [
+            "Définissez signalements et interventions compétentes. Planifiez accès et restrictions. Les consignes ne demandent ni réparation improvisée ni contournement de protections. Le nettoyage ne confirme pas l’aptitude technique."
+          ]
+        },
+        {
+          "heading": "Clore avec preuve",
+          "paragraphs": [
+            "Notez symptôme, identifiant, heure, décision et contact. Recueillez travaux, limites et réception adaptée. Le retour en service a une base identifiée ; supprimer un ticket ne réceptionne pas la réparation."
+          ]
+        },
+        {
+          "heading": "Examiner coûts et disponibilité",
+          "paragraphs": [
+            "Suivez visites, pannes, pièces et indisponibilité. Confirmez remplacement et support écrit. Séparez coûts prévus et incertains. Revoyez plan et formation après changement de modèle ou d’implantation."
+          ]
+        },
+        {
+          "heading": "Un exemple pour la préparation",
+          "paragraphs": [
+            "Exemple : le défaut revient après réparation. Reliez le dossier à l’appareil et à son historique, informez le prestataire et suivez la procédure d’usage. Conservez l’ancienne fiche pour analyser la répétition."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Identifiants et notices sont disponibles.",
+        "Les tâches sont distinctes.",
+        "La remise en service est documentée."
+      ],
+      "faq": [
+        [
+          "Un ticket fermé prouve-t-il la disponibilité ?",
+          "Non. Il faut une réception adaptée avec limites et responsabilités."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "plan-servisu-obladnannia-sportzalu",
+      "title": "План сервісу обладнання спортзалу",
+      "meta": "Поєднайте реєстр, інструкції, несправності й приймання ремонту.",
+      "dek": "Телефон сервісу не визначає повідомлення, обмеження використання або повернення. Поєднайте ці завдання до відкриття.",
+      "intro": "Телефон сервісу не визначає повідомлення, обмеження використання або повернення. Поєднайте ці завдання до відкриття.",
+      "category": "Підготовка фітнес-клубу",
+      "excerpt": "Поєднайте реєстр, інструкції, несправності й приймання ремонту.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для підготовки питань і процедур. Вимоги об’єкта й країни потребують належної фахової оцінки. Не описує впроваджених функцій або результатів Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Створіть реєстр",
+          "paragraphs": [
+            "Запишіть ідентифікатор, модель, місце, постачальника, документи й гарантію. Пов’яжіть роботи з вимогами та інструкціями. Не встановлюйте єдиний інтервал. Відсутня документація — завдання, не доказ відсутності вимог."
+          ]
+        },
+        {
+          "heading": "Розділіть огляд і ремонт",
+          "paragraphs": [
+            "Визначте звернення команди й компетентні сервісні роботи. Погодьте доступ та обмеження зон. Інструкція не вимагає саморобних ремонтів чи обходу захисту. Прибирання не підтверджує технічної придатності."
+          ]
+        },
+        {
+          "heading": "Закривайте доказами",
+          "paragraphs": [
+            "Зафіксуйте симптом, ідентифікатор, час, рішення й контакт. Зберіть опис робіт, обмеження й приймання. Повернення потребує підстави; видалення заявки не є прийманням."
+          ]
+        },
+        {
+          "heading": "Оцініть витрати й доступність",
+          "paragraphs": [
+            "Обліковуйте візити, збої, деталі й простої. Підтвердьте заміну сервісу й підтримку. Розділіть планові й невизначені витрати. Переглядайте план і навчання після змін моделей чи розміщення."
+          ]
+        },
+        {
+          "heading": "Приклад для планування",
+          "paragraphs": [
+            "Приклад: симптом повернувся після ремонту. Пов’яжіть звернення з пристроєм та історією, повідомте сервіс і дотримуйтеся процедури використання. Старий запис зберігають для аналізу повторень."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Є ідентифікатори й інструкції.",
+        "Завдання команди та сервісу розділені.",
+        "Повернення документоване."
+      ],
+      "faq": [
+        [
+          "Чи закрита заявка доводить готовність?",
+          "Ні. Потрібне належне приймання з обмеженнями та відповідальністю."
+        ]
+      ]
+    }
+  }
+}

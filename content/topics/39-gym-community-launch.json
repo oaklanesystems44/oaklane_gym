@@ -1,0 +1,290 @@
+{
+  "id": "gym-community-launch",
+  "publication_date": "2027-04-23",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-market-research",
+    "gym-lead-generation",
+    "gym-open-day-checklist"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "komunikacja-lokalna-przed-otwarciem-klubu",
+      "title": "Komunikacja z lokalną społecznością przed otwarciem klubu",
+      "meta": "Zaplanuj pytania do mieszkańców, aktualizacje projektu i sposób odpowiadania przed uruchomieniem klubu.",
+      "dek": "Rozmowy z okolicą mogą ujawnić bariery dojazdu, godziny potrzebnej aktywności i pytania o planowane usługi. Trzeba jednak oddzielić zbieranie potrzeb od potwierdzania oferty.",
+      "intro": "Rozmowy z okolicą mogą ujawnić bariery dojazdu, godziny potrzebnej aktywności i pytania o planowane usługi. Trzeba jednak oddzielić zbieranie potrzeb od potwierdzania oferty.",
+      "category": "Przygotowanie klubu fitness",
+      "excerpt": "Zaplanuj pytania do mieszkańców, aktualizacje projektu i sposób odpowiadania przed uruchomieniem klubu.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do przygotowania pytań i procedur. Wymogi i rozwiązania dla obiektu oraz kraju wymagają właściwej oceny specjalistycznej. Nie opisuje wdrożonych funkcji ani wyników Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Opisz, co jest ustalone",
+          "paragraphs": [
+            "Przygotuj kartę projektu: potwierdzone informacje, elementy w przygotowaniu i kwestie do sprawdzenia. Wskazuj datę aktualizacji i osobę zatwierdzającą komunikat. Planowana funkcja lub lokalizacja nie powinna stawać się publiczną obietnicą tylko dlatego, że pojawiła się w grafice albo odpowiedzi."
+          ]
+        },
+        {
+          "heading": "Rozmawiaj z różnymi grupami",
+          "paragraphs": [
+            "Zapytaj mieszkańców, pobliskie firmy i osoby o różnych potrzebach, jak korzystają z okolicy i czego brakuje. Notuj kontekst odpowiedzi bez zbędnych danych osobowych. Odróżnij zainteresowanie rozmową od zamiaru zakupu. Kilka głosów nie tworzy reprezentatywnego pomiaru lokalnego popytu."
+          ]
+        },
+        {
+          "heading": "Ustal rytm i odpowiedzialność",
+          "paragraphs": [
+            "Wybierz kanał z jasnym właścicielem odpowiedzi i zasady aktualizacji. Przy powtarzających się pytaniach uzupełnij publiczną informację. Dla kwestii dotyczących dojazdu, prac lub warunków lokalu wskaż osobę, która może sprawdzić fakt. Nie ogłaszaj partnerstwa bez potwierdzenia drugiej strony."
+          ]
+        },
+        {
+          "heading": "Zamknij pętlę informacji",
+          "paragraphs": [
+            "Zapisz, które uwagi zmieniły plan, które wymagają analizy i czego nie można obecnie potwierdzić. Przed zaproszeniem na wydarzenie sprawdź jego warunki i gotowość. Ten artykuł dotyczy planowania komunikacji; nie ogłasza otwarcia ani nowej lokalizacji Oaklane Gym."
+          ]
+        },
+        {
+          "heading": "Przykład do wykorzystania w planie",
+          "paragraphs": [
+            "Przykład rejestru: pytanie o dojazd, źródło sprawdzenia, osoba odpowiadająca i data aktualizacji informacji. Jeśli ustalenie zależy od zarządcy lub dostawcy, oznacz je jako niepotwierdzone. Nie przypisuj wypowiedzi mieszkańcowi ani firmie bez uzgodnienia, nawet gdy podsumowujesz konsultacje."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Komunikaty rozróżniają fakty i przygotowania.",
+        "Rozmowy obejmują różne grupy.",
+        "Pytania i aktualizacje mają właściciela."
+      ],
+      "faq": [
+        [
+          "Czy duża liczba reakcji potwierdza popyt?",
+          "Nie. Reakcje są sygnałem do analizy, nie zobowiązaniem do zakupu."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "local-community-communication-before-gym-opening",
+      "title": "Talking to the local community before a gym opens",
+      "meta": "Plan community questions, project updates and responses before launch.",
+      "dek": "Local conversations can reveal travel barriers, activity times and service questions. Distinguish understanding needs from confirming a commercial offer.",
+      "intro": "Local conversations can reveal travel barriers, activity times and service questions. Distinguish understanding needs from confirming a commercial offer.",
+      "category": "Fitness-club preparation",
+      "excerpt": "Plan community questions, project updates and responses before launch.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for preparing questions and procedures. Site-specific and national requirements need appropriate professional review. It does not describe deployed features or confirmed Oaklane Gym results.",
+      "sections": [
+        {
+          "heading": "State what is confirmed",
+          "paragraphs": [
+            "Maintain a project card with verified facts, work in progress and unanswered questions. Date updates and name an approver. A proposed feature or site should not become a public promise simply because it appears in a graphic or reply."
+          ]
+        },
+        {
+          "heading": "Include different groups",
+          "paragraphs": [
+            "Ask residents, nearby businesses and people with differing needs how they use the area. Record context without unnecessary personal information. Distinguish conversation interest from purchase intent. A few responses are not representative demand measurement."
+          ]
+        },
+        {
+          "heading": "Assign updates and responses",
+          "paragraphs": [
+            "Choose channels with clear ownership and update rules. Add recurring questions to public information. Route site, construction and travel queries to someone who can verify facts. Do not announce a partnership without the other party’s confirmation."
+          ]
+        },
+        {
+          "heading": "Close the feedback loop",
+          "paragraphs": [
+            "Record which suggestions changed plans, need analysis or remain unconfirmed. Verify event conditions and readiness before invitations. This article addresses communication planning; it announces neither an Oaklane Gym opening nor a new site."
+          ]
+        },
+        {
+          "heading": "A practical planning example",
+          "paragraphs": [
+            "Example register: travel question, verification source, response owner and update date. Mark matters dependent on a landlord or supplier as unconfirmed. Do not attribute comments to residents or businesses without agreement, including in consultation summaries."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Facts and preparations are distinct.",
+        "Conversations include different groups.",
+        "Updates and questions have owners."
+      ],
+      "faq": [
+        [
+          "Do many reactions establish demand?",
+          "No. They are research signals, not purchase commitments."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "lokale-kommunikation-studioeroeffnung",
+      "title": "Vor der Studioeröffnung lokal kommunizieren",
+      "meta": "Gespräche, Projektupdates und Antworten vor dem Start planen.",
+      "dek": "Gespräche zeigen mögliche Anreisebarrieren und Fragen. Bedarfserkundung ist von bestätigten Angeboten zu trennen.",
+      "intro": "Gespräche zeigen mögliche Anreisebarrieren und Fragen. Bedarfserkundung ist von bestätigten Angeboten zu trennen.",
+      "category": "Fitnessstudio vorbereiten",
+      "excerpt": "Gespräche, Projektupdates und Antworten vor dem Start planen.",
+      "read_minutes": 2,
+      "notice": "Information zur Vorbereitung von Fragen und Abläufen. Anforderungen für Standort und Land erfordern die passende Fachprüfung. Keine Aussage über implementierte Funktionen oder Ergebnisse von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Bestätigtes benennen",
+          "paragraphs": [
+            "Führen Sie Fakten, Vorbereitung und offene Fragen mit Datum und Freigabezuständigkeit. Ein geplanter Standort oder eine Funktion wird nicht durch Grafik oder Antwort zur bestätigten Zusage."
+          ]
+        },
+        {
+          "heading": "Unterschiedliche Gruppen einbeziehen",
+          "paragraphs": [
+            "Fragen Sie Anwohner, Unternehmen und Menschen mit unterschiedlichen Bedürfnissen. Dokumentieren Sie Kontext ohne unnötige Personendaten. Gesprächsinteresse ist kein Kaufwunsch; wenige Antworten messen Nachfrage nicht repräsentativ."
+          ]
+        },
+        {
+          "heading": "Antworten zuordnen",
+          "paragraphs": [
+            "Wählen Sie Kanäle mit Zuständigen und Aktualisierungsregeln. Ergänzen Sie häufige Fragen öffentlich. Standort- und Baufragen gehen an prüffähige Personen. Kündigen Sie Partnerschaften erst nach Bestätigung der anderen Seite an."
+          ]
+        },
+        {
+          "heading": "Rückmeldungen abschließen",
+          "paragraphs": [
+            "Notieren Sie Planänderungen, Prüfbedarf und Unbestätigtes. Prüfen Sie Veranstaltungen vor Einladungen. Der Beitrag plant Kommunikation und kündigt weder Eröffnung noch neuen Oaklane-Gym-Standort an."
+          ]
+        },
+        {
+          "heading": "Ein Beispiel für die Planung",
+          "paragraphs": [
+            "Beispielregister: Anreisefrage, Prüfquelle, Antwortzuständige und Datum. Abhängige Aussagen bleiben unbestätigt. Ordnen Sie Kommentare ohne Abstimmung weder Anwohnern noch Unternehmen zu, auch nicht in Zusammenfassungen."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Fakten und Planung sind getrennt.",
+        "Gespräche sind vielfältig.",
+        "Antworten haben Zuständige."
+      ],
+      "faq": [
+        [
+          "Belegen viele Reaktionen Nachfrage?",
+          "Nein. Sie liefern Hinweise, keine Kaufzusagen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "communication-locale-avant-ouverture-club",
+      "title": "Communiquer localement avant l’ouverture du club",
+      "meta": "Préparer questions, actualités et réponses à la communauté.",
+      "dek": "Les échanges révèlent des obstacles et besoins possibles. Distinguez écoute et confirmation d’une offre.",
+      "intro": "Les échanges révèlent des obstacles et besoins possibles. Distinguez écoute et confirmation d’une offre.",
+      "category": "Préparation du club fitness",
+      "excerpt": "Préparer questions, actualités et réponses à la communauté.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour préparer questions et procédures. Les exigences du site et du pays nécessitent un examen compétent. Il ne décrit ni fonctions déployées ni résultats confirmés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Préciser les faits",
+          "paragraphs": [
+            "Tenez une fiche avec faits confirmés, préparation et questions, date et approbateur. Une fonction ou implantation prévue ne devient pas une promesse par une image ou réponse."
+          ]
+        },
+        {
+          "heading": "Diversifier les échanges",
+          "paragraphs": [
+            "Interrogez habitants, entreprises et personnes aux besoins variés. Notez le contexte sans données inutiles. L’intérêt pour la discussion n’est pas un achat ; quelques réponses ne mesurent pas représentativement la demande."
+          ]
+        },
+        {
+          "heading": "Attribuer les réponses",
+          "paragraphs": [
+            "Choisissez canaux, responsables et règles de mise à jour. Publiez les réponses récurrentes. Faites vérifier travaux et accès par les personnes compétentes. N’annoncez pas de partenariat sans confirmation de l’autre partie."
+          ]
+        },
+        {
+          "heading": "Boucler le retour",
+          "paragraphs": [
+            "Consignez changements, analyses et points non confirmés. Vérifiez conditions et préparation avant invitation. Le guide prépare la communication sans annoncer d’ouverture ni de nouveau site Oaklane Gym."
+          ]
+        },
+        {
+          "heading": "Un exemple pour la préparation",
+          "paragraphs": [
+            "Exemple : question de trajet, source, responsable et date. Marquez les faits dépendant d’un tiers comme non confirmés. N’attribuez pas un commentaire à une personne ou entreprise sans accord, même dans une synthèse."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Faits et préparation sont distingués.",
+        "Les échanges sont diversifiés.",
+        "Les réponses sont attribuées."
+      ],
+      "faq": [
+        [
+          "Beaucoup de réactions prouvent-elles la demande ?",
+          "Non. Ce sont des signaux d’étude, pas des engagements d’achat."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "komunikatsiia-hromada-do-vidkryttia-klubu",
+      "title": "Спілкування з громадою перед відкриттям",
+      "meta": "Сплануйте питання, оновлення проєкту й відповіді місцевим людям.",
+      "dek": "Розмови можуть виявити бар’єри доїзду й потреби. Відокремте дослідження від підтвердження пропозиції.",
+      "intro": "Розмови можуть виявити бар’єри доїзду й потреби. Відокремте дослідження від підтвердження пропозиції.",
+      "category": "Підготовка фітнес-клубу",
+      "excerpt": "Сплануйте питання, оновлення проєкту й відповіді місцевим людям.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для підготовки питань і процедур. Вимоги об’єкта й країни потребують належної фахової оцінки. Не описує впроваджених функцій або результатів Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Вкажіть підтверджене",
+          "paragraphs": [
+            "Ведіть картку фактів, підготовки й відкритих питань із датою та відповідальним. Запланована функція чи місце не стає обіцянкою через графіку або відповідь."
+          ]
+        },
+        {
+          "heading": "Залучіть різні групи",
+          "paragraphs": [
+            "Запитайте мешканців, бізнеси й людей із різними потребами. Зберігайте контекст без зайвих даних. Зацікавленість розмовою не є покупкою; кілька відповідей не вимірюють попит репрезентативно."
+          ]
+        },
+        {
+          "heading": "Призначте відповіді",
+          "paragraphs": [
+            "Визначте канали, власників і оновлення. Повторні питання пояснюйте публічно. Доїзд і роботи перевіряють компетентні особи. Не оголошуйте партнерства без підтвердження іншої сторони."
+          ]
+        },
+        {
+          "heading": "Завершіть зворотний зв’язок",
+          "paragraphs": [
+            "Запишіть зміни плану, аналіз і непідтверджене. Перед запрошенням перевірте умови й готовність. Матеріал не оголошує відкриття чи нової локації Oaklane Gym."
+          ]
+        },
+        {
+          "heading": "Приклад для планування",
+          "paragraphs": [
+            "Приклад: питання доїзду, джерело, відповідальний і дата. Залежне від третьої сторони позначте непідтвердженим. Не приписуйте коментар людині чи компанії без погодження, зокрема в підсумку."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Факти й підготовка розділені.",
+        "Групи різноманітні.",
+        "Відповіді мають власника."
+      ],
+      "faq": [
+        [
+          "Чи багато реакцій доводить попит?",
+          "Ні. Це сигнал дослідження, не зобов’язання покупки."
+        ]
+      ]
+    }
+  }
+}

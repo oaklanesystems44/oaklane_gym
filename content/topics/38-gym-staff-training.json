@@ -1,0 +1,295 @@
+{
+  "id": "gym-staff-training",
+  "publication_date": "2027-04-20",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-health-safety-plan",
+    "gym-maintenance-plan",
+    "gym-open-day-checklist"
+  ],
+  "sources": [
+    {
+      "name": "EU-OSHA OiRA: occupational risk assessment roles and responsibilities",
+      "url": "https://oira.osha.europa.eu/en/roles-and-responsibilities"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "szkolenie-zespolu-klubu-24-7",
+      "title": "Szkolenie zespołu przed otwarciem klubu 24/7",
+      "meta": "Przygotuj role, ćwiczenia i potwierdzenie umiejętności przed rozpoczęciem obsługi klubu.",
+      "dek": "Lista obecności pokazuje udział. Nie potwierdza jeszcze, czy osoba przyjmie zgłoszenie, rozpozna granicę uprawnień i przekaże sprawę właściwemu dyżurnemu.",
+      "intro": "Lista obecności pokazuje udział. Nie potwierdza jeszcze, czy osoba przyjmie zgłoszenie, rozpozna granicę uprawnień i przekaże sprawę właściwemu dyżurnemu.",
+      "category": "Przygotowanie klubu fitness",
+      "excerpt": "Przygotuj role, ćwiczenia i potwierdzenie umiejętności przed rozpoczęciem obsługi klubu.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do przygotowania pytań i procedur. Wymogi i rozwiązania dla obiektu oraz kraju wymagają właściwej oceny specjalistycznej. Nie opisuje wdrożonych funkcji ani wyników Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Połącz rolę z zadaniem",
+          "paragraphs": [
+            "Dla obsługi, sprzątania, administratora i koordynatora określ zadania, uprawnienia oraz zastępstwo. Użyj aktualnych instrukcji i warunków wsparcia. Oddziel czynności zespołu od specjalistycznych kwalifikacji. Wykonawca zewnętrzny także potrzebuje informacji o uzgodnionych zasadach konkretnego obiektu."
+          ]
+        },
+        {
+          "heading": "Przećwicz sprawy i wyjątki",
+          "paragraphs": [
+            "Na danych próbnych przejdź pierwszą wizytę, płatność, odmowę wejścia, usterkę i przekazanie dyżuru. Poproś o wykonanie następnego kroku, nie tylko „rozumiem”. Symulacje sytuacji nagłych uzgodnij z kompetentnymi osobami i nie twórz rzeczywistych zagrożeń."
+          ]
+        },
+        {
+          "heading": "Zapisz wynik i ograniczenia",
+          "paragraphs": [
+            "Wskaż wersję procedury, zadanie, oceniającego, wynik i wymagane uzupełnienie. Jeśli potrzebna jest pomoc, opisz nadzór lub powtórzenie ćwiczenia. Prezentacja systemu nie daje automatycznie prawa do zmian konfiguracji ani nie potwierdza kwalifikacji technicznych."
+          ]
+        },
+        {
+          "heading": "Utrzymuj wiedzę",
+          "paragraphs": [
+            "Ustal miejsce aktualnych instrukcji, pomoc i wycofanie starych wersji. Przed zmianą systemu, usług lub dyżurów sprawdź potrzebę szkolenia. Wykorzystuj pytania do poprawy materiałów. Gotowość obejmuje kompetencje i dostępność, a nie sam termin jednorazowego spotkania."
+          ]
+        },
+        {
+          "heading": "Przykład do wykorzystania w planie",
+          "paragraphs": [
+            "Przykład ćwiczenia: członek pokazuje odmowę wejścia, a dyżurny techniczny nie odpowiada. Uczestnik ma znaleźć aktualną instrukcję, rozpoznać swoje uprawnienia i uruchomić zatwierdzone zastępstwo. Oceniaj wykonany krok i przekazanie, bez tworzenia realnej awarii ani używania kont prawdziwych członków."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Role mają granice uprawnień.",
+        "Ćwiczenia obejmują wyjątki i przekazanie.",
+        "Wyniki i uzupełnienia są zapisane."
+      ],
+      "faq": [
+        [
+          "Czy obecność potwierdza samodzielność?",
+          "Nie. Sprawdź wykonanie przypisanych zadań i potrzebne wsparcie."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "24-7-gym-team-training",
+      "title": "Training a team before a 24/7 gym opens",
+      "meta": "Prepare role-based tasks, exercises and evidence of readiness.",
+      "dek": "Attendance records show participation, not necessarily the ability to handle a case, recognise authority limits and hand over correctly.",
+      "intro": "Attendance records show participation, not necessarily the ability to handle a case, recognise authority limits and hand over correctly.",
+      "category": "Fitness-club preparation",
+      "excerpt": "Prepare role-based tasks, exercises and evidence of readiness.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for preparing questions and procedures. Site-specific and national requirements need appropriate professional review. It does not describe deployed features or confirmed Oaklane Gym results.",
+      "sections": [
+        {
+          "heading": "Connect roles and tasks",
+          "paragraphs": [
+            "Define support, cleaning, administration and coordination tasks, permissions and backup. Use current instructions and support terms. Separate staff activities and specialist qualifications. Contractors also need the agreed rules for the specific site."
+          ]
+        },
+        {
+          "heading": "Practise cases and exceptions",
+          "paragraphs": [
+            "Use test data for a first visit, payment query, denied entry, fault and handover. Ask people to perform the next step rather than confirm understanding. Agree emergency simulations with competent people without creating hazards."
+          ]
+        },
+        {
+          "heading": "Record results and limits",
+          "paragraphs": [
+            "Record version, task, assessor, outcome and follow-up. Specify supervision or repeated practice where needed. A software demonstration does not automatically authorise configuration changes or establish qualifications."
+          ]
+        },
+        {
+          "heading": "Keep learning current",
+          "paragraphs": [
+            "Identify current instructions, assistance and withdrawal of superseded versions. Review needs before system, service or coverage changes. Improve materials from recurring questions. Readiness concerns competence and availability, not merely a training date."
+          ]
+        },
+        {
+          "heading": "A practical planning example",
+          "paragraphs": [
+            "Exercise: a member reports denied entry and the technical contact is unavailable. The trainee finds current guidance, recognises their authority and uses approved backup. Assess action and handover without causing an actual outage or using real member accounts."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Roles have authority limits.",
+        "Exercises include exceptions and handovers.",
+        "Outcomes and follow-up are recorded."
+      ],
+      "faq": [
+        [
+          "Does attendance prove independent working ability?",
+          "No. Check task performance and required support separately."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "teamschulung-fitnessstudio-24-7",
+      "title": "Team vor der Studioeröffnung schulen",
+      "meta": "Rollen, Übungen und Nachweise der Bereitschaft vorbereiten.",
+      "dek": "Teilnahme bestätigt noch nicht Fallbearbeitung, Befugnisgrenzen und korrekte Übergabe.",
+      "intro": "Teilnahme bestätigt noch nicht Fallbearbeitung, Befugnisgrenzen und korrekte Übergabe.",
+      "category": "Fitnessstudio vorbereiten",
+      "excerpt": "Rollen, Übungen und Nachweise der Bereitschaft vorbereiten.",
+      "read_minutes": 2,
+      "notice": "Information zur Vorbereitung von Fragen und Abläufen. Anforderungen für Standort und Land erfordern die passende Fachprüfung. Keine Aussage über implementierte Funktionen oder Ergebnisse von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Rollen und Aufgaben verbinden",
+          "paragraphs": [
+            "Definieren Sie Betreuung, Reinigung, Administration und Koordination mit Rechten und Vertretung. Nutzen Sie aktuelle Anweisungen. Trennen Sie Teamaufgaben und Fachqualifikation. Auch Auftragnehmer brauchen Standortregeln."
+          ]
+        },
+        {
+          "heading": "Fälle und Ausnahmen üben",
+          "paragraphs": [
+            "Testen Sie Erstbesuch, Zahlung, Einlassproblem, Defekt und Übergabe mit Probedaten. Lassen Sie den nächsten Schritt ausführen. Notfallsimulationen werden fachkundig abgestimmt und schaffen keine echte Gefahr."
+          ]
+        },
+        {
+          "heading": "Ergebnisse erfassen",
+          "paragraphs": [
+            "Notieren Sie Version, Aufgabe, Prüfer, Ergebnis und Ergänzung. Beschreiben Sie Aufsicht oder Wiederholung. Eine Vorführung erteilt keine pauschale Konfigurationsbefugnis und bestätigt keine Fachqualifikation."
+          ]
+        },
+        {
+          "heading": "Wissen pflegen",
+          "paragraphs": [
+            "Benennen Sie gültige Anleitungen, Hilfe und Rücknahme alter Versionen. Prüfen Sie Bedarf vor System-, Leistungs- oder Besetzungsänderung. Fragen verbessern Unterlagen. Bereitschaft umfasst Kompetenz und Verfügbarkeit statt nur eines Termins."
+          ]
+        },
+        {
+          "heading": "Ein Beispiel für die Planung",
+          "paragraphs": [
+            "Übung: Einlass verweigert, Technik unerreichbar. Die Person findet die aktuelle Anleitung, erkennt ihre Befugnis und nutzt die freigegebene Vertretung. Bewerten Sie Handlung und Übergabe ohne echte Störung oder Mitgliedskonten."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Befugnisgrenzen sind klar.",
+        "Übungen erfassen Ausnahmen.",
+        "Ergänzungen sind dokumentiert."
+      ],
+      "faq": [
+        [
+          "Belegt Teilnahme Selbstständigkeit?",
+          "Nein. Aufgabenleistung und Unterstützung getrennt prüfen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "formation-equipe-club-24-7",
+      "title": "Former l’équipe avant l’ouverture",
+      "meta": "Préparer tâches, exercices et preuves de préparation par rôle.",
+      "dek": "L’émargement ne démontre pas à lui seul traitement des dossiers, limites des pouvoirs et transmission correcte.",
+      "intro": "L’émargement ne démontre pas à lui seul traitement des dossiers, limites des pouvoirs et transmission correcte.",
+      "category": "Préparation du club fitness",
+      "excerpt": "Préparer tâches, exercices et preuves de préparation par rôle.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour préparer questions et procédures. Les exigences du site et du pays nécessitent un examen compétent. Il ne décrit ni fonctions déployées ni résultats confirmés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Relier rôles et tâches",
+          "paragraphs": [
+            "Définissez assistance, nettoyage, administration et coordination, droits et remplacement. Utilisez les consignes actuelles. Séparez tâches et qualifications spécialisées. Les prestataires connaissent aussi les règles du site."
+          ]
+        },
+        {
+          "heading": "Exercer cas et exceptions",
+          "paragraphs": [
+            "Testez première visite, paiement, accès refusé, défaut et relais sur données fictives. Faites exécuter la suite. Les simulations d’urgence sont convenues avec des spécialistes sans danger réel."
+          ]
+        },
+        {
+          "heading": "Documenter les résultats",
+          "paragraphs": [
+            "Notez version, tâche, évaluateur, résultat et complément. Précisez supervision ou nouvel exercice. Une démonstration n’autorise pas tous les réglages et ne confère pas une qualification."
+          ]
+        },
+        {
+          "heading": "Actualiser les connaissances",
+          "paragraphs": [
+            "Identifiez consignes, aide et retrait des versions anciennes. Revoyez les besoins avant changements de système, service ou couverture. Améliorez selon les questions. La préparation concerne compétence et disponibilité, pas seulement une date."
+          ]
+        },
+        {
+          "heading": "Un exemple pour la préparation",
+          "paragraphs": [
+            "Exercice : accès refusé et technique injoignable. Le participant retrouve la consigne, identifie ses pouvoirs et utilise le remplacement approuvé. Évaluez action et transmission sans panne réelle ni comptes d’adhérents."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Les pouvoirs sont délimités.",
+        "Les exercices incluent les exceptions.",
+        "Les compléments sont notés."
+      ],
+      "faq": [
+        [
+          "La présence prouve-t-elle l’autonomie ?",
+          "Non. Vérifiez séparément tâches et soutien nécessaire."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "navchannia-komandy-klubu-24-7",
+      "title": "Навчання команди перед відкриттям",
+      "meta": "Підготуйте ролі, вправи й підтвердження готовності команди.",
+      "dek": "Присутність не доводить уміння прийняти справу, розпізнати повноваження й правильно передати її.",
+      "intro": "Присутність не доводить уміння прийняти справу, розпізнати повноваження й правильно передати її.",
+      "category": "Підготовка фітнес-клубу",
+      "excerpt": "Підготуйте ролі, вправи й підтвердження готовності команди.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для підготовки питань і процедур. Вимоги об’єкта й країни потребують належної фахової оцінки. Не описує впроваджених функцій або результатів Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Поєднайте ролі й завдання",
+          "paragraphs": [
+            "Для підтримки, прибирання, адміністрації й координації визначте завдання, права та заміну. Використовуйте актуальні інструкції. Розділіть роботу команди й спеціальну кваліфікацію. Підрядники також знають правила об’єкта."
+          ]
+        },
+        {
+          "heading": "Тренуйте справи й винятки",
+          "paragraphs": [
+            "На пробних даних пройдіть перший візит, платіж, відмову, несправність і передачу. Попросіть виконати наступний крок. Надзвичайні симуляції погодьте з фахівцями без справжніх загроз."
+          ]
+        },
+        {
+          "heading": "Запишіть результати",
+          "paragraphs": [
+            "Зафіксуйте версію, завдання, оцінювача, результат і доповнення. Визначте нагляд чи повтор. Демонстрація програми не дозволяє всі зміни й не підтверджує технічної кваліфікації."
+          ]
+        },
+        {
+          "heading": "Оновлюйте знання",
+          "paragraphs": [
+            "Вкажіть чинні інструкції, допомогу й вилучення старих версій. Перевіряйте навчання перед зміною систем, послуг чи чергувань. Питання покращують матеріали. Готовність охоплює компетенції та доступність, не лише дату."
+          ]
+        },
+        {
+          "heading": "Приклад для планування",
+          "paragraphs": [
+            "Вправа: відмовлено у вході, технічний контакт недоступний. Учасник знаходить інструкцію, визначає права й погоджену заміну. Оцінюйте дію та передачу без реального збою чи даних учасників."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Межі повноважень зрозумілі.",
+        "Вправи включають винятки.",
+        "Доповнення записані."
+      ],
+      "faq": [
+        [
+          "Чи присутність доводить самостійність?",
+          "Ні. Виконання завдань і підтримку перевіряють окремо."
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "id": "gym-insurance-checklist",
+  "publication_date": "2027-04-02",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-contract-review",
+    "24-7-gym-security",
+    "gym-health-safety-plan"
+  ],
+  "sources": [
+    {
+      "name": "SBA: Rethinking Insurance Coverage — US business context",
+      "url": "https://www.sba.gov/blog/2017/2017-07/rethinking-insurance-coverage/"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "ubezpieczenia-klubu-fitness-pytania",
+      "title": "Ubezpieczenia klubu fitness: pytania do doradcy",
+      "meta": "Porównaj opis działalności, zakres, wyłączenia i obsługę szkody przed wyborem ubezpieczenia.",
+      "dek": "Składki warto porównywać dopiero dla tego samego zakresu działalności. Lista pytań przygotowuje rozmowę z doradcą, ale nie potwierdza pokrycia konkretnej szkody.",
+      "intro": "Składki warto porównywać dopiero dla tego samego zakresu działalności. Lista pytań przygotowuje rozmowę z doradcą, ale nie potwierdza pokrycia konkretnej szkody.",
+      "category": "Przygotowanie klubu fitness",
+      "excerpt": "Porównaj opis działalności, zakres, wyłączenia i obsługę szkody przed wyborem ubezpieczenia.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do przygotowania pytań i procedur. Wymogi i rozwiązania dla obiektu oraz kraju wymagają właściwej oceny specjalistycznej. Nie opisuje wdrożonych funkcji ani wyników Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Opisz planowany model",
+          "paragraphs": [
+            "Zapisz lokal, godziny, usługi, wyposażenie, podwykonawców i etap przed otwarciem. Wyjaśnij obecność personelu i wsparcie poza jego godzinami. Nazwa „klub fitness” nie opisuje wszystkich okoliczności. Przekaż rzeczywisty plan, a niewiadome oznacz jako pytania wymagające odpowiedzi przed decyzją."
+          ]
+        },
+        {
+          "heading": "Porównaj te same zdarzenia",
+          "paragraphs": [
+            "Poproś o pisemne odniesienie do szkody w sprzęcie, roszczenia osoby trzeciej i przerwy w działalności. Dla każdego przypadku zanotuj przesłanki ochrony, wyłączenia, limit, udział własny i dokumenty. Nazwa pakietu nie zastępuje warunków; odpowiedź doradcy powinna wskazywać właściwy zapis."
+          ]
+        },
+        {
+          "heading": "Sprawdź inne umowy",
+          "paragraphs": [
+            "Zestaw najem, serwis i współpracę z trenerami. Ustal, czyje mienie i odpowiedzialność opisuje propozycja. Nie zakładaj, że polisa wynajmującego obejmuje operatora lub jego sprzęt. Zakres obowiązkowy i dobrowolny oceń z właściwym doradcą dla danego rynku."
+          ]
+        },
+        {
+          "heading": "Przygotuj zgłoszenie i przegląd",
+          "paragraphs": [
+            "Zapisz kontakt, odpowiedzialnego, dokumenty i terminy wynikające z warunków. Przed zmianą usług, sprzętu lub obsługi sprawdź potrzebę aktualizacji. Zachowuj obowiązującą wersję polisy i załączników. Źródło SBA opisuje kontekst USA; nie wyznacza wymogów we wszystkich krajach."
+          ]
+        },
+        {
+          "heading": "Przykład do wykorzystania w planie",
+          "paragraphs": [
+            "Przykład do rozmowy: sprzęt jest wynajęty, a wykonawca prowadzi zajęcia poza godzinami recepcji. Poproś o wskazanie stron i czynności objętych propozycją oraz zapisów dotyczących takiego używania. Brak odpowiedzi pozostaje pytaniem do doradcy; nie zakładaj automatycznego pokrycia przez polisę innego podmiotu."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Opis działalności odpowiada planowi.",
+        "Oferty odpowiadają na te same scenariusze.",
+        "Wyłączenia i zgłoszenie są wyjaśnione pisemnie."
+      ],
+      "faq": [
+        [
+          "Czy ta sama składka oznacza tę samą ochronę?",
+          "Nie. Porównaj warunki, limity, wyłączenia, udział własny i opis działalności."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-insurance-questions-checklist",
+      "title": "Gym insurance: questions for an adviser",
+      "meta": "Compare activities, scope, exclusions and claims handling before choosing cover.",
+      "dek": "Premiums become comparable only for a matching operating scope. A question register prepares advice rather than confirming cover for a particular loss.",
+      "intro": "Premiums become comparable only for a matching operating scope. A question register prepares advice rather than confirming cover for a particular loss.",
+      "category": "Fitness-club preparation",
+      "excerpt": "Compare activities, scope, exclusions and claims handling before choosing cover.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for preparing questions and procedures. Site-specific and national requirements need appropriate professional review. It does not describe deployed features or confirmed Oaklane Gym results.",
+      "sections": [
+        {
+          "heading": "Describe the operation",
+          "paragraphs": [
+            "Record premises, hours, services, equipment, contractors and the pre-opening phase. Explain staffing and out-of-hours support. “Fitness club” does not describe every relevant circumstance. Provide the actual plan and identify unknowns for clarification before deciding."
+          ]
+        },
+        {
+          "heading": "Compare identical events",
+          "paragraphs": [
+            "Request written responses for damaged equipment, a third-party claim and business interruption. Record triggers, exclusions, limits, deductibles and evidence. A package name does not replace terms; ask the adviser to identify the relevant wording."
+          ]
+        },
+        {
+          "heading": "Check other agreements",
+          "paragraphs": [
+            "Compare the lease, maintenance and trainer arrangements. Identify whose property and responsibility the proposal addresses. Do not assume landlord insurance covers the operator or its equipment. Review mandatory and optional cover with an appropriate local adviser."
+          ]
+        },
+        {
+          "heading": "Prepare reporting and review",
+          "paragraphs": [
+            "Record contact, owner, documents and contractual deadlines. Review service, equipment and staffing changes before relying on unchanged cover. Keep current policy versions and schedules. The SBA reference concerns the US, not requirements in every country."
+          ]
+        },
+        {
+          "heading": "A practical planning example",
+          "paragraphs": [
+            "Example for discussion: equipment is leased and a contractor teaches outside reception hours. Ask which parties and activities the proposal addresses and which terms govern this use. An unanswered question stays with the adviser; do not assume another party’s policy automatically covers it."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Activities match the plan.",
+        "Proposals answer the same scenarios.",
+        "Exclusions and reporting have written clarification."
+      ],
+      "faq": [
+        [
+          "Do equal premiums mean equal protection?",
+          "No. Compare terms, limits, exclusions, deductibles and the declared activities."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "versicherung-fitnessstudio-fragen",
+      "title": "Versicherungen fürs Studio: Fragen an die Beratung",
+      "meta": "Betrieb, Umfang, Ausschlüsse und Schadenverfahren vor der Auswahl vergleichen.",
+      "dek": "Beiträge sind erst bei gleichem Betriebsumfang vergleichbar. Die Fragenliste bereitet Beratung vor und bestätigt keine Deckung eines konkreten Schadens.",
+      "intro": "Beiträge sind erst bei gleichem Betriebsumfang vergleichbar. Die Fragenliste bereitet Beratung vor und bestätigt keine Deckung eines konkreten Schadens.",
+      "category": "Fitnessstudio vorbereiten",
+      "excerpt": "Betrieb, Umfang, Ausschlüsse und Schadenverfahren vor der Auswahl vergleichen.",
+      "read_minutes": 2,
+      "notice": "Information zur Vorbereitung von Fragen und Abläufen. Anforderungen für Standort und Land erfordern die passende Fachprüfung. Keine Aussage über implementierte Funktionen oder Ergebnisse von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Betrieb beschreiben",
+          "paragraphs": [
+            "Erfassen Sie Räume, Zeiten, Leistungen, Geräte, Auftragnehmer und Vorbereitung. Erläutern Sie Personal und Hilfe außerhalb der Besetzung. „Fitnessstudio“ beschreibt nicht jede Besonderheit. Offene Angaben brauchen Klärung vor der Entscheidung."
+          ]
+        },
+        {
+          "heading": "Gleiche Ereignisse vergleichen",
+          "paragraphs": [
+            "Fragen Sie schriftlich nach Geräteschaden, Drittanspruch und Unterbrechung. Notieren Sie Auslöser, Ausschlüsse, Grenzen, Selbstbehalt und Nachweise. Ein Paketname ersetzt keine Bedingungen; die Antwort sollte den passenden Text benennen."
+          ]
+        },
+        {
+          "heading": "Andere Verträge prüfen",
+          "paragraphs": [
+            "Vergleichen Sie Miete, Wartung und Trainervereinbarungen. Klären Sie wessen Eigentum und Verantwortung erfasst sind. Vermieterversicherung schützt nicht automatisch Betreiber und Geräte. Pflicht- und Zusatzschutz gehören in geeignete örtliche Beratung."
+          ]
+        },
+        {
+          "heading": "Meldung und Überprüfung planen",
+          "paragraphs": [
+            "Notieren Sie Kontakt, Zuständige, Unterlagen und Vertragsfristen. Prüfen Sie Leistungs-, Geräte- und Personaländerungen. Bewahren Sie gültige Policen und Anlagen auf. Die SBA-Quelle betrifft die USA und keine universellen Landespflichten."
+          ]
+        },
+        {
+          "heading": "Ein Beispiel für die Planung",
+          "paragraphs": [
+            "Gesprächsbeispiel: Geräte sind gemietet, Kurse finden mit Auftragnehmern außerhalb der Rezeption statt. Fragen Sie nach erfassten Parteien, Tätigkeiten und Bedingungen. Unbeantwortetes bleibt eine Beratungsfrage; die Police eines anderen Beteiligten deckt den Fall nicht automatisch."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Betrieb entspricht dem Plan.",
+        "Angebote beantworten gleiche Szenarien.",
+        "Ausschlüsse und Meldung sind schriftlich geklärt."
+      ],
+      "faq": [
+        [
+          "Bedeutet gleicher Beitrag gleicher Schutz?",
+          "Nein. Bedingungen, Grenzen, Ausschlüsse, Selbstbehalt und Tätigkeiten vergleichen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "assurance-club-fitness-questions",
+      "title": "Assurances du club : questions au conseiller",
+      "meta": "Comparer activité, garanties, exclusions et déclaration avant le choix.",
+      "dek": "Les primes se comparent pour une activité équivalente. Le registre prépare le conseil sans confirmer la prise en charge d’un sinistre précis.",
+      "intro": "Les primes se comparent pour une activité équivalente. Le registre prépare le conseil sans confirmer la prise en charge d’un sinistre précis.",
+      "category": "Préparation du club fitness",
+      "excerpt": "Comparer activité, garanties, exclusions et déclaration avant le choix.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour préparer questions et procédures. Les exigences du site et du pays nécessitent un examen compétent. Il ne décrit ni fonctions déployées ni résultats confirmés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Décrire l’exploitation",
+          "paragraphs": [
+            "Notez locaux, horaires, services, équipements, prestataires et préparation. Expliquez présence et aide hors horaires. « Club fitness » ne décrit pas toutes les particularités. Faites clarifier les inconnues avant décision."
+          ]
+        },
+        {
+          "heading": "Comparer les mêmes événements",
+          "paragraphs": [
+            "Demandez des réponses écrites pour équipement endommagé, réclamation d’un tiers et interruption. Relevez déclencheurs, exclusions, plafonds, franchises et preuves. Un nom commercial ne remplace pas les conditions ; faites identifier le passage pertinent."
+          ]
+        },
+        {
+          "heading": "Vérifier les autres contrats",
+          "paragraphs": [
+            "Comparez bail, entretien et relations avec les entraîneurs. Identifiez biens et responsabilités visés. L’assurance du bailleur ne couvre pas automatiquement l’exploitant et ses appareils. Examinez garanties obligatoires et facultatives avec un conseiller local compétent."
+          ]
+        },
+        {
+          "heading": "Préparer déclaration et revue",
+          "paragraphs": [
+            "Notez contact, responsable, pièces et délais contractuels. Réexaminez changements de services, matériel et personnel. Conservez police et annexes actuelles. La référence SBA concerne les États-Unis, pas tous les pays."
+          ]
+        },
+        {
+          "heading": "Un exemple pour la préparation",
+          "paragraphs": [
+            "Exemple : matériel loué et cours d’un prestataire hors présence de la réception. Demandez quelles parties et activités sont visées et selon quelles clauses. Une question sans réponse reste à examiner ; ne présumez pas la garantie d’un autre intervenant."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "L’activité correspond au projet.",
+        "Les offres répondent aux mêmes scénarios.",
+        "Exclusions et déclaration sont clarifiées par écrit."
+      ],
+      "faq": [
+        [
+          "Une prime égale signifie-t-elle une protection égale ?",
+          "Non. Comparez conditions, plafonds, exclusions, franchises et activités déclarées."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "strakhuvannia-fitnes-klubu-pytannia",
+      "title": "Страхування клубу: питання раднику",
+      "meta": "Порівняйте діяльність, покриття, винятки та повідомлення про збиток.",
+      "dek": "Внески порівнюють для однакового обсягу роботи. Перелік готує консультацію, а не підтверджує покриття конкретного випадку.",
+      "intro": "Внески порівнюють для однакового обсягу роботи. Перелік готує консультацію, а не підтверджує покриття конкретного випадку.",
+      "category": "Підготовка фітнес-клубу",
+      "excerpt": "Порівняйте діяльність, покриття, винятки та повідомлення про збиток.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для підготовки питань і процедур. Вимоги об’єкта й країни потребують належної фахової оцінки. Не описує впроваджених функцій або результатів Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Опишіть роботу",
+          "paragraphs": [
+            "Запишіть приміщення, години, послуги, обладнання, підрядників і підготовку. Поясніть персонал та допомогу поза його годинами. «Фітнес-клуб» не описує всіх обставин. Невідоме з’ясуйте до рішення."
+          ]
+        },
+        {
+          "heading": "Порівняйте однакові події",
+          "paragraphs": [
+            "Попросіть письмові відповіді щодо обладнання, претензій третіх осіб і перерви роботи. Запишіть умови, винятки, ліміти, франшизи й докази. Назва пакета не замінює умов; радник має вказати потрібний пункт."
+          ]
+        },
+        {
+          "heading": "Перевірте інші договори",
+          "paragraphs": [
+            "Зіставте оренду, сервіс і тренерів. Визначте майно та відповідальність у пропозиції. Страхування орендодавця не охоплює автоматично оператора й обладнання. Обов’язкове й добровільне покриття оцініть із належним місцевим радником."
+          ]
+        },
+        {
+          "heading": "Підготуйте звернення й перегляд",
+          "paragraphs": [
+            "Вкажіть контакт, відповідального, документи й договірні строки. Перевіряйте зміни послуг, обладнання та команди. Зберігайте чинний поліс і додатки. SBA стосується США, не вимог усіх країн."
+          ]
+        },
+        {
+          "heading": "Приклад для планування",
+          "paragraphs": [
+            "Приклад: обладнання орендоване, підрядник проводить заняття поза рецепцією. Уточніть сторони, дії та пункти покриття. Питання без відповіді залишається раднику; не припускайте автоматичного захисту полісом іншої особи."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Опис відповідає плану.",
+        "Пропозиції мають однакові сценарії.",
+        "Винятки й звернення пояснені письмово."
+      ],
+      "faq": [
+        [
+          "Чи однаковий внесок означає однаковий захист?",
+          "Ні. Порівняйте умови, ліміти, винятки, франшизу й діяльність."
+        ]
+      ]
+    }
+  }
+}

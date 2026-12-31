@@ -1,0 +1,295 @@
+{
+  "id": "gym-energy-costs",
+  "publication_date": "2027-04-13",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-operating-costs",
+    "gym-cash-flow-model",
+    "gym-maintenance-plan"
+  ],
+  "sources": [
+    {
+      "name": "ENERGY STAR: building energy benchmarking — measurement guidance, not local tariffs",
+      "url": "https://www.energystar.gov/buildings/benchmark"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "energia-media-koszty-klubu-fitness",
+      "title": "Energia i media: założenia kosztów klubu fitness",
+      "meta": "Rozdziel zużycie, stawki, opłaty stałe i terminy płatności w scenariuszu mediów.",
+      "dek": "Jedna kwota miesięczna utrudnia ustalenie, dlaczego budżet się zmienił. Model powinien pokazywać ilość, warunki rozliczenia i źródło każdej informacji.",
+      "intro": "Jedna kwota miesięczna utrudnia ustalenie, dlaczego budżet się zmienił. Model powinien pokazywać ilość, warunki rozliczenia i źródło każdej informacji.",
+      "category": "Przygotowanie klubu fitness",
+      "excerpt": "Rozdziel zużycie, stawki, opłaty stałe i terminy płatności w scenariuszu mediów.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do przygotowania pytań i procedur. Wymogi i rozwiązania dla obiektu oraz kraju wymagają właściwej oceny specjalistycznej. Nie opisuje wdrożonych funkcji ani wyników Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Ustal granice rozliczenia",
+          "paragraphs": [
+            "Z wynajmującym wyjaśnij liczniki, podliczniki, części wspólne i przypisanie kosztu. Rozdziel prąd, ogrzewanie, chłodzenie i wodę, zależnie od obiektu. Nie porównuj rachunku budynku z prognozą samego klubu. Zapisz okres danych i podobieństwo wcześniejszej działalności."
+          ]
+        },
+        {
+          "heading": "Rozbij zużycie i cenę",
+          "paragraphs": [
+            "Dla pozycji wskaż jednostkę, ilość, stawkę i źródło. Część zależna od zużycia to ilość pomnożona przez odpowiednią stawkę; osobno ujmij opłaty stałe i pozostałe składniki oferty. Moc znamionowa nie oznacza ciągłego poboru. Instalacje i harmonogramy sprawdź z właściwym specjalistą."
+          ]
+        },
+        {
+          "heading": "Sprawdź warianty",
+          "paragraphs": [
+            "Zmień osobno godziny, frekwencję, sezon lub cenę i zapisz wpływ. Rozwiązanie techniczne oceń również pod kątem komfortu, wymagań i utrzymania. Nie zakładaj, że ograniczenie pracy instalacji jest dopuszczalne albo że automatyka zapewni określony procent oszczędności."
+          ]
+        },
+        {
+          "heading": "Zaplanuj odczyty i uzgodnienie",
+          "paragraphs": [
+            "Ustal, kto zbiera odczyty i faktury, sprawdza okresy oraz wyjaśnia odchylenia. Rozróżnij odczyt, szacunek i korektę. Terminy przenieś do przepływów, a po uruchomieniu aktualizuj porównywalne okresy. ENERGY STAR dotyczy benchmarkingu, nie lokalnej taryfy ani prognozy Oaklane Gym."
+          ]
+        },
+        {
+          "heading": "Przykład do wykorzystania w planie",
+          "paragraphs": [
+            "Przykład czysto obliczeniowy: 1000 kWh przy stawce 0,20 jednostki waluty za kWh daje 200 jednostek części zużyciowej. To nie jest pełna faktura ani oszacowanie zużycia klubu: pozostałe opłaty i podatki trzeba ująć zgodnie z warunkami. Zmiana ilości oraz zmiana stawki powinny być widoczne osobno."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Granice liczników są jasne.",
+        "Zużycie i składniki ceny są oddzielone.",
+        "Odczyty i odchylenia mają właściciela."
+      ],
+      "faq": [
+        [
+          "Czy kwota rachunku wystarcza do porównania zużycia?",
+          "Nie. Sprawdź ilość, okres, zakres, stawki i korekty."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-energy-utilities-cost-assumptions",
+      "title": "Gym energy and utilities: document assumptions",
+      "meta": "Separate consumption, rates, standing charges and payment dates in utility scenarios.",
+      "dek": "One monthly amount makes changes hard to explain. Separate quantity, billing terms and the evidence behind every input.",
+      "intro": "One monthly amount makes changes hard to explain. Separate quantity, billing terms and the evidence behind every input.",
+      "category": "Fitness-club preparation",
+      "excerpt": "Separate consumption, rates, standing charges and payment dates in utility scenarios.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for preparing questions and procedures. Site-specific and national requirements need appropriate professional review. It does not describe deployed features or confirmed Oaklane Gym results.",
+      "sections": [
+        {
+          "heading": "Define the billing boundary",
+          "paragraphs": [
+            "Clarify meters, submeters, common areas and allocation with the landlord. Separate electricity, heating, cooling and water as relevant. A building-wide bill does not directly validate a club forecast. Record period and similarity of previous activity."
+          ]
+        },
+        {
+          "heading": "Separate quantity and price",
+          "paragraphs": [
+            "Record unit, quantity, rate and source. Consumption-dependent cost is quantity times the applicable rate; add fixed and other quoted components separately. Rated power is not continuous consumption. Review systems and schedules with a competent specialist."
+          ]
+        },
+        {
+          "heading": "Check scenarios",
+          "paragraphs": [
+            "Change hours, attendance, season or price separately. Assess proposed changes against comfort, site requirements and maintenance. Do not assume restricting system operation is acceptable or automation guarantees a percentage saving."
+          ]
+        },
+        {
+          "heading": "Plan readings and reconciliation",
+          "paragraphs": [
+            "Assign readings, bills, period checks and variance investigation. Distinguish measurements, estimates and corrections. Transfer dates to cash flow and update comparable periods after launch. ENERGY STAR concerns benchmarking, not local tariffs or Oaklane Gym forecasts."
+          ]
+        },
+        {
+          "heading": "A practical planning example",
+          "paragraphs": [
+            "Illustrative arithmetic: 1,000 kWh at 0.20 currency units per kWh gives 200 units of consumption cost. This is neither a complete bill nor a club-use estimate. Apply other charges and taxes under the actual terms, keeping quantity and rate changes separate."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Billing boundaries are clear.",
+        "Consumption and price components are separate.",
+        "Readings and variances have owners."
+      ],
+      "faq": [
+        [
+          "Is the bill total enough to compare consumption?",
+          "No. Check quantity, period, scope, rates and adjustments."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "energie-nebenkosten-fitnessstudio-annahmen",
+      "title": "Energie und Medien: Annahmen im Studiobudget",
+      "meta": "Verbrauch, Tarife, Grundkosten und Zahlungstermine trennen.",
+      "dek": "Ein Monatsbetrag erklärt Änderungen schlecht. Das Modell trennt Menge, Abrechnung und Nachweise jeder Annahme.",
+      "intro": "Ein Monatsbetrag erklärt Änderungen schlecht. Das Modell trennt Menge, Abrechnung und Nachweise jeder Annahme.",
+      "category": "Fitnessstudio vorbereiten",
+      "excerpt": "Verbrauch, Tarife, Grundkosten und Zahlungstermine trennen.",
+      "read_minutes": 2,
+      "notice": "Information zur Vorbereitung von Fragen und Abläufen. Anforderungen für Standort und Land erfordern die passende Fachprüfung. Keine Aussage über implementierte Funktionen oder Ergebnisse von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Grenzen klären",
+          "paragraphs": [
+            "Klären Sie Zähler, Unterzähler, Gemeinschaftsflächen und Umlagen. Trennen Sie Strom, Wärme, Kühlung und Wasser. Eine Gebäuderechnung bestätigt keine Studioprognose. Dokumentieren Sie Zeitraum und vergleichbare Vornutzung."
+          ]
+        },
+        {
+          "heading": "Menge und Preis trennen",
+          "paragraphs": [
+            "Erfassen Sie Einheit, Menge, Satz und Quelle. Verbrauchskosten sind Menge mal passender Tarif; feste und weitere Bestandteile kommen separat hinzu. Nennleistung bedeutet keinen Dauerverbrauch. Anlagen und Laufzeiten prüft die Fachperson."
+          ]
+        },
+        {
+          "heading": "Varianten prüfen",
+          "paragraphs": [
+            "Ändern Sie Zeiten, Besucherzahl, Saison oder Preis einzeln. Prüfen Sie Komfort, Anforderungen und Wartung technischer Änderungen. Kürzere Laufzeiten sind nicht automatisch zulässig; Automatisierung garantiert keinen Sparprozentsatz."
+          ]
+        },
+        {
+          "heading": "Ablesung planen",
+          "paragraphs": [
+            "Benennen Sie Zuständige für Zählerstände, Rechnungen, Perioden und Abweichungen. Trennen Sie Messung, Schätzung und Korrektur. Übertragen Sie Fälligkeiten in die Liquidität. ENERGY STAR betrifft Benchmarking, keine örtlichen Tarife oder Oaklane-Gym-Prognose."
+          ]
+        },
+        {
+          "heading": "Ein Beispiel für die Planung",
+          "paragraphs": [
+            "Rechenbeispiel: 1.000 kWh zu 0,20 Währungseinheiten ergeben 200 Verbrauchskosteneinheiten. Das ist weder vollständige Rechnung noch Studioprognose. Weitere Kosten und Steuern folgen den tatsächlichen Bedingungen. Mengen- und Preisänderungen getrennt darstellen."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Grenzen sind klar.",
+        "Mengen und Preise sind getrennt.",
+        "Abweichungen haben Zuständige."
+      ],
+      "faq": [
+        [
+          "Reicht die Rechnungssumme für Verbrauchsvergleiche?",
+          "Nein. Menge, Zeitraum, Umfang, Tarife und Korrekturen prüfen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "energie-charges-club-fitness-hypotheses",
+      "title": "Énergie et fluides : les hypothèses du club",
+      "meta": "Séparer consommation, tarifs, frais fixes et échéances.",
+      "dek": "Un montant mensuel explique mal les écarts. Distinguez quantité, facturation et source de chaque donnée.",
+      "intro": "Un montant mensuel explique mal les écarts. Distinguez quantité, facturation et source de chaque donnée.",
+      "category": "Préparation du club fitness",
+      "excerpt": "Séparer consommation, tarifs, frais fixes et échéances.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour préparer questions et procédures. Les exigences du site et du pays nécessitent un examen compétent. Il ne décrit ni fonctions déployées ni résultats confirmés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Définir le périmètre",
+          "paragraphs": [
+            "Clarifiez compteurs, sous-compteurs, parties communes et répartition. Séparez électricité, chauffage, refroidissement et eau. Une facture d’immeuble ne valide pas celle du club. Notez période et comparabilité de l’usage antérieur."
+          ]
+        },
+        {
+          "heading": "Séparer quantité et prix",
+          "paragraphs": [
+            "Notez unité, quantité, tarif et source. La partie variable est quantité multipliée par tarif ; ajoutez séparément les autres frais. Puissance nominale n’est pas consommation permanente. Faites vérifier installations et horaires par un spécialiste."
+          ]
+        },
+        {
+          "heading": "Tester les variantes",
+          "paragraphs": [
+            "Modifiez horaires, fréquentation, saison ou prix séparément. Évaluez technique, confort, exigences et entretien. Ne présumez pas qu’une réduction de fonctionnement est acceptable ou que l’automatisation garantit une économie."
+          ]
+        },
+        {
+          "heading": "Prévoir les relevés",
+          "paragraphs": [
+            "Attribuez relevés, factures, périodes et écarts. Distinguez mesure, estimation et correction. Reportez échéances en trésorerie puis actualisez les périodes comparables. ENERGY STAR concerne le suivi comparatif, pas les tarifs locaux ni une prévision Oaklane Gym."
+          ]
+        },
+        {
+          "heading": "Un exemple pour la préparation",
+          "paragraphs": [
+            "Exemple de calcul : 1 000 kWh à 0,20 unité monétaire donnent 200 unités de consommation. Ce n’est ni facture complète ni estimation du club. Ajoutez frais et taxes selon les conditions réelles ; séparez variations de quantité et de prix."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Les périmètres sont clairs.",
+        "Quantités et prix sont séparés.",
+        "Les écarts sont attribués."
+      ],
+      "faq": [
+        [
+          "Le total facturé suffit-il à comparer l’usage ?",
+          "Non. Vérifiez quantité, période, périmètre, tarifs et régularisations."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "enerhiia-komunalni-vytraty-fitnes-klubu",
+      "title": "Енергія й комунальні витрати клубу",
+      "meta": "Розділіть споживання, ставки, постійні збори й строки платежів.",
+      "dek": "Одна місячна сума погано пояснює зміни. Відокремте кількість, розрахунок і джерела даних.",
+      "intro": "Одна місячна сума погано пояснює зміни. Відокремте кількість, розрахунок і джерела даних.",
+      "category": "Підготовка фітнес-клубу",
+      "excerpt": "Розділіть споживання, ставки, постійні збори й строки платежів.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для підготовки питань і процедур. Вимоги об’єкта й країни потребують належної фахової оцінки. Не описує впроваджених функцій або результатів Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Визначте межі",
+          "paragraphs": [
+            "Уточніть лічильники, підлічильники, спільні площі й розподіл. Розділіть електрику, опалення, охолодження й воду. Рахунок будівлі не підтверджує прогноз клубу. Запишіть період і порівнюваність попередньої роботи."
+          ]
+        },
+        {
+          "heading": "Розділіть кількість і ціну",
+          "paragraphs": [
+            "Вкажіть одиницю, кількість, ставку й джерело. Змінна частина — кількість, помножена на ставку; інші збори додайте окремо. Номінальна потужність не означає постійного споживання. Системи й графіки перевіряє фахівець."
+          ]
+        },
+        {
+          "heading": "Перевірте варіанти",
+          "paragraphs": [
+            "Змінюйте окремо години, відвідуваність, сезон або ціну. Оцінюйте техніку разом із комфортом, вимогами й сервісом. Не вважайте скорочення роботи дозволеним або автоматизацію гарантією економії."
+          ]
+        },
+        {
+          "heading": "Сплануйте показники",
+          "paragraphs": [
+            "Призначте збір показників, рахунків, періодів і відхилень. Розрізняйте вимір, оцінку й корекцію. Перенесіть строки до потоків. ENERGY STAR стосується порівняння використання, не тарифів або прогнозу Oaklane Gym."
+          ]
+        },
+        {
+          "heading": "Приклад для планування",
+          "paragraphs": [
+            "Приклад розрахунку: 1000 кВт·год за 0,20 одиниці валюти дають 200 одиниць змінної частини. Це не повний рахунок чи прогноз клубу. Інші збори й податки врахуйте за умовами, окремо від змін кількості та ставки."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Межі зрозумілі.",
+        "Кількості й ціни розділені.",
+        "Відхилення мають власника."
+      ],
+      "faq": [
+        [
+          "Чи достатньо суми рахунка для порівняння?",
+          "Ні. Перевірте кількість, період, межі, ставки й корекції."
+        ]
+      ]
+    }
+  }
+}

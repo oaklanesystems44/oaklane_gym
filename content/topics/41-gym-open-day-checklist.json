@@ -1,0 +1,290 @@
+{
+  "id": "gym-open-day-checklist",
+  "publication_date": "2027-04-30",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-staff-training",
+    "gym-accessibility-design",
+    "gym-community-launch"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "checklista-dnia-otwarcia-klubu-fitness",
+      "title": "Checklista dnia otwarcia klubu fitness",
+      "meta": "Połącz decyzję o gotowości, podział ról, obsługę gości i zamknięcie dnia w jednym planie.",
+      "dek": "Data wydarzenia nie zastępuje potwierdzenia gotowości obiektu i usług. Checklista powinna ujawnić brak oraz osobę decydującą, czy warunki pozwalają przeprowadzić zaplanowany zakres wydarzenia.",
+      "intro": "Data wydarzenia nie zastępuje potwierdzenia gotowości obiektu i usług. Checklista powinna ujawnić brak oraz osobę decydującą, czy warunki pozwalają przeprowadzić zaplanowany zakres wydarzenia.",
+      "category": "Przygotowanie klubu fitness",
+      "excerpt": "Połącz decyzję o gotowości, podział ról, obsługę gości i zamknięcie dnia w jednym planie.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do przygotowania pytań i procedur. Wymogi i rozwiązania dla obiektu oraz kraju wymagają właściwej oceny specjalistycznej. Nie opisuje wdrożonych funkcji ani wyników Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Potwierdź gotowość przed zaproszeniem",
+          "paragraphs": [
+            "Zbierz wymagane dla obiektu potwierdzenia i odbiory od właściwych osób. Oddziel otwarte drobne zadania od warunków blokujących. Przejrzyj plan bezpieczeństwa, dostępność, zasady użytkowania i zakres ubezpieczenia z odpowiedzialnymi. Nie uznawaj odhaczonej listy marketingowej za zgodę techniczną lub administracyjną."
+          ]
+        },
+        {
+          "heading": "Rozpisz dzień i odpowiedzialność",
+          "paragraphs": [
+            "Przydziel koordynatora, obsługę wejścia, pomoc gościom, kontakt techniczny i zastępstwa. Określ harmonogram, punkty przekazania informacji i zasady zgłoszeń. Liczbę gości i sposób używania stref dopasuj do potwierdzonych warunków obiektu, a nie do oczekiwanego zainteresowania."
+          ]
+        },
+        {
+          "heading": "Przejdź ścieżkę gościa",
+          "paragraphs": [
+            "Przed wydarzeniem sprawdź informację, wejście, oznaczenia, wsparcie i wyjście. Przećwicz brak potwierdzenia zapisu, problem z dostępem oraz potrzebę pomocy. Jeżeli prowadzisz sprzedaż, oddziel udział w wydarzeniu od zawarcia członkostwa. Informacje o zdjęciach i kontaktach ustal w właściwym procesie ochrony danych."
+          ]
+        },
+        {
+          "heading": "Zaplanuj zakończenie i przegląd",
+          "paragraphs": [
+            "Wskaż osobę potwierdzającą zamknięcie zadań, zgłoszeń i przekazanie obiektu do dalszej pracy. Zapisz odchylenia, decyzje i poprawki z terminem. Oceniaj osobno frekwencję, jakość obsługi i rzeczywiste działania zakupowe. Poradnik nie ogłasza daty otwarcia Oaklane Gym ani gotowości jego pilotażu."
+          ]
+        },
+        {
+          "heading": "Przykład do wykorzystania w planie",
+          "paragraphs": [
+            "Przykład decyzji: materiały promocyjne są gotowe, lecz brakuje jednego krytycznego potwierdzenia dla obiektu. Właściciel decyzji wyjaśnia brak, ustala dopuszczalny zakres i aktualizuje komunikację. Liczba zapisów nie powinna automatycznie zamieniać warunku blokującego w zadanie „do zrobienia później”."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Warunki blokujące są jawne i mają decydenta.",
+        "Role i zastępstwa obejmują cały dzień.",
+        "Ścieżka gościa oraz zakończenie są przećwiczone."
+      ],
+      "faq": [
+        [
+          "Czy zaplanowana data oznacza gotowość otwarcia?",
+          "Nie. Wymaga ona odrębnych potwierdzeń dla obiektu, usług i zaplanowanego sposobu korzystania."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-opening-day-checklist",
+      "title": "A checklist for a gym’s opening day",
+      "meta": "Connect readiness decisions, roles, guest support and end-of-day handover.",
+      "dek": "An event date does not establish site or service readiness. The checklist should expose gaps and identify who decides whether the planned event can proceed.",
+      "intro": "An event date does not establish site or service readiness. The checklist should expose gaps and identify who decides whether the planned event can proceed.",
+      "category": "Fitness-club preparation",
+      "excerpt": "Connect readiness decisions, roles, guest support and end-of-day handover.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for preparing questions and procedures. Site-specific and national requirements need appropriate professional review. It does not describe deployed features or confirmed Oaklane Gym results.",
+      "sections": [
+        {
+          "heading": "Verify readiness before invitations",
+          "paragraphs": [
+            "Collect applicable confirmations and acceptance from competent people. Separate minor outstanding work and blocking conditions. Review safety, accessibility, use and insurance with owners. A marketing checklist is not technical or administrative permission."
+          ]
+        },
+        {
+          "heading": "Assign the day",
+          "paragraphs": [
+            "Name coordinator, entry support, guest assistance, technical contact and backups. Define schedule, handovers and reporting. Match attendance and zone use to verified site conditions rather than hoped-for interest."
+          ]
+        },
+        {
+          "heading": "Walk the guest journey",
+          "paragraphs": [
+            "Check information, entry, signs, assistance and exit beforehand. Practise missing registration, entry failure and support needs. If selling, distinguish event attendance and membership purchase. Handle photography and contact information through the appropriate data-protection process."
+          ]
+        },
+        {
+          "heading": "Plan closure and review",
+          "paragraphs": [
+            "Assign confirmation of tasks, open cases and site handover. Record deviations, decisions and corrective deadlines. Assess attendance, service and actual buying activity separately. This guide announces no Oaklane Gym opening date or pilot readiness."
+          ]
+        },
+        {
+          "heading": "A practical planning example",
+          "paragraphs": [
+            "Decision example: promotion is ready but a critical site confirmation is missing. The owner resolves the gap, establishes what can proceed and updates communication. Registrations should not automatically turn a blocking condition into work to be completed later."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Blocking conditions have a decision owner.",
+        "Roles and backups cover the full day.",
+        "Guest journey and closure are rehearsed."
+      ],
+      "faq": [
+        [
+          "Does a scheduled date mean readiness?",
+          "No. Site, services and the intended use need separate confirmation."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "checkliste-eroeffnungstag-fitnessstudio",
+      "title": "Checkliste für den Eröffnungstag",
+      "meta": "Bereitschaft, Rollen, Gästebetreuung und Abschluss verbinden.",
+      "dek": "Ein Veranstaltungstermin belegt keine Betriebsbereitschaft. Die Liste zeigt Lücken und Entscheidungszuständigkeit für den geplanten Umfang.",
+      "intro": "Ein Veranstaltungstermin belegt keine Betriebsbereitschaft. Die Liste zeigt Lücken und Entscheidungszuständigkeit für den geplanten Umfang.",
+      "category": "Fitnessstudio vorbereiten",
+      "excerpt": "Bereitschaft, Rollen, Gästebetreuung und Abschluss verbinden.",
+      "read_minutes": 2,
+      "notice": "Information zur Vorbereitung von Fragen und Abläufen. Anforderungen für Standort und Land erfordern die passende Fachprüfung. Keine Aussage über implementierte Funktionen oder Ergebnisse von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Bereitschaft vor Einladung prüfen",
+          "paragraphs": [
+            "Sammeln Sie passende Bestätigungen und Abnahmen. Trennen Sie Kleinigkeiten und Blockaden. Prüfen Sie Sicherheit, Zugänglichkeit, Nutzung und Versicherung mit Zuständigen. Eine Marketingliste ersetzt keine technische oder behördliche Freigabe."
+          ]
+        },
+        {
+          "heading": "Tag zuordnen",
+          "paragraphs": [
+            "Benennen Sie Koordination, Einlass, Gästehilfe, Technik und Vertretung. Legen Sie Ablauf, Übergaben und Meldungen fest. Besucherzahl und Nutzung richten sich nach bestätigten Bedingungen statt erhofftem Interesse."
+          ]
+        },
+        {
+          "heading": "Gästeweg durchgehen",
+          "paragraphs": [
+            "Prüfen Sie Information, Eingang, Hinweise, Hilfe und Ausgang. Üben Sie fehlende Anmeldung, Einlassproblem und Unterstützungsbedarf. Trennen Sie Teilnahme und Mitgliedskauf. Foto- und Kontaktfragen folgen dem geeigneten Datenschutzprozess."
+          ]
+        },
+        {
+          "heading": "Abschluss planen",
+          "paragraphs": [
+            "Bestimmen Sie Bestätigung von Aufgaben, Fällen und Übergabe. Dokumentieren Sie Abweichungen und Korrekturtermine. Bewerten Sie Besucherzahl, Betreuung und Käufe getrennt. Der Beitrag kündigt weder Eröffnungstermin noch Pilotbereitschaft von Oaklane Gym an."
+          ]
+        },
+        {
+          "heading": "Ein Beispiel für die Planung",
+          "paragraphs": [
+            "Entscheidungsbeispiel: Werbung fertig, kritische Standortbestätigung fehlt. Zuständige klären die Lücke, bestimmen zulässigen Umfang und aktualisieren Kommunikation. Anmeldungen machen eine Blockade nicht automatisch zur späteren Restaufgabe."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Blockaden haben Entscheidungszuständige.",
+        "Rollen und Ersatz decken den Tag ab.",
+        "Gästeweg und Abschluss sind geübt."
+      ],
+      "faq": [
+        [
+          "Bedeutet ein Termin Eröffnungsbereitschaft?",
+          "Nein. Gebäude, Leistungen und Nutzung brauchen eigene Bestätigung."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "checklist-jour-ouverture-club-fitness",
+      "title": "Checklist du jour d’ouverture du club",
+      "meta": "Relier préparation, rôles, accueil et transmission finale.",
+      "dek": "La date ne prouve pas la préparation du lieu. La liste révèle écarts et décideur pour le périmètre prévu.",
+      "intro": "La date ne prouve pas la préparation du lieu. La liste révèle écarts et décideur pour le périmètre prévu.",
+      "category": "Préparation du club fitness",
+      "excerpt": "Relier préparation, rôles, accueil et transmission finale.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour préparer questions et procédures. Les exigences du site et du pays nécessitent un examen compétent. Il ne décrit ni fonctions déployées ni résultats confirmés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Confirmer avant d’inviter",
+          "paragraphs": [
+            "Réunissez confirmations et réceptions adaptées. Séparez petites tâches et blocages. Examinez sécurité, accessibilité, usage et assurance avec les responsables. Une liste marketing ne vaut pas autorisation technique ou administrative."
+          ]
+        },
+        {
+          "heading": "Attribuer la journée",
+          "paragraphs": [
+            "Désignez coordination, entrée, aide, technique et remplaçants. Précisez horaires, relais et signalement. Adaptez effectif et usage aux conditions confirmées plutôt qu’à l’intérêt espéré."
+          ]
+        },
+        {
+          "heading": "Parcourir la visite",
+          "paragraphs": [
+            "Vérifiez information, entrée, signalétique, aide et sortie. Exercez inscription absente, accès refusé et besoin d’aide. Distinguez présence et achat. Traitez photos et contacts dans le processus adapté de protection des données."
+          ]
+        },
+        {
+          "heading": "Préparer la clôture",
+          "paragraphs": [
+            "Attribuez vérification des tâches, dossiers et transmission du lieu. Notez écarts, décisions et échéances. Mesurez séparément fréquentation, service et achats. Le guide n’annonce ni date d’ouverture ni préparation du pilote Oaklane Gym."
+          ]
+        },
+        {
+          "heading": "Un exemple pour la préparation",
+          "paragraphs": [
+            "Exemple : promotion prête, confirmation critique absente. Le décideur clarifie le manque, définit ce qui est possible et actualise l’information. Les inscriptions ne transforment pas automatiquement un blocage en tâche à reporter."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Les blocages ont un décideur.",
+        "Rôles et remplacements couvrent la journée.",
+        "Parcours et clôture sont exercés."
+      ],
+      "faq": [
+        [
+          "Une date signifie-t-elle que le club est prêt ?",
+          "Non. Lieu, services et usage nécessitent leurs confirmations."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "cheklist-dnia-vidkryttia-fitnes-klubu",
+      "title": "Чекліст дня відкриття клубу",
+      "meta": "Поєднайте готовність, ролі, допомогу гостям і завершення дня.",
+      "dek": "Дата заходу не доводить готовності. Список має виявляти прогалини та відповідального за рішення щодо обсягу події.",
+      "intro": "Дата заходу не доводить готовності. Список має виявляти прогалини та відповідального за рішення щодо обсягу події.",
+      "category": "Підготовка фітнес-клубу",
+      "excerpt": "Поєднайте готовність, ролі, допомогу гостям і завершення дня.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для підготовки питань і процедур. Вимоги об’єкта й країни потребують належної фахової оцінки. Не описує впроваджених функцій або результатів Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Підтвердьте до запрошень",
+          "paragraphs": [
+            "Зберіть належні підтвердження й приймання. Розділіть дрібні справи та блокувальні умови. Перевірте безпеку, доступність, використання й страхування. Маркетинговий список не є технічним чи адміністративним дозволом."
+          ]
+        },
+        {
+          "heading": "Розподіліть день",
+          "paragraphs": [
+            "Визначте координатора, вхід, допомогу, технічний контакт і заміни. Запишіть графік, передачі й звернення. Кількість гостей та зони узгодьте з підтвердженими умовами, не очікуваним інтересом."
+          ]
+        },
+        {
+          "heading": "Пройдіть шлях гостя",
+          "paragraphs": [
+            "Перевірте інформацію, вхід, позначення, допомогу й вихід. Відпрацюйте відсутню реєстрацію, збій і потребу підтримки. Розділіть участь і купівлю членства. Фото й контакти опрацюйте через належний захист даних."
+          ]
+        },
+        {
+          "heading": "Сплануйте завершення",
+          "paragraphs": [
+            "Призначте перевірку завдань, звернень і передачу об’єкта. Запишіть відхилення, рішення й строки. Оцінюйте відвідуваність, обслуговування й покупки окремо. Матеріал не оголошує дати чи готовності пілота Oaklane Gym."
+          ]
+        },
+        {
+          "heading": "Приклад для планування",
+          "paragraphs": [
+            "Приклад: реклама готова, критичного підтвердження немає. Відповідальний з’ясовує прогалину, визначає можливий обсяг і оновлює повідомлення. Реєстрації не перетворюють блокування на відкладене завдання."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Блокування має відповідального.",
+        "Ролі й заміни охоплюють день.",
+        "Шлях і завершення відпрацьовані."
+      ],
+      "faq": [
+        [
+          "Чи дата означає готовність?",
+          "Ні. Об’єкт, послуги й використання потребують окремих підтверджень."
+        ]
+      ]
+    }
+  }
+}

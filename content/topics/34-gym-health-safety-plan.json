@@ -1,0 +1,295 @@
+{
+  "id": "gym-health-safety-plan",
+  "publication_date": "2027-04-06",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-insurance-checklist",
+    "unattended-gym-cleaning",
+    "gym-staff-training"
+  ],
+  "sources": [
+    {
+      "name": "EU-OSHA OiRA: purpose of occupational risk assessment — workplace context",
+      "url": "https://oira.osha.europa.eu/en/purpose-risk-assessment"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "plan-bezpieczenstwa-higieny-klub-fitness",
+      "title": "Plan bezpieczeństwa i higieny w klubie fitness",
+      "meta": "Przełóż ocenę zagrożeń na zadania, kontrole i zamykanie nieprawidłowości w codziennej pracy.",
+      "dek": "Marcowy poradnik porządkował role i reakcję. Teraz potrzebny jest plan operacyjny: co sprawdzić, kto reaguje na brak i jaki dowód pozwala zamknąć działanie.",
+      "intro": "Marcowy poradnik porządkował role i reakcję. Teraz potrzebny jest plan operacyjny: co sprawdzić, kto reaguje na brak i jaki dowód pozwala zamknąć działanie.",
+      "category": "Przygotowanie klubu fitness",
+      "excerpt": "Przełóż ocenę zagrożeń na zadania, kontrole i zamykanie nieprawidłowości w codziennej pracy.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do przygotowania pytań i procedur. Wymogi i rozwiązania dla obiektu oraz kraju wymagają właściwej oceny specjalistycznej. Nie opisuje wdrożonych funkcji ani wyników Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Zbierz aktualne podstawy",
+          "paragraphs": [
+            "Połącz właściwą ocenę ryzyka, instrukcje wyposażenia, sprzątanie i ustalenia dla lokalu. Przy każdej pozycji zapisz wersję oraz właściciela. Uwzględnij członków, pracowników i wykonawców; dokument stanowiska pracy nie musi obejmować wszystkich sposobów używania klubu."
+          ]
+        },
+        {
+          "heading": "Przypisz kontrole do pracy",
+          "paragraphs": [
+            "Rozróżnij przygotowanie obiektu, pracę dzienną, przekazanie dyżuru i zadania okresowe. Ustal rezultat, a częstotliwość oprzyj na ocenie i instrukcjach. Zamiast „jest bezpiecznie” zapisz strefę, czynność, osobę i wynik. Karta nie nadaje uprawnień do specjalistycznego odbioru."
+          ]
+        },
+        {
+          "heading": "Oddziel poprawkę od potwierdzenia",
+          "paragraphs": [
+            "Ustal drogę zgłoszenia i postępowanie według uzgodnionych procedur. Wskaż decydenta dla dalszego użytkowania. Oddziel wykrycie, wykonanie poprawki i sprawdzenie skuteczności. Przy powtarzającym się braku oceń przyczynę, zakres usługi i zasoby, zamiast tylko dopisywać kontrolę."
+          ]
+        },
+        {
+          "heading": "Aktualizuj z zespołem",
+          "paragraphs": [
+            "Przed zmianą sprzętu, środka czyszczącego, układu stref lub dostawcy przejrzyj zadania i szkolenia. Zbieraj uwagi wykonujących pracę oraz zapisuj zatwierdzone zmiany. Wymogi lokalne i czynności specjalistyczne sprawdzają właściwe osoby. Plan nie jest jednorazową deklaracją zgodności."
+          ]
+        },
+        {
+          "heading": "Przykład do wykorzystania w planie",
+          "paragraphs": [
+            "Przykład zapisu: strefa, wykryta nieprawidłowość, zastosowane według procedury ograniczenie, zgłoszenie do osoby odpowiedzialnej i dowód zamknięcia. Dopiero ostatni element wyjaśnia, na jakiej podstawie wrócono do zwykłego użytkowania. Zapis „zgłoszono” nie powinien sam zamykać zadania."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Podstawy mają wersję i właściciela.",
+        "Kontrole opisują konkretny rezultat.",
+        "Poprawka i jej sprawdzenie są oddzielone."
+      ],
+      "faq": [
+        [
+          "Czy podpisana lista potwierdza pełną zgodność?",
+          "Nie. Dokumentuje czynności; potrzebne są właściwe oceny, działania i dowody zamknięcia braków."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-health-safety-operating-plan",
+      "title": "A gym health and safety operating plan",
+      "meta": "Turn hazard assessment into tasks, checks and closure of day-to-day issues.",
+      "dek": "March addressed roles and response. The next step is operational: what gets checked, who acts and what evidence closes an action.",
+      "intro": "March addressed roles and response. The next step is operational: what gets checked, who acts and what evidence closes an action.",
+      "category": "Fitness-club preparation",
+      "excerpt": "Turn hazard assessment into tasks, checks and closure of day-to-day issues.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for preparing questions and procedures. Site-specific and national requirements need appropriate professional review. It does not describe deployed features or confirmed Oaklane Gym results.",
+      "sections": [
+        {
+          "heading": "Collect current foundations",
+          "paragraphs": [
+            "Combine appropriate risk assessments, equipment instructions, cleaning scope and site arrangements. Record versions and review owners. Include members, staff and contractors; a workplace-specific document may not cover every way the club is used."
+          ]
+        },
+        {
+          "heading": "Assign checks to working stages",
+          "paragraphs": [
+            "Separate preparation, daily operation, handover and periodic tasks. Set observable results and assessment-based frequency. Replace a vague “safe” tick with zone, activity, person and outcome. This record grants no specialist inspection authority."
+          ]
+        },
+        {
+          "heading": "Separate correction and verification",
+          "paragraphs": [
+            "Agree reporting, approved procedures and who decides further use. Distinguish noticing a problem, correcting it and checking effectiveness. For recurring issues examine causes, scope and resources rather than merely adding another check."
+          ]
+        },
+        {
+          "heading": "Maintain with the team",
+          "paragraphs": [
+            "Review tasks and training before equipment, product, layout or supplier changes. Gather worker feedback and record approved updates. Confirm local requirements and specialist tasks with competent people. A plan is an ongoing process, not a one-off compliance declaration."
+          ]
+        },
+        {
+          "heading": "A practical planning example",
+          "paragraphs": [
+            "Example record: zone, observed issue, restriction applied under the procedure, referral and closure evidence. The final field explains the basis for normal use to resume. Marking an issue “reported” should not itself close the action."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Foundations have versions and owners.",
+        "Checks specify observable outcomes.",
+        "Correction and effectiveness are separate."
+      ],
+      "faq": [
+        [
+          "Does a signed checklist establish compliance?",
+          "No. Appropriate assessments, actions and closure evidence are also needed."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "arbeitssicherheit-hygieneplan-fitnessstudio",
+      "title": "Sicherheits- und Hygieneplan im Studiobetrieb",
+      "meta": "Bewertungen in Aufgaben, Kontrollen und nachvollziehbare Mängelbehebung übertragen.",
+      "dek": "Nach Rollen und Reaktion geht es um prüfbare Arbeit: Was wird kontrolliert, wer reagiert und welcher Nachweis schließt die Maßnahme ab?",
+      "intro": "Nach Rollen und Reaktion geht es um prüfbare Arbeit: Was wird kontrolliert, wer reagiert und welcher Nachweis schließt die Maßnahme ab?",
+      "category": "Fitnessstudio vorbereiten",
+      "excerpt": "Bewertungen in Aufgaben, Kontrollen und nachvollziehbare Mängelbehebung übertragen.",
+      "read_minutes": 2,
+      "notice": "Information zur Vorbereitung von Fragen und Abläufen. Anforderungen für Standort und Land erfordern die passende Fachprüfung. Keine Aussage über implementierte Funktionen oder Ergebnisse von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Grundlagen sammeln",
+          "paragraphs": [
+            "Verbinden Sie Bewertungen, Geräteanleitungen, Reinigung und Standortregeln. Erfassen Sie Version und Zuständigkeit. Berücksichtigen Sie Mitglieder, Beschäftigte und Auftragnehmer; ein Arbeitsplatzdokument deckt nicht jede Nutzung ab."
+          ]
+        },
+        {
+          "heading": "Kontrollen zuordnen",
+          "paragraphs": [
+            "Trennen Sie Vorbereitung, Betrieb, Übergabe und periodische Aufgaben. Beschreiben Sie beobachtbare Ergebnisse; Häufigkeit folgt Bewertung und Anleitung. Erfassen Sie Bereich, Tätigkeit, Person und Befund. Das Formular verleiht keine Fachprüfbefugnis."
+          ]
+        },
+        {
+          "heading": "Korrektur und Prüfung trennen",
+          "paragraphs": [
+            "Vereinbaren Sie Meldung, Verfahren und Freigabezuständigkeit. Trennen Sie Feststellung, Korrektur und Wirksamkeitsprüfung. Bei Wiederholungen prüfen Sie Ursache, Umfang und Ressourcen statt nur eine weitere Kontrolle einzuführen."
+          ]
+        },
+        {
+          "heading": "Mit dem Team pflegen",
+          "paragraphs": [
+            "Prüfen Sie Aufgaben und Schulungen vor Geräte-, Produkt-, Raum- oder Anbieterwechseln. Dokumentieren Sie Rückmeldungen und freigegebene Änderungen. Örtliche Vorgaben und Fachaufgaben prüfen kompetente Personen. Der Plan ist keine einmalige Konformitätserklärung."
+          ]
+        },
+        {
+          "heading": "Ein Beispiel für die Planung",
+          "paragraphs": [
+            "Beispiel: Bereich, Mangel, verfahrensgerechte Einschränkung, Weiterleitung und Abschlussnachweis. Das letzte Feld erklärt die Grundlage der normalen Nutzung. „Gemeldet“ allein schließt die Maßnahme nicht ab."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Grundlagen haben Version und Zuständigkeit.",
+        "Kontrollen benennen Ergebnisse.",
+        "Korrektur und Wirksamkeit sind getrennt."
+      ],
+      "faq": [
+        [
+          "Belegt eine unterschriebene Liste Konformität?",
+          "Nein. Geeignete Bewertungen, Maßnahmen und Abschlussnachweise bleiben erforderlich."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "plan-securite-hygiene-club-fitness",
+      "title": "Plan de sécurité et d’hygiène du club",
+      "meta": "Traduire l’évaluation en tâches, contrôles et clôture des anomalies.",
+      "dek": "Après rôles et réaction, il faut préciser travail, intervention sur les écarts et preuve de clôture.",
+      "intro": "Après rôles et réaction, il faut préciser travail, intervention sur les écarts et preuve de clôture.",
+      "category": "Préparation du club fitness",
+      "excerpt": "Traduire l’évaluation en tâches, contrôles et clôture des anomalies.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour préparer questions et procédures. Les exigences du site et du pays nécessitent un examen compétent. Il ne décrit ni fonctions déployées ni résultats confirmés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Réunir les bases actuelles",
+          "paragraphs": [
+            "Associez évaluations adaptées, notices, nettoyage et dispositions du local. Notez versions et responsables. Incluez adhérents, salariés et prestataires ; un document professionnel ne couvre pas forcément tous les usages."
+          ]
+        },
+        {
+          "heading": "Répartir les contrôles",
+          "paragraphs": [
+            "Séparez préparation, exploitation, transmission et périodicité. Définissez résultats et fréquence selon évaluation et instructions. Notez zone, tâche, personne et constat plutôt que « sûr ». La fiche ne confère pas de compétence spécialisée."
+          ]
+        },
+        {
+          "heading": "Distinguer correction et vérification",
+          "paragraphs": [
+            "Convenez du signalement, des procédures et du décideur pour l’utilisation. Séparez constat, correction et efficacité. Pour un défaut récurrent, examinez cause, périmètre et moyens au lieu d’ajouter seulement un contrôle."
+          ]
+        },
+        {
+          "heading": "Actualiser avec l’équipe",
+          "paragraphs": [
+            "Revoyez tâches et formation avant changement de matériel, produit, agencement ou fournisseur. Consignez retours et mises à jour approuvées. Faites vérifier obligations locales et interventions spécialisées. Le plan n’est pas une déclaration unique de conformité."
+          ]
+        },
+        {
+          "heading": "Un exemple pour la préparation",
+          "paragraphs": [
+            "Exemple de fiche : zone, anomalie, restriction conforme à la procédure, transmission et preuve de résolution. Le dernier champ explique la reprise normale. « Signalé » ne suffit pas à clore l’action."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Les bases ont une version et un responsable.",
+        "Les contrôles ont des résultats observables.",
+        "Correction et efficacité sont distinguées."
+      ],
+      "faq": [
+        [
+          "Une liste signée prouve-t-elle la conformité ?",
+          "Non. Évaluations, actions et preuves de résolution restent nécessaires."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "plan-bezpeky-hihiieny-fitnes-klubu",
+      "title": "План безпеки й гігієни клубу",
+      "meta": "Перетворіть оцінку на завдання, перевірки й закриття щоденних недоліків.",
+      "dek": "Після ролей і реагування потрібно визначити перевірки, відповідального за відхилення й доказ завершення.",
+      "intro": "Після ролей і реагування потрібно визначити перевірки, відповідального за відхилення й доказ завершення.",
+      "category": "Підготовка фітнес-клубу",
+      "excerpt": "Перетворіть оцінку на завдання, перевірки й закриття щоденних недоліків.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для підготовки питань і процедур. Вимоги об’єкта й країни потребують належної фахової оцінки. Не описує впроваджених функцій або результатів Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Зберіть основи",
+          "paragraphs": [
+            "Поєднайте оцінки ризиків, інструкції, прибирання й умови приміщення. Запишіть версію та відповідального. Врахуйте учасників, команду й підрядників; документ робочого місця не охоплює всіх способів використання."
+          ]
+        },
+        {
+          "heading": "Прив’яжіть перевірки",
+          "paragraphs": [
+            "Розділіть підготовку, роботу, передачу й періодичні завдання. Вкажіть результат, частоту за оцінкою та інструкціями. Замість «безпечно» запишіть зону, дію, особу й висновок. Форма не надає спеціальних повноважень."
+          ]
+        },
+        {
+          "heading": "Розділіть виправлення й оцінку",
+          "paragraphs": [
+            "Погодьте звернення, процедуру й рішення про використання. Розрізняйте виявлення, виправлення та дієвість. При повторенні перевірте причину, обсяг і ресурси, а не лише додайте контроль."
+          ]
+        },
+        {
+          "heading": "Оновлюйте з командою",
+          "paragraphs": [
+            "Переглядайте завдання й навчання перед змінами обладнання, засобів, плану чи постачальника. Фіксуйте відгуки та погоджені оновлення. Місцеві вимоги й спеціальні роботи оцінюють фахівці. План не є одноразовим підтвердженням відповідності."
+          ]
+        },
+        {
+          "heading": "Приклад для планування",
+          "paragraphs": [
+            "Приклад запису: зона, недолік, процедурне обмеження, передача й доказ закриття. Останнє поле пояснює повернення до роботи. Статус «повідомлено» сам не закриває завдання."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Основи мають версію та власника.",
+        "Перевірки описують результат.",
+        "Виправлення й перевірка розділені."
+      ],
+      "faq": [
+        [
+          "Чи доводить підписаний список відповідність?",
+          "Ні. Потрібні належні оцінки, дії й докази закриття."
+        ]
+      ]
+    }
+  }
+}

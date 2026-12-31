@@ -1,0 +1,299 @@
+{
+  "id": "gym-accessibility-design",
+  "publication_date": "2027-04-09",
+  "updated_date": "2026-12-30",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "location-selection",
+    "gym-member-onboarding",
+    "gym-open-day-checklist"
+  ],
+  "sources": [
+    {
+      "name": "Sport England: accessible and inclusive sports facilities — England context",
+      "url": "https://production.sportengland.org/guidance-and-support/facilities-and-planning/design-and-cost-guidance/accessible-inclusive"
+    },
+    {
+      "name": "W3C WAI: involving users in web accessibility evaluation — digital context",
+      "url": "https://www.w3.org/WAI/test-evaluate/involving-users/"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "dostepnosc-klubu-fitness-pytania-projektowe",
+      "title": "Dostępność klubu fitness: pytania przed adaptacją",
+      "meta": "Prześledź informację, wejście, trening i wyjście przed zatwierdzeniem projektu klubu.",
+      "dek": "Dostępność obejmuje całą wizytę. Dobry projekt wejścia niewiele daje, gdy nie można znaleźć informacji, przejść do szatni lub uzyskać pomocy.",
+      "intro": "Dostępność obejmuje całą wizytę. Dobry projekt wejścia niewiele daje, gdy nie można znaleźć informacji, przejść do szatni lub uzyskać pomocy.",
+      "category": "Przygotowanie klubu fitness",
+      "excerpt": "Prześledź informację, wejście, trening i wyjście przed zatwierdzeniem projektu klubu.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do przygotowania pytań i procedur. Wymogi i rozwiązania dla obiektu oraz kraju wymagają właściwej oceny specjalistycznej. Nie opisuje wdrożonych funkcji ani wyników Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Opisz pełną drogę",
+          "paragraphs": [
+            "Zmapuj wyszukanie informacji, kontakt, rejestrację, dojazd, wejście, szatnię, trening i wyjście. Przy kroku zapisz barierę oraz osobę, która ją oceni. Uwzględnij różne potrzeby ruchowe, wzrokowe, słuchowe i poznawcze. Nie zakładaj, że jeden scenariusz opisuje wszystkich."
+          ]
+        },
+        {
+          "heading": "Przekaż pytania do projektu",
+          "paragraphs": [
+            "Z projektantem i właściwym specjalistą sprawdź komunikację między strefami, drzwi, urządzenia, oznaczenia oraz pomoc. Wymiary, technikę i ewakuację trzeba ocenić dla budynku i przepisów. Ten poradnik nie podaje uniwersalnych parametrów ani nie zastępuje odbioru."
+          ]
+        },
+        {
+          "heading": "Przetestuj usługę i informację",
+          "paragraphs": [
+            "Sprawdź formularz, wiadomości, zasady pierwszej wizyty i kontakt poza aplikacją. Zaproś osoby o różnych potrzebach do uzgodnionych zadań, zapewniając dostępne warunki spotkania i prywatność. Obserwacja użycia uzupełnia ocenę ekspercką; pojedynczy test nie potwierdza pełnej zgodności."
+          ]
+        },
+        {
+          "heading": "Utrzymuj dostępność",
+          "paragraphs": [
+            "Przypisz utrzymanie przejść, oznaczeń, sprzętu i kanałów pomocy. Włącz zmiany i czasowe ograniczenia do szkoleń oraz komunikacji. Sprawdzaj nowy układ stref. Sport England dotyczy obiektów w Anglii, a W3C WAI części cyfrowej; zastosowanie wymogów wymaga odrębnej oceny."
+          ]
+        },
+        {
+          "heading": "Przykład do wykorzystania w planie",
+          "paragraphs": [
+            "Przykład zadania: osoba znajduje informację o pierwszej wizycie, ustala sposób wejścia i prosi o pomoc. Zapisz miejsca, w których potrzebowała dodatkowego wyjaśnienia. Nie sprowadzaj wyniku do oceny jednej osoby ani nie publikuj jej potrzeb bez uzgodnienia; poprawkę połącz z właścicielem i ponownym sprawdzeniem."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Mapa obejmuje całą wizytę.",
+        "Parametry sprawdzają specjaliści.",
+        "Testy i utrzymanie mają właścicieli."
+      ],
+      "faq": [
+        [
+          "Czy szerokie wejście wystarcza?",
+          "Nie. Oceń całą drogę, informację, usługę i wymagania konkretnego obiektu."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-accessibility-design-questions",
+      "title": "Gym accessibility: questions before fit-out",
+      "meta": "Review information, arrival, training and departure before approving the design.",
+      "dek": "Accessibility spans the whole visit. A usable entrance offers little if information, changing areas or assistance remain inaccessible.",
+      "intro": "Accessibility spans the whole visit. A usable entrance offers little if information, changing areas or assistance remain inaccessible.",
+      "category": "Fitness-club preparation",
+      "excerpt": "Review information, arrival, training and departure before approving the design.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for preparing questions and procedures. Site-specific and national requirements need appropriate professional review. It does not describe deployed features or confirmed Oaklane Gym results.",
+      "sections": [
+        {
+          "heading": "Map the full journey",
+          "paragraphs": [
+            "Include information, contact, registration, travel, entry, changing, training and departure. Record barriers and review ownership. Consider mobility, vision, hearing and cognitive needs rather than assuming one scenario represents everyone."
+          ]
+        },
+        {
+          "heading": "Take questions into design",
+          "paragraphs": [
+            "Review circulation, doors, devices, signage and help with the designer and appropriate specialist. Dimensions, technical solutions and evacuation need site-specific assessment against applicable requirements. This guide sets no universal parameters or acceptance decision."
+          ]
+        },
+        {
+          "heading": "Test information and service",
+          "paragraphs": [
+            "Check forms, messages, first-visit guidance and help outside the app. Involve people with differing needs in agreed tasks with accessible participation and privacy. User observations complement expert evaluation; a single test cannot establish complete compliance."
+          ]
+        },
+        {
+          "heading": "Maintain accessibility",
+          "paragraphs": [
+            "Assign upkeep of routes, signs, equipment and assistance. Include changes and temporary restrictions in training and communications. Revisit new layouts. Sport England concerns facilities in England; W3C WAI addresses digital accessibility. Assess applicable obligations separately."
+          ]
+        },
+        {
+          "heading": "A practical planning example",
+          "paragraphs": [
+            "Example task: find first-visit information, identify how to enter and request help. Record points needing clarification. Do not generalise one person’s experience to everyone or publish their needs without agreement. Assign each improvement and check it again."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "The map covers the whole visit.",
+        "Specialists assess site parameters.",
+        "Testing and upkeep have owners."
+      ],
+      "faq": [
+        [
+          "Is a wide entrance enough?",
+          "No. Review the full journey, information, service and site requirements."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "barrierefreiheit-fitnessstudio-planungsfragen",
+      "title": "Barrierefreiheit: Fragen vor dem Studioausbau",
+      "meta": "Information, Ankunft, Training und Ausgang vor der Planfreigabe prüfen.",
+      "dek": "Zugänglichkeit betrifft den gesamten Besuch. Ein guter Eingang hilft wenig bei unzugänglichen Informationen, Umkleiden oder Hilfe.",
+      "intro": "Zugänglichkeit betrifft den gesamten Besuch. Ein guter Eingang hilft wenig bei unzugänglichen Informationen, Umkleiden oder Hilfe.",
+      "category": "Fitnessstudio vorbereiten",
+      "excerpt": "Information, Ankunft, Training und Ausgang vor der Planfreigabe prüfen.",
+      "read_minutes": 2,
+      "notice": "Information zur Vorbereitung von Fragen und Abläufen. Anforderungen für Standort und Land erfordern die passende Fachprüfung. Keine Aussage über implementierte Funktionen oder Ergebnisse von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Den ganzen Weg erfassen",
+          "paragraphs": [
+            "Erfassen Sie Information, Kontakt, Anmeldung, Anreise, Eingang, Umkleiden, Training und Ausgang. Notieren Sie Barrieren und Prüfzuständige. Berücksichtigen Sie motorische, visuelle, akustische und kognitive Bedürfnisse statt eines einzigen Nutzerbilds."
+          ]
+        },
+        {
+          "heading": "Fragen in die Planung geben",
+          "paragraphs": [
+            "Prüfen Sie Wege, Türen, Geräte, Hinweise und Hilfe mit Planung und Fachleuten. Maße, Technik und Evakuierung brauchen gebäudebezogene Bewertung. Dieser Beitrag bestimmt keine Universalparameter und ersetzt keine Abnahme."
+          ]
+        },
+        {
+          "heading": "Information und Dienstleistung testen",
+          "paragraphs": [
+            "Prüfen Sie Formulare, Nachrichten, Erstbesuch und Hilfe außerhalb der App. Beteiligen Sie Menschen mit unterschiedlichen Bedürfnissen unter zugänglichen Teilnahmebedingungen und gewahrter Privatsphäre. Nutzung ergänzt Expertise, bestätigt aber allein keine vollständige Konformität."
+          ]
+        },
+        {
+          "heading": "Zugänglichkeit erhalten",
+          "paragraphs": [
+            "Verteilen Sie Pflege von Wegen, Hinweisen, Geräten und Hilfekanälen. Schulen und kommunizieren Sie Änderungen und vorübergehende Einschränkungen. Prüfen Sie neue Raumpläne. Sport England betrifft England, W3C WAI digitale Nutzung; Pflichten sind gesondert zu beurteilen."
+          ]
+        },
+        {
+          "heading": "Ein Beispiel für die Planung",
+          "paragraphs": [
+            "Beispielaufgabe: Erstbesuchsinformation finden, Einlass verstehen, Hilfe anfordern. Erfassen Sie Klärungsbedarf. Verallgemeinern Sie nicht eine Erfahrung und veröffentlichen Sie Bedürfnisse nicht ohne Abstimmung. Ordnen Sie Verbesserungen zu und prüfen Sie erneut."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Der gesamte Besuch ist erfasst.",
+        "Fachleute prüfen Parameter.",
+        "Tests und Pflege sind zugeordnet."
+      ],
+      "faq": [
+        [
+          "Reicht ein breiter Eingang?",
+          "Nein. Gesamter Weg, Information, Dienstleistung und Standortanforderungen sind zu prüfen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "accessibilite-club-fitness-conception",
+      "title": "Accessibilité du club : questions avant travaux",
+      "meta": "Examiner information, arrivée, entraînement et sortie avant validation.",
+      "dek": "L’accessibilité concerne toute la visite. Une entrée utilisable ne compense pas une information, des vestiaires ou une aide inaccessibles.",
+      "intro": "L’accessibilité concerne toute la visite. Une entrée utilisable ne compense pas une information, des vestiaires ou une aide inaccessibles.",
+      "category": "Préparation du club fitness",
+      "excerpt": "Examiner information, arrivée, entraînement et sortie avant validation.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour préparer questions et procédures. Les exigences du site et du pays nécessitent un examen compétent. Il ne décrit ni fonctions déployées ni résultats confirmés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Cartographier tout le parcours",
+          "paragraphs": [
+            "Incluez recherche, contact, inscription, trajet, entrée, vestiaires, entraînement et sortie. Notez obstacles et responsables. Considérez besoins moteurs, visuels, auditifs et cognitifs sans supposer un profil unique."
+          ]
+        },
+        {
+          "heading": "Transmettre au concepteur",
+          "paragraphs": [
+            "Examinez circulation, portes, appareils, signalétique et aide avec les spécialistes. Dimensions, technique et évacuation nécessitent une évaluation du bâtiment et des règles. Le guide ne fixe aucun paramètre universel et ne remplace pas la réception."
+          ]
+        },
+        {
+          "heading": "Tester information et service",
+          "paragraphs": [
+            "Vérifiez formulaires, messages, première visite et aide hors application. Associez différents besoins à des tâches convenues, avec participation accessible et confidentialité. L’observation complète l’expertise ; un test ne prouve pas une conformité globale."
+          ]
+        },
+        {
+          "heading": "Entretenir l’accessibilité",
+          "paragraphs": [
+            "Attribuez entretien des passages, indications, équipements et aide. Intégrez changements et restrictions temporaires aux formations et messages. Revoyez les nouveaux plans. Sport England traite de l’Angleterre, W3C WAI du numérique ; examinez séparément les obligations."
+          ]
+        },
+        {
+          "heading": "Un exemple pour la préparation",
+          "paragraphs": [
+            "Exercice : trouver les informations de première visite, comprendre l’entrée et demander de l’aide. Notez les difficultés sans généraliser une expérience ni publier les besoins sans accord. Attribuez la correction et retestez."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "La carte couvre toute la visite.",
+        "Des spécialistes évaluent les paramètres.",
+        "Tests et entretien sont attribués."
+      ],
+      "faq": [
+        [
+          "Une entrée large suffit-elle ?",
+          "Non. Il faut examiner parcours, information, service et exigences du site."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "dostupnist-fitnes-klubu-proiekt",
+      "title": "Доступність клубу: питання до адаптації",
+      "meta": "Перевірте інформацію, прибуття, тренування й вихід до затвердження проєкту.",
+      "dek": "Доступність охоплює весь візит. Зручний вхід не вирішує недоступної інформації, роздягальні чи допомоги.",
+      "intro": "Доступність охоплює весь візит. Зручний вхід не вирішує недоступної інформації, роздягальні чи допомоги.",
+      "category": "Підготовка фітнес-клубу",
+      "excerpt": "Перевірте інформацію, прибуття, тренування й вихід до затвердження проєкту.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для підготовки питань і процедур. Вимоги об’єкта й країни потребують належної фахової оцінки. Не описує впроваджених функцій або результатів Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Опишіть повний шлях",
+          "paragraphs": [
+            "Зберіть пошук, контакт, реєстрацію, доїзд, вхід, роздягальню, тренування й вихід. Запишіть бар’єри та відповідальних. Врахуйте рухові, зорові, слухові й когнітивні потреби замість одного образу учасника."
+          ]
+        },
+        {
+          "heading": "Передайте проєктувальнику",
+          "paragraphs": [
+            "Із фахівцями перевірте проходи, двері, пристрої, позначення й допомогу. Розміри, техніку та евакуацію оцінюють для будівлі й правил. Матеріал не встановлює універсальних параметрів і не замінює приймання."
+          ]
+        },
+        {
+          "heading": "Протестуйте інформацію й послугу",
+          "paragraphs": [
+            "Перевірте форми, повідомлення, перший візит і контакт поза застосунком. Залучіть людей із різними потребами до погоджених завдань із доступністю та приватністю. Спостереження доповнює фахову оцінку; один тест не доводить відповідності."
+          ]
+        },
+        {
+          "heading": "Підтримуйте доступність",
+          "paragraphs": [
+            "Призначте утримання проходів, позначень, обладнання й допомоги. Включіть зміни та тимчасові обмеження до навчання. Перевіряйте нові плани. Sport England стосується Англії, W3C WAI — цифрового шляху; обов’язки оцінюють окремо."
+          ]
+        },
+        {
+          "heading": "Приклад для планування",
+          "paragraphs": [
+            "Завдання: знайти інформацію першого візиту, зрозуміти вхід і попросити допомогу. Запишіть труднощі без узагальнення одного досвіду чи публікації потреб без погодження. Призначте виправлення й повторну перевірку."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Карта охоплює весь візит.",
+        "Параметри оцінюють фахівці.",
+        "Тести й утримання мають власників."
+      ],
+      "faq": [
+        [
+          "Чи достатньо широкого входу?",
+          "Ні. Оцініть шлях, інформацію, послугу й вимоги об’єкта."
+        ]
+      ]
+    }
+  }
+}
