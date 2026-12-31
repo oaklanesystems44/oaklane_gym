@@ -17,6 +17,14 @@
     {
       "name": "EU-OSHA OiRA: roles and responsibilities in occupational risk assessment",
       "url": "https://oira.osha.europa.eu/en/roles-and-responsibilities"
+    },
+    {
+      "name": "CDC: cleaning and disinfecting community facilities — US guidance",
+      "url": "https://www.cdc.gov/hygiene/about/when-and-how-to-clean-and-disinfect-a-facility.html"
+    },
+    {
+      "name": "HSE: slips and trips in cleaning — UK occupational guidance",
+      "url": "https://www.hse.gov.uk/cleaning/topics/slips.htm"
     }
   ],
   "locales": {
@@ -34,25 +42,29 @@
         {
           "heading": "Podziel klub na strefy i zadania",
           "paragraphs": [
-            "Rozpisz wejście, sale treningowe, szatnie, sanitariaty i zaplecze. Dla każdej strefy wskaż czynności, warunki wyłączenia z użycia i sposób sprawdzenia. Częstotliwości oprzyj na ocenie ryzyka, użytkowaniu i instrukcjach; jeden uniwersalny interwał dla całego klubu ukrywa różnice."
+            "Rozpisz wejście, sale treningowe, szatnie, sanitariaty i zaplecze. Dla każdej strefy wskaż czynności, warunki wyłączenia z użycia i sposób sprawdzenia. Częstotliwości oprzyj na ocenie ryzyka, użytkowaniu i instrukcjach; jeden uniwersalny interwał dla całego klubu ukrywa różnice.",
+            "Zrób kartę strefy z powierzchniami częstego kontaktu, odpowiednim sposobem czyszczenia, materiałami, spodziewanym wynikiem i sposobem sprawdzenia. Częstotliwość ustal po obserwacji użytkowania i lokalnej ocenie ryzyka; dodatkowe zadanie po zgłoszeniu nie zastępuje planowych kontroli."
           ]
         },
         {
           "heading": "Uzgodnij pracę z dostawcą",
           "paragraphs": [
-            "Zapisz zakres, materiały, przechowywanie środków, dostęp serwisowy i zastępstwo. Stosowanie produktów oraz urządzeń powinno wynikać z ich instrukcji i właściwej oceny pracy. Oddziel prace sprzątające od napraw. Wykonawca ma zgłosić uszkodzenie sprzętu, a nie samodzielnie potwierdzać jego bezpieczeństwo techniczne."
+            "Zapisz zakres, materiały, przechowywanie środków, dostęp serwisowy i zastępstwo. Stosowanie produktów oraz urządzeń powinno wynikać z ich instrukcji i właściwej oceny pracy. Oddziel prace sprzątające od napraw. Wykonawca ma zgłosić uszkodzenie sprzętu, a nie samodzielnie potwierdzać jego bezpieczeństwo techniczne.",
+            "Uzgodnij, kto dostarcza i zabezpiecza środki, gdzie znajdują się instrukcje i jak wykonawca zgłasza brak materiałów. Dobierz produkt do powierzchni i zadania zgodnie z etykietą oraz instrukcją producenta; nie mieszaj preparatów. Gdy ocena lub właściwe instrukcje wymagają dezynfekcji, zaplanuj wcześniejsze usunięcie zabrudzeń oraz czas kontaktu i ewentualne spłukanie zgodnie z etykietą."
           ]
         },
         {
           "heading": "Połącz wykonanie ze zgłoszeniem",
           "paragraphs": [
-            "W karcie zadania zapisz datę, strefę, wykonawcę, wynik i wyjątek. Dla mokrej podłogi lub niedostępnego pomieszczenia określ uzgodniony sposób oznaczenia oraz osobę decydującą o ponownym udostępnieniu. Nie żądaj fotografii zawierających członków ani ich rzeczy jako rutynowego dowodu."
+            "W karcie zadania zapisz datę, strefę, wykonawcę, wynik i wyjątek. Dla mokrej podłogi lub niedostępnego pomieszczenia określ uzgodniony sposób oznaczenia oraz osobę decydującą o ponownym udostępnieniu. Nie żądaj fotografii zawierających członków ani ich rzeczy jako rutynowego dowodu.",
+            "Przykład: wykonawca zastaje mokrą podłogę przy wejściu. Ogranicza dostęp i oznacza strefę zgodnie z uzgodnioną procedurą, zgłasza problem i nie uznaje samego znaku za usunięcie zagrożenia. Ponowne udostępnienie następuje po sprawdzeniu warunków przez upoważnioną osobę; zachowaj bezpieczną alternatywną trasę, jeśli jest dostępna."
           ]
         },
         {
           "heading": "Odbieraj usługę i aktualizuj plan",
           "paragraphs": [
-            "Ustal, kto sprawdza wykonanie, co oznacza brak odbioru i jak działa zastępstwo. Porównuj zgłoszenia i powracające braki z harmonogramem oraz budżetem. Po zmianie ruchu lub wyposażenia przejrzyj zakres z wykonawcą. Podpis na karcie nie zastępuje usunięcia wykrytego problemu."
+            "Ustal, kto sprawdza wykonanie, co oznacza brak odbioru i jak działa zastępstwo. Porównuj zgłoszenia i powracające braki z harmonogramem oraz budżetem. Po zmianie ruchu lub wyposażenia przejrzyj zakres z wykonawcą. Podpis na karcie nie zastępuje usunięcia wykrytego problemu.",
+            "Razem z dostawcą przeglądaj próbkę zapisów i ponawiające się usterki: przypisz działania, terminy i osobę potwierdzającą zamknięcie. Niewykonaną wizytę lub brak dostępu zarejestruj jako wyjątek i uruchom uzgodnione zastępstwo, zamiast wpisywać zadanie jako wykonane."
           ]
         }
       ],
@@ -66,6 +78,14 @@
         [
           "Czy sprzątanie zastępuje przegląd techniczny?",
           "Nie. Usterki należy przekazać osobie odpowiedzialnej za ocenę techniczną i dalsze działania."
+        ],
+        [
+          "Czy umycie i dezynfekcja oznaczają to samo?",
+          "Nie. To odrębne czynności; potrzebę dezynfekcji ustal z odpowiednimi specjalistami i stosuj instrukcje właściwego preparatu."
+        ],
+        [
+          "Co zrobić, jeśli zaplanowana wizyta się nie odbyła?",
+          "Zapisz wyjątek, powiadom odpowiedzialną osobę i zastosuj uzgodniony plan zastępstwa; nie oznaczaj niewykonanej pracy jako zakończonej."
         ]
       ]
     },
@@ -83,25 +103,29 @@
         {
           "heading": "Divide the club into task zones",
           "paragraphs": [
-            "List entry, training floors, changing areas, washrooms and back-of-house spaces. Define tasks, any agreed restrictions and acceptance criteria for each. Set frequency using risk assessment, usage and instructions; one interval for the entire club conceals differences."
+            "List entry, training floors, changing areas, washrooms and back-of-house spaces. Define tasks, any agreed restrictions and acceptance criteria for each. Set frequency using risk assessment, usage and instructions; one interval for the entire club conceals differences.",
+            "Create a zone record listing high-touch surfaces, suitable cleaning method, materials, expected result and how to check it. Set frequency after observing use and assessing local risks; an extra response to a report does not replace scheduled checks."
           ]
         },
         {
           "heading": "Agree the contractor’s scope",
           "paragraphs": [
-            "Record tasks, materials, product storage, service access and backup cover. Product and equipment use should follow their instructions and appropriate task assessment. Separate cleaning from repairs. A cleaner reports a damaged machine rather than independently certifying its technical safety."
+            "Record tasks, materials, product storage, service access and backup cover. Product and equipment use should follow their instructions and appropriate task assessment. Separate cleaning from repairs. A cleaner reports a damaged machine rather than independently certifying its technical safety.",
+            "Agree who supplies and secures products, where instructions are kept and how shortages are reported. Select products for the surface and task using the label and manufacturer guidance; do not mix products. Where assessment or relevant instructions call for disinfection, plan prior removal of soil and follow the label for contact time and any rinsing."
           ]
         },
         {
           "heading": "Connect completion to reporting",
           "paragraphs": [
-            "Record date, zone, worker, result and exception. For wet floors or unavailable rooms, agree marking and who authorises reopening. Do not routinely request photographs showing members or their possessions as proof of completion."
+            "Record date, zone, worker, result and exception. For wet floors or unavailable rooms, agree marking and who authorises reopening. Do not routinely request photographs showing members or their possessions as proof of completion.",
+            "Example: a contractor finds a wet floor by the entrance. Under the agreed procedure, they restrict and mark the area, report the issue and do not treat a sign alone as removing the hazard. An authorised person checks conditions before reopening; keep a safe alternative route where available."
           ]
         },
         {
           "heading": "Accept the service and review",
           "paragraphs": [
-            "Define who checks work, what failed acceptance means and how backup operates. Compare recurring complaints with scope and budget. Review after changes in use or equipment. A signed checklist does not resolve an observed defect."
+            "Define who checks work, what failed acceptance means and how backup operates. Compare recurring complaints with scope and budget. Review after changes in use or equipment. A signed checklist does not resolve an observed defect.",
+            "Review a sample of records and recurring defects with the contractor, assigning action, deadline and a person to confirm closure. Record a missed visit or failed access as an exception and activate agreed backup instead of marking the work complete."
           ]
         }
       ],
@@ -115,6 +139,14 @@
         [
           "Does cleaning replace technical inspection?",
           "No. Refer defects to the person responsible for technical assessment and action."
+        ],
+        [
+          "Are cleaning and disinfection the same?",
+          "No. They are separate activities; assess the need for disinfection with appropriate specialists and follow the relevant product instructions."
+        ],
+        [
+          "What if a planned visit does not happen?",
+          "Record the exception, notify the responsible person and use the agreed backup plan; do not mark unfinished work as complete."
         ]
       ]
     },
@@ -132,25 +164,29 @@
         {
           "heading": "Bereiche und Aufgaben trennen",
           "paragraphs": [
-            "Erfassen Sie Eingang, Training, Umkleiden, Sanitär- und Nebenräume. Legen Sie Aufgaben, vereinbarte Sperrungen und Abnahmekriterien fest. Häufigkeiten folgen Gefährdungsbeurteilung, Nutzung und Anleitungen; ein Intervall für alle Räume verdeckt Unterschiede."
+            "Erfassen Sie Eingang, Training, Umkleiden, Sanitär- und Nebenräume. Legen Sie Aufgaben, vereinbarte Sperrungen und Abnahmekriterien fest. Häufigkeiten folgen Gefährdungsbeurteilung, Nutzung und Anleitungen; ein Intervall für alle Räume verdeckt Unterschiede.",
+            "Erstellen Sie je Bereich eine Karte mit häufig berührten Flächen, geeignetem Reinigungsverfahren, Material, erwartetem Ergebnis und Kontrolle. Die Häufigkeit folgt Nutzungsbeobachtung und örtlicher Risikobeurteilung; eine zusätzliche Meldung ersetzt keine geplanten Kontrollen."
           ]
         },
         {
           "heading": "Leistungsumfang vereinbaren",
           "paragraphs": [
-            "Dokumentieren Sie Tätigkeiten, Materialien, Lagerung, Zugang und Vertretung. Produkte und Geräte werden nach Anleitung und geeigneter Arbeitsbeurteilung eingesetzt. Trennen Sie Reinigung von Reparaturen. Beschädigte Trainingsgeräte werden gemeldet statt durch Reinigungskräfte technisch freigegeben."
+            "Dokumentieren Sie Tätigkeiten, Materialien, Lagerung, Zugang und Vertretung. Produkte und Geräte werden nach Anleitung und geeigneter Arbeitsbeurteilung eingesetzt. Trennen Sie Reinigung von Reparaturen. Beschädigte Trainingsgeräte werden gemeldet statt durch Reinigungskräfte technisch freigegeben.",
+            "Vereinbaren Sie Beschaffung und sichere Lagerung, Aufbewahrung der Anleitungen und Meldung fehlender Mittel. Wählen Sie Produkte nach Fläche und Aufgabe anhand von Etikett und Herstellerangaben; Mittel nicht mischen. Ist Desinfektion laut Beurteilung oder geeigneter Anleitung erforderlich, planen Sie vorherige Schmutzentfernung und beachten Sie Einwirkzeit und mögliches Nachspülen gemäß Etikett."
           ]
         },
         {
           "heading": "Erledigung und Meldung verbinden",
           "paragraphs": [
-            "Erfassen Sie Datum, Bereich, Ausführende, Ergebnis und Ausnahme. Vereinbaren Sie Kennzeichnung nasser Böden oder gesperrter Räume und die Freigabezuständigkeit. Fotos mit Mitgliedern oder deren Eigentum sind kein routinemäßig anzufordernder Nachweis."
+            "Erfassen Sie Datum, Bereich, Ausführende, Ergebnis und Ausnahme. Vereinbaren Sie Kennzeichnung nasser Böden oder gesperrter Räume und die Freigabezuständigkeit. Fotos mit Mitgliedern oder deren Eigentum sind kein routinemäßig anzufordernder Nachweis.",
+            "Beispiel: Der Dienstleister findet am Eingang einen nassen Boden. Er sperrt und kennzeichnet den Bereich nach dem vereinbarten Verfahren und meldet das Problem; ein Schild allein beseitigt die Gefahr nicht. Eine berechtigte Person prüft die Bedingungen vor der Freigabe; halten Sie, falls vorhanden, einen sicheren Alternativweg frei."
           ]
         },
         {
           "heading": "Abnehmen und nachsteuern",
           "paragraphs": [
-            "Bestimmen Sie Prüfer, Folgen mangelhafter Abnahme und Ersatz. Vergleichen Sie wiederkehrende Meldungen mit Umfang und Budget. Prüfen Sie Änderungen der Nutzung oder Ausstattung. Eine Unterschrift beseitigt keinen festgestellten Mangel."
+            "Bestimmen Sie Prüfer, Folgen mangelhafter Abnahme und Ersatz. Vergleichen Sie wiederkehrende Meldungen mit Umfang und Budget. Prüfen Sie Änderungen der Nutzung oder Ausstattung. Eine Unterschrift beseitigt keinen festgestellten Mangel.",
+            "Prüfen Sie mit dem Dienstleister stichprobenartig Nachweise und wiederkehrende Mängel. Ordnen Sie Maßnahmen, Fristen und Abschlusskontrolle zu. Ein ausgefallener Besuch oder fehlender Zutritt wird als Ausnahme erfasst und löst die vereinbarte Vertretung aus, statt als erledigt zu gelten."
           ]
         }
       ],
@@ -164,6 +200,14 @@
         [
           "Ersetzt Reinigung eine technische Prüfung?",
           "Nein. Mängel gehen an die für technische Bewertung und Maßnahmen zuständige Person."
+        ],
+        [
+          "Sind Reinigung und Desinfektion dasselbe?",
+          "Nein. Es sind getrennte Tätigkeiten; klären Sie den Desinfektionsbedarf mit geeigneten Fachleuten und befolgen Sie die Produktanleitung."
+        ],
+        [
+          "Was geschieht bei einem ausgefallenen Termin?",
+          "Erfassen Sie die Ausnahme, informieren Sie die zuständige Person und nutzen Sie die vereinbarte Vertretung; unerledigte Arbeit nicht als abgeschlossen markieren."
         ]
       ]
     },
@@ -181,25 +225,29 @@
         {
           "heading": "Découper le club en zones",
           "paragraphs": [
-            "Listez entrée, salles, vestiaires, sanitaires et locaux annexes. Précisez tâches, restrictions convenues et critères de réception. Fixez la fréquence selon évaluation des risques, usage et instructions ; un intervalle unique masque les différences."
+            "Listez entrée, salles, vestiaires, sanitaires et locaux annexes. Précisez tâches, restrictions convenues et critères de réception. Fixez la fréquence selon évaluation des risques, usage et instructions ; un intervalle unique masque les différences.",
+            "Créez une fiche par zone : surfaces fréquemment touchées, méthode adaptée, matériel, résultat attendu et contrôle. Définissez la fréquence selon l’usage observé et l’évaluation locale des risques ; une intervention supplémentaire ne remplace pas les contrôles prévus."
           ]
         },
         {
           "heading": "Convenir du périmètre",
           "paragraphs": [
-            "Notez tâches, matériels, stockage des produits, accès et remplacement. L’emploi des produits et appareils suit leurs instructions et l’évaluation du travail. Séparez nettoyage et réparation. Le prestataire signale un appareil endommagé sans en certifier la sécurité technique."
+            "Notez tâches, matériels, stockage des produits, accès et remplacement. L’emploi des produits et appareils suit leurs instructions et l’évaluation du travail. Séparez nettoyage et réparation. Le prestataire signale un appareil endommagé sans en certifier la sécurité technique.",
+            "Convenez de l’approvisionnement et du stockage sécurisé, de l’emplacement des instructions et du signalement des manques. Choisissez le produit adapté à la surface et à la tâche selon l’étiquette et le fabricant ; ne mélangez pas les produits. Si l’évaluation ou les instructions applicables exigent une désinfection, prévoyez le retrait préalable des salissures et respectez temps de contact et rinçage éventuel indiqués sur l’étiquette."
           ]
         },
         {
           "heading": "Relier exécution et signalement",
           "paragraphs": [
-            "Consignez date, zone, intervenant, résultat et exception. Pour sol humide ou pièce indisponible, convenez du balisage et de la personne autorisant la réouverture. N’exigez pas couramment des photos montrant adhérents ou effets personnels comme preuve."
+            "Consignez date, zone, intervenant, résultat et exception. Pour sol humide ou pièce indisponible, convenez du balisage et de la personne autorisant la réouverture. N’exigez pas couramment des photos montrant adhérents ou effets personnels comme preuve.",
+            "Exemple : le prestataire trouve un sol humide à l’entrée. Selon la procédure convenue, il limite l’accès, balise et signale le problème ; un panneau seul ne supprime pas le danger. Une personne habilitée vérifie les conditions avant réouverture ; maintenez un passage sûr de remplacement s’il existe."
           ]
         },
         {
           "heading": "Réceptionner et revoir",
           "paragraphs": [
-            "Désignez le contrôleur, les suites d’un refus et le remplacement. Comparez défauts récurrents, périmètre et budget. Revoyez après changement d’usage ou d’équipement. Une signature ne corrige pas un défaut constaté."
+            "Désignez le contrôleur, les suites d’un refus et le remplacement. Comparez défauts récurrents, périmètre et budget. Revoyez après changement d’usage ou d’équipement. Une signature ne corrige pas un défaut constaté.",
+            "Examinez avec le prestataire un échantillon de relevés et les défauts récurrents ; attribuez action, échéance et vérification de clôture. Consignez une visite manquée ou un accès impossible comme exception et déclenchez le remplacement prévu, sans déclarer la tâche réalisée."
           ]
         }
       ],
@@ -213,6 +261,14 @@
         [
           "Le nettoyage remplace-t-il un contrôle technique ?",
           "Non. Transmettez les défauts au responsable de l’évaluation technique et des actions."
+        ],
+        [
+          "Le nettoyage et la désinfection sont-ils identiques ?",
+          "Non. Ce sont deux opérations distinctes ; évaluez le besoin de désinfection avec les spécialistes compétents et suivez les instructions du produit."
+        ],
+        [
+          "Que faire si une visite prévue n’a pas lieu ?",
+          "Consignez l’exception, prévenez le responsable et appliquez le remplacement convenu ; ne marquez pas une tâche inachevée comme terminée."
         ]
       ]
     },
@@ -230,25 +286,29 @@
         {
           "heading": "Розділіть клуб на зони",
           "paragraphs": [
-            "Перелічіть вхід, тренувальні зали, роздягальні, санвузли й службові приміщення. Вкажіть завдання, погоджені обмеження та приймання. Частоту визначайте за оцінкою ризиків, використанням та інструкціями; один інтервал для всіх зон приховує відмінності."
+            "Перелічіть вхід, тренувальні зали, роздягальні, санвузли й службові приміщення. Вкажіть завдання, погоджені обмеження та приймання. Частоту визначайте за оцінкою ризиків, використанням та інструкціями; один інтервал для всіх зон приховує відмінності.",
+            "Створіть картку кожної зони: поверхні частого дотику, належний спосіб очищення, матеріали, очікуваний результат і перевірка. Частоту визначайте за фактичним використанням та місцевою оцінкою ризиків; додаткова реакція на звернення не замінює планових перевірок."
           ]
         },
         {
           "heading": "Погодьте обсяг із підрядником",
           "paragraphs": [
-            "Запишіть роботи, матеріали, зберігання засобів, доступ і заміну. Використання засобів та пристроїв має відповідати інструкціям і належній оцінці роботи. Розділіть прибирання й ремонт. Пошкоджений тренажер потрібно повідомити, а не самостійно підтверджувати його технічну безпеку."
+            "Запишіть роботи, матеріали, зберігання засобів, доступ і заміну. Використання засобів та пристроїв має відповідати інструкціям і належній оцінці роботи. Розділіть прибирання й ремонт. Пошкоджений тренажер потрібно повідомити, а не самостійно підтверджувати його технічну безпеку.",
+            "Узгодьте постачання й безпечне зберігання засобів, місце інструкцій та повідомлення про нестачу. Обирайте засіб для поверхні й завдання за етикеткою та вказівками виробника; не змішуйте засоби. Якщо оцінка чи відповідна інструкція вимагає дезінфекції, передбачте попереднє видалення забруднень і дотримуйтеся часу контакту та можливого змивання за етикеткою."
           ]
         },
         {
           "heading": "Поєднайте виконання та звернення",
           "paragraphs": [
-            "Запишіть дату, зону, виконавця, результат і виняток. Для мокрої підлоги чи закритої кімнати погодьте позначення й відповідального за відкриття. Не вимагайте як звичайний доказ фото з учасниками або їхніми речами."
+            "Запишіть дату, зону, виконавця, результат і виняток. Для мокрої підлоги чи закритої кімнати погодьте позначення й відповідального за відкриття. Не вимагайте як звичайний доказ фото з учасниками або їхніми речами.",
+            "Приклад: підрядник виявив мокру підлогу біля входу. За погодженою процедурою він обмежує доступ, позначає зону й повідомляє про проблему; сам знак не усуває небезпеки. Уповноважена особа перевіряє умови перед відкриттям; за наявності залиште безпечний альтернативний маршрут."
           ]
         },
         {
           "heading": "Приймайте та переглядайте",
           "paragraphs": [
-            "Визначте перевіряльника, наслідки неприймання й заміну. Порівнюйте повторні недоліки з обсягом і бюджетом. Переглядайте план після змін використання чи обладнання. Підпис у списку не усуває виявленої проблеми."
+            "Визначте перевіряльника, наслідки неприймання й заміну. Порівнюйте повторні недоліки з обсягом і бюджетом. Переглядайте план після змін використання чи обладнання. Підпис у списку не усуває виявленої проблеми.",
+            "Разом із підрядником вибірково перевіряйте записи й повторні недоліки, призначайте дію, строк та особу для підтвердження закриття. Пропущений візит або відсутній доступ зафіксуйте як виняток і запустіть погоджену заміну, не позначаючи роботу виконаною."
           ]
         }
       ],
@@ -262,8 +322,17 @@
         [
           "Чи замінює прибирання технічний огляд?",
           "Ні. Несправності передають відповідальному за технічну оцінку та подальші дії."
+        ],
+        [
+          "Чи очищення та дезінфекція — одне й те саме?",
+          "Ні. Це окремі дії; потребу в дезінфекції оцініть із належними фахівцями та дотримуйтеся інструкцій засобу."
+        ],
+        [
+          "Що робити, якщо запланований візит не відбувся?",
+          "Зафіксуйте виняток, повідомте відповідального й застосуйте погоджений план заміни; не позначайте незавершену роботу виконаною."
         ]
       ]
     }
   }
 }
+
