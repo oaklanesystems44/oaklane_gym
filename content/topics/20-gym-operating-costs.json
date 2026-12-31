@@ -9,7 +9,16 @@
     "break-even",
     "24-7-gym-staffing"
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "U.S. Small Business Administration: Plan your business (US context)",
+      "url": "https://www.sba.gov/counseling/plan-your-business/"
+    },
+    {
+      "name": "business.gov.uk: Preparing for funding applications (UK context)",
+      "url": "https://www.business.gov.uk/support/funding-for-business/preparing-for-funding-applications/"
+    }
+  ],
   "locales": {
     "pl": {
       "slug": "koszty-operacyjne-silowni",
@@ -19,25 +28,31 @@
       "category": "Planowanie klubu fitness",
       "excerpt": "Uporządkuj najem, media, personel, serwis i opłaty systemowe w sprawdzalnym budżecie.",
       "read_minutes": 3,
-      "intro": "Uporządkuj najem, media, personel, serwis i opłaty systemowe w sprawdzalnym budżecie.",
-      "notice": "Materiał edukacyjny oparty na założeniach do samodzielnej weryfikacji. Nie opisuje potwierdzonych wyników ani oferty Oaklane Gym.",
+      "intro": "Uporządkuj najem, media, personel, serwis i opłaty systemowe w sprawdzalnym budżecie. Rejestr pozwala odróżnić potwierdzone zobowiązania od założeń i wskazać, kto ma uzupełnić brakujące dane.",
+      "notice": "Materiał edukacyjny oparty na założeniach do samodzielnej weryfikacji. Nie opisuje potwierdzonych wyników ani oferty Oaklane Gym. Informacje o podatkach i ujęciu księgowym sprawdź z niezależnym doradcą właściwym dla kraju.",
       "sections": [
         {
           "heading": "Zbuduj listę według procesów",
           "paragraphs": [
-            "Przejdź przez dzień działania klubu: wejścia, trening, sprzątanie, wsparcie i zamknięcie zgłoszeń. Do każdego procesu przypisz dostawców i wydatki. Uwzględnij najem, media, obsługę, serwis, oprogramowanie, płatności, marketing i ubezpieczenie. Rozdziel wydatki otwarcia od kosztów powtarzalnych, aby nie policzyć tej samej pozycji dwukrotnie."
+            "Przejdź przez dzień działania klubu: wejścia, trening, sprzątanie, wsparcie i zamknięcie zgłoszeń. Do każdego procesu przypisz dostawców i wydatki. Uwzględnij najem, media, obsługę, serwis, oprogramowanie, płatności, marketing i ubezpieczenie. Rozdziel wydatki otwarcia od kosztów powtarzalnych, aby nie policzyć tej samej pozycji dwukrotnie.",
+            "Przy umowach mieszanych oddziel minimum abonamentowe od części zależnej od zużycia, liczby użytkowników albo interwencji. Dla każdej pozycji zapisz jednostkę i warunki zmiany; nie zakładaj, że cała faktura rośnie wprost proporcjonalnie do liczby członków.",
+            "Oddziel elementy uruchomienia, cykliczne usługi oraz naprawy zależne od zdarzeń. Zakup urządzenia nie staje się automatycznie miesięcznym kosztem operacyjnym: klasyfikację i ewentualną amortyzację ustala się dla danego przypadku z księgowym."
           ]
         },
         {
           "heading": "Opisz podstawę każdej kwoty",
           "paragraphs": [
-            "Zapisz jednostkę, liczbę jednostek, stawkę, okres i datę oferty. Oznacz koszt stały, zależny od użycia, sezonowy lub warunkowy. Kwota nieznana pozostaje pytaniem z właścicielem odpowiedzi. Porównuj jednolity zakres podatkowy; minimalne opłaty, limity i indeksację sprawdź w dokumentach dostawcy."
+            "Zapisz jednostkę, liczbę jednostek, stawkę, okres i datę oferty. Oznacz koszt stały, zależny od użycia, sezonowy lub warunkowy. Kwota nieznana pozostaje pytaniem z właścicielem odpowiedzi. Porównuj jednolity zakres podatkowy; minimalne opłaty, limity i indeksację sprawdź w dokumentach dostawcy.",
+            "W rejestrze utrzymuj wersję oferty, datę, właściciela, częstotliwość, termin płatności, indeksację, zakres i wyłączenia. Potwierdź, czy podano kwotę netto czy brutto; nie łącz różnych podstaw podatkowych bez świadomego przeliczenia właściwego dla rynku.",
+            "Jeśli kwoty brakuje, oznacz ją jako nieznaną i zapisz termin pozyskania danych. Rezerwa jest odrębnym założeniem scenariusza, a nie dowodem, że cena lub zakres usługi zostały potwierdzone."
           ]
         },
         {
           "heading": "Połącz budżet z decyzją",
           "paragraphs": [
-            "Koszt miesięczny i termin zapłaty to różne informacje. Opłatę roczną pokaż w budżecie oraz w odpowiednim miesiącu przepływów, bez podwójnego odejmowania. Sprawdź zmianę zużycia, cen i liczby zgłoszeń. Ustal częstotliwość przeglądu oraz reakcję na odchylenia. Rezerwa nie zastępuje brakującego zakresu oferty."
+            "Koszt miesięczny i termin zapłaty to różne informacje. Opłatę roczną pokaż w budżecie oraz w odpowiednim miesiącu przepływów, bez podwójnego odejmowania. Sprawdź zmianę zużycia, cen i liczby zgłoszeń. Ustal częstotliwość przeglądu oraz reakcję na odchylenia. Rezerwa nie zastępuje brakującego zakresu oferty.",
+            "Dla przykładu: roczna składka 1 200 jednostek daje orientacyjnie 100 miesięcznie w rocznym budżecie; w planie gotówki faktyczną płatność 1 200 pokaż tylko w przewidzianym miesiącu. Nie dodawaj jednocześnie 100 co miesiąc jako kolejnych wypłat za tę samą polisę.",
+            "Porównuj bazowy wariant z wyższym zużyciem mediów, dodatkową naprawą i zmianą ceny po zakończeniu umowy. Zmieniaj najpierw jedno założenie, zapisz źródło i warunek dalszego działania, a model przepływów sprawdzaj osobno."
           ]
         }
       ],
@@ -51,6 +66,14 @@
         [
           "Czy ten model przewiduje wynik klubu?",
           "Nie. Porządkuje dane i pytania; wynik zależy od zweryfikowanych założeń i rzeczywistych warunków."
+        ],
+        [
+          "Czy koszt roczny zawsze oznacza dwanaście płatności?",
+          "Nie. Budżet może rozkładać go orientacyjnie na miesiące, lecz plan gotówki powinien pokazać faktyczny termin i liczbę płatności."
+        ],
+        [
+          "Jak ująć nieznany koszt?",
+          "Oznacz brak danych, osobę odpowiedzialną i termin uzyskania oferty; nie wpisuj zera jako potwierdzonej kwoty."
         ]
       ]
     },
@@ -62,25 +85,31 @@
       "category": "Fitness-club planning",
       "excerpt": "Organise rent, utilities, staffing, maintenance and systems into a documented budget.",
       "read_minutes": 3,
-      "intro": "Organise rent, utilities, staffing, maintenance and systems into a documented budget.",
-      "notice": "Educational guidance using assumptions for independent verification. It does not describe confirmed results or an Oaklane Gym offer.",
+      "intro": "Organise rent, utilities, staffing, maintenance and systems into a documented budget. A register separates confirmed commitments from assumptions and assigns ownership of missing evidence.",
+      "notice": "Educational guidance using assumptions for independent verification. It does not describe confirmed results or an Oaklane Gym offer. Seek independent local advice on tax and accounting treatment.",
       "sections": [
         {
           "heading": "List costs by process",
           "paragraphs": [
-            "Walk through access, training, cleaning, support and incident resolution. Assign suppliers and expenditure to each process. Include rent, utilities, staffing, maintenance, software, payments, marketing and insurance. Separate opening expenditure from recurring operations to avoid double counting."
+            "Walk through access, training, cleaning, support and incident resolution. Assign suppliers and expenditure to each process. Include rent, utilities, staffing, maintenance, software, payments, marketing and insurance. Separate opening expenditure from recurring operations to avoid double counting.",
+            "For mixed contracts separate a minimum subscription from amounts driven by usage, user count or call-outs. Record the unit and change conditions; do not assume the whole invoice rises directly with membership.",
+            "Separate opening items, recurring services and incident-driven repairs. Buying equipment does not automatically make the purchase a monthly operating expense: consult an accountant about classification and any depreciation for the specific case."
           ]
         },
         {
           "heading": "Document every amount",
           "paragraphs": [
-            "Record unit, quantity, rate, period and quotation date. Mark fixed, usage-based, seasonal and conditional costs. Keep unknown amounts as questions with owners. Use consistent tax treatment and check minimum fees, limits and indexation against supplier documents."
+            "Record unit, quantity, rate, period and quotation date. Mark fixed, usage-based, seasonal and conditional costs. Keep unknown amounts as questions with owners. Use consistent tax treatment and check minimum fees, limits and indexation against supplier documents.",
+            "Keep quotation version, date, owner, frequency, payment date, indexation, scope and exclusions in the register. Confirm whether each amount includes tax; do not combine inconsistent tax bases without a market-specific calculation.",
+            "If an amount is unknown, mark the gap and the date for obtaining evidence. Contingency is a separate scenario assumption, not proof that a service price or scope has been confirmed."
           ]
         },
         {
           "heading": "Connect costs to decisions",
           "paragraphs": [
-            "Monthly expense and payment date are different facts. Reflect annual charges in the budget and the appropriate cash-flow period without subtracting twice. Test usage, price and support-volume changes. Set a review cadence and response to variances. Contingency cannot replace an undefined quotation scope."
+            "Monthly expense and payment date are different facts. Reflect annual charges in the budget and the appropriate cash-flow period without subtracting twice. Test usage, price and support-volume changes. Set a review cadence and response to variances. Contingency cannot replace an undefined quotation scope.",
+            "For example, an annual premium of 1,200 units corresponds to an indicative 100 per month in a yearly budget; in the cash plan show the actual 1,200 payment only in the expected month. Do not also count 100 as another monthly payment for the same policy.",
+            "Compare a base case with higher utility usage, an extra repair and a price change after contract expiry. Change one input first, record the evidence and decision trigger, and examine the cash-flow model separately."
           ]
         }
       ],
@@ -94,6 +123,14 @@
         [
           "Does this model predict a club’s results?",
           "No. It organises evidence and questions; outcomes depend on verified assumptions and actual conditions."
+        ],
+        [
+          "Does an annual cost always mean twelve payments?",
+          "No. A budget may spread it illustratively, while the cash plan should show the actual dates and number of payments."
+        ],
+        [
+          "How should an unknown cost be recorded?",
+          "Mark the missing evidence, owner and date for obtaining a quote; do not enter zero as a confirmed amount."
         ]
       ]
     },
@@ -105,25 +142,31 @@
       "category": "Fitnessstudio planen",
       "excerpt": "Miete, Energie, Personal, Wartung und Systeme in einem prüfbaren Budget ordnen.",
       "read_minutes": 3,
-      "intro": "Miete, Energie, Personal, Wartung und Systeme in einem prüfbaren Budget ordnen.",
-      "notice": "Information mit eigenständig zu prüfenden Annahmen. Keine bestätigten Ergebnisse und kein Angebot von Oaklane Gym.",
+      "intro": "Miete, Energie, Personal, Wartung und Systeme in einem prüfbaren Budget ordnen. Ein Register trennt bestätigte Verpflichtungen von Annahmen und weist fehlende Nachweise Verantwortlichen zu.",
+      "notice": "Information mit eigenständig zu prüfenden Annahmen. Keine bestätigten Ergebnisse und kein Angebot von Oaklane Gym. Steuerliche und buchhalterische Behandlung im jeweiligen Land unabhängig prüfen lassen.",
       "sections": [
         {
           "heading": "Kosten nach Abläufen erfassen",
           "paragraphs": [
-            "Gehen Sie Zutritt, Training, Reinigung, Hilfe und Störungsbearbeitung durch. Ordnen Sie Anbieter und Ausgaben zu. Erfassen Sie Miete, Energie, Personal, Wartung, Software, Zahlungen, Werbung und Versicherung. Trennen Sie Eröffnung und laufenden Betrieb gegen Doppelzählungen."
+            "Gehen Sie Zutritt, Training, Reinigung, Hilfe und Störungsbearbeitung durch. Ordnen Sie Anbieter und Ausgaben zu. Erfassen Sie Miete, Energie, Personal, Wartung, Software, Zahlungen, Werbung und Versicherung. Trennen Sie Eröffnung und laufenden Betrieb gegen Doppelzählungen.",
+            "Trennen Sie bei Mischverträgen ein Mindestentgelt vom verbrauchs-, nutzer- oder einsatzabhängigen Teil. Notieren Sie Einheit und Änderungsbedingungen; nicht die gesamte Rechnung wächst zwangsläufig proportional zur Mitgliederzahl.",
+            "Trennen Sie Eröffnung, laufende Leistungen und ereignisabhängige Reparaturen. Ein Gerätekauf ist nicht automatisch monatlicher Betriebsaufwand: Einordnung und mögliche Abschreibung für den Einzelfall mit der Buchhaltung klären."
           ]
         },
         {
           "heading": "Jeden Betrag belegen",
           "paragraphs": [
-            "Notieren Sie Einheit, Menge, Satz, Zeitraum und Angebotsdatum. Kennzeichnen Sie fixe, nutzungsabhängige, saisonale und bedingte Kosten. Unbekannte Beträge bleiben offene Fragen mit Zuständigen. Prüfen Sie Steuern einheitlich sowie Mindestgebühren, Grenzen und Indexierung anhand der Unterlagen."
+            "Notieren Sie Einheit, Menge, Satz, Zeitraum und Angebotsdatum. Kennzeichnen Sie fixe, nutzungsabhängige, saisonale und bedingte Kosten. Unbekannte Beträge bleiben offene Fragen mit Zuständigen. Prüfen Sie Steuern einheitlich sowie Mindestgebühren, Grenzen und Indexierung anhand der Unterlagen.",
+            "Halten Sie Angebotsversion, Datum, Verantwortung, Häufigkeit, Zahlungstermin, Indexierung, Umfang und Ausschlüsse fest. Prüfen Sie Netto- oder Bruttobasis und vermischen Sie Steuergrundlagen nicht ohne marktgerechte Umrechnung.",
+            "Fehlende Beträge als offen mit Termin für den Nachweis erfassen. Eine Reserve ist eine eigene Szenarioannahme und kein Nachweis für bestätigten Preis oder Leistungsumfang."
           ]
         },
         {
           "heading": "Budget und Entscheidungen verbinden",
           "paragraphs": [
-            "Monatlicher Aufwand und Zahlungstermin sind verschieden. Jahresgebühren gehören ins Budget und in den passenden Zahlungszeitraum, ohne doppelte Abzüge. Prüfen Sie Verbrauchs-, Preis- und Supportänderungen. Legen Sie Überprüfung und Reaktion bei Abweichungen fest. Eine Reserve ersetzt keinen klaren Leistungsumfang."
+            "Monatlicher Aufwand und Zahlungstermin sind verschieden. Jahresgebühren gehören ins Budget und in den passenden Zahlungszeitraum, ohne doppelte Abzüge. Prüfen Sie Verbrauchs-, Preis- und Supportänderungen. Legen Sie Überprüfung und Reaktion bei Abweichungen fest. Eine Reserve ersetzt keinen klaren Leistungsumfang.",
+            "Beispiel: Ein Jahresbeitrag von 1.200 Einheiten entspricht rechnerisch 100 pro Monat im Jahresbudget. Im Liquiditätsplan erscheint die tatsächliche Zahlung von 1.200 nur im erwarteten Monat; dieselbe Police nicht zusätzlich mit zwölf Zahlungen von 100 erfassen.",
+            "Vergleichen Sie ein Basisszenario mit höherem Energieverbrauch, zusätzlicher Reparatur und Preisänderung nach Vertragsende. Ändern Sie zuerst eine Annahme, dokumentieren Sie Quelle und Entscheidungsschwelle und prüfen Sie die Liquidität getrennt."
           ]
         }
       ],
@@ -137,6 +180,14 @@
         [
           "Sagt dieses Modell das Studioergebnis voraus?",
           "Nein. Es ordnet Nachweise und Fragen. Ergebnisse hängen von geprüften Annahmen und tatsächlichen Bedingungen ab."
+        ],
+        [
+          "Bedeutet ein Jahresaufwand immer zwölf Zahlungen?",
+          "Nein. Das Budget kann ihn rechnerisch verteilen; der Liquiditätsplan zeigt tatsächliche Termine und Anzahl der Zahlungen."
+        ],
+        [
+          "Wie wird ein unbekannter Betrag erfasst?",
+          "Dokumentieren Sie fehlende Nachweise, Verantwortung und Termin für das Angebot; Null ist kein bestätigter Betrag."
         ]
       ]
     },
@@ -148,25 +199,31 @@
       "category": "Planification du club",
       "excerpt": "Organiser loyer, énergie, personnel, maintenance et logiciels dans un budget documenté.",
       "read_minutes": 3,
-      "intro": "Organiser loyer, énergie, personnel, maintenance et logiciels dans un budget documenté.",
-      "notice": "Guide pédagogique fondé sur des hypothèses à vérifier indépendamment. Il ne décrit ni résultats confirmés ni offre d’Oaklane Gym.",
+      "intro": "Organiser loyer, énergie, personnel, maintenance et logiciels dans un budget documenté. Un registre distingue les engagements confirmés des hypothèses et attribue les données manquantes.",
+      "notice": "Guide pédagogique fondé sur des hypothèses à vérifier indépendamment. Il ne décrit ni résultats confirmés ni offre d’Oaklane Gym. Faites vérifier localement le traitement fiscal et comptable par un conseiller indépendant.",
       "sections": [
         {
           "heading": "Recenser par processus",
           "paragraphs": [
-            "Parcourez accès, entraînement, nettoyage, assistance et résolution d’incidents. Affectez fournisseurs et dépenses. Incluez loyer, énergie, personnel, entretien, logiciels, paiements, marketing et assurance. Séparez ouverture et exploitation récurrente pour éviter les doublons."
+            "Parcourez accès, entraînement, nettoyage, assistance et résolution d’incidents. Affectez fournisseurs et dépenses. Incluez loyer, énergie, personnel, entretien, logiciels, paiements, marketing et assurance. Séparez ouverture et exploitation récurrente pour éviter les doublons.",
+            "Pour un contrat mixte, séparez le minimum d’abonnement de la part liée à l’usage, au nombre d’utilisateurs ou aux interventions. Notez unité et conditions d’évolution ; la facture entière ne varie pas forcément proportionnellement aux adhérents.",
+            "Distinguez démarrage, services récurrents et réparations liées aux incidents. L’achat d’un équipement ne devient pas automatiquement une charge d’exploitation mensuelle : faites vérifier classification et éventuel amortissement pour le cas concret."
           ]
         },
         {
           "heading": "Justifier les montants",
           "paragraphs": [
-            "Notez unité, quantité, tarif, période et date du devis. Distinguez coûts fixes, variables, saisonniers et conditionnels. Un montant inconnu reste une question attribuée. Harmonisez le traitement fiscal et vérifiez minima, plafonds et indexation dans les documents."
+            "Notez unité, quantité, tarif, période et date du devis. Distinguez coûts fixes, variables, saisonniers et conditionnels. Un montant inconnu reste une question attribuée. Harmonisez le traitement fiscal et vérifiez minima, plafonds et indexation dans les documents.",
+            "Consignez version du devis, date, responsable, fréquence, échéance, indexation, périmètre et exclusions. Vérifiez si les montants incluent les taxes ; ne mélangez pas des bases fiscales différentes sans calcul adapté au marché.",
+            "Si un montant manque, notez l’information à obtenir et son échéance. Une réserve est une hypothèse distincte du scénario, pas la preuve d’un prix ou d’un service confirmé."
           ]
         },
         {
           "heading": "Relier budget et décisions",
           "paragraphs": [
-            "Charge mensuelle et date de paiement diffèrent. Intégrez les frais annuels au budget et à la bonne période de trésorerie sans double déduction. Testez consommation, prix et volume d’assistance. Fixez revue et réaction aux écarts. Une réserve ne remplace pas un devis précisément défini."
+            "Charge mensuelle et date de paiement diffèrent. Intégrez les frais annuels au budget et à la bonne période de trésorerie sans double déduction. Testez consommation, prix et volume d’assistance. Fixez revue et réaction aux écarts. Une réserve ne remplace pas un devis précisément défini.",
+            "Exemple : une prime annuelle de 1 200 unités correspond à titre indicatif à 100 par mois dans le budget annuel. Dans le plan de trésorerie, inscrivez le paiement réel de 1 200 au seul mois prévu ; n’ajoutez pas douze autres paiements de 100 pour la même police.",
+            "Comparez une base avec une consommation d’énergie plus élevée, une réparation supplémentaire et un changement de prix à l’échéance du contrat. Faites varier un paramètre d’abord, notez la source et le seuil de décision, puis vérifiez séparément la trésorerie."
           ]
         }
       ],
@@ -180,6 +237,14 @@
         [
           "Ce modèle prédit-il les résultats du club ?",
           "Non. Il organise preuves et questions ; les résultats dépendent des hypothèses vérifiées et des conditions réelles."
+        ],
+        [
+          "Un coût annuel signifie-t-il toujours douze paiements ?",
+          "Non. Le budget peut le répartir à titre indicatif ; la trésorerie indique les dates et le nombre réels de paiements."
+        ],
+        [
+          "Comment enregistrer un coût inconnu ?",
+          "Signalez le manque, le responsable et la date d’obtention du devis ; zéro n’est pas un montant confirmé."
         ]
       ]
     },
@@ -191,25 +256,31 @@
       "category": "Планування клубу",
       "excerpt": "Упорядкуйте оренду, енергію, персонал, сервіс і системи у перевірному бюджеті.",
       "read_minutes": 3,
-      "intro": "Упорядкуйте оренду, енергію, персонал, сервіс і системи у перевірному бюджеті.",
-      "notice": "Освітній матеріал із припущеннями для незалежної перевірки. Він не описує підтверджених результатів або пропозиції Oaklane Gym.",
+      "intro": "Упорядкуйте оренду, енергію, персонал, сервіс і системи у перевірному бюджеті. Реєстр відокремлює підтверджені зобов’язання від припущень і призначає відповідальних за відсутні дані.",
+      "notice": "Освітній матеріал із припущеннями для незалежної перевірки. Він не описує підтверджених результатів або пропозиції Oaklane Gym. Податковий та бухгалтерський облік перевірте з незалежним радником для відповідної країни.",
       "sections": [
         {
           "heading": "Складіть перелік за процесами",
           "paragraphs": [
-            "Пройдіть доступ, тренування, прибирання, підтримку й усунення інцидентів. Призначте постачальників і витрати. Врахуйте оренду, мережі, персонал, сервіс, програми, платежі, маркетинг і страхування. Розділіть відкриття та регулярну роботу, щоб уникнути подвійного обліку."
+            "Пройдіть доступ, тренування, прибирання, підтримку й усунення інцидентів. Призначте постачальників і витрати. Врахуйте оренду, мережі, персонал, сервіс, програми, платежі, маркетинг і страхування. Розділіть відкриття та регулярну роботу, щоб уникнути подвійного обліку.",
+            "У змішаному договорі відокремте мінімальний платіж від частини, що залежить від використання, кількості користувачів чи виїздів. Запишіть одиницю та умови зміни; не припускайте, що весь рахунок прямо пропорційний кількості учасників.",
+            "Відокремте запуск, регулярні послуги та ремонт за подією. Купівля обладнання не стає автоматично щомісячною операційною витратою: класифікацію та можливу амортизацію для конкретного випадку узгодьте з бухгалтером."
           ]
         },
         {
           "heading": "Обґрунтуйте кожну суму",
           "paragraphs": [
-            "Запишіть одиницю, кількість, ставку, період і дату пропозиції. Позначте постійні, змінні, сезонні й умовні витрати. Невідома сума залишається питанням із відповідальним. Узгодьте податковий підхід, перевірте мінімальні платежі, ліміти та індексацію."
+            "Запишіть одиницю, кількість, ставку, період і дату пропозиції. Позначте постійні, змінні, сезонні й умовні витрати. Невідома сума залишається питанням із відповідальним. Узгодьте податковий підхід, перевірте мінімальні платежі, ліміти та індексацію.",
+            "Зафіксуйте версію пропозиції, дату, відповідального, частоту, строк платежу, індексацію, обсяг і виключення. Уточніть, чи сума включає податки; не поєднуйте різні податкові бази без розрахунку для відповідного ринку.",
+            "Якщо сума невідома, позначте прогалину й дату отримання підтвердження. Резерв — окреме припущення сценарію, а не доказ підтвердженої ціни чи обсягу послуги."
           ]
         },
         {
           "heading": "Поєднайте бюджет із рішенням",
           "paragraphs": [
-            "Місячні витрати й дата платежу відрізняються. Річні збори відобразіть у бюджеті та відповідному періоді потоків без подвійного віднімання. Перевірте зміни споживання, цін і звернень. Визначте перегляд та реакцію на відхилення. Резерв не замінює чіткого обсягу пропозиції."
+            "Місячні витрати й дата платежу відрізняються. Річні збори відобразіть у бюджеті та відповідному періоді потоків без подвійного віднімання. Перевірте зміни споживання, цін і звернень. Визначте перегляд та реакцію на відхилення. Резерв не замінює чіткого обсягу пропозиції.",
+            "Приклад: річний платіж 1 200 одиниць становить орієнтовно 100 на місяць у річному бюджеті. У плані коштів покажіть фактичний платіж 1 200 лише у запланованому місяці; не додавайте ще дванадцять виплат по 100 за той самий поліс.",
+            "Порівняйте базовий варіант із більшим споживанням енергії, додатковим ремонтом і зміною ціни після завершення договору. Спочатку змініть одне припущення, запишіть джерело та умову рішення і окремо перевірте грошовий потік."
           ]
         }
       ],
@@ -223,8 +294,17 @@
         [
           "Чи прогнозує модель результат клубу?",
           "Ні. Вона впорядковує докази й питання; результат залежить від перевірених припущень і фактичних умов."
+        ],
+        [
+          "Чи завжди річні витрати означають дванадцять платежів?",
+          "Ні. Бюджет може розподіляти суму орієнтовно, а план коштів має показувати фактичні дати й кількість платежів."
+        ],
+        [
+          "Як записати невідомі витрати?",
+          "Позначте відсутню інформацію, відповідального і дату отримання пропозиції; нуль не є підтвердженою сумою."
         ]
       ]
     }
   }
 }
+

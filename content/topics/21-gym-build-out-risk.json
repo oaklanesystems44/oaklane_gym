@@ -9,7 +9,16 @@
     "gym-equipment-planning",
     "gym-site-feasibility"
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "UK Health and Safety Executive: planning for construction work (UK guidance)",
+      "url": "https://www.hse.gov.uk/construction/safetytopics/planning.htm"
+    },
+    {
+      "name": "EU-OSHA: how to carry out a risk assessment (EU guidance)",
+      "url": "https://oira.osha.europa.eu/en/how-carry-out-risk-assessment"
+    }
+  ],
   "locales": {
     "pl": {
       "slug": "ryzyka-adaptacji-lokalu-silownia",
@@ -39,18 +48,49 @@
           "paragraphs": [
             "Ustal, kto akceptuje zmianę zakresu i jak sprawdzany jest jej wpływ na koszt, kolejne prace oraz odbiór. Potwierdź wyłączenia ofert i warunki prac dodatkowych. Zachowuj historię decyzji i dowody zamknięcia ryzyk. Gdy brakuje krytycznej oceny, wskaż wstrzymaną decyzję zamiast oznaczać gotowość."
           ]
+        },
+        {
+          "heading": "Co powinien zawierać jeden wpis",
+          "paragraphs": [
+            "Każdemu wpisowi nadaj identyfikator i status: możliwość, potwierdzony problem albo zamknięta sprawa. Zapisz zdarzenie i jego przyczynę, dowód lub brakujący dokument z datą i zakresem, właściciela decyzji, termin następnego przeglądu oraz zależne prace. Właściciel koordynuje odpowiedź; nie zastępuje osoby uprawnionej do oceny technicznej.",
+            "Osobno zapisz warunek wstrzymania danej decyzji i dowód potrzebny do jej wznowienia lub zamknięcia ryzyka. Może to być pisemna opinia specjalisty, zatwierdzony zakres zmiany albo protokół odbioru właściwego zakresu. Brak wiadomości nie jest dowodem, że ryzyko zniknęło."
+          ]
+        },
+        {
+          "heading": "Przykład: niepotwierdzona nośność",
+          "paragraphs": [
+            "To przykład hipotetyczny, a nie opis realizacji Oaklane. Dane o planowanym ustawieniu ciężkiego sprzętu nie zostały jeszcze zestawione z oceną konstrukcyjną stropu. W rejestrze oznacz brak opinii, osobę zbierającą informacje oraz termin odpowiedzi projektanta; ustalenie docelowego układu wyposażenia pozostaje wstrzymane do oceny odpowiedniego specjalisty.",
+            "Jeśli opinia wskaże potrzebę zmiany, porównaj możliwe warianty wraz z projektantem, właścicielem lokalu, wykonawcą i dostawcą wyposażenia. Przed zatwierdzeniem zapisz wpływ na zakres, koszty, kolejność prac i planowany odbiór oraz wskaż osobę podejmującą decyzję. Zamknij wpis dopiero po uzyskaniu ustalonego dowodu; sama akceptacja kosztu nie potwierdza technicznej gotowości."
+          ]
+        },
+        {
+          "heading": "Ustal przegląd i lokalne konsultacje",
+          "paragraphs": [
+            "Przeglądaj otwarte wpisy przy zmianie projektu, nowej informacji i przed przekazaniem kolejnego zakresu wykonawcy. Zapisuj wersję dokumentu, datę, decyzję i osobę, której przekazano zmianę. Dla każdej otwartej kwestii wskaż następne działanie, termin i osobę, do której należy zgłosić opóźnienie.",
+            "Zakres ocen, zgód i odbiorów zależy od miejsca i konkretnego projektu. Przed zobowiązaniem się do prac omów je z właściwymi lokalnymi projektantami, specjalistami i właścicielem lokalu; w razie potrzeby skorzystaj z porady prawnej. Brytyjskie wytyczne HSE w źródłach są przykładem planowania i koordynacji, a nie opisem obowiązków w innych państwach."
+          ]
         }
       ],
       "checklist_title": "Lista do sprawdzenia",
       "checklist": [
         "Oddziel stan potwierdzony od założeń",
         "Nadaj ryzykom właścicieli",
-        "Połącz zmianę z budżetem i odbiorem"
+        "Połącz zmianę z budżetem i odbiorem",
+        "Określ warunek wstrzymania decyzji i dowód zamknięcia ryzyka",
+        "Przekaż skutki zatwierdzonej zmiany osobom odpowiedzialnym za zależne prace"
       ],
       "faq": [
         [
           "Czy ten model przewiduje wynik klubu?",
           "Nie. Porządkuje dane i pytania; wynik zależy od zweryfikowanych założeń i rzeczywistych warunków."
+        ],
+        [
+          "Kiedy można zamknąć wpis w rejestrze?",
+          "Gdy osoba odpowiedzialna sprawdzi uzgodniony dowód i odnotuje decyzję. Jeśli potrzebna jest ocena specjalisty, sama aktualizacja rejestru jej nie zastępuje."
+        ],
+        [
+          "Czy rejestr zastępuje projekt i lokalne konsultacje?",
+          "Nie. Pomaga kontrolować pytania i zależności; zakres projektu, zgód oraz odbiorów trzeba ustalić dla danego miejsca ze specjalistami."
         ]
       ]
     },
@@ -82,18 +122,49 @@
           "paragraphs": [
             "Define who approves scope changes and reviews cost, downstream work and acceptance. Confirm exclusions and variation terms. Keep decision history and closure evidence. If a critical assessment is missing, identify the blocked decision rather than marking the site ready."
           ]
+        },
+        {
+          "heading": "What each register entry needs",
+          "paragraphs": [
+            "Give each entry an identifier and a status: possible event, confirmed issue or closed item. Record the event and cause, evidence or missing document with its date and scope, decision owner, next review date and dependent work. The owner coordinates the response; they do not replace the qualified person responsible for a technical assessment.",
+            "Record separately the condition that stops the relevant decision and the evidence needed to resume it or close the risk. Depending on the issue, this may be a specialist’s written opinion, an approved change scope or an acceptance record for the relevant work. Silence is not evidence that a risk has disappeared."
+          ]
+        },
+        {
+          "heading": "Example: unconfirmed floor capacity",
+          "paragraphs": [
+            "This is a hypothetical example, not an Oaklane project. The proposed position of heavy equipment has not yet been assessed against the structural floor assessment. Record the missing opinion, the person gathering information and the designer’s response date; keep the final equipment-layout decision on hold until an appropriate specialist has assessed it.",
+            "If the assessment calls for a change, compare options with the designer, landlord, contractor and equipment supplier. Before approval, record the effects on scope, cost, work sequence and planned acceptance, and identify the decision-maker. Close the entry only when the agreed evidence is available: approving a cost alone does not establish technical readiness."
+          ]
+        },
+        {
+          "heading": "Review changes and obtain local advice",
+          "paragraphs": [
+            "Review open entries when the design changes, new information arrives and before a work package passes to the next contractor. Record the document version, date, decision and who received the change. Give every open issue a next action, date and escalation contact if it slips.",
+            "Assessments, permissions and acceptance processes depend on the location and project. Before committing to works, discuss them with appropriate local designers, specialists and the landlord, obtaining legal advice where needed. The UK HSE guidance listed in the sources illustrates planning and coordination; it does not describe obligations in other countries."
+          ]
         }
       ],
       "checklist_title": "Review checklist",
       "checklist": [
         "Separate evidence from assumptions",
         "Assign risk owners",
-        "Link changes to cost and acceptance"
+        "Link changes to cost and acceptance",
+        "Define a decision hold and the evidence needed to close the risk",
+        "Communicate approved change effects to owners of dependent work"
       ],
       "faq": [
         [
           "Does this model predict a club’s results?",
           "No. It organises evidence and questions; outcomes depend on verified assumptions and actual conditions."
+        ],
+        [
+          "When can a register entry be closed?",
+          "When the owner has checked the agreed evidence and recorded the decision. Updating the register does not replace a specialist assessment when one is needed."
+        ],
+        [
+          "Does the register replace design work and local advice?",
+          "No. It organises questions and dependencies; agree the necessary design, permissions and acceptance process for the location with qualified specialists."
         ]
       ]
     },
@@ -125,18 +196,49 @@
           "paragraphs": [
             "Legen Sie Freigaben und Prüfung von Kosten, Folgearbeiten und Abnahme fest. Bestätigen Sie Ausschlüsse und Nachtragsbedingungen. Bewahren Sie Entscheidungen und Erledigungsnachweise auf. Fehlt eine kritische Prüfung, benennen Sie die blockierte Entscheidung statt Bereitschaft zu bestätigen."
           ]
+        },
+        {
+          "heading": "Was ein Registereintrag enthalten sollte",
+          "paragraphs": [
+            "Geben Sie jedem Eintrag eine Kennung und einen Status: mögliches Ereignis, bestätigtes Problem oder abgeschlossener Punkt. Erfassen Sie Ereignis und Ursache, Nachweis oder fehlende Unterlage mit Datum und Umfang, Entscheidungsverantwortliche, den nächsten Prüftermin und abhängige Arbeiten. Die verantwortliche Person koordiniert die Antwort; sie ersetzt keine fachkundige technische Beurteilung.",
+            "Halten Sie getrennt fest, unter welcher Bedingung die jeweilige Entscheidung ausgesetzt wird und welcher Nachweis ihre Fortsetzung oder den Abschluss des Risikos erlaubt. Je nach Sachverhalt kann das eine schriftliche Fachmeinung, ein freigegebener Änderungsumfang oder ein Abnahmeprotokoll für den betreffenden Leistungsumfang sein. Schweigen belegt nicht, dass ein Risiko verschwunden ist."
+          ]
+        },
+        {
+          "heading": "Beispiel: ungeklärte Deckentragfähigkeit",
+          "paragraphs": [
+            "Dies ist ein hypothetisches Beispiel und kein Oaklane-Projekt. Die geplante Position schwerer Geräte wurde noch nicht mit einer statischen Beurteilung der Decke abgeglichen. Erfassen Sie die fehlende Stellungnahme, die für die Informationssammlung zuständige Person und den Antworttermin der Planung; die endgültige Entscheidung zur Geräteanordnung bleibt bis zur Beurteilung durch geeignete Fachleute ausgesetzt.",
+            "Ergibt die Beurteilung Änderungsbedarf, vergleichen Sie Varianten mit Planung, Vermieter, Ausführenden und Gerätelieferant. Dokumentieren Sie vor der Freigabe die Folgen für Umfang, Kosten, Arbeitsfolge und geplante Abnahme sowie die entscheidende Person. Schließen Sie den Eintrag erst mit dem vereinbarten Nachweis; eine Kostenfreigabe allein belegt keine technische Bereitschaft."
+          ]
+        },
+        {
+          "heading": "Änderungen prüfen und lokal beraten lassen",
+          "paragraphs": [
+            "Prüfen Sie offene Einträge bei Planänderungen, neuen Informationen und vor Übergabe eines Arbeitspakets an den nächsten Ausführenden. Halten Sie Dokumentversion, Datum, Entscheidung und Empfänger der Änderung fest. Jeder offene Punkt braucht eine nächste Maßnahme, einen Termin und eine Ansprechperson für Verzögerungen.",
+            "Prüfungen, Zustimmungen und Abnahmen hängen vom Standort und konkreten Projekt ab. Besprechen Sie diese vor einer Verpflichtung zu Arbeiten mit geeigneten örtlichen Planern, Fachleuten und dem Vermieter; ziehen Sie bei Bedarf Rechtsberatung hinzu. Die britischen HSE-Hinweise in den Quellen veranschaulichen Planung und Koordination, beschreiben aber keine Pflichten in anderen Ländern."
+          ]
         }
       ],
       "checklist_title": "Prüfliste",
       "checklist": [
         "Nachweise von Annahmen trennen",
         "Risiken Verantwortlichen zuordnen",
-        "Änderungen mit Abnahme verbinden"
+        "Änderungen mit Abnahme verbinden",
+        "Entscheidungsstopp und erforderlichen Abschlussnachweis festlegen",
+        "Folgen genehmigter Änderungen an Verantwortliche abhängiger Arbeiten weitergeben"
       ],
       "faq": [
         [
           "Sagt dieses Modell das Studioergebnis voraus?",
           "Nein. Es ordnet Nachweise und Fragen. Ergebnisse hängen von geprüften Annahmen und tatsächlichen Bedingungen ab."
+        ],
+        [
+          "Wann kann ein Registereintrag geschlossen werden?",
+          "Wenn die verantwortliche Person den vereinbarten Nachweis geprüft und die Entscheidung dokumentiert hat. Ein Registereintrag ersetzt keine erforderliche Fachbeurteilung."
+        ],
+        [
+          "Ersetzt das Register Planung und örtliche Beratung?",
+          "Nein. Es ordnet Fragen und Abhängigkeiten; erforderliche Planung, Zustimmungen und Abnahmen sind für den Standort mit Fachleuten zu klären."
         ]
       ]
     },
@@ -168,18 +270,49 @@
           "paragraphs": [
             "Précisez qui valide les modifications et leurs effets sur coût, travaux suivants et réception. Confirmez exclusions et avenants. Conservez décisions et preuves de résolution. Une évaluation critique manquante doit bloquer la décision correspondante, sans déclarer le local prêt."
           ]
+        },
+        {
+          "heading": "Que contient une fiche du registre ?",
+          "paragraphs": [
+            "Donnez à chaque fiche un identifiant et un état : événement possible, problème confirmé ou point clos. Notez l’événement et sa cause, la preuve ou le document manquant avec sa date et son périmètre, le responsable de la décision, la prochaine revue et les travaux dépendants. Ce responsable coordonne la réponse ; il ne remplace pas le spécialiste chargé d’une évaluation technique.",
+            "Consignez séparément la condition qui suspend la décision concernée et la preuve nécessaire pour la reprendre ou clore le risque. Selon le cas, il peut s’agir d’un avis écrit, d’un périmètre de modification approuvé ou d’un procès-verbal de réception des travaux concernés. L’absence de réponse ne prouve pas qu’un risque a disparu."
+          ]
+        },
+        {
+          "heading": "Exemple : capacité du plancher non confirmée",
+          "paragraphs": [
+            "Cet exemple est fictif et ne décrit pas un projet Oaklane. L’emplacement prévu d’équipements lourds n’a pas encore été confronté à une évaluation structurelle du plancher. Notez l’avis manquant, la personne qui rassemble les informations et la date de réponse du concepteur ; suspendez la décision finale sur l’implantation jusqu’à l’examen par un spécialiste compétent.",
+            "Si l’évaluation exige une modification, comparez les options avec le concepteur, le bailleur, l’entreprise et le fournisseur d’équipements. Avant validation, consignez les effets sur le périmètre, le coût, l’ordre des travaux et la réception prévue, ainsi que l’identité du décideur. Ne clôturez la fiche qu’avec la preuve convenue ; approuver un coût ne confirme pas à lui seul la préparation technique."
+          ]
+        },
+        {
+          "heading": "Revoir les changements et consulter localement",
+          "paragraphs": [
+            "Réexaminez les fiches ouvertes lors d’un changement de conception, de l’arrivée d’une information et avant de transmettre un lot au prestataire suivant. Notez la version du document, la date, la décision et le destinataire de la modification. Chaque point ouvert doit avoir une action suivante, une échéance et un contact en cas de retard.",
+            "Les évaluations, autorisations et réceptions dépendent du lieu et du projet. Avant de vous engager sur les travaux, discutez-en avec les concepteurs et spécialistes locaux compétents ainsi qu’avec le bailleur ; sollicitez un conseil juridique si nécessaire. Les recommandations britanniques du HSE citées illustrent la planification et la coordination, sans décrire les obligations d’autres pays."
+          ]
         }
       ],
       "checklist_title": "Points à vérifier",
       "checklist": [
         "Distinguer preuve et hypothèse",
         "Attribuer chaque risque",
-        "Relier changements et réception"
+        "Relier changements et réception",
+        "Définir la suspension d’une décision et la preuve de clôture du risque",
+        "Transmettre les effets d’une modification approuvée aux responsables des travaux dépendants"
       ],
       "faq": [
         [
           "Ce modèle prédit-il les résultats du club ?",
           "Non. Il organise preuves et questions ; les résultats dépendent des hypothèses vérifiées et des conditions réelles."
+        ],
+        [
+          "Quand clôturer une fiche du registre ?",
+          "Lorsque le responsable a vérifié la preuve convenue et consigné la décision. Le registre ne remplace pas une évaluation spécialisée lorsqu’elle est nécessaire."
+        ],
+        [
+          "Le registre remplace-t-il la conception et les conseils locaux ?",
+          "Non. Il organise questions et dépendances ; la conception, les autorisations et les réceptions nécessaires doivent être définies pour le lieu avec les spécialistes compétents."
         ]
       ]
     },
@@ -211,20 +344,53 @@
           "paragraphs": [
             "Визначте погодження змін та перевірку впливу на ціну, наступні роботи й приймання. Підтвердьте винятки пропозицій і додаткові роботи. Зберігайте рішення й докази закриття ризиків. Відсутня критична оцінка означає заблоковане рішення, а не готовність."
           ]
+        },
+        {
+          "heading": "Що має містити запис у реєстрі",
+          "paragraphs": [
+            "Надайте кожному запису ідентифікатор і статус: можлива подія, підтверджена проблема або закрите питання. Зафіксуйте подію та причину, доказ чи відсутній документ із датою та обсягом, відповідального за рішення, дату наступного перегляду й залежні роботи. Відповідальний координує відповідь, але не замінює фахівця, який проводить технічну оцінку.",
+            "Окремо запишіть умову зупинення відповідного рішення та доказ, потрібний для його поновлення або закриття ризику. Залежно від питання це може бути письмовий висновок фахівця, погоджений обсяг змін чи акт приймання відповідних робіт. Відсутність відповіді не доводить, що ризик зник."
+          ]
+        },
+        {
+          "heading": "Приклад: не підтверджена несуча здатність",
+          "paragraphs": [
+            "Це умовний приклад, а не опис проєкту Oaklane. Заплановане розміщення важкого обладнання ще не зіставили з конструктивною оцінкою перекриття. Зафіксуйте відсутній висновок, відповідального за збір інформації та дату відповіді проєктувальника; остаточне рішення щодо розміщення обладнання відкладіть до оцінки належним фахівцем.",
+            "Якщо оцінка вказує на потребу змін, порівняйте варіанти з проєктувальником, власником приміщення, підрядником і постачальником обладнання. До погодження запишіть вплив на обсяг, витрати, послідовність робіт і заплановане приймання та визначте особу, яка ухвалює рішення. Закривайте запис лише після отримання погодженого доказу; саме схвалення витрат не підтверджує технічної готовності."
+          ]
+        },
+        {
+          "heading": "Перегляд змін і місцеві консультації",
+          "paragraphs": [
+            "Переглядайте відкриті записи після зміни проєкту, отримання нових даних і перед передачею етапу наступному підряднику. Записуйте версію документа, дату, рішення та отримувача змін. Для кожного відкритого питання визначте наступну дію, строк і контактну особу на випадок затримки.",
+            "Необхідні оцінки, погодження та приймання залежать від місця й конкретного проєкту. До взяття зобов’язань щодо робіт обговоріть їх із відповідними місцевими проєктувальниками, фахівцями та власником приміщення; за потреби зверніться по правову консультацію. Британські рекомендації HSE у джерелах ілюструють планування та координацію, але не описують обов’язків в інших країнах."
+          ]
         }
       ],
       "checklist_title": "Перелік перевірки",
       "checklist": [
         "Відокремте факти від припущень",
         "Призначте відповідальних",
-        "Поєднайте зміни з прийманням"
+        "Поєднайте зміни з прийманням",
+        "Визначте умову зупинення рішення та доказ закриття ризику",
+        "Передайте наслідки погодженої зміни відповідальним за залежні роботи"
       ],
       "faq": [
         [
           "Чи прогнозує модель результат клубу?",
           "Ні. Вона впорядковує докази й питання; результат залежить від перевірених припущень і фактичних умов."
+        ],
+        [
+          "Коли можна закрити запис у реєстрі?",
+          "Коли відповідальна особа перевірила погоджений доказ і зафіксувала рішення. Запис у реєстрі не замінює потрібного висновку фахівця."
+        ],
+        [
+          "Чи замінює реєстр проєкт і місцеві консультації?",
+          "Ні. Він упорядковує питання й залежності; необхідний проєкт, погодження та приймання для конкретного місця слід визначити з відповідними фахівцями."
         ]
       ]
     }
   }
 }
+
+
