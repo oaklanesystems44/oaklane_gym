@@ -1,0 +1,290 @@
+{
+  "id": "gym-project-management",
+  "publication_date": "2027-06-08",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-governance-roles",
+    "gym-opening-readiness",
+    "gym-preopening-timeline"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "zarzadzanie-projektem-otwarcia-silowni",
+      "title": "Zarządzanie otwarciem siłowni: decyzje, ryzyka i zmiany",
+      "meta": "Połącz harmonogram z rejestrem decyzji, ryzyk i zmian, które wpływają na uruchomienie klubu.",
+      "dek": "Harmonogram pokazuje planowane terminy. Żeby nim zarządzać, trzeba wiedzieć, jakie dowody i decyzje pozwalają rozpocząć następne zadanie oraz co zmienia się po wykryciu problemu.",
+      "intro": "Harmonogram pokazuje planowane terminy. Żeby nim zarządzać, trzeba wiedzieć, jakie dowody i decyzje pozwalają rozpocząć następne zadanie oraz co zmienia się po wykryciu problemu.",
+      "category": "Wspólnicy i projekt",
+      "excerpt": "Połącz harmonogram z rejestrem decyzji, ryzyk i zmian, które wpływają na uruchomienie klubu.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Opisz rezultaty i zależności",
+          "paragraphs": [
+            "Przy zadaniu wskaż rezultat, warunek rozpoczęcia, właściciela i odbierającego. Odróżnij wykonanie pracy od jej przyjęcia. Dostarczone urządzenie może nadal wymagać montażu, dokumentów i właściwej oceny. Nie zamieniaj jednej daty w dowód zakończenia całego procesu."
+          ]
+        },
+        {
+          "heading": "Prowadź rejestr decyzji",
+          "paragraphs": [
+            "Zapisz pytanie, dostępne warianty, dane, osobę uprawnioną, termin oraz wynik. Powiąż decyzję z dokumentem i zadaniami, które od niej zależą. Jeśli warunki zmieniły się po zatwierdzeniu, oznacz potrzebę ponownego przeglądu zamiast cicho zastępować wcześniejszy zapis."
+          ]
+        },
+        {
+          "heading": "Oddziel ryzyko od problemu",
+          "paragraphs": [
+            "Ryzyko opisuje możliwość zdarzenia; problem dotyczy stanu, który już wystąpił. Dla obu zapisz skutek, właściciela i następny krok. Nie używaj listy ryzyk jako magazynu zadań bez terminu. Krytyczna luka powinna być widoczna przy decyzji o gotowości."
+          ]
+        },
+        {
+          "heading": "Kontroluj zmianę zakresu",
+          "paragraphs": [
+            "Przed przyjęciem zmiany sprawdź wpływ na koszt, płatności, zależności, dostawców i odbiór. Wskaż zatwierdzającego i aktualną wersję planu. Razem z terminem dostawy może przesunąć się dostępność serwisu oraz szkolenie, a część kosztów pozostanie płatna wcześniej."
+          ]
+        },
+        {
+          "heading": "Przykład zapisu zmiany",
+          "paragraphs": [
+            "Zmiana modelu czytnika: powód, porównanie wymagań, integracja do sprawdzenia, koszt, termin, decydent i warunek odbioru. Do czasu potwierdzenia nie oznaczaj integracji jako gotowej. Taki zapis łączy wybór zakupowy z całym planem otwarcia."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Zadania mają rezultat i warunek odbioru.",
+        "Decyzje oraz zmiany zachowują historię.",
+        "Ryzyko i występujący problem są rozdzielone."
+      ],
+      "faq": [
+        [
+          "Czy aktualna data w harmonogramie oznacza zgodę na kolejny etap?",
+          "Nie. Trzeba sprawdzić wymagane warunki, odbiory i decyzje."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-opening-project-management",
+      "title": "Managing a gym opening: decisions, risks and changes",
+      "meta": "Connect the schedule to decision, risk and change records.",
+      "dek": "A schedule lists intended dates. Managing it means knowing which evidence permits the next task and what changes when a problem appears.",
+      "intro": "A schedule lists intended dates. Managing it means knowing which evidence permits the next task and what changes when a problem appears.",
+      "category": "Partners and project",
+      "excerpt": "Connect the schedule to decision, risk and change records.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Define outcomes and dependencies",
+          "paragraphs": [
+            "Record deliverable, start condition, owner and acceptance. Separate completion from acceptance. Delivered equipment may still need installation, documents and appropriate assessment. One delivery date does not complete the entire process."
+          ]
+        },
+        {
+          "heading": "Keep a decision register",
+          "paragraphs": [
+            "Capture question, options, evidence, authorised decider, deadline and outcome. Link documents and dependent tasks. Mark changed conditions for review rather than silently replacing the prior decision."
+          ]
+        },
+        {
+          "heading": "Separate risks and issues",
+          "paragraphs": [
+            "A risk is a possible event; an issue has occurred. Assign effect, owner and next step to each. A risk list must not become undated task storage. Critical gaps belong in readiness decisions."
+          ]
+        },
+        {
+          "heading": "Control scope changes",
+          "paragraphs": [
+            "Before approval review cost, cash timing, dependencies, suppliers and acceptance. Identify approver and plan version. A delivery shift may move service and training while earlier payments remain due."
+          ]
+        },
+        {
+          "heading": "A change record",
+          "paragraphs": [
+            "For a reader-model change: reason, requirements comparison, integration check, cost, date, approver and acceptance condition. Until verified, integration stays unconfirmed. This links purchasing to the opening plan."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Tasks have outcomes and acceptance conditions.",
+        "Decisions and changes retain history.",
+        "Risks and issues are distinct."
+      ],
+      "faq": [
+        [
+          "Does a scheduled date authorise the next stage?",
+          "No. Verify required conditions, acceptance and decisions."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "projektmanagement-studioeroeffnung",
+      "title": "Studioeröffnung steuern: Entscheidungen und Änderungen",
+      "meta": "Termine mit Entscheidungs-, Risiko- und Änderungsregistern verbinden.",
+      "dek": "Ein Zeitplan zeigt Absichten. Steuerung braucht Nachweise für Folgeschritte und Reaktionen auf Probleme.",
+      "intro": "Ein Zeitplan zeigt Absichten. Steuerung braucht Nachweise für Folgeschritte und Reaktionen auf Probleme.",
+      "category": "Partner und Projekt",
+      "excerpt": "Termine mit Entscheidungs-, Risiko- und Änderungsregistern verbinden.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Ergebnisse definieren",
+          "paragraphs": [
+            "Notieren Sie Ergebnis, Startbedingung, Zuständige und Abnahme. Lieferung ist nicht automatisch Montage, Unterlagen oder geeignete Prüfung. Ein Datum beendet nicht den ganzen Prozess."
+          ]
+        },
+        {
+          "heading": "Entscheidungen dokumentieren",
+          "paragraphs": [
+            "Erfassen Sie Frage, Varianten, Nachweise, Befugte, Frist und Ergebnis. Verknüpfen Sie Dokumente und Folgeaufgaben. Geänderte Bedingungen lösen Prüfung statt stiller Überschreibung aus."
+          ]
+        },
+        {
+          "heading": "Risiko und Problem trennen",
+          "paragraphs": [
+            "Risiko ist möglich, Problem bereits eingetreten. Beide brauchen Wirkung, Zuständige und Schritt. Das Register ist kein fristloses Aufgabenlager. Kritisches gehört zur Bereitschaftsentscheidung."
+          ]
+        },
+        {
+          "heading": "Änderungen kontrollieren",
+          "paragraphs": [
+            "Prüfen Sie Kosten, Zahlungszeit, Abhängigkeiten, Anbieter und Abnahme vor Freigabe. Halten Sie Planversion fest. Lieferverzug kann Service und Schulung verschieben, obwohl Kosten vorher fällig bleiben."
+          ]
+        },
+        {
+          "heading": "Beispiel Änderung",
+          "paragraphs": [
+            "Leserwechsel: Grund, Anforderungen, Schnittstellenprüfung, Kosten, Termin, Freigabe und Abnahmebedingung. Ungeprüfte Integration bleibt unbestätigt. So verbindet sich Einkauf mit Projektsteuerung."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Aufgaben haben Ergebnisse.",
+        "Entscheidungen behalten Historie.",
+        "Risiko und Problem sind getrennt."
+      ],
+      "faq": [
+        [
+          "Erlaubt ein Termin den Folgeschritt?",
+          "Nein. Bedingungen, Abnahmen und Entscheidungen prüfen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "gestion-projet-ouverture-fitness",
+      "title": "Piloter l’ouverture : décisions, risques et changements",
+      "meta": "Relier calendrier et registres des décisions, risques et modifications.",
+      "dek": "Un planning donne des intentions. Le pilotage vérifie preuves nécessaires et conséquences des problèmes.",
+      "intro": "Un planning donne des intentions. Le pilotage vérifie preuves nécessaires et conséquences des problèmes.",
+      "category": "Associés et projet",
+      "excerpt": "Relier calendrier et registres des décisions, risques et modifications.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Définir les résultats",
+          "paragraphs": [
+            "Notez livrable, condition initiale, responsable et réception. Livraison ne signifie pas installation, documents et évaluation. Une date ne termine pas le processus."
+          ]
+        },
+        {
+          "heading": "Tracer les décisions",
+          "paragraphs": [
+            "Consignez question, options, preuves, décideur, échéance et résultat. Reliez documents et suites. Les conditions modifiées déclenchent une revue plutôt qu’un remplacement silencieux."
+          ]
+        },
+        {
+          "heading": "Séparer risque et problème",
+          "paragraphs": [
+            "Le risque est possible, le problème existe. Attribuez effet, responsable et suite. Le registre ne stocke pas des tâches sans délai. Les lacunes critiques vont à la décision de préparation."
+          ]
+        },
+        {
+          "heading": "Contrôler le changement",
+          "paragraphs": [
+            "Vérifiez coût, paiement, dépendances, fournisseurs et réception avant accord. Notez version. Un retard peut déplacer service et formation sans déplacer tous les paiements."
+          ]
+        },
+        {
+          "heading": "Exemple de changement",
+          "paragraphs": [
+            "Nouveau lecteur : raison, exigences, test d’intégration, coût, date, décideur et réception. L’intégration reste non confirmée avant vérification. Cela relie achat et projet."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Les tâches ont des résultats.",
+        "Les décisions gardent un historique.",
+        "Risques et problèmes sont distincts."
+      ],
+      "faq": [
+        [
+          "Une date permet-elle l’étape suivante ?",
+          "Non. Vérifiez conditions, réceptions et décisions."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "upravlinnia-proiektom-vidkryttia-sportzalu",
+      "title": "Управління відкриттям: рішення, ризики й зміни",
+      "meta": "Поєднайте графік із реєстрами рішень, ризиків і змін.",
+      "dek": "Графік показує наміри. Управління перевіряє докази для наступних дій і наслідки проблем.",
+      "intro": "Графік показує наміри. Управління перевіряє докази для наступних дій і наслідки проблем.",
+      "category": "Партнери й проєкт",
+      "excerpt": "Поєднайте графік із реєстрами рішень, ризиків і змін.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Визначте результати",
+          "paragraphs": [
+            "Вкажіть результат, початкову умову, власника й приймання. Доставка не означає монтажу, документів та оцінки. Одна дата не завершує всього процесу."
+          ]
+        },
+        {
+          "heading": "Записуйте рішення",
+          "paragraphs": [
+            "Зафіксуйте питання, варіанти, докази, уповноваженого, строк і результат. Пов’яжіть документи й залежні дії. Зміни умов потребують перегляду, не тихого перезапису."
+          ]
+        },
+        {
+          "heading": "Розділіть ризик і проблему",
+          "paragraphs": [
+            "Ризик можливий, проблема вже сталася. Для обох потрібні вплив, власник і крок. Реєстр не є складом завдань без строку. Критичне входить до рішення готовності."
+          ]
+        },
+        {
+          "heading": "Контролюйте зміни",
+          "paragraphs": [
+            "Перевірте ціну, платежі, залежності, постачальників і приймання до згоди. Запишіть версію. Затримка змінює сервіс і навчання, але не всі ранні платежі."
+          ]
+        },
+        {
+          "heading": "Приклад зміни",
+          "paragraphs": [
+            "Інший зчитувач: причина, вимоги, інтеграція, ціна, дата, рішення й приймання. До перевірки інтеграція непідтверджена. Так покупка пов’язана з проєктом."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Завдання мають результати.",
+        "Рішення мають історію.",
+        "Ризики й проблеми розділені."
+      ],
+      "faq": [
+        [
+          "Чи дата дозволяє наступний етап?",
+          "Ні. Перевірте умови, приймання й рішення."
+        ]
+      ]
+    }
+  }
+}

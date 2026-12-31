@@ -1,0 +1,295 @@
+{
+  "id": "gym-reputation-management",
+  "publication_date": "2027-06-29",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-content-strategy",
+    "gym-retention-plan",
+    "gym-customer-service-automation"
+  ],
+  "sources": [
+    {
+      "name": "Google Maps: prohibited and restricted user-generated content — platform-specific rules",
+      "url": "https://support.google.com/contributionpolicy/answer/7400114?hl=en"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "opinie-klub-fitness-odpowiedzi-proces",
+      "title": "Opinie o klubie fitness: odpowiedź i uczenie się",
+      "meta": "Zaplanuj przyjęcie opinii, weryfikację, publiczną odpowiedź i działania poprawiające usługę.",
+      "dek": "Opinia jest doświadczeniem autora i sygnałem do sprawdzenia. Odpowiedź powinna pomagać wyjaśnić sprawę, a nie potwierdzać prywatne informacje lub przedstawiać ocenę jako reprezentatywne badanie wszystkich członków.",
+      "intro": "Opinia jest doświadczeniem autora i sygnałem do sprawdzenia. Odpowiedź powinna pomagać wyjaśnić sprawę, a nie potwierdzać prywatne informacje lub przedstawiać ocenę jako reprezentatywne badanie wszystkich członków.",
+      "category": "Marketing i komunikacja",
+      "excerpt": "Zaplanuj przyjęcie opinii, weryfikację, publiczną odpowiedź i działania poprawiające usługę.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Przypisz monitoring i weryfikację",
+          "paragraphs": [
+            "Zapisz kanały, częstotliwość przeglądu, osobę odpowiedzialną i zastępstwo. Oddziel pytanie, skargę, sugestię i treść możliwie naruszającą zasady platformy. Wewnętrznie ustal fakty oraz granice tego, co można potwierdzić. Brak identyfikacji autora nie dowodzi fałszywości doświadczenia."
+          ]
+        },
+        {
+          "heading": "Odpowiadaj bez ujawniania danych",
+          "paragraphs": [
+            "Odnieś się spokojnie do tematu i zaproponuj właściwy kanał dalszej rozmowy. Nie potwierdzaj publicznie członkostwa, płatności, zdrowia ani historii wizyt. Nie zgaduj przebiegu zdarzenia. W sprawie wymagającej oceny odpowiedź i dalsze kroki powinny przejść do odpowiedzialnej osoby."
+          ]
+        },
+        {
+          "heading": "Dbaj o autentyczność",
+          "paragraphs": [
+            "Prośby o opinię powinny dotyczyć rzeczywistego doświadczenia i respektować aktualne reguły kanału. Google Maps nie dopuszcza płatnych ani nagradzanych opinii i selektywnego pozyskiwania pozytywnych ocen. Nie twórz recenzji za użytkownika ani nie obiecuj wyniku zgłoszenia do moderacji. Inne platformy mogą mieć własne zasady."
+          ]
+        },
+        {
+          "heading": "Połącz temat z działaniem",
+          "paragraphs": [
+            "Grupuj powtarzające się uwagi bez zbędnych danych osobowych. Wskaż problem do sprawdzenia, właściciela poprawki i dowód zakończenia. Ocena średnia może zmienić się przy małej liczbie wpisów; sama nie dowodzi poprawy wszystkich procesów. Przeglądaj także ponowne zgłoszenia tej samej sprawy."
+          ]
+        },
+        {
+          "heading": "Przykład zamknięcia pętli",
+          "paragraphs": [
+            "Kilka osób opisuje niezrozumiałe oznaczenie wejścia. Sprawdź miejsce, uzgodnij poprawkę i zbierz potwierdzenie wykonania. Publiczna odpowiedź może podać zweryfikowaną zmianę bez ujawniania autorów. Przykład nie jest recenzją ani historią klientów Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Opinie mają właściciela i przegląd.",
+        "Odpowiedzi nie ujawniają prywatnej historii.",
+        "Poprawki mają dowód oraz termin."
+      ],
+      "faq": [
+        [
+          "Czy usunięcie negatywnej opinii rozwiązuje problem usługi?",
+          "Nie. Zgłoszenie platformie i analiza faktycznego problemu to odrębne działania."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-reviews-response-learning",
+      "title": "Gym reviews: responding and learning",
+      "meta": "Plan review intake, verification, public replies and service improvements.",
+      "dek": "A review describes the author’s experience and raises questions. A reply should help resolve the issue without exposing private information or treating ratings as representative research.",
+      "intro": "A review describes the author’s experience and raises questions. A reply should help resolve the issue without exposing private information or treating ratings as representative research.",
+      "category": "Marketing and communication",
+      "excerpt": "Plan review intake, verification, public replies and service improvements.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Assign monitoring and review",
+          "paragraphs": [
+            "Record channels, review timing, owner and backup. Separate questions, complaints, suggestions and possible policy violations. Verify facts internally and identify what can be confirmed. Failure to identify an author does not prove a false experience."
+          ]
+        },
+        {
+          "heading": "Reply without private details",
+          "paragraphs": [
+            "Address the topic calmly and offer an appropriate follow-up channel. Do not publicly confirm membership, payments, health or visits. Do not invent an event history. Cases requiring judgment go to an accountable person."
+          ]
+        },
+        {
+          "heading": "Protect authenticity",
+          "paragraphs": [
+            "Requests should reflect genuine experience and current channel rules. Google Maps prohibits paid or rewarded reviews and selectively soliciting positive ratings. Do not write reviews for users or guarantee moderation outcomes. Other platforms have their own rules."
+          ]
+        },
+        {
+          "heading": "Connect feedback and action",
+          "paragraphs": [
+            "Group recurring topics without unnecessary personal data. Assign investigation, corrective owner and evidence. Small samples can shift average ratings; a change alone does not establish service-wide improvement. Check repeat reports too."
+          ]
+        },
+        {
+          "heading": "A feedback loop",
+          "paragraphs": [
+            "Several people find entrance signs unclear. Verify, approve an improvement and record completion. A reply can describe the verified change without identifying authors. This is not an Oaklane Gym review or customer history."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Reviews have an owner and review cadence.",
+        "Replies avoid private history.",
+        "Improvements have evidence and deadlines."
+      ],
+      "faq": [
+        [
+          "Does removing a negative review fix the service?",
+          "No. Platform reporting and investigating the underlying issue are separate actions."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "bewertungen-fitnessstudio-antworten",
+      "title": "Studiobewertungen: antworten und lernen",
+      "meta": "Eingang, Prüfung, Antwort und Verbesserung organisieren.",
+      "dek": "Eine Bewertung schildert Erfahrung und wirft Fragen auf. Antworten dürfen keine privaten Daten offenlegen.",
+      "intro": "Eine Bewertung schildert Erfahrung und wirft Fragen auf. Antworten dürfen keine privaten Daten offenlegen.",
+      "category": "Marketing und Kommunikation",
+      "excerpt": "Eingang, Prüfung, Antwort und Verbesserung organisieren.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Prüfung zuordnen",
+          "paragraphs": [
+            "Erfassen Sie Kanäle, Zeiten, Zuständige und Ersatz. Trennen Sie Frage, Beschwerde, Hinweis und möglichen Regelverstoß. Klären Sie Fakten intern. Unbekannte Identität beweist keine falsche Erfahrung."
+          ]
+        },
+        {
+          "heading": "Ohne Privates antworten",
+          "paragraphs": [
+            "Reagieren Sie sachlich und bieten Sie passenden Kontakt. Keine öffentliche Bestätigung von Mitgliedschaft, Zahlung, Gesundheit oder Besuchen. Erfinden Sie keinen Ablauf. Bewertungsfälle brauchen Verantwortliche."
+          ]
+        },
+        {
+          "heading": "Authentizität sichern",
+          "paragraphs": [
+            "Bitten folgen echter Erfahrung und Kanalregeln. Google Maps verbietet bezahlte oder belohnte Rezensionen sowie selektive positive Anfragen. Schreiben Sie nicht für Nutzer und garantieren Sie keine Löschung."
+          ]
+        },
+        {
+          "heading": "Mit Maßnahmen verbinden",
+          "paragraphs": [
+            "Gruppieren Sie Themen ohne unnötige Personendaten. Benennen Sie Prüfung, Verbesserung und Nachweis. Kleine Mengen verändern Durchschnitte; das beweist keine allgemeine Serviceverbesserung. Prüfen Sie Wiederholungen."
+          ]
+        },
+        {
+          "heading": "Ein Beispiel",
+          "paragraphs": [
+            "Mehrere Personen verstehen Eingangshinweise nicht. Prüfen, ändern und Abschluss belegen. Eine Antwort nennt verifizierte Änderung ohne Autoren. Keine Oaklane-Gym-Kundengeschichte."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Prüfung ist zugeordnet.",
+        "Antworten schützen Privates.",
+        "Verbesserungen haben Nachweise."
+      ],
+      "faq": [
+        [
+          "Löst eine gelöschte Kritik das Serviceproblem?",
+          "Nein. Plattformmeldung und Ursachenprüfung sind getrennt."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "avis-club-fitness-reponse",
+      "title": "Avis du club : répondre et apprendre",
+      "meta": "Organiser réception, vérification, réponse et amélioration.",
+      "dek": "Un avis décrit une expérience et pose des questions. La réponse ne doit pas dévoiler d’informations privées.",
+      "intro": "Un avis décrit une expérience et pose des questions. La réponse ne doit pas dévoiler d’informations privées.",
+      "category": "Marketing et communication",
+      "excerpt": "Organiser réception, vérification, réponse et amélioration.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Attribuer l’examen",
+          "paragraphs": [
+            "Listez canaux, rythme, responsable et remplacement. Séparez question, plainte, suggestion et possible violation. Vérifiez en interne. Auteur non identifié ne signifie pas expérience fausse."
+          ]
+        },
+        {
+          "heading": "Répondre sobrement",
+          "paragraphs": [
+            "Adressez le sujet et proposez un canal adapté. Ne confirmez pas publiquement adhésion, paiement, santé ou visites. N’inventez pas les faits. Attribuez les cas nécessitant appréciation."
+          ]
+        },
+        {
+          "heading": "Préserver l’authenticité",
+          "paragraphs": [
+            "Les demandes respectent expérience réelle et règles. Google Maps interdit avis rémunérés ou récompensés et sollicitation sélective positive. N’écrivez pas pour l’utilisateur et ne garantissez pas la modération."
+          ]
+        },
+        {
+          "heading": "Relier à une action",
+          "paragraphs": [
+            "Regroupez thèmes sans données inutiles. Attribuez enquête, correction et preuve. Une petite série modifie la moyenne sans prouver l’amélioration générale. Examinez les répétitions."
+          ]
+        },
+        {
+          "heading": "Un exemple",
+          "paragraphs": [
+            "Plusieurs personnes trouvent l’entrée mal indiquée. Vérifiez, corrigez et documentez. Une réponse peut décrire la modification sans auteurs. Aucun récit client Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "L’examen est attribué.",
+        "Les réponses protègent le privé.",
+        "Les corrections sont documentées."
+      ],
+      "faq": [
+        [
+          "Supprimer un avis règle-t-il le problème ?",
+          "Non. Signalement et analyse du service sont distincts."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "vidhuky-fitnes-klub-vidpovidi",
+      "title": "Відгуки клубу: відповідь і навчання",
+      "meta": "Організуйте отримання, перевірку, відповідь і покращення.",
+      "dek": "Відгук описує досвід і ставить питання. Відповідь не має розкривати приватних даних.",
+      "intro": "Відгук описує досвід і ставить питання. Відповідь не має розкривати приватних даних.",
+      "category": "Маркетинг і комунікація",
+      "excerpt": "Організуйте отримання, перевірку, відповідь і покращення.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Призначте перевірку",
+          "paragraphs": [
+            "Вкажіть канали, частоту, власника й заміну. Розділіть питання, скаргу, пропозицію та можливе порушення. Перевірте факти всередині. Невідома особа не доводить неправдивості."
+          ]
+        },
+        {
+          "heading": "Відповідайте обережно",
+          "paragraphs": [
+            "Розгляньте тему й запропонуйте канал. Не підтверджуйте публічно членство, оплату, здоров’я чи візити. Не вигадуйте подій. Оціночні справи мають відповідального."
+          ]
+        },
+        {
+          "heading": "Зберігайте справжність",
+          "paragraphs": [
+            "Запити відповідають реальному досвіду й правилам. Google Maps забороняє оплачені чи винагороджені відгуки та вибіркові позитивні запити. Не пишіть замість людини й не гарантуйте модерації."
+          ]
+        },
+        {
+          "heading": "Пов’яжіть із дією",
+          "paragraphs": [
+            "Групуйте теми без зайвих даних. Призначте перевірку, виправлення й доказ. Мала вибірка змінює середнє, не доводячи загальної якості. Перевіряйте повтори."
+          ]
+        },
+        {
+          "heading": "Приклад",
+          "paragraphs": [
+            "Кільком людям незрозумілий вхід. Перевірте, виправте й зафіксуйте. Відповідь описує зміну без авторів. Це не історія клієнтів Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Перевірка призначена.",
+        "Відповіді захищають приватне.",
+        "Виправлення документовані."
+      ],
+      "faq": [
+        [
+          "Чи видалення відгуку вирішує проблему?",
+          "Ні. Звернення платформі й аналіз послуги різні."
+        ]
+      ]
+    }
+  }
+}

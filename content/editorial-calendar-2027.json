@@ -500,7 +500,8 @@
       "cluster": "Ownership and coordination",
       "working_title_pl": "Współpraca wspólników przy projekcie fitness: role i decyzje",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/50-gym-investor-partnership.json"
     },
     {
       "sequence": 50,
@@ -509,7 +510,8 @@
       "cluster": "Ownership and coordination",
       "working_title_pl": "Role właścicielskie i operacyjne w projekcie klubu fitness",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/51-gym-governance-roles.json"
     },
     {
       "sequence": 51,
@@ -518,7 +520,8 @@
       "cluster": "Opening process",
       "working_title_pl": "Zarządzanie projektem otwarcia siłowni: rejestr decyzji i ryzyk",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/52-gym-project-management.json"
     },
     {
       "sequence": 52,
@@ -527,7 +530,8 @@
       "cluster": "Opening process",
       "working_title_pl": "Gotowość do otwarcia klubu fitness: co sprawdzić przed startem",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/53-gym-opening-readiness.json"
     },
     {
       "sequence": 53,
@@ -536,7 +540,8 @@
       "cluster": "Business plan and finance",
       "working_title_pl": "Dashboard wskaźników dla klubu fitness: definicje przed interpretacją",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/54-gym-kpi-dashboard.json"
     },
     {
       "sequence": 54,
@@ -545,7 +550,8 @@
       "cluster": "Location and expansion",
       "working_title_pl": "Jak weryfikować sygnały popytu na klub fitness",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/55-gym-member-demand-validation.json"
     },
     {
       "sequence": 55,
@@ -554,7 +560,8 @@
       "cluster": "Acquisition and conversion",
       "working_title_pl": "Plan marketingu lokalnego klubu fitness: kanały, pomiar i korekty",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/56-gym-local-marketing-plan.json"
     },
     {
       "sequence": 56,
@@ -563,7 +570,8 @@
       "cluster": "Acquisition and conversion",
       "working_title_pl": "Strategia treści dla klubu fitness: pytania użytkownika i ścieżka decyzji",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/57-gym-content-strategy.json"
     },
     {
       "sequence": 57,
@@ -572,7 +580,8 @@
       "cluster": "Acquisition and conversion",
       "working_title_pl": "Opinie o klubie fitness: proces odpowiedzi i uczenia się",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/58-gym-reputation-management.json"
     },
     {
       "sequence": 58,

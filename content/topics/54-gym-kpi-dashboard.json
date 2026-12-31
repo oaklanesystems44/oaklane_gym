@@ -1,0 +1,290 @@
+{
+  "id": "gym-kpi-dashboard",
+  "publication_date": "2027-06-15",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-opening-readiness",
+    "gym-member-demand-validation",
+    "gym-membership-churn"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "dashboard-wskaznikow-klub-fitness",
+      "title": "Dashboard klubu fitness: definicje przed interpretacją",
+      "meta": "Zdefiniuj pytanie, źródło, okres i właściciela wskaźnika przed budową pulpitu klubu.",
+      "dek": "Wykres staje się użyteczny, kiedy wiadomo, jaką decyzję wspiera. Zanim porównasz liczby, sprawdź ich znaczenie, aktualność oraz zdarzenia, których raport nie obejmuje.",
+      "intro": "Wykres staje się użyteczny, kiedy wiadomo, jaką decyzję wspiera. Zanim porównasz liczby, sprawdź ich znaczenie, aktualność oraz zdarzenia, których raport nie obejmuje.",
+      "category": "Planowanie i pomiar",
+      "excerpt": "Zdefiniuj pytanie, źródło, okres i właściciela wskaźnika przed budową pulpitu klubu.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Zacznij od decyzji",
+          "paragraphs": [
+            "Wybierz pytania o obsługę, dostępność usług, członkostwa i gotówkę. Każdemu przypisz działanie, które może wynikać z odchylenia. Nie dodawaj wskaźnika tylko dlatego, że system go udostępnia. Przed otwarciem oddziel postęp projektu od przyszłych wyników operacyjnych."
+          ]
+        },
+        {
+          "heading": "Stwórz słownik",
+          "paragraphs": [
+            "Dla miary zapisz nazwę, definicję, jednostkę, okres, źródło, regułę aktualizacji i właściciela. Rozróżnij osobę, członkostwo i wejście. Odróżnij zgłoszoną rezygnację od skutecznego zakończenia. Licznik i mianownik wskaźnika procentowego powinny dotyczyć tej samej zdefiniowanej grupy."
+          ]
+        },
+        {
+          "heading": "Pokaż jakość i opóźnienie",
+          "paragraphs": [
+            "Oznacz ostatnią aktualizację, braki, dane szacowane i korekty. Uzgadniaj statusy między systemami zamiast ukrywać różnice. Wyższa wartość może wynikać z duplikatu, zmiany definicji lub innego okresu. Sam kolor alarmu nie ustala przyczyny."
+          ]
+        },
+        {
+          "heading": "Zamień odchylenie w sprawdzenie",
+          "paragraphs": [
+            "Określ odbiorcę, sposób weryfikacji i termin decyzji. Zachowuj historię zmian definicji. Porównuj podobne okresy i grupy; nie ogłaszaj poprawy na podstawie jednego punktu. Dostęp do danych dobierz do roli i potrzeb, a nie do możliwości eksportu systemu."
+          ]
+        },
+        {
+          "heading": "Przykład zgodności miary",
+          "paragraphs": [
+            "Jeśli z 50 zdefiniowanych zgłoszeń 40 rozwiązano w ustalonym okresie, udział wynosi 80%. To nie mówi jeszcze o jakości rozwiązania ani czasie reakcji. Dodaj te pytania oddzielnie. Przykład nie jest wskaźnikiem lub wynikiem Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Każda miara odpowiada na pytanie.",
+        "Definicja zawiera okres i źródło.",
+        "Aktualność i jakość danych są widoczne."
+      ],
+      "faq": [
+        [
+          "Czy jeden pulpit może mieszać wejścia i członków?",
+          "Może je pokazywać osobno, ale nie powinien traktować ich jako tej samej miary."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-kpi-dashboard-definitions",
+      "title": "A gym dashboard: definitions before interpretation",
+      "meta": "Define the question, source, period and owner before building a dashboard.",
+      "dek": "A chart is useful when its decision is clear. Check meaning, freshness and excluded events before comparing numbers.",
+      "intro": "A chart is useful when its decision is clear. Check meaning, freshness and excluded events before comparing numbers.",
+      "category": "Planning and measurement",
+      "excerpt": "Define the question, source, period and owner before building a dashboard.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Start from decisions",
+          "paragraphs": [
+            "Choose service, availability, membership and cash questions. Link each to a possible action. Do not add a metric merely because software offers it. Before opening, separate project progress from future operating results."
+          ]
+        },
+        {
+          "heading": "Build a dictionary",
+          "paragraphs": [
+            "Record name, definition, unit, period, source, update rule and owner. Distinguish person, membership and visit, and requests to cancel from effective endings. Percentage numerator and denominator must refer to the same defined group."
+          ]
+        },
+        {
+          "heading": "Show quality and delay",
+          "paragraphs": [
+            "Display last refresh, missing data, estimates and corrections. Reconcile system states instead of hiding differences. Increases may reflect duplication, redefinition or periods. An alert colour alone does not establish cause."
+          ]
+        },
+        {
+          "heading": "Turn variance into review",
+          "paragraphs": [
+            "Assign recipient, verification and decision timing. Keep definition history. Compare similar groups and periods; one point does not establish improvement. Match data access to need and role, not export capability."
+          ]
+        },
+        {
+          "heading": "A metric example",
+          "paragraphs": [
+            "If 40 of 50 defined cases are resolved in a period, the proportion is 80%. That alone says nothing about solution quality or response time. Ask those separately. These are not Oaklane Gym results."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Each metric answers a question.",
+        "Definitions include period and source.",
+        "Freshness and quality are visible."
+      ],
+      "faq": [
+        [
+          "Can a dashboard mix visits and members?",
+          "Display both separately without treating them as the same measure."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "kennzahlen-dashboard-fitnessstudio",
+      "title": "Studio-Dashboard: Definition vor Deutung",
+      "meta": "Frage, Quelle, Zeitraum und Zuständigkeit jeder Kennzahl definieren.",
+      "dek": "Ein Diagramm hilft bei klarer Entscheidung. Prüfen Sie Bedeutung, Aktualität und ausgeschlossene Ereignisse.",
+      "intro": "Ein Diagramm hilft bei klarer Entscheidung. Prüfen Sie Bedeutung, Aktualität und ausgeschlossene Ereignisse.",
+      "category": "Planung und Messung",
+      "excerpt": "Frage, Quelle, Zeitraum und Zuständigkeit jeder Kennzahl definieren.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Mit Entscheidungen beginnen",
+          "paragraphs": [
+            "Wählen Sie Betreuung, Verfügbarkeit, Mitgliedschaft und Liquidität mit möglichen Handlungen. Nicht jede Softwarekennzahl wird gebraucht. Trennen Sie vor Eröffnung Projektfortschritt und künftigen Betrieb."
+          ]
+        },
+        {
+          "heading": "Wörterbuch anlegen",
+          "paragraphs": [
+            "Notieren Sie Name, Definition, Einheit, Zeitraum, Quelle, Aktualisierung und Zuständige. Person, Vertrag und Besuch sind verschieden. Zähler und Nenner müssen dieselbe definierte Gruppe betreffen."
+          ]
+        },
+        {
+          "heading": "Qualität zeigen",
+          "paragraphs": [
+            "Zeigen Sie Aktualisierung, Lücken, Schätzungen und Korrekturen. Gleichen Sie Systeme ab. Steigerungen können Dubletten oder Definitionen spiegeln. Eine Alarmfarbe erklärt keine Ursache."
+          ]
+        },
+        {
+          "heading": "Abweichungen prüfen",
+          "paragraphs": [
+            "Benennen Sie Empfänger, Prüfung und Entscheidungstermin. Bewahren Sie Definitionshistorie. Vergleichen Sie ähnliche Perioden und Gruppen. Datenzugriff folgt Rolle und Bedarf statt Exportmöglichkeit."
+          ]
+        },
+        {
+          "heading": "Ein Beispiel",
+          "paragraphs": [
+            "40 gelöste von 50 definierten Fällen ergeben 80%. Das erklärt weder Qualität noch Reaktionszeit. Beides getrennt prüfen. Keine Oaklane-Gym-Ergebnisse."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Kennzahlen beantworten Fragen.",
+        "Definitionen nennen Zeitraum und Quelle.",
+        "Datenqualität ist sichtbar."
+      ],
+      "faq": [
+        [
+          "Sind Besuche und Mitglieder austauschbar?",
+          "Nein. Beide getrennt mit eigener Definition darstellen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "tableau-bord-indicateurs-fitness",
+      "title": "Tableau de bord : définir avant d’interpréter",
+      "meta": "Définir question, source, période et responsable de l’indicateur.",
+      "dek": "Un graphique aide avec une décision claire. Vérifiez sens, fraîcheur et exclusions avant comparaison.",
+      "intro": "Un graphique aide avec une décision claire. Vérifiez sens, fraîcheur et exclusions avant comparaison.",
+      "category": "Planification et mesure",
+      "excerpt": "Définir question, source, période et responsable de l’indicateur.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Partir des décisions",
+          "paragraphs": [
+            "Choisissez service, disponibilité, adhésion et trésorerie avec une action possible. Tout indicateur logiciel n’est pas utile. Séparez préparation et future exploitation."
+          ]
+        },
+        {
+          "heading": "Créer un dictionnaire",
+          "paragraphs": [
+            "Notez nom, définition, unité, période, source, mise à jour et responsable. Personne, adhésion et entrée diffèrent. Numérateur et dénominateur concernent le même groupe défini."
+          ]
+        },
+        {
+          "heading": "Montrer la qualité",
+          "paragraphs": [
+            "Affichez fraîcheur, lacunes, estimations et corrections. Rapprochez systèmes. Une hausse peut venir de doublons ou définitions. La couleur d’alerte n’explique pas la cause."
+          ]
+        },
+        {
+          "heading": "Examiner les écarts",
+          "paragraphs": [
+            "Fixez destinataire, contrôle et échéance. Gardez l’historique des définitions. Comparez périodes et groupes proches. L’accès suit besoin et rôle, pas la possibilité d’export."
+          ]
+        },
+        {
+          "heading": "Un exemple",
+          "paragraphs": [
+            "40 cas résolus sur 50 définis donnent 80%. Cela ne dit ni qualité ni délai de réponse. Examinez-les séparément. Aucun résultat Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Chaque mesure répond à une question.",
+        "Définition, période et source sont notées.",
+        "La qualité est visible."
+      ],
+      "faq": [
+        [
+          "Entrées et adhérents sont-ils identiques ?",
+          "Non. Présentez-les séparément avec leurs définitions."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "panel-pokaznykiv-fitnes-klubu",
+      "title": "Панель клубу: визначення перед тлумаченням",
+      "meta": "Визначте питання, джерело, період і власника показника.",
+      "dek": "Графік допомагає при зрозумілому рішенні. Перевірте значення, актуальність і винятки.",
+      "intro": "Графік допомагає при зрозумілому рішенні. Перевірте значення, актуальність і винятки.",
+      "category": "Планування та вимір",
+      "excerpt": "Визначте питання, джерело, період і власника показника.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Почніть із рішень",
+          "paragraphs": [
+            "Оберіть підтримку, доступність, членство й кошти з можливою дією. Не кожна метрика програми потрібна. Розділіть підготовку й майбутню роботу."
+          ]
+        },
+        {
+          "heading": "Створіть словник",
+          "paragraphs": [
+            "Запишіть назву, визначення, одиницю, період, джерело, оновлення й власника. Особа, членство й вхід різні. Чисельник і знаменник мають одну визначену групу."
+          ]
+        },
+        {
+          "heading": "Покажіть якість",
+          "paragraphs": [
+            "Позначте оновлення, прогалини, оцінки й корекції. Узгодьте системи. Зростання може бути дублікатом чи зміною правил. Колір сигналу не пояснює причини."
+          ]
+        },
+        {
+          "heading": "Перевіряйте відхилення",
+          "paragraphs": [
+            "Вкажіть отримувача, перевірку й строк. Зберігайте історію визначень. Порівнюйте подібні групи. Доступ відповідає ролі й потребі, не можливості експорту."
+          ]
+        },
+        {
+          "heading": "Приклад",
+          "paragraphs": [
+            "40 розв’язаних із 50 визначених справ — 80%. Це не доводить якості чи часу реакції. Перевірте окремо. Це не результати Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Показник відповідає питанню.",
+        "Є період і джерело.",
+        "Якість видима."
+      ],
+      "faq": [
+        [
+          "Чи входи й учасники однакові?",
+          "Ні. Показуйте окремо з власним визначенням."
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "id": "gym-opening-readiness",
+  "publication_date": "2027-06-11",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-project-management",
+    "gym-kpi-dashboard",
+    "gym-open-day-checklist"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "gotowosc-do-otwarcia-klubu-fitness",
+      "title": "Gotowość do otwarcia klubu fitness: dowody przed decyzją",
+      "meta": "Przygotuj przegląd warunków, odbiorów i braków przed decyzją o uruchomieniu klubu.",
+      "dek": "Checklista dnia otwarcia organizuje wykonanie. Przegląd gotowości odpowiada na wcześniejsze pytanie: czy istnieją potwierdzone warunki dla zaplanowanego sposobu korzystania z obiektu.",
+      "intro": "Checklista dnia otwarcia organizuje wykonanie. Przegląd gotowości odpowiada na wcześniejsze pytanie: czy istnieją potwierdzone warunki dla zaplanowanego sposobu korzystania z obiektu.",
+      "category": "Planowanie i pomiar",
+      "excerpt": "Przygotuj przegląd warunków, odbiorów i braków przed decyzją o uruchomieniu klubu.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Zdefiniuj zakres uruchomienia",
+          "paragraphs": [
+            "Zapisz, które strefy, usługi, godziny i grupy użytkowników obejmuje decyzja. Nie zakładaj, że gotowość jednego pomieszczenia potwierdza całość. Zmiana zakresu wymaga sprawdzenia powiązanych informacji, procedur i komunikacji, a nie tylko zmiany daty w zaproszeniu."
+          ]
+        },
+        {
+          "heading": "Zbierz dowody z właścicielami",
+          "paragraphs": [
+            "Do warunku przypisz właściwy dokument, datę, wersję, oceniającego i wynik. Uwzględnij obiekt, wyposażenie, systemy, zespół, wsparcie i dokumenty usług. Wymogi techniczne, prawne oraz specjalistyczne oceniają kompetentne osoby. Zielony status w arkuszu nie zastępuje wymaganego potwierdzenia."
+          ]
+        },
+        {
+          "heading": "Oddziel blokadę od reszty prac",
+          "paragraphs": [
+            "Brak krytycznego dowodu oznacz wyraźnie wraz z decyzją, której nie można jeszcze podjąć. Pozostałe zadania mają właściciela, termin i warunki wpływu na działanie. Średnia ocen nie powinna maskować jednego niespełnionego warunku koniecznego."
+          ]
+        },
+        {
+          "heading": "Zapisz decyzję i powrót do niej",
+          "paragraphs": [
+            "Wskaż zakres, przesłanki, akceptującego i ograniczenia. Ustal, po jakiej zmianie trzeba ponownie przejrzeć gotowość: konfiguracja wejścia, układ stref, dostawca lub obsada. Późniejsze zdarzenie nie może pozostawać niewidoczne tylko dlatego, że wcześniejszą listę zamknięto."
+          ]
+        },
+        {
+          "heading": "Przykład warunku",
+          "paragraphs": [
+            "System pokazuje aktywne członkostwo, ale nie zakończono testu pierwszego wejścia i pomocy poza aplikacją. Rejestr wskazuje brak testu oraz odpowiedzialnego, zamiast uznawać cały proces za gotowy. Przykład nie potwierdza gotowości ani daty uruchomienia Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Zakres decyzji jest określony.",
+        "Warunki mają właściwe dowody i oceniających.",
+        "Braki krytyczne nie giną w ocenie zbiorczej."
+      ],
+      "faq": [
+        [
+          "Czy wysoki procent ukończonych zadań oznacza gotowość?",
+          "Nie. Ważne są warunki konieczne i odpowiednie potwierdzenia, nie sama liczba ukończonych pozycji."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-opening-readiness-evidence",
+      "title": "Gym opening readiness: evidence before the decision",
+      "meta": "Review conditions, acceptance and gaps before authorising a club launch.",
+      "dek": "Opening-day planning organises execution. Readiness review asks the earlier question: are the conditions for the intended use actually confirmed?",
+      "intro": "Opening-day planning organises execution. Readiness review asks the earlier question: are the conditions for the intended use actually confirmed?",
+      "category": "Planning and measurement",
+      "excerpt": "Review conditions, acceptance and gaps before authorising a club launch.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Define the launch scope",
+          "paragraphs": [
+            "Specify areas, services, hours and users covered by the decision. One ready room does not establish site-wide readiness. Scope changes require review of information, procedures and communication, not merely a new invitation date."
+          ]
+        },
+        {
+          "heading": "Collect owned evidence",
+          "paragraphs": [
+            "Link each condition to document, date, version, reviewer and result. Include site, equipment, systems, people, support and service documents. Competent professionals assess legal and technical requirements. A green spreadsheet cell cannot replace confirmation."
+          ]
+        },
+        {
+          "heading": "Separate blockers and remaining work",
+          "paragraphs": [
+            "Identify missing critical evidence and the decision it blocks. Other tasks still need owners, deadlines and operating limits. An average score must not conceal a failed essential condition."
+          ]
+        },
+        {
+          "heading": "Record decision and review triggers",
+          "paragraphs": [
+            "Document scope, basis, approver and limits. Define reassessment after entry configuration, layout, supplier or staffing changes. A closed list does not make later changes irrelevant."
+          ]
+        },
+        {
+          "heading": "A practical condition",
+          "paragraphs": [
+            "Membership is active, but first-entry and out-of-app help tests remain incomplete. Record the missing test and owner rather than marking the whole journey ready. This confirms no Oaklane Gym opening date or readiness."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Decision scope is defined.",
+        "Conditions have appropriate evidence and reviewers.",
+        "Critical gaps stay visible."
+      ],
+      "faq": [
+        [
+          "Does a high completion percentage establish readiness?",
+          "No. Essential conditions and appropriate confirmation matter more than completed-item counts."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "eroeffnungsbereitschaft-fitnessstudio-nachweise",
+      "title": "Eröffnungsbereitschaft: Nachweise vor der Entscheidung",
+      "meta": "Bedingungen, Abnahmen und Lücken vor dem Start prüfen.",
+      "dek": "Der Eröffnungstag braucht Organisation. Bereitschaft klärt vorher die bestätigten Bedingungen der geplanten Nutzung.",
+      "intro": "Der Eröffnungstag braucht Organisation. Bereitschaft klärt vorher die bestätigten Bedingungen der geplanten Nutzung.",
+      "category": "Planung und Messung",
+      "excerpt": "Bedingungen, Abnahmen und Lücken vor dem Start prüfen.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Umfang definieren",
+          "paragraphs": [
+            "Benennen Sie Bereiche, Leistungen, Zeiten und Nutzer. Ein fertiger Raum belegt nicht das ganze Gebäude. Umfangsänderungen verlangen Verfahrens- und Informationsprüfung statt bloßer Terminänderung."
+          ]
+        },
+        {
+          "heading": "Nachweise sammeln",
+          "paragraphs": [
+            "Ordnen Sie Dokument, Datum, Version, Prüfer und Ergebnis zu. Erfassen Sie Gebäude, Geräte, Systeme, Team und Unterlagen. Fachleute prüfen Recht und Technik; eine grüne Zelle ersetzt keine Bestätigung."
+          ]
+        },
+        {
+          "heading": "Blockaden trennen",
+          "paragraphs": [
+            "Markieren Sie kritischen Nachweismangel und blockierte Entscheidung. Restaufgaben brauchen Zuständige, Frist und Nutzungsgrenzen. Durchschnittswerte verdecken keine Muss-Bedingung."
+          ]
+        },
+        {
+          "heading": "Entscheidung dokumentieren",
+          "paragraphs": [
+            "Notieren Sie Umfang, Grundlage, Freigabe und Grenzen. Neue Zutrittskonfiguration, Räume, Anbieter oder Besetzung können erneute Prüfung verlangen. Eine geschlossene Liste beseitigt spätere Änderungen nicht."
+          ]
+        },
+        {
+          "heading": "Ein Beispiel",
+          "paragraphs": [
+            "Mitgliedschaft aktiv, Erstzutritt und Hilfe außerhalb der App ungetestet: Der fehlende Test bleibt mit Zuständigkeit sichtbar. Keine Bestätigung eines Oaklane-Gym-Starts."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Umfang ist definiert.",
+        "Nachweise sind zugeordnet.",
+        "Kritisches bleibt sichtbar."
+      ],
+      "faq": [
+        [
+          "Reicht ein hoher Erledigungsgrad?",
+          "Nein. Wesentliche Bedingungen und Bestätigungen sind entscheidend."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "preparation-ouverture-club-preuves",
+      "title": "Préparation à l’ouverture : preuves avant décision",
+      "meta": "Examiner conditions, réceptions et écarts avant lancement.",
+      "dek": "Le jour d’ouverture organise l’exécution. La revue préalable vérifie les conditions de l’usage prévu.",
+      "intro": "Le jour d’ouverture organise l’exécution. La revue préalable vérifie les conditions de l’usage prévu.",
+      "category": "Planification et mesure",
+      "excerpt": "Examiner conditions, réceptions et écarts avant lancement.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Définir le périmètre",
+          "paragraphs": [
+            "Précisez zones, services, horaires et publics. Une salle prête ne confirme pas tout le lieu. Un changement demande revue des procédures et informations, pas seulement de date."
+          ]
+        },
+        {
+          "heading": "Réunir les preuves",
+          "paragraphs": [
+            "Reliez document, date, version, évaluateur et résultat. Incluez lieu, matériel, systèmes, équipe et documents. Les spécialistes examinent droit et technique ; une cellule verte ne suffit pas."
+          ]
+        },
+        {
+          "heading": "Séparer les blocages",
+          "paragraphs": [
+            "Signalez preuve critique absente et décision bloquée. Les tâches restantes ont responsable, délai et limites. Une moyenne ne doit pas masquer une condition impérative."
+          ]
+        },
+        {
+          "heading": "Tracer la décision",
+          "paragraphs": [
+            "Notez périmètre, base, approbateur et restrictions. Configuration d’accès, agencement, fournisseur ou effectif modifiés peuvent demander une nouvelle revue. Une liste close n’annule pas les changements."
+          ]
+        },
+        {
+          "heading": "Un exemple",
+          "paragraphs": [
+            "Adhésion active mais premier accès et aide hors application non testés : gardez le test manquant et son responsable. Aucune confirmation d’ouverture Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Le périmètre est défini.",
+        "Les preuves sont attribuées.",
+        "Les blocages restent visibles."
+      ],
+      "faq": [
+        [
+          "Un fort pourcentage terminé suffit-il ?",
+          "Non. Conditions essentielles et confirmations priment."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "hotovnist-vidkryttia-klubu-dokazy",
+      "title": "Готовність відкриття: докази до рішення",
+      "meta": "Перевірте умови, приймання й прогалини до запуску.",
+      "dek": "День відкриття організує виконання. Попередній перегляд перевіряє умови запланованого використання.",
+      "intro": "День відкриття організує виконання. Попередній перегляд перевіряє умови запланованого використання.",
+      "category": "Планування та вимір",
+      "excerpt": "Перевірте умови, приймання й прогалини до запуску.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Визначте обсяг",
+          "paragraphs": [
+            "Вкажіть зони, послуги, години й людей. Одна готова кімната не доводить готовності всього. Зміни потребують процедур та інформації, не лише дати."
+          ]
+        },
+        {
+          "heading": "Зберіть докази",
+          "paragraphs": [
+            "Пов’яжіть документ, дату, версію, оцінювача й результат. Включіть об’єкт, обладнання, системи, команду й документи. Право й техніку оцінюють фахівці; зелена клітинка не є підтвердженням."
+          ]
+        },
+        {
+          "heading": "Розділіть блокування",
+          "paragraphs": [
+            "Позначте критичний доказ і заблоковане рішення. Решта має власника, строк та межі. Середня оцінка не приховує необхідної умови."
+          ]
+        },
+        {
+          "heading": "Запишіть рішення",
+          "paragraphs": [
+            "Вкажіть обсяг, підставу, погодження й обмеження. Зміни доступу, зон, постачальника чи команди можуть вимагати перегляду. Закритий список не скасовує нових змін."
+          ]
+        },
+        {
+          "heading": "Приклад",
+          "paragraphs": [
+            "Членство активне, перший вхід і допомога поза застосунком не перевірені: тест і власник залишаються відкритими. Це не підтвердження запуску Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Обсяг визначений.",
+        "Докази мають відповідальних.",
+        "Блокування видимі."
+      ],
+      "faq": [
+        [
+          "Чи достатньо високого відсотка виконання?",
+          "Ні. Важливі необхідні умови й підтвердження."
+        ]
+      ]
+    }
+  }
+}

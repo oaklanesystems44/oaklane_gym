@@ -1,0 +1,290 @@
+{
+  "id": "gym-local-marketing-plan",
+  "publication_date": "2027-06-22",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-member-demand-validation",
+    "gym-content-strategy",
+    "gym-lead-generation"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "plan-marketingu-lokalnego-klub-fitness",
+      "title": "Plan marketingu lokalnego klubu fitness: kanały i pomiar",
+      "meta": "Przypisz cel, odbiorcę, treść, odpowiedź i warunki oceny do każdego działania lokalnego.",
+      "dek": "Plan marketingu powinien wyjaśniać, jak dana aktywność pomaga użytkownikowi przejść do następnego kroku. Sama lista kanałów i dat publikacji nie pokazuje odpowiedzialności ani jakości obsługi.",
+      "intro": "Plan marketingu powinien wyjaśniać, jak dana aktywność pomaga użytkownikowi przejść do następnego kroku. Sama lista kanałów i dat publikacji nie pokazuje odpowiedzialności ani jakości obsługi.",
+      "category": "Marketing i komunikacja",
+      "excerpt": "Przypisz cel, odbiorcę, treść, odpowiedź i warunki oceny do każdego działania lokalnego.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Wybierz cel i etap projektu",
+          "paragraphs": [
+            "Rozróżnij badanie potrzeb, przekazanie informacji, zapytanie i sprzedaż. Do celu dopasuj odbiorcę, obszar i możliwy następny krok. Komunikat ma odpowiadać rzeczywistemu etapowi: planowana usługa lub lokalizacja pozostaje planem do potwierdzenia, także w reklamie."
+          ]
+        },
+        {
+          "heading": "Przygotuj kartę kanału",
+          "paragraphs": [
+            "Dla działania zapisz grupę, treść, miejsce docelowe, termin, właściciela, zasoby i sposób rozpoznania źródła. Ustal zasady współpracy i zgód przy partnerach. Nie nazywaj kogoś partnerem ani klientem bez potwierdzenia. Oddziel koszt publikacji od czasu przygotowania i odpowiedzi."
+          ]
+        },
+        {
+          "heading": "Sprawdź przejście do obsługi",
+          "paragraphs": [
+            "Przetestuj formularz, wiadomość, kontakt i przekazanie osobie odpowiedzialnej. Zapisz, kto odpowiada poza zwykłym czasem pracy i jak obsługuje duplikaty. Skuteczna publikacja nie gwarantuje dostarczenia zgłoszenia. Przy zmianie informacji sprawdź spójność strony i aktywnych materiałów."
+          ]
+        },
+        {
+          "heading": "Oceń działanie według reguły",
+          "paragraphs": [
+            "Porównaj zasięg, wejścia, unikalne zapytania i wykonane kroki jako odrębne etapy. Zapisz okres i granice przypisania wyniku do kanału. Określ warunki poprawy, ograniczenia lub zakończenia działania. Nie deklaruj zwrotu ani wzrostu na podstawie samych reakcji."
+          ]
+        },
+        {
+          "heading": "Przykład przeglądu",
+          "paragraphs": [
+            "Kanał daje wiele wejść, lecz mało poprawnych zapytań. Sprawdź zgodność obietnicy, treści i formularza oraz możliwość pomocy. Wniosek nie musi brzmieć „zwiększ budżet”. Może wskazać potrzebę poprawy informacji lub lepszego rozpoznania odbiorców."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Kanał ma cel, właściciela i następny krok.",
+        "Strona oraz obsługa są przetestowane.",
+        "Ocena rozdziela etapy i okresy."
+      ],
+      "faq": [
+        [
+          "Czy największy zasięg oznacza najlepszy kanał?",
+          "Nie. Trzeba ocenić zgodność odbiorców, cel, jakość zapytań i dalszą obsługę."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "local-gym-marketing-plan",
+      "title": "A local gym marketing plan: channels and measurement",
+      "meta": "Assign audience, purpose, content, response and evaluation to each activity.",
+      "dek": "A plan explains how an activity helps someone take the next step. A channel list and publishing dates do not establish ownership or service quality.",
+      "intro": "A plan explains how an activity helps someone take the next step. A channel list and publishing dates do not establish ownership or service quality.",
+      "category": "Marketing and communication",
+      "excerpt": "Assign audience, purpose, content, response and evaluation to each activity.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Choose purpose and stage",
+          "paragraphs": [
+            "Separate research, information, enquiry and purchase. Match audience, area and an available next step. Communications must reflect actual readiness: planned services and sites remain unconfirmed, including in adverts."
+          ]
+        },
+        {
+          "heading": "Create a channel card",
+          "paragraphs": [
+            "Record audience, content, destination, timing, owner, resources and source identification. Agree permissions and partnership arrangements. Do not label anyone a partner or customer without confirmation. Include preparation and response time alongside placement cost."
+          ]
+        },
+        {
+          "heading": "Test the support handover",
+          "paragraphs": [
+            "Check forms, messages, contacts and ownership. Define backup coverage and duplicates. Publication success does not prove enquiry delivery. Keep destination pages and active materials consistent when details change."
+          ]
+        },
+        {
+          "heading": "Evaluate by a defined rule",
+          "paragraphs": [
+            "Separate reach, visits, unique enquiries and completed actions. Specify period and attribution limits. Set conditions for improving, limiting or stopping. Reactions alone cannot establish return or growth."
+          ]
+        },
+        {
+          "heading": "A practical review",
+          "paragraphs": [
+            "Many visits but few valid enquiries call for checking promise, content, form and help. The answer need not be more budget; it may be clearer information or better audience understanding."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Channels have purposes and owners.",
+        "Destinations and support are tested.",
+        "Evaluation separates stages and periods."
+      ],
+      "faq": [
+        [
+          "Does greatest reach mean the best channel?",
+          "No. Review audience fit, purpose, enquiry quality and follow-through."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "lokaler-marketingplan-fitnessstudio",
+      "title": "Lokales Studiomarketing planen",
+      "meta": "Zielgruppe, Zweck, Inhalt, Antwort und Prüfung pro Maßnahme festlegen.",
+      "dek": "Der Plan verbindet eine Aktivität mit dem nächsten Schritt. Kanallisten allein klären keine Betreuung.",
+      "intro": "Der Plan verbindet eine Aktivität mit dem nächsten Schritt. Kanallisten allein klären keine Betreuung.",
+      "category": "Marketing und Kommunikation",
+      "excerpt": "Zielgruppe, Zweck, Inhalt, Antwort und Prüfung pro Maßnahme festlegen.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Ziel und Phase wählen",
+          "paragraphs": [
+            "Trennen Sie Forschung, Information, Anfrage und Kauf. Stimmen Sie Gruppe, Gebiet und Schritt ab. Geplante Angebote bleiben auch in Werbung unbestätigt."
+          ]
+        },
+        {
+          "heading": "Kanalkarte erstellen",
+          "paragraphs": [
+            "Erfassen Sie Inhalt, Zielseite, Termin, Zuständige, Aufwand und Herkunft. Klären Sie Zusammenarbeit und Erlaubnisse. Keine unbestätigten Partner- oder Kundenbezeichnungen. Vorbereitung und Antwortzeit zählen zum Aufwand."
+          ]
+        },
+        {
+          "heading": "Übergabe prüfen",
+          "paragraphs": [
+            "Testen Sie Formulare, Nachrichten, Kontakt und Verantwortung. Regeln Sie Ersatz und Dubletten. Veröffentlichung beweist keinen Anfrageeingang. Änderungen brauchen konsistente Zielseiten und Materialien."
+          ]
+        },
+        {
+          "heading": "Nach Regel bewerten",
+          "paragraphs": [
+            "Trennen Sie Reichweite, Besuche, Anfragen und Handlungen mit Zeitraum und Zuordnungsgrenzen. Definieren Sie Verbesserung oder Ende. Reaktionen belegen keine Rendite."
+          ]
+        },
+        {
+          "heading": "Ein Beispiel",
+          "paragraphs": [
+            "Viele Besuche, wenige passende Anfragen: Versprechen, Inhalt, Formular und Hilfe prüfen. Mehr Budget ist nicht die einzige Antwort; Information oder Zielgruppenverständnis können fehlen."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Kanäle haben Zweck und Zuständige.",
+        "Übergabe ist geprüft.",
+        "Stufen sind getrennt."
+      ],
+      "faq": [
+        [
+          "Ist größte Reichweite am besten?",
+          "Nein. Passung, Ziel, Qualität und Betreuung prüfen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "plan-marketing-local-club-fitness",
+      "title": "Plan marketing local : canaux et mesure",
+      "meta": "Attribuer public, objectif, contenu, réponse et évaluation.",
+      "dek": "Le plan relie activité et prochaine étape. La liste de canaux ne définit pas l’assistance.",
+      "intro": "Le plan relie activité et prochaine étape. La liste de canaux ne définit pas l’assistance.",
+      "category": "Marketing et communication",
+      "excerpt": "Attribuer public, objectif, contenu, réponse et évaluation.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Choisir objectif et phase",
+          "paragraphs": [
+            "Séparez étude, information, demande et achat. Adaptez public, zone et suite. Les services prévus restent non confirmés, même dans une publicité."
+          ]
+        },
+        {
+          "heading": "Créer une fiche canal",
+          "paragraphs": [
+            "Notez contenu, destination, date, responsable, moyens et provenance. Convenez des permissions et partenariats. N’attribuez pas un statut non confirmé. Incluez préparation et réponse dans l’effort."
+          ]
+        },
+        {
+          "heading": "Tester le relais",
+          "paragraphs": [
+            "Vérifiez formulaire, message, contact et propriétaire. Prévoyez remplacement et doublons. Publier ne prouve pas réception. Gardez pages et supports cohérents après changement."
+          ]
+        },
+        {
+          "heading": "Évaluer selon une règle",
+          "paragraphs": [
+            "Séparez portée, visites, demandes et actions avec période et limites d’attribution. Définissez amélioration ou arrêt. Les réactions ne prouvent pas le rendement."
+          ]
+        },
+        {
+          "heading": "Un exemple",
+          "paragraphs": [
+            "Beaucoup de visites, peu de demandes valides : vérifiez promesse, contenu, formulaire et aide. Plus de budget n’est pas l’unique réponse ; l’information peut être à corriger."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Les canaux sont attribués.",
+        "Le relais est testé.",
+        "Les étapes sont distinctes."
+      ],
+      "faq": [
+        [
+          "La portée maximale est-elle meilleure ?",
+          "Non. Examinez public, objectif, qualité et suivi."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "plan-lokalnoho-marketynhu-fitnes",
+      "title": "План місцевого маркетингу клубу",
+      "meta": "Призначте аудиторію, мету, зміст, відповідь і оцінку.",
+      "dek": "План поєднує дію та наступний крок. Перелік каналів не визначає підтримки.",
+      "intro": "План поєднує дію та наступний крок. Перелік каналів не визначає підтримки.",
+      "category": "Маркетинг і комунікація",
+      "excerpt": "Призначте аудиторію, мету, зміст, відповідь і оцінку.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Оберіть мету й етап",
+          "paragraphs": [
+            "Розділіть дослідження, інформацію, запит і покупку. Узгодьте групу, територію та крок. Заплановане лишається непідтвердженим і в рекламі."
+          ]
+        },
+        {
+          "heading": "Створіть картку каналу",
+          "paragraphs": [
+            "Запишіть зміст, сторінку, дату, власника, ресурси й джерело. Погодьте дозволи та партнерство. Не називайте партнером без підтвердження. Врахуйте підготовку й відповіді."
+          ]
+        },
+        {
+          "heading": "Перевірте передачу",
+          "paragraphs": [
+            "Протестуйте форму, повідомлення, контакт і власника. Визначте заміну й дублікати. Публікація не доводить отримання запиту. Оновлюйте сторінки та матеріали узгоджено."
+          ]
+        },
+        {
+          "heading": "Оцініть за правилом",
+          "paragraphs": [
+            "Розділіть охоплення, візити, запити й дії з періодом та межами атрибуції. Визначте покращення чи припинення. Реакції не доводять віддачі."
+          ]
+        },
+        {
+          "heading": "Приклад",
+          "paragraphs": [
+            "Багато візитів, мало належних запитів: перевірте обіцянку, зміст, форму й допомогу. Більший бюджет не єдина відповідь; може бракувати інформації."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Канал має мету й власника.",
+        "Передача перевірена.",
+        "Етапи розділені."
+      ],
+      "faq": [
+        [
+          "Чи найбільше охоплення найкраще?",
+          "Ні. Перевірте аудиторію, мету, якість і підтримку."
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "id": "gym-member-demand-validation",
+  "publication_date": "2027-06-18",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-kpi-dashboard",
+    "gym-local-marketing-plan",
+    "gym-market-research"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "weryfikacja-popytu-klub-fitness",
+      "title": "Jak weryfikować sygnały popytu na klub fitness",
+      "meta": "Rozdziel reakcje, zapytania i działania użytkownika, zanim wpiszesz popyt do scenariusza.",
+      "dek": "Badanie rynku zbiera kontekst. Weryfikacja sygnałów sprawdza konkretne założenie o odbiorcy i ofercie, z jasno opisanym działaniem oraz granicami wniosku.",
+      "intro": "Badanie rynku zbiera kontekst. Weryfikacja sygnałów sprawdza konkretne założenie o odbiorcy i ofercie, z jasno opisanym działaniem oraz granicami wniosku.",
+      "category": "Planowanie i pomiar",
+      "excerpt": "Rozdziel reakcje, zapytania i działania użytkownika, zanim wpiszesz popyt do scenariusza.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Zapisz hipotezę i warunki",
+          "paragraphs": [
+            "Określ grupę, obszar dojazdu, potrzebę oraz propozycję do oceny. Zapisz, które elementy są potwierdzone, a które planowane. Nie testuj jednocześnie wielu zmiennych bez możliwości wyjaśnienia różnic. Ustal, jakie zdarzenie osłabi hipotezę, a nie tylko ją poprze."
+          ]
+        },
+        {
+          "heading": "Nazwij siłę sygnału",
+          "paragraphs": [
+            "Reakcja na post, odpowiedź w ankiecie, unikalne zapytanie i wykonanie uzgodnionego kroku to różne obserwacje. Zapisuj źródło, okres i definicję. Powtarzające się zgłoszenia jednej osoby nie tworzą kolejnych potencjalnych członków. Lista oczekujących nie jest umową ani gwarancją zakupu."
+          ]
+        },
+        {
+          "heading": "Sprawdź, kogo nie widzisz",
+          "paragraphs": [
+            "Zastanów się, jak rekrutowano uczestników i kogo pominął kanał. Grupa entuzjastów fitnessu może inaczej reagować niż pozostali mieszkańcy. Przy małej próbie pokaż liczby i ograniczenia zamiast pozornej dokładności procentów. Zbieraj tylko informacje potrzebne do ustalonego celu."
+          ]
+        },
+        {
+          "heading": "Połącz dowód z decyzją",
+          "paragraphs": [
+            "Porównaj sygnały z warunkami lokalizacji, ceną, godzinami i zdolnością obsługi. Przenieś założenia do wariantów modelu, oznaczając ich niepewność. Możliwym wynikiem jest dalsze badanie, zmiana propozycji lub odłożenie decyzji. Żaden pojedynczy sygnał nie gwarantuje wyniku klubu."
+          ]
+        },
+        {
+          "heading": "Przykład rozdzielenia",
+          "paragraphs": [
+            "100 reakcji i 12 unikalnych pytań nie oznacza 112 klientów. To dwa różne etapy, które mogą obejmować te same osoby. Sprawdź definicję zapytania, źródło oraz to, czy zaproponowano rzeczywisty, jasno opisany następny krok. Liczby są wyłącznie przykładem."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Hipoteza ma grupę i warunki.",
+        "Etapy oraz duplikaty są rozróżnione.",
+        "Ograniczenia próby są widoczne."
+      ],
+      "faq": [
+        [
+          "Czy lista zainteresowanych potwierdza liczbę przyszłych członków?",
+          "Nie. To sygnał wymagający dalszej analizy i sprawdzenia założeń."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "validate-local-gym-demand-signals",
+      "title": "Validating demand signals for a gym",
+      "meta": "Separate reactions, enquiries and user actions before modelling demand.",
+      "dek": "Market research provides context. Signal validation tests a particular audience and offer assumption with a defined action and bounded conclusion.",
+      "intro": "Market research provides context. Signal validation tests a particular audience and offer assumption with a defined action and bounded conclusion.",
+      "category": "Planning and measurement",
+      "excerpt": "Separate reactions, enquiries and user actions before modelling demand.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "State a testable hypothesis",
+          "paragraphs": [
+            "Specify audience, travel area, need and proposal. Identify confirmed and planned elements. Avoid changing many inputs without explaining differences. Define evidence that would weaken the hypothesis as well as support it."
+          ]
+        },
+        {
+          "heading": "Distinguish signal strength",
+          "paragraphs": [
+            "A reaction, survey answer, unique enquiry and completed next step are different observations. Record source, period and definition. Repeated contacts from one person are not extra potential members. A waiting list is not a purchase guarantee."
+          ]
+        },
+        {
+          "heading": "Check who is missing",
+          "paragraphs": [
+            "Review recruitment and people the channel excludes. Enthusiasts may differ from other residents. For small samples show counts and limitations instead of precise-looking percentages. Collect only purpose-relevant information."
+          ]
+        },
+        {
+          "heading": "Link evidence and decisions",
+          "paragraphs": [
+            "Compare signals with location, price, hours and service capacity. Carry uncertain assumptions into model variants. Further research, a changed proposal or deferral are possible outcomes. No single signal guarantees club performance."
+          ]
+        },
+        {
+          "heading": "A practical distinction",
+          "paragraphs": [
+            "100 reactions and 12 unique enquiries do not equal 112 customers. They are stages that may overlap. Check enquiry definition, source and a genuine next step. These numbers are illustrative only."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Hypotheses define audience and conditions.",
+        "Stages and duplicates are distinct.",
+        "Sample limitations stay visible."
+      ],
+      "faq": [
+        [
+          "Does an interest list establish future membership?",
+          "No. It is a signal requiring further assessment."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "nachfragesignale-fitnessstudio-pruefen",
+      "title": "Nachfragesignale für ein Studio prüfen",
+      "meta": "Reaktionen, Anfragen und Handlungen vor der Modellierung trennen.",
+      "dek": "Marktforschung liefert Kontext. Signalprüfung untersucht eine konkrete Zielgruppen- und Angebotsannahme.",
+      "intro": "Marktforschung liefert Kontext. Signalprüfung untersucht eine konkrete Zielgruppen- und Angebotsannahme.",
+      "category": "Planung und Messung",
+      "excerpt": "Reaktionen, Anfragen und Handlungen vor der Modellierung trennen.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Hypothese bestimmen",
+          "paragraphs": [
+            "Definieren Sie Gruppe, Anreisegebiet, Bedarf und Vorschlag. Trennen Sie Bestätigtes und Geplantes. Verändern Sie nicht unerklärbar viele Eingaben. Benennen Sie auch widersprechende Nachweise."
+          ]
+        },
+        {
+          "heading": "Signale unterscheiden",
+          "paragraphs": [
+            "Reaktion, Umfrage, eindeutige Anfrage und Folgeschritt sind verschieden. Notieren Sie Quelle, Zeitraum und Definition. Mehrfachkontakte sind keine weiteren Mitglieder. Warteliste ist keine Kaufgarantie."
+          ]
+        },
+        {
+          "heading": "Fehlende Gruppen prüfen",
+          "paragraphs": [
+            "Wie wurden Personen gefunden, wen schließt der Kanal aus? Begeisterte unterscheiden sich möglicherweise von Anwohnern. Kleine Stichproben brauchen Zahlen und Grenzen statt Scheingenauigkeit. Erheben Sie Zwecknotwendiges."
+          ]
+        },
+        {
+          "heading": "Mit Entscheidung verbinden",
+          "paragraphs": [
+            "Vergleichen Sie Standort, Preis, Zeiten und Betreuung. Übernehmen Sie Unsicherheit in Varianten. Weitere Prüfung, Änderung oder Aufschub sind möglich. Kein Signal garantiert Erfolg."
+          ]
+        },
+        {
+          "heading": "Ein Beispiel",
+          "paragraphs": [
+            "100 Reaktionen plus 12 Anfragen sind keine 112 Kunden. Gruppen können überlappen. Prüfen Sie Definition, Quelle und tatsächlichen Folgeschritt. Nur Beispielzahlen."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Hypothese und Bedingungen sind klar.",
+        "Stufen und Dubletten sind getrennt.",
+        "Stichprobengrenzen sind sichtbar."
+      ],
+      "faq": [
+        [
+          "Belegt eine Interessenliste spätere Mitglieder?",
+          "Nein. Sie ist weiter zu prüfendes Signal."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "verifier-signaux-demande-club-fitness",
+      "title": "Vérifier les signaux de demande du club",
+      "meta": "Distinguer réactions, demandes et actions avant modélisation.",
+      "dek": "L’étude donne un contexte. La vérification teste une hypothèse précise d’audience et d’offre.",
+      "intro": "L’étude donne un contexte. La vérification teste une hypothèse précise d’audience et d’offre.",
+      "category": "Planification et mesure",
+      "excerpt": "Distinguer réactions, demandes et actions avant modélisation.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Définir l’hypothèse",
+          "paragraphs": [
+            "Précisez public, trajet, besoin et proposition. Séparez confirmé et prévu. Évitez les variations multiples inexpliquées. Définissez aussi ce qui affaiblirait l’hypothèse."
+          ]
+        },
+        {
+          "heading": "Distinguer les signaux",
+          "paragraphs": [
+            "Réaction, enquête, demande unique et suite réalisée diffèrent. Notez source, période et définition. Plusieurs contacts ne créent pas plusieurs membres. La liste d’attente ne garantit pas l’achat."
+          ]
+        },
+        {
+          "heading": "Chercher les absents",
+          "paragraphs": [
+            "Examinez recrutement et publics exclus du canal. Les passionnés peuvent différer des riverains. Pour petite série, montrez effectifs et limites. Ne collectez que le nécessaire."
+          ]
+        },
+        {
+          "heading": "Relier à la décision",
+          "paragraphs": [
+            "Comparez local, prix, horaires et capacité. Reportez l’incertitude dans les variantes. Recherche, modification et report restent possibles. Aucun signal ne garantit le résultat."
+          ]
+        },
+        {
+          "heading": "Un exemple",
+          "paragraphs": [
+            "100 réactions et 12 demandes ne font pas 112 clients : les groupes peuvent se recouper. Vérifiez définition, source et suite réelle. Chiffres illustratifs."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "L’hypothèse a des conditions.",
+        "Étapes et doublons sont distingués.",
+        "Les limites sont visibles."
+      ],
+      "faq": [
+        [
+          "Une liste prouve-t-elle l’adhésion future ?",
+          "Non. C’est un signal à examiner."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "perevirka-popytu-fitnes-klub",
+      "title": "Як перевіряти сигнали попиту на клуб",
+      "meta": "Розділіть реакції, запити й дії до моделювання попиту.",
+      "dek": "Дослідження дає контекст. Перевірка тестує конкретне припущення аудиторії й пропозиції.",
+      "intro": "Дослідження дає контекст. Перевірка тестує конкретне припущення аудиторії й пропозиції.",
+      "category": "Планування та вимір",
+      "excerpt": "Розділіть реакції, запити й дії до моделювання попиту.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Визначте гіпотезу",
+          "paragraphs": [
+            "Запишіть групу, доїзд, потребу й пропозицію. Розділіть підтверджене та план. Не змінюйте багато умов без пояснення. Визначте докази проти гіпотези."
+          ]
+        },
+        {
+          "heading": "Розділіть сигнали",
+          "paragraphs": [
+            "Реакція, опитування, унікальний запит і виконаний крок різні. Запишіть джерело, період і правило. Повторні контакти не є новими людьми. Список не гарантує покупки."
+          ]
+        },
+        {
+          "heading": "Знайдіть відсутніх",
+          "paragraphs": [
+            "Перевірте добір і виключені групи. Ентузіасти можуть відрізнятися від мешканців. Мала вибірка потребує кількості й обмежень. Збирайте лише потрібне."
+          ]
+        },
+        {
+          "heading": "Поєднайте з рішенням",
+          "paragraphs": [
+            "Зіставте місце, ціну, години й підтримку. Перенесіть невизначеність до варіантів. Можливі дослідження, зміна чи відкладення. Сигнал не гарантує результату."
+          ]
+        },
+        {
+          "heading": "Приклад",
+          "paragraphs": [
+            "100 реакцій і 12 запитів не є 112 клієнтами: групи перетинаються. Перевірте правило, джерело й реальний крок. Числа навчальні."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Гіпотеза має умови.",
+        "Етапи й дублікати розділені.",
+        "Межі видимі."
+      ],
+      "faq": [
+        [
+          "Чи список доводить майбутнє членство?",
+          "Ні. Це сигнал для аналізу."
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "id": "gym-content-strategy",
+  "publication_date": "2027-06-25",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-local-marketing-plan",
+    "gym-reputation-management",
+    "gym-member-onboarding"
+  ],
+  "sources": [
+    {
+      "name": "Google Search Central: creating helpful, reliable, people-first content",
+      "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "strategia-tresci-klub-fitness",
+      "title": "Strategia treści dla klubu fitness: pytania i ścieżka decyzji",
+      "meta": "Przypisz każdej publikacji pytanie użytkownika, dowód, właściciela i następny krok.",
+      "dek": "Plan treści ma pomagać odbiorcy rozwiązać konkretny problem. Kalendarz tematów jest użyteczny dopiero wtedy, gdy wiadomo, czym wpis różni się od istniejących materiałów i jak prowadzi dalej.",
+      "intro": "Plan treści ma pomagać odbiorcy rozwiązać konkretny problem. Kalendarz tematów jest użyteczny dopiero wtedy, gdy wiadomo, czym wpis różni się od istniejących materiałów i jak prowadzi dalej.",
+      "category": "Marketing i komunikacja",
+      "excerpt": "Przypisz każdej publikacji pytanie użytkownika, dowód, właściciela i następny krok.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Zbierz pytania z procesu",
+          "paragraphs": [
+            "Wykorzystaj powtarzalne zapytania, rozmowy i miejsca niezrozumienia. Rozdziel potrzeby przyszłego członka, inwestora oraz zespołu. Jedna strona nie musi odpowiadać wszystkim naraz. Zapisz etap decyzji i to, jakie informacje odbiorca powinien otrzymać przed wykonaniem następnego kroku."
+          ]
+        },
+        {
+          "heading": "Przygotuj kartę publikacji",
+          "paragraphs": [
+            "Wskaż główne pytanie, zakres, źródła, przykład, autora lub odpowiedzialnego oraz przegląd. Oznacz potwierdzone fakty, założenia i kwestie nieznane. Dane z przykładu nie mogą wyglądać jak wyniki marki. Tytuł i opis powinny odpowiadać temu, co rzeczywiście znajduje się w materiale."
+          ]
+        },
+        {
+          "heading": "Połącz i utrzymuj",
+          "paragraphs": [
+            "Najpierw sprawdź istniejące teksty. Rozwinięcie szczegółowego pytania może linkować do poradnika bazowego i kolejnego działania. Nie twórz kilku wpisów o tym samym zakresie pod różnymi tytułami. Linki do materiałów planowanych udostępniaj dopiero, gdy cel jest publicznie dostępny."
+          ]
+        },
+        {
+          "heading": "Oceń użyteczność",
+          "paragraphs": [
+            "Sprawdzaj jasność, poprawność, pytania odbiorców i działanie odnośników. Odróżnij zainteresowanie tekstem od sprzedaży lub satysfakcji. Poprawiaj przestarzałe fakty z zachowaniem uczciwej daty przeglądu. Zalecenia Google wspierają ocenę jakości, lecz nie gwarantują pozycji, indeksacji ani cytowania w odpowiedziach AI."
+          ]
+        },
+        {
+          "heading": "Przykład ścieżki",
+          "paragraphs": [
+            "Poradnik o budżecie odpowiada, jakie kategorie uwzględnić; narzędzie pomaga zapisać własne założenia, a biznesplan łączy je z resztą projektu. To trzy różne zadania. Każdy materiał powinien wyjaśniać własny zakres i odsyłać dalej bez powtarzania całej treści."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Publikacja odpowiada na jedno główne pytanie.",
+        "Fakty i przykłady mają jasny status.",
+        "Linki i przeglądy mają właścicieli."
+      ],
+      "faq": [
+        [
+          "Czy więcej artykułów automatycznie poprawia widoczność?",
+          "Nie. Znaczenie mają użyteczność, jakość, dostępność oraz zgodność treści z potrzebą użytkownika."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-content-strategy-decision-journey",
+      "title": "Gym content strategy: questions and the decision journey",
+      "meta": "Give each publication a user question, evidence, owner and next step.",
+      "dek": "A content plan helps readers solve a specific problem. Topic dates matter only when each item differs from existing resources and leads somewhere useful.",
+      "intro": "A content plan helps readers solve a specific problem. Topic dates matter only when each item differs from existing resources and leads somewhere useful.",
+      "category": "Marketing and communication",
+      "excerpt": "Give each publication a user question, evidence, owner and next step.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Collect process questions",
+          "paragraphs": [
+            "Use repeated enquiries, conversations and confusion points. Separate prospective members, investors and staff. One page need not serve everyone. Identify the decision stage and information needed before the next action."
+          ]
+        },
+        {
+          "heading": "Create a publication brief",
+          "paragraphs": [
+            "Specify question, scope, sources, example, responsible author and review. Label facts, assumptions and unknowns. Illustrative figures must not resemble brand results. Title and description should match the actual content."
+          ]
+        },
+        {
+          "heading": "Connect and maintain",
+          "paragraphs": [
+            "Review existing material first. A detailed answer can link to the foundation and next action. Avoid duplicate scope under different titles. Make planned-resource links available only when their targets are public."
+          ]
+        },
+        {
+          "heading": "Assess usefulness",
+          "paragraphs": [
+            "Check clarity, accuracy, questions and links. Reading interest is not sales or satisfaction. Update obsolete facts with honest review dates. Google guidance supports quality assessment but guarantees no rankings, indexing or AI citations."
+          ]
+        },
+        {
+          "heading": "An example journey",
+          "paragraphs": [
+            "A budget guide identifies categories, a tool records assumptions and a business plan combines them. These are distinct tasks. Explain scope and link onward rather than repeating everything."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Each item answers a main question.",
+        "Facts and examples are labelled.",
+        "Links and reviews have owners."
+      ],
+      "faq": [
+        [
+          "Do more articles automatically improve visibility?",
+          "No. Usefulness, quality, availability and fit to the reader’s need matter."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "content-strategie-fitnessstudio",
+      "title": "Content-Strategie: Fragen und Entscheidungsweg",
+      "meta": "Jeder Veröffentlichung Frage, Nachweis, Verantwortung und Folgeschritt geben.",
+      "dek": "Ein Plan hilft bei konkreten Problemen. Themen brauchen eigenen Umfang und nützliche Verbindungen.",
+      "intro": "Ein Plan hilft bei konkreten Problemen. Themen brauchen eigenen Umfang und nützliche Verbindungen.",
+      "category": "Marketing und Kommunikation",
+      "excerpt": "Jeder Veröffentlichung Frage, Nachweis, Verantwortung und Folgeschritt geben.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Fragen sammeln",
+          "paragraphs": [
+            "Nutzen Sie Anfragen und Unklarheiten. Trennen Sie Mitglieder, Investoren und Team. Eine Seite muss nicht allen dienen. Bestimmen Sie Entscheidungsphase und Informationsbedarf."
+          ]
+        },
+        {
+          "heading": "Briefing erstellen",
+          "paragraphs": [
+            "Definieren Sie Frage, Umfang, Quellen, Beispiel, Verantwortung und Prüfung. Markieren Sie Fakten und Annahmen. Beispielzahlen sind keine Markenergebnisse. Titel und Beschreibung passen zum Inhalt."
+          ]
+        },
+        {
+          "heading": "Verbinden und pflegen",
+          "paragraphs": [
+            "Prüfen Sie vorhandene Texte. Details verweisen auf Grundlagen und nächste Handlung. Vermeiden Sie gleichen Umfang unter neuen Titeln. Geplante Linkziele müssen vor Verlinkung öffentlich sein."
+          ]
+        },
+        {
+          "heading": "Nutzen bewerten",
+          "paragraphs": [
+            "Prüfen Sie Klarheit, Fakten, Fragen und Links. Lesen ist kein Kauf. Aktualisieren Sie mit ehrlichen Prüfdaten. Google-Hinweise garantieren weder Rang noch Indexierung oder KI-Zitat."
+          ]
+        },
+        {
+          "heading": "Ein Wegbeispiel",
+          "paragraphs": [
+            "Budgetratgeber benennt Kategorien, Werkzeug sammelt Annahmen, Geschäftsplan verbindet sie. Drei Aufgaben mit eigenem Umfang statt vollständiger Wiederholung."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Ein Hauptproblem ist definiert.",
+        "Beispiele sind gekennzeichnet.",
+        "Prüfungen haben Zuständige."
+      ],
+      "faq": [
+        [
+          "Verbessern mehr Artikel automatisch Sichtbarkeit?",
+          "Nein. Nutzen, Qualität, Erreichbarkeit und Bedarfspassung zählen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "strategie-contenu-club-fitness",
+      "title": "Stratégie de contenu : questions et décisions",
+      "meta": "Attribuer question, preuve, responsable et suite à chaque contenu.",
+      "dek": "Un plan résout des problèmes précis. Chaque sujet a son périmètre et des liens utiles.",
+      "intro": "Un plan résout des problèmes précis. Chaque sujet a son périmètre et des liens utiles.",
+      "category": "Marketing et communication",
+      "excerpt": "Attribuer question, preuve, responsable et suite à chaque contenu.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Recueillir les questions",
+          "paragraphs": [
+            "Utilisez demandes et incompréhensions. Séparez adhérents, investisseurs et équipe. Une page ne sert pas forcément tous. Identifiez étape et information nécessaire."
+          ]
+        },
+        {
+          "heading": "Créer un brief",
+          "paragraphs": [
+            "Notez question, périmètre, sources, exemple, responsable et revue. Étiquetez faits et hypothèses. Les chiffres fictifs ne sont pas des résultats. Alignez titre et texte."
+          ]
+        },
+        {
+          "heading": "Relier et entretenir",
+          "paragraphs": [
+            "Examinez l’existant. Un détail renvoie aux bases et à la suite. Évitez les doublons sous d’autres titres. Les destinations prévues doivent être publiques avant liaison."
+          ]
+        },
+        {
+          "heading": "Évaluer l’utilité",
+          "paragraphs": [
+            "Vérifiez clarté, faits, questions et liens. Lecture n’est pas vente. Actualisez avec une date honnête. Google ne garantit ni position, ni indexation, ni citation IA."
+          ]
+        },
+        {
+          "heading": "Un parcours exemple",
+          "paragraphs": [
+            "Le guide budgétaire explique les catégories, l’outil note les hypothèses, le business plan les relie. Trois tâches distinctes, sans tout répéter."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Une question principale est définie.",
+        "Les exemples sont étiquetés.",
+        "Les revues sont attribuées."
+      ],
+      "faq": [
+        [
+          "Plus d’articles améliore-t-il automatiquement la visibilité ?",
+          "Non. Utilité, qualité, disponibilité et besoin du lecteur comptent."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "stratehiia-kontentu-fitnes-klubu",
+      "title": "Стратегія контенту: питання й шлях рішення",
+      "meta": "Призначте тексту питання, докази, власника й наступний крок.",
+      "dek": "План допомагає розв’язати конкретну проблему. Кожна тема має власний обсяг і корисні зв’язки.",
+      "intro": "План допомагає розв’язати конкретну проблему. Кожна тема має власний обсяг і корисні зв’язки.",
+      "category": "Маркетинг і комунікація",
+      "excerpt": "Призначте тексту питання, докази, власника й наступний крок.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Зберіть питання",
+          "paragraphs": [
+            "Використайте звернення й незрозумілі місця. Розділіть учасників, інвесторів і команду. Сторінка не служить усім одночасно. Визначте етап та інформацію."
+          ]
+        },
+        {
+          "heading": "Створіть бриф",
+          "paragraphs": [
+            "Запишіть питання, обсяг, джерела, приклад, автора й перегляд. Позначте факти та припущення. Навчальні числа не є результатами. Назва відповідає змісту."
+          ]
+        },
+        {
+          "heading": "Поєднуйте й підтримуйте",
+          "paragraphs": [
+            "Перевірте наявне. Деталь веде до основи та наступної дії. Уникайте дублів під іншими назвами. Планові цілі мають бути публічними до посилання."
+          ]
+        },
+        {
+          "heading": "Оцініть користь",
+          "paragraphs": [
+            "Перевірте ясність, факти, питання й лінки. Читання не є продажем. Оновлюйте з чесною датою. Google не гарантує позиції, індексації чи цитат ШІ."
+          ]
+        },
+        {
+          "heading": "Приклад шляху",
+          "paragraphs": [
+            "Бюджетний посібник пояснює категорії, інструмент збирає припущення, бізнес-план поєднує їх. Три завдання без повного повторення."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Визначено головне питання.",
+        "Приклади позначені.",
+        "Перегляд має власника."
+      ],
+      "faq": [
+        [
+          "Чи більше статей автоматично покращує видимість?",
+          "Ні. Важливі користь, якість, доступність і потреба читача."
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "id": "gym-investor-partnership",
+  "publication_date": "2027-06-01",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-governance-roles",
+    "gym-project-management",
+    "gym-business-plan"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "wspolpraca-wspolnikow-projekt-fitness",
+      "title": "Współpraca wspólników przy projekcie fitness: role i decyzje",
+      "meta": "Przygotuj wspólne założenia, zakres zaangażowania i rejestr decyzji przed rozpoczęciem projektu klubu.",
+      "dek": "Wspólny pomysł nie oznacza jeszcze wspólnego rozumienia pracy, ryzyka i terminów. Karta ustaleń pomaga zobaczyć różnice zanim zamienią się w zobowiązania wobec dostawców.",
+      "intro": "Wspólny pomysł nie oznacza jeszcze wspólnego rozumienia pracy, ryzyka i terminów. Karta ustaleń pomaga zobaczyć różnice zanim zamienią się w zobowiązania wobec dostawców.",
+      "category": "Wspólnicy i projekt",
+      "excerpt": "Przygotuj wspólne założenia, zakres zaangażowania i rejestr decyzji przed rozpoczęciem projektu klubu.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Opisz cel i warunki",
+          "paragraphs": [
+            "Zapisz, jaki projekt jest rozważany, na jakim etapie i jakie informacje są potwierdzone. Oddziel zainteresowanie od decyzji o finansowaniu. Każdy wspólnik powinien zobaczyć te same założenia kosztów, lokalizacji i zakresu działalności. Brak danych pozostaje otwartą kwestią, a nie milczącą akceptacją."
+          ]
+        },
+        {
+          "heading": "Rozdziel wkład i pracę",
+          "paragraphs": [
+            "Osobno zapisz planowane środki, czas, zadania oraz dostępność osób. Ustal sposób potwierdzania kosztów i wykonania. Nie zakładaj, że udział właścicielski automatycznie określa obowiązki operacyjne. Kształt prawny, rozliczenia i skutki ustaleń wymagają odpowiedniej analizy dla kraju oraz stron."
+          ]
+        },
+        {
+          "heading": "Ustal drogę decyzji",
+          "paragraphs": [
+            "Dla wyboru lokalu, zakresu prac i umów wskaż przygotowującego, sprawdzającego i decydenta. Rozróżnij rekomendację, zgodę roboczą i uprawnienie do zaciągnięcia zobowiązania. Opisz, jak wraca się do decyzji po zmianie ceny, terminu lub informacji o ryzyku."
+          ]
+        },
+        {
+          "heading": "Przygotuj spór i zmianę",
+          "paragraphs": [
+            "Zapisz sposób zgłaszania różnic, termin przeglądu i właściwą ścieżkę eskalacji. Ustal, kto prowadzi dokumentację i jak strony otrzymują aktualną wersję. Pytania o wyjście, zmianę udziału lub zastępstwo przekaż niezależnym doradcom przed przyjęciem zobowiązań."
+          ]
+        },
+        {
+          "heading": "Przykład karty ustaleń",
+          "paragraphs": [
+            "Przy analizie lokalu zapisz: dane do zebrania, osobę odpowiedzialną, koszt analizy, termin oraz decyzję, której jeszcze nie podjęto. Sama zgoda na oględziny nie musi oznaczać zgody na najem. Wyjaśnij tę granicę w odpowiednich dokumentach."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Wspólnicy pracują na tych samych założeniach.",
+        "Wkład, praca i uprawnienia są rozdzielone.",
+        "Zmiana i różnica zdań mają ścieżkę przeglądu."
+      ],
+      "faq": [
+        [
+          "Czy wspólna zgoda na pomysł wystarcza do zlecania prac?",
+          "Nie. Trzeba ustalić konkretne decyzje, uprawnienia i warunki zobowiązań."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-investor-partnership-roles",
+      "title": "Fitness-project partners: roles and decisions",
+      "meta": "Document shared assumptions, contributions and decision routes before starting a club project.",
+      "dek": "A shared idea does not establish a shared understanding of work, risk or timing. An agreement log exposes differences before supplier commitments are made.",
+      "intro": "A shared idea does not establish a shared understanding of work, risk or timing. An agreement log exposes differences before supplier commitments are made.",
+      "category": "Partners and project",
+      "excerpt": "Document shared assumptions, contributions and decision routes before starting a club project.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Define the purpose and conditions",
+          "paragraphs": [
+            "Record the project, stage and verified facts. Distinguish interest from a funding decision. Give partners the same cost, site and operating assumptions. Missing information remains open rather than implying acceptance."
+          ]
+        },
+        {
+          "heading": "Separate contribution and work",
+          "paragraphs": [
+            "Record proposed funds, time, tasks and availability separately. Agree evidence for expenses and completion. Ownership does not automatically define operating duties. Legal form, accounting and consequences need appropriate country- and party-specific review."
+          ]
+        },
+        {
+          "heading": "Define decision routes",
+          "paragraphs": [
+            "For site, works and contracts, identify preparer, reviewer and decision-maker. Separate recommendation, working agreement and authority to commit. Explain review after cost, timing or risk changes."
+          ]
+        },
+        {
+          "heading": "Prepare for disagreement and change",
+          "paragraphs": [
+            "Define how differences are raised, reviewed and escalated. Assign records and current-version access. Refer exit, ownership changes and substitution questions to independent advisers before commitments."
+          ]
+        },
+        {
+          "heading": "A practical record",
+          "paragraphs": [
+            "For a site appraisal, note evidence, owner, analysis cost, deadline and the decision still pending. Permission to inspect need not mean approval to lease. Clarify that boundary in the appropriate documents."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Partners use the same assumptions.",
+        "Contributions, work and authority are distinct.",
+        "Changes and disagreements have review routes."
+      ],
+      "faq": [
+        [
+          "Does agreeing on an idea authorise commissioning?",
+          "No. Define specific decisions, authority and commitment conditions."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "partner-fitnessprojekt-rollen",
+      "title": "Partner im Fitnessprojekt: Rollen und Entscheidungen",
+      "meta": "Annahmen, Beiträge und Entscheidungswege vor Projektbeginn festhalten.",
+      "dek": "Eine gemeinsame Idee klärt noch nicht Arbeit, Risiko und Termine. Ein Protokoll zeigt Unterschiede vor Lieferantenbindungen.",
+      "intro": "Eine gemeinsame Idee klärt noch nicht Arbeit, Risiko und Termine. Ein Protokoll zeigt Unterschiede vor Lieferantenbindungen.",
+      "category": "Partner und Projekt",
+      "excerpt": "Annahmen, Beiträge und Entscheidungswege vor Projektbeginn festhalten.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Ziel und Bedingungen bestimmen",
+          "paragraphs": [
+            "Dokumentieren Sie Projekt, Phase und gesicherte Fakten. Interesse ist keine Finanzierungsentscheidung. Partner brauchen dieselben Kosten-, Standort- und Betriebsannahmen. Fehlendes bleibt offen statt stiller Zustimmung."
+          ]
+        },
+        {
+          "heading": "Beitrag und Arbeit trennen",
+          "paragraphs": [
+            "Erfassen Sie Mittel, Zeit, Aufgaben und Verfügbarkeit getrennt. Vereinbaren Sie Kosten- und Leistungsnachweise. Eigentum bestimmt nicht automatisch Betriebsaufgaben. Rechtsform und Folgen brauchen geeignete örtliche Beratung."
+          ]
+        },
+        {
+          "heading": "Entscheidungswege definieren",
+          "paragraphs": [
+            "Benennen Sie Vorbereitung, Prüfung und Entscheidung für Räume, Arbeiten und Verträge. Trennen Sie Empfehlung, Arbeitszustimmung und Bindungsbefugnis. Regeln Sie Prüfung bei Kosten-, Termin- oder Risikoänderung."
+          ]
+        },
+        {
+          "heading": "Änderungen vorbereiten",
+          "paragraphs": [
+            "Definieren Sie Meldung, Prüfung und Eskalation von Unterschieden. Regeln Sie Protokoll und aktuelle Versionen. Ausstieg, Anteile und Ersatz gehören vor Bindung in unabhängige Beratung."
+          ]
+        },
+        {
+          "heading": "Ein Protokollbeispiel",
+          "paragraphs": [
+            "Notieren Sie bei Standortprüfung Daten, Zuständige, Kosten, Frist und offene Entscheidung. Besichtigung bedeutet nicht automatisch Mietfreigabe. Klären Sie die Grenze dokumentiert."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Annahmen sind gemeinsam.",
+        "Beiträge und Befugnisse sind getrennt.",
+        "Änderungen haben Prüfwege."
+      ],
+      "faq": [
+        [
+          "Erlaubt eine gemeinsame Idee Aufträge?",
+          "Nein. Entscheidungen, Befugnisse und Bedingungen müssen feststehen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "associes-projet-fitness-roles",
+      "title": "Associés d’un projet fitness : rôles et décisions",
+      "meta": "Documenter hypothèses, apports et décisions avant le projet.",
+      "dek": "Une idée commune ne précise pas travail, risques et calendrier. Le registre révèle les écarts avant engagement.",
+      "intro": "Une idée commune ne précise pas travail, risques et calendrier. Le registre révèle les écarts avant engagement.",
+      "category": "Associés et projet",
+      "excerpt": "Documenter hypothèses, apports et décisions avant le projet.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Définir l’objectif",
+          "paragraphs": [
+            "Notez projet, phase et faits vérifiés. Distinguez intérêt et financement. Partagez les mêmes hypothèses de coûts, local et exploitation. L’information absente reste ouverte."
+          ]
+        },
+        {
+          "heading": "Séparer apport et travail",
+          "paragraphs": [
+            "Notez fonds, temps, tâches et disponibilité. Convenez des preuves de dépense et réalisation. La propriété ne définit pas automatiquement le travail. Forme juridique et conséquences demandent un conseil adapté."
+          ]
+        },
+        {
+          "heading": "Organiser les décisions",
+          "paragraphs": [
+            "Attribuez préparation, examen et décision pour local, travaux et contrats. Séparez recommandation, accord de travail et pouvoir d’engager. Prévoyez revue après changement."
+          ]
+        },
+        {
+          "heading": "Préparer les différences",
+          "paragraphs": [
+            "Définissez signalement, revue et escalade. Attribuez registre et versions actuelles. Sortie, parts et remplacement sont à examiner indépendamment avant engagement."
+          ]
+        },
+        {
+          "heading": "Un exemple de fiche",
+          "paragraphs": [
+            "Pour une visite, notez données, responsable, coût, échéance et décision ouverte. Autoriser une visite ne signifie pas approuver le bail. Clarifiez cette limite dans les documents."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Les hypothèses sont partagées.",
+        "Apports et pouvoirs sont distincts.",
+        "Les changements ont un examen."
+      ],
+      "faq": [
+        [
+          "L’accord sur l’idée autorise-t-il les commandes ?",
+          "Non. Il faut décisions, pouvoirs et conditions précis."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "partnerstvo-fitnes-proiekt-roli",
+      "title": "Партнерство у фітнес-проєкті: ролі й рішення",
+      "meta": "Запишіть спільні припущення, внески й рішення до початку проєкту.",
+      "dek": "Спільна ідея ще не визначає працю, ризики та строки. Реєстр виявляє відмінності до зобов’язань.",
+      "intro": "Спільна ідея ще не визначає працю, ризики та строки. Реєстр виявляє відмінності до зобов’язань.",
+      "category": "Партнери й проєкт",
+      "excerpt": "Запишіть спільні припущення, внески й рішення до початку проєкту.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Визначте мету",
+          "paragraphs": [
+            "Запишіть проєкт, етап і факти. Інтерес не дорівнює фінансуванню. Партнери мають однакові припущення витрат, місця й роботи. Відсутні дані залишаються відкритими."
+          ]
+        },
+        {
+          "heading": "Розділіть внесок і працю",
+          "paragraphs": [
+            "Вкажіть кошти, час, завдання й доступність. Погодьте докази витрат та виконання. Власність не визначає автоматично робочих обов’язків. Форму й наслідки оцінюють належні радники."
+          ]
+        },
+        {
+          "heading": "Визначте рішення",
+          "paragraphs": [
+            "Призначте підготовку, перевірку й ухвалення для місця, робіт і договорів. Розділіть рекомендацію, робочу згоду й повноваження зобов’язуватися. Передбачте перегляд змін."
+          ]
+        },
+        {
+          "heading": "Підготуйте розбіжності",
+          "paragraphs": [
+            "Опишіть повідомлення, перегляд і ескалацію. Призначте реєстр та версії. Вихід, частки й заміну перевірте незалежно до зобов’язань."
+          ]
+        },
+        {
+          "heading": "Приклад запису",
+          "paragraphs": [
+            "Для огляду вкажіть дані, власника, ціну, строк і відкрите рішення. Згода на огляд не обов’язково означає оренду. Уточніть межу документально."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Припущення спільні.",
+        "Внески й повноваження розділені.",
+        "Зміни мають перегляд."
+      ],
+      "faq": [
+        [
+          "Чи ідея дозволяє замовляти роботи?",
+          "Ні. Потрібні конкретні рішення, права й умови."
+        ]
+      ]
+    }
+  }
+}

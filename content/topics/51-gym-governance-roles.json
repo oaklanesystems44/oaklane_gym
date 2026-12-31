@@ -1,0 +1,290 @@
+{
+  "id": "gym-governance-roles",
+  "publication_date": "2027-06-04",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-investor-partnership",
+    "gym-project-management",
+    "gym-contract-review"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "role-wlascicielskie-operacyjne-klub-fitness",
+      "title": "Role właścicielskie i operacyjne w projekcie fitness",
+      "meta": "Rozdziel przygotowanie decyzji, zgodę, wykonanie i kontrolę w projekcie klubu.",
+      "dek": "Jedna osoba może pełnić kilka ról, ale każda decyzja nadal potrzebuje jasnego właściciela. Macierz odpowiedzialności pomaga zobaczyć zadania bez decydenta i miejsca, w których wszyscy zakładają działanie kogoś innego.",
+      "intro": "Jedna osoba może pełnić kilka ról, ale każda decyzja nadal potrzebuje jasnego właściciela. Macierz odpowiedzialności pomaga zobaczyć zadania bez decydenta i miejsca, w których wszyscy zakładają działanie kogoś innego.",
+      "category": "Wspólnicy i projekt",
+      "excerpt": "Rozdziel przygotowanie decyzji, zgodę, wykonanie i kontrolę w projekcie klubu.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Opisz decyzje zamiast samych stanowisk",
+          "paragraphs": [
+            "Wypisz wybór lokalu, zakres adaptacji, zamówienia, uruchomienie usług, wyjątki i przegląd kosztów. Dla każdej pozycji wskaż przygotowującego, konsultowanego, zatwierdzającego i wykonującego. Tytuł „inwestor” albo „manager” sam nie pokazuje prawa do konkretnego działania."
+          ]
+        },
+        {
+          "heading": "Rozróżnij zgodę i umocowanie",
+          "paragraphs": [
+            "Zapisz, gdzie potwierdza się decyzję i kto może podpisać dokument lub zmienić konfigurację. Macierz robocza nie zastępuje odpowiednich uprawnień, pełnomocnictw ani zasad organizacji. Te kwestie sprawdź z właściwymi doradcami. Nie zakładaj uprawnienia dlatego, że ktoś wcześniej prowadził rozmowę z dostawcą."
+          ]
+        },
+        {
+          "heading": "Ustal zastępstwo i eskalację",
+          "paragraphs": [
+            "Wskaż, co dzieje się przy nieobecności, konflikcie interesów albo sprzecznej odpowiedzi. Zastępstwo powinno mieć znany zakres i czas obowiązywania. Pilne sprawy bezpieczeństwa kieruj właściwą procedurą, zamiast czekać na zwykłe posiedzenie. Oddziel decyzję awaryjną od późniejszego przeglądu."
+          ]
+        },
+        {
+          "heading": "Sprawdzaj wykonanie decyzji",
+          "paragraphs": [
+            "Do ustalenia dołącz termin, dowód realizacji i osobę weryfikującą. Otwarte działanie nie powinno znikać po spotkaniu. Po zmianie zespołu lub etapu projektu zaktualizuj macierz i odbierz nieaktualne dostępy według zatwierdzonych zasad. Zachowuj historię zmian."
+          ]
+        },
+        {
+          "heading": "Przykład odpowiedzialności",
+          "paragraphs": [
+            "Koordynator zbiera porównywalne oferty, właściciel budżetu sprawdza założenia, uprawniona osoba zatwierdza zamówienie, a wskazany odbierający weryfikuje dostawę. Jeśli rolę łączą te same osoby, zapisz to jawnie i sprawdź potrzebę dodatkowej kontroli."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Decyzje mają przygotowanie, zgodę i wykonanie.",
+        "Uprawnienia są potwierdzone poza samą macierzą.",
+        "Zastępstwo i dowód wykonania są określone."
+      ],
+      "faq": [
+        [
+          "Czy nazwa stanowiska rozstrzyga zakres uprawnień?",
+          "Nie. Trzeba sprawdzić konkretną decyzję, dokumenty i obowiązujące zasady."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-ownership-operating-roles",
+      "title": "Ownership and operating roles in a gym project",
+      "meta": "Separate preparation, approval, execution and verification of project decisions.",
+      "dek": "One person may hold several roles, but each decision still needs ownership. A responsibility map exposes gaps and assumptions that someone else will act.",
+      "intro": "One person may hold several roles, but each decision still needs ownership. A responsibility map exposes gaps and assumptions that someone else will act.",
+      "category": "Partners and project",
+      "excerpt": "Separate preparation, approval, execution and verification of project decisions.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Map decisions, not titles",
+          "paragraphs": [
+            "List site choice, fit-out scope, purchasing, launch, exceptions and cost review. Identify preparer, consulted parties, approver and executor. “Investor” or “manager” alone does not establish authority for an action."
+          ]
+        },
+        {
+          "heading": "Separate agreement and authority",
+          "paragraphs": [
+            "Record where approval is evidenced and who may sign or change configurations. A working matrix does not replace formal authority or organisational rules. Review these appropriately; supplier discussions alone do not confer permission."
+          ]
+        },
+        {
+          "heading": "Define backup and escalation",
+          "paragraphs": [
+            "Plan absence, conflicting answers and conflicts of interest. State backup scope and duration. Urgent safety matters follow the appropriate procedure rather than waiting for routine meetings. Separate emergency decisions from subsequent review."
+          ]
+        },
+        {
+          "heading": "Verify execution",
+          "paragraphs": [
+            "Attach deadline, completion evidence and reviewer. Actions should survive meetings. Update roles and withdraw outdated access under approved rules when teams or phases change. Keep change history."
+          ]
+        },
+        {
+          "heading": "An ownership example",
+          "paragraphs": [
+            "A coordinator gathers comparable quotes, the budget owner checks assumptions, an authorised person approves and an assigned recipient verifies delivery. Record combined roles explicitly and consider additional checks."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Decisions have preparation, approval and execution.",
+        "Authority is confirmed beyond the matrix.",
+        "Backup and completion evidence are defined."
+      ],
+      "faq": [
+        [
+          "Does a title establish decision authority?",
+          "No. Check the decision, documents and applicable rules."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "eigentums-betriebsrollen-fitnessprojekt",
+      "title": "Eigentümer- und Betriebsrollen im Fitnessprojekt",
+      "meta": "Vorbereitung, Freigabe, Umsetzung und Prüfung trennen.",
+      "dek": "Eine Person kann mehrere Rollen haben. Jede Entscheidung braucht dennoch Zuständigkeit; die Matrix zeigt Lücken.",
+      "intro": "Eine Person kann mehrere Rollen haben. Jede Entscheidung braucht dennoch Zuständigkeit; die Matrix zeigt Lücken.",
+      "category": "Partner und Projekt",
+      "excerpt": "Vorbereitung, Freigabe, Umsetzung und Prüfung trennen.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Entscheidungen erfassen",
+          "paragraphs": [
+            "Notieren Sie Standort, Ausbau, Kauf, Start, Ausnahmen und Kostenprüfung. Benennen Sie Vorbereitung, Beratung, Freigabe und Ausführung. Titel allein begründen keine Befugnis."
+          ]
+        },
+        {
+          "heading": "Zustimmung und Befugnis trennen",
+          "paragraphs": [
+            "Dokumentieren Sie Freigaben und Unterschrifts- oder Konfigurationsrechte. Eine Arbeitsmatrix ersetzt keine formalen Rechte. Prüfen Sie Regeln fachkundig. Lieferantengespräche erteilen keine automatische Erlaubnis."
+          ]
+        },
+        {
+          "heading": "Vertretung festlegen",
+          "paragraphs": [
+            "Planen Sie Abwesenheit, Widerspruch und Interessenkonflikte. Bestimmen Sie Umfang und Dauer des Ersatzes. Dringende Sicherheit folgt dem passenden Verfahren statt der nächsten Sitzung."
+          ]
+        },
+        {
+          "heading": "Umsetzung prüfen",
+          "paragraphs": [
+            "Verknüpfen Sie Termin, Nachweis und Prüfer. Aufgaben bleiben nach Besprechungen offen sichtbar. Aktualisieren Sie Rollen und Zugriffe bei Team- oder Phasenwechseln und führen Sie Historie."
+          ]
+        },
+        {
+          "heading": "Ein Beispiel",
+          "paragraphs": [
+            "Koordination sammelt Angebote, Budgetverantwortliche prüfen, Befugte bestellen, Benannte nehmen ab. Zusammengelegte Rollen werden offengelegt und zusätzlicher Kontrollbedarf geprüft."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Entscheidungen sind zugeordnet.",
+        "Befugnisse sind gesondert bestätigt.",
+        "Vertretung und Nachweise stehen fest."
+      ],
+      "faq": [
+        [
+          "Reicht eine Stellenbezeichnung?",
+          "Nein. Entscheidung, Unterlagen und Regeln prüfen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "roles-proprietaires-exploitation-fitness",
+      "title": "Rôles de propriété et d’exploitation du projet",
+      "meta": "Séparer préparation, validation, exécution et contrôle.",
+      "dek": "Une personne peut cumuler des rôles. Chaque décision garde un responsable ; la matrice révèle les vides.",
+      "intro": "Une personne peut cumuler des rôles. Chaque décision garde un responsable ; la matrice révèle les vides.",
+      "category": "Associés et projet",
+      "excerpt": "Séparer préparation, validation, exécution et contrôle.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Recenser les décisions",
+          "paragraphs": [
+            "Listez local, travaux, achats, lancement, exceptions et coûts. Désignez préparateur, consultés, approbateur et exécutant. Le titre seul ne confère pas un pouvoir."
+          ]
+        },
+        {
+          "heading": "Distinguer accord et pouvoir",
+          "paragraphs": [
+            "Tracez validation, signature et configuration. La matrice ne remplace pas les autorisations formelles. Faites vérifier les règles ; discuter avec un fournisseur ne suffit pas."
+          ]
+        },
+        {
+          "heading": "Prévoir le remplacement",
+          "paragraphs": [
+            "Traitez absence, contradiction et conflit d’intérêts. Fixez périmètre et durée. La sécurité urgente suit la procédure adaptée, sans attendre la réunion ordinaire."
+          ]
+        },
+        {
+          "heading": "Contrôler l’exécution",
+          "paragraphs": [
+            "Associez échéance, preuve et vérificateur. Gardez les actions après réunion. Actualisez rôles et accès lors des changements et conservez l’historique."
+          ]
+        },
+        {
+          "heading": "Un exemple",
+          "paragraphs": [
+            "Le coordinateur collecte, le responsable budgétaire vérifie, la personne habilitée commande, le réceptionnaire contrôle. Documentez les cumuls et examinez un contrôle supplémentaire."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Les décisions sont attribuées.",
+        "Les pouvoirs sont confirmés séparément.",
+        "Remplacement et preuves sont définis."
+      ],
+      "faq": [
+        [
+          "Un intitulé suffit-il ?",
+          "Non. Vérifiez décision, documents et règles."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "vlasnytski-operatsiini-roli-fitnes",
+      "title": "Власницькі й операційні ролі проєкту",
+      "meta": "Розділіть підготовку, погодження, виконання й перевірку.",
+      "dek": "Одна особа може мати кілька ролей. Кожне рішення все одно потребує власника, а матриця показує прогалини.",
+      "intro": "Одна особа може мати кілька ролей. Кожне рішення все одно потребує власника, а матриця показує прогалини.",
+      "category": "Партнери й проєкт",
+      "excerpt": "Розділіть підготовку, погодження, виконання й перевірку.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Перелічіть рішення",
+          "paragraphs": [
+            "Запишіть місце, ремонт, покупки, старт, винятки й витрати. Визначте підготовку, консультацію, згоду й виконання. Посада сама не дає прав."
+          ]
+        },
+        {
+          "heading": "Розділіть згоду й права",
+          "paragraphs": [
+            "Зафіксуйте підтвердження, підпис і конфігурацію. Матриця не замінює формальних повноважень. Перевірте правила з радниками; розмова з постачальником не дає автоматичного дозволу."
+          ]
+        },
+        {
+          "heading": "Передбачте заміну",
+          "paragraphs": [
+            "Опишіть відсутність, суперечність і конфлікт інтересів. Вкажіть обсяг та строк заміни. Термінова безпека має окрему процедуру без очікування зустрічі."
+          ]
+        },
+        {
+          "heading": "Перевірте виконання",
+          "paragraphs": [
+            "Додайте строк, доказ і перевіряльника. Дії залишаються після зустрічей. Оновлюйте ролі й доступи при змінах та зберігайте історію."
+          ]
+        },
+        {
+          "heading": "Приклад",
+          "paragraphs": [
+            "Координатор збирає, власник бюджету перевіряє, уповноважений замовляє, призначений приймає. Поєднані ролі запишіть і перевірте потребу додаткового контролю."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Рішення призначені.",
+        "Права підтверджені окремо.",
+        "Заміна й докази визначені."
+      ],
+      "faq": [
+        [
+          "Чи достатньо назви посади?",
+          "Ні. Перевірте рішення, документи й правила."
+        ]
+      ]
+    }
+  }
+}
