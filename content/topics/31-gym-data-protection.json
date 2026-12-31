@@ -38,25 +38,29 @@
         {
           "heading": "Śledź proces, nie tylko formularz",
           "paragraphs": [
-            "Zapisz, gdzie pojawiają się dane: zapytanie, zakup, członkostwo, wejście, pomoc i rozliczenie. Uwzględnij eksporty, wiadomości i notatki zespołu. Dla każdej operacji wskaż cel, zakres danych, system i odpowiedzialną osobę. Numer członkowski nie oznacza automatycznie anonimowości."
+            "Zapisz, gdzie pojawiają się dane: zapytanie, zakup, członkostwo, wejście, pomoc i rozliczenie. Uwzględnij eksporty, wiadomości i notatki zespołu. Dla każdej operacji wskaż cel, zakres danych, system i odpowiedzialną osobę. Numer członkowski nie oznacza automatycznie anonimowości.",
+            "Dla każdej operacji przygotuj wiersz: zdarzenie, cel, kategorie informacji, źródło, odbiorcy, system, właściciel oraz potwierdzony lub wymagający ustalenia okres przechowywania. Zaznacz eksporty i kopie, a nieznane pozycje przypisz do wyjaśnienia z terminem."
           ]
         },
         {
           "heading": "Przygotuj decyzje do przeglądu",
           "paragraphs": [
-            "Poproś właściwego specjalistę o ocenę podstaw przetwarzania, informacji dla członków i okresów przechowywania. Nie traktuj jednej zgody jako rozwiązania wszystkich celów. Dane zdrowotne, biometria i monitoring wymagają osobnego rozpoznania przed ich zbieraniem. Źródła EROD dotyczą RODO; zastosowanie przepisów trzeba ocenić dla działalności i rynku."
+            "Poproś właściwego specjalistę o ocenę podstaw przetwarzania, informacji dla członków i okresów przechowywania. Nie traktuj jednej zgody jako rozwiązania wszystkich celów. Dane zdrowotne, biometria i monitoring wymagają osobnego rozpoznania przed ich zbieraniem. Źródła EROD dotyczą RODO; zastosowanie przepisów trzeba ocenić dla działalności i rynku.",
+            "Przykład fikcyjny: zapytanie o członkostwo trafia do formularza, skrzynki obsługi i CRM. Każde przekazanie zapisz osobno; dalszy kontakt marketingowy przeanalizuj jako odrębny cel. Ocenę podstawy prawnej i informacji dla osoby powierz lokalnemu specjaliście."
           ]
         },
         {
           "heading": "Ustal granice dostępu i dostawców",
           "paragraphs": [
-            "Zaznacz, kto widzi dane, komu są przekazywane, gdzie działają usługi i kto obsługuje podwykonawców. Poproś o opis uprawnień, eksportu, kopii oraz zakończenia usługi. Zestaw role deklarowane w umowie z faktycznym procesem. Sam zakup systemu reklamowanego jako zgodny nie zamyka oceny operatora."
+            "Zaznacz, kto widzi dane, komu są przekazywane, gdzie działają usługi i kto obsługuje podwykonawców. Poproś o opis uprawnień, eksportu, kopii oraz zakończenia usługi. Zestaw role deklarowane w umowie z faktycznym procesem. Sam zakup systemu reklamowanego jako zgodny nie zamyka oceny operatora.",
+            "Porównaj dostęp potrzebny recepcji, księgowości i dostawcy pomocy technicznej, także po zmianie roli lub zakończeniu współpracy. Uzgodnij kto nadaje i odbiera uprawnienia, jak weryfikowane są podmioty zewnętrzne oraz jakie kopie i dane obejmuje zakończenie usługi."
           ]
         },
         {
           "heading": "Przećwicz obsługę sprawy",
           "paragraphs": [
-            "Na danych fikcyjnych przejdź prośbę o korektę lub dostęp, zmianę uprawnień pracownika i zgłoszenie podejrzenia incydentu. Zapisz sposób rozpoznania, przekazania i potwierdzenia zakończenia. Terminy i obowiązki ustal w właściwej procedurze prawnej. Nie usuwaj automatycznie wszystkich zapisów bez oceny celu i wymaganego przechowywania."
+            "Na danych fikcyjnych przejdź prośbę o korektę lub dostęp, zmianę uprawnień pracownika i zgłoszenie podejrzenia incydentu. Zapisz sposób rozpoznania, przekazania i potwierdzenia zakończenia. Terminy i obowiązki ustal w właściwej procedurze prawnej. Nie usuwaj automatycznie wszystkich zapisów bez oceny celu i wymaganego przechowywania.",
+            "Na fikcyjnym przykładzie przećwicz przyjęcie prośby członka, przekazanie jej uprawnionej osobie i potwierdzenie rozstrzygnięcia. Zapisz brakujące informacje i decyzję o dalszym postępowaniu; odpowiednie terminy oraz zakres odpowiedzi ustala się dla właściwej jurysdykcji."
           ]
         }
       ],
@@ -70,6 +74,14 @@
         [
           "Czy CRM oznaczony jako zgodny rozstrzyga obowiązki klubu?",
           "Nie. Trzeba ocenić rzeczywiste użycie, role, cele i procesy konkretnego operatora."
+        ],
+        [
+          "Czy identyfikator członkowski jest automatycznie anonimowy?",
+          "Nie. Jeżeli osobę można zidentyfikować bezpośrednio lub pośrednio, identyfikator może nadal stanowić dane osobowe."
+        ],
+        [
+          "Czy jedna zgoda obejmuje każdy cel?",
+          "Nie zakładaj tego. Cele, podstawy i informacje dla osób należy ocenić oddzielnie z właściwym specjalistą."
         ]
       ]
     },
@@ -87,25 +99,29 @@
         {
           "heading": "Trace processes beyond forms",
           "paragraphs": [
-            "Follow enquiries, purchases, membership, entry, support and billing. Include exports, messages and staff notes. For each operation record purpose, data scope, system and owner. A membership number does not automatically make a record anonymous."
+            "Follow enquiries, purchases, membership, entry, support and billing. Include exports, messages and staff notes. For each operation record purpose, data scope, system and owner. A membership number does not automatically make a record anonymous.",
+            "Create a row for each operation: event, purpose, information categories, source, recipients, system, owner, and retention period either confirmed or awaiting a decision. Include exports and copies, and assign each unknown a person and deadline."
           ]
         },
         {
           "heading": "Prepare decisions for review",
           "paragraphs": [
-            "Ask an appropriate specialist to assess legal grounds, member information and retention. Do not treat one consent as covering every purpose. Assess health data, biometrics and monitoring separately before collection. EDPB sources concern GDPR; applicability depends on the activity and market."
+            "Ask an appropriate specialist to assess legal grounds, member information and retention. Do not treat one consent as covering every purpose. Assess health data, biometrics and monitoring separately before collection. EDPB sources concern GDPR; applicability depends on the activity and market.",
+            "Fictional example: a membership enquiry reaches a form, the support inbox and a CRM. Record each transfer separately; assess any later marketing contact as a distinct purpose. Ask a local specialist to evaluate the legal basis and information provided to the person."
           ]
         },
         {
           "heading": "Map access and suppliers",
           "paragraphs": [
-            "Identify who sees data, recipients, service locations and subcontractor handling. Request descriptions of permissions, export, copies and termination. Match contractual roles to actual processing. Buying software marketed as compliant does not complete the operator’s assessment."
+            "Identify who sees data, recipients, service locations and subcontractor handling. Request descriptions of permissions, export, copies and termination. Match contractual roles to actual processing. Buying software marketed as compliant does not complete the operator’s assessment.",
+            "Compare the access needed by reception, finance and a technical support provider, including after a role change or contract end. Agree who grants and removes permissions, how external parties are reviewed, and which copies and data are covered at termination."
           ]
         },
         {
           "heading": "Exercise case handling",
           "paragraphs": [
-            "Use fictional data for correction or access requests, staff permission changes and suspected-incident reports. Record identification, routing and closure. Establish deadlines and duties in the appropriate legal procedure. Do not indiscriminately erase records without assessing purpose and required retention."
+            "Use fictional data for correction or access requests, staff permission changes and suspected-incident reports. Record identification, routing and closure. Establish deadlines and duties in the appropriate legal procedure. Do not indiscriminately erase records without assessing purpose and required retention.",
+            "Using a fictional case, exercise receipt of a member request, routing to an authorised person and confirmation of the decision. Record missing information and the next step; determine applicable deadlines and response scope for the relevant jurisdiction."
           ]
         }
       ],
@@ -119,6 +135,14 @@
         [
           "Does a compliant-labelled CRM settle the club’s duties?",
           "No. Review the operator’s actual uses, roles, purposes and processes."
+        ],
+        [
+          "Is a membership identifier automatically anonymous?",
+          "No. If someone can be identified directly or indirectly, an identifier may still be personal data."
+        ],
+        [
+          "Does one consent cover every purpose?",
+          "Do not assume it does. Assess purposes, legal bases and information for people separately with an appropriate specialist."
         ]
       ]
     },
@@ -136,25 +160,29 @@
         {
           "heading": "Prozesse über Formulare hinaus verfolgen",
           "paragraphs": [
-            "Erfassen Sie Anfragen, Kauf, Mitgliedschaft, Zutritt, Hilfe und Abrechnung einschließlich Exporten, Nachrichten und Notizen. Ordnen Sie Zweck, Datenumfang, System und Zuständige zu. Eine Mitgliedsnummer macht Daten nicht automatisch anonym."
+            "Erfassen Sie Anfragen, Kauf, Mitgliedschaft, Zutritt, Hilfe und Abrechnung einschließlich Exporten, Nachrichten und Notizen. Ordnen Sie Zweck, Datenumfang, System und Zuständige zu. Eine Mitgliedsnummer macht Daten nicht automatisch anonym.",
+            "Erstellen Sie je Vorgang eine Zeile mit Ereignis, Zweck, Datenkategorien, Quelle, Empfängern, System, Zuständigkeit und bestätigter oder noch zu klärender Speicherdauer. Erfassen Sie Exporte und Kopien; offene Punkte erhalten eine Person und einen Termin."
           ]
         },
         {
           "heading": "Entscheidungen zur Prüfung vorbereiten",
           "paragraphs": [
-            "Lassen Sie Rechtsgrundlagen, Informationen und Aufbewahrung fachlich beurteilen. Eine Einwilligung deckt nicht automatisch alle Zwecke. Gesundheitsdaten, Biometrie und Überwachung vor Erhebung gesondert bewerten lassen. EDSA-Quellen betreffen die DSGVO; Anwendbarkeit hängt von Tätigkeit und Markt ab."
+            "Lassen Sie Rechtsgrundlagen, Informationen und Aufbewahrung fachlich beurteilen. Eine Einwilligung deckt nicht automatisch alle Zwecke. Gesundheitsdaten, Biometrie und Überwachung vor Erhebung gesondert bewerten lassen. EDSA-Quellen betreffen die DSGVO; Anwendbarkeit hängt von Tätigkeit und Markt ab.",
+            "Fiktives Beispiel: Eine Mitgliedschaftsanfrage erreicht Formular, Servicepostfach und CRM. Dokumentieren Sie jede Weitergabe einzeln und prüfen Sie spätere Werbung als eigenen Zweck. Rechtsgrundlage und Information der Person gehören in die örtliche Fachprüfung."
           ]
         },
         {
           "heading": "Zugriff und Dienstleister abbilden",
           "paragraphs": [
-            "Benennen Sie Zugriffsberechtigte, Empfänger, Dienststandorte und Unterauftragnehmer. Fragen Sie nach Rechten, Export, Kopien und Vertragsende. Gleichen Sie Vertragsrollen mit tatsächlicher Verarbeitung ab. Als konform beworbene Software beendet keine Betreiberprüfung."
+            "Benennen Sie Zugriffsberechtigte, Empfänger, Dienststandorte und Unterauftragnehmer. Fragen Sie nach Rechten, Export, Kopien und Vertragsende. Gleichen Sie Vertragsrollen mit tatsächlicher Verarbeitung ab. Als konform beworbene Software beendet keine Betreiberprüfung.",
+            "Vergleichen Sie den benötigten Zugriff von Rezeption, Buchhaltung und technischem Support, auch bei Rollenwechsel oder Vertragsende. Legen Sie Vergabe und Entzug von Rechten, Prüfung externer Parteien sowie den Umgang mit Kopien und Daten bei Dienstende fest."
           ]
         },
         {
           "heading": "Fallbearbeitung üben",
           "paragraphs": [
-            "Testen Sie mit erfundenen Daten Berichtigung, Auskunft, Rechteänderung und Verdachtsmeldung. Dokumentieren Sie Erkennung, Weiterleitung und Abschluss. Fristen und Pflichten gehören in das passende Rechtsverfahren. Löschen Sie nicht pauschal ohne Prüfung von Zweck und Aufbewahrung."
+            "Testen Sie mit erfundenen Daten Berichtigung, Auskunft, Rechteänderung und Verdachtsmeldung. Dokumentieren Sie Erkennung, Weiterleitung und Abschluss. Fristen und Pflichten gehören in das passende Rechtsverfahren. Löschen Sie nicht pauschal ohne Prüfung von Zweck und Aufbewahrung.",
+            "Üben Sie mit einem fiktiven Fall den Eingang einer Mitgliederanfrage, die Weiterleitung an eine berechtigte Person und die Bestätigung der Entscheidung. Halten Sie offene Informationen und den nächsten Schritt fest; Fristen und Antwortumfang sind für den jeweiligen Rechtsraum zu bestimmen."
           ]
         }
       ],
@@ -168,6 +196,14 @@
         [
           "Klärt ein als konform beworbenes CRM alle Pflichten?",
           "Nein. Tatsächliche Nutzung, Rollen, Zwecke und Prozesse des Betreibers sind zu prüfen."
+        ],
+        [
+          "Ist eine Mitgliedsnummer automatisch anonym?",
+          "Nein. Kann eine Person direkt oder indirekt identifiziert werden, kann die Kennung weiterhin ein personenbezogenes Datum sein."
+        ],
+        [
+          "Deckt eine Einwilligung jeden Zweck ab?",
+          "Das darf nicht vorausgesetzt werden. Zwecke, Rechtsgrundlagen und Informationen sollten fachlich getrennt geprüft werden."
         ]
       ]
     },
@@ -185,25 +221,29 @@
         {
           "heading": "Suivre les processus au-delà des formulaires",
           "paragraphs": [
-            "Recensez demandes, achats, adhésion, entrée, assistance et facturation, avec exports, messages et notes. Associez finalité, données, système et responsable. Un numéro d’adhérent ne rend pas automatiquement la fiche anonyme."
+            "Recensez demandes, achats, adhésion, entrée, assistance et facturation, avec exports, messages et notes. Associez finalité, données, système et responsable. Un numéro d’adhérent ne rend pas automatiquement la fiche anonyme.",
+            "Créez une ligne par opération : événement, finalité, catégories d’informations, source, destinataires, système, responsable et durée de conservation confirmée ou à déterminer. Incluez exports et copies ; attribuez les points inconnus avec une échéance."
           ]
         },
         {
           "heading": "Préparer les décisions à examiner",
           "paragraphs": [
-            "Faites évaluer bases juridiques, information et conservation par un spécialiste compétent. Un consentement unique ne couvre pas automatiquement tous les usages. Santé, biométrie et surveillance demandent un examen distinct avant collecte. Les sources CEPD concernent le RGPD ; son application dépend de l’activité et du marché."
+            "Faites évaluer bases juridiques, information et conservation par un spécialiste compétent. Un consentement unique ne couvre pas automatiquement tous les usages. Santé, biométrie et surveillance demandent un examen distinct avant collecte. Les sources CEPD concernent le RGPD ; son application dépend de l’activité et du marché.",
+            "Exemple fictif : une demande d’adhésion arrive dans un formulaire, une boîte d’assistance et un CRM. Notez chaque transmission séparément et examinez une éventuelle communication commerciale ultérieure comme une finalité distincte. Faites évaluer la base juridique et l’information de la personne par un spécialiste local."
           ]
         },
         {
           "heading": "Cartographier accès et prestataires",
           "paragraphs": [
-            "Identifiez personnes habilitées, destinataires, lieux des services et sous-traitants. Demandez droits, export, copies et fin de service. Comparez rôles contractuels et traitement réel. Un logiciel vendu comme conforme ne clôt pas l’évaluation de l’exploitant."
+            "Identifiez personnes habilitées, destinataires, lieux des services et sous-traitants. Demandez droits, export, copies et fin de service. Comparez rôles contractuels et traitement réel. Un logiciel vendu comme conforme ne clôt pas l’évaluation de l’exploitant.",
+            "Comparez les accès nécessaires à l’accueil, à la comptabilité et à l’assistance technique, y compris après un changement de rôle ou la fin du contrat. Définissez qui accorde et retire les droits, comment les intervenants externes sont examinés et quelles copies et données sont concernées à la fin du service."
           ]
         },
         {
           "heading": "Exercer le traitement des demandes",
           "paragraphs": [
-            "Sur données fictives, testez correction, accès, modification des droits et signalement d’incident suspecté. Notez identification, transmission et clôture. Délais et obligations relèvent de la procédure juridique adaptée. Évitez l’effacement indifférencié sans examiner finalité et conservation."
+            "Sur données fictives, testez correction, accès, modification des droits et signalement d’incident suspecté. Notez identification, transmission et clôture. Délais et obligations relèvent de la procédure juridique adaptée. Évitez l’effacement indifférencié sans examiner finalité et conservation.",
+            "Sur un cas fictif, exercez la réception d’une demande d’adhérent, sa transmission à une personne habilitée et la confirmation de la décision. Notez les informations manquantes et l’étape suivante ; les délais et le contenu de la réponse dépendent de la juridiction applicable."
           ]
         }
       ],
@@ -217,6 +257,14 @@
         [
           "Un CRM présenté comme conforme suffit-il ?",
           "Non. Il faut examiner usages, rôles, finalités et processus réels de l’exploitant."
+        ],
+        [
+          "Un numéro d’adhérent est-il automatiquement anonyme ?",
+          "Non. Si une personne peut être identifiée directement ou indirectement, cet identifiant peut rester une donnée personnelle."
+        ],
+        [
+          "Un seul consentement couvre-t-il toutes les finalités ?",
+          "Ne le supposez pas. Faites examiner séparément finalités, bases juridiques et information des personnes par un spécialiste compétent."
         ]
       ]
     },
@@ -234,25 +282,29 @@
         {
           "heading": "Простежте процеси поза формами",
           "paragraphs": [
-            "Перелічіть запити, купівлю, членство, вхід, допомогу й облік, включно з експортами, листами та нотатками. Для операції вкажіть мету, дані, систему й відповідального. Номер учасника не робить запис автоматично анонімним."
+            "Перелічіть запити, купівлю, членство, вхід, допомогу й облік, включно з експортами, листами та нотатками. Для операції вкажіть мету, дані, систему й відповідального. Номер учасника не робить запис автоматично анонімним.",
+            "Для кожної операції створіть рядок: подія, мета, категорії інформації, джерело, отримувачі, система, відповідальний і підтверджений або ще не визначений строк зберігання. Додайте експорти й копії; для невідомих пунктів призначте відповідального та строк."
           ]
         },
         {
           "heading": "Підготуйте рішення до перевірки",
           "paragraphs": [
-            "Залучіть фахівця для оцінки правових підстав, інформування та строків зберігання. Одна згода не покриває автоматично всі цілі. Здоров’я, біометрію та спостереження оцініть окремо до збору. Джерела EDPB стосуються GDPR; застосовність залежить від діяльності й ринку."
+            "Залучіть фахівця для оцінки правових підстав, інформування та строків зберігання. Одна згода не покриває автоматично всі цілі. Здоров’я, біометрію та спостереження оцініть окремо до збору. Джерела EDPB стосуються GDPR; застосовність залежить від діяльності й ринку.",
+            "Умовний приклад: запит щодо членства надходить до форми, скриньки підтримки та CRM. Запишіть кожну передачу окремо, а подальший маркетинговий контакт розгляньте як окрему мету. Правову підставу й інформування людини має оцінити місцевий фахівець."
           ]
         },
         {
           "heading": "Позначте доступ і постачальників",
           "paragraphs": [
-            "Вкажіть користувачів даних, отримувачів, місця послуг і субпідрядників. Попросіть опис прав, експорту, копій і завершення. Зіставте договірні ролі з фактичними процесами. Рекламована відповідність програми не завершує оцінки оператора."
+            "Вкажіть користувачів даних, отримувачів, місця послуг і субпідрядників. Попросіть опис прав, експорту, копій і завершення. Зіставте договірні ролі з фактичними процесами. Рекламована відповідність програми не завершує оцінки оператора.",
+            "Порівняйте доступ, потрібний рецепції, бухгалтерії та технічній підтримці, зокрема після зміни ролі чи завершення договору. Узгодьте, хто надає й скасовує права, як перевіряють зовнішні сторони та які копії й дані охоплює завершення послуги."
           ]
         },
         {
           "heading": "Протестуйте опрацювання справ",
           "paragraphs": [
-            "На вигаданих даних пройдіть виправлення, доступ, зміну прав і повідомлення про підозру інциденту. Запишіть визначення, передачу й завершення. Строки та обов’язки встановлює відповідна правова процедура. Не видаляйте всі записи без оцінки мети й зберігання."
+            "На вигаданих даних пройдіть виправлення, доступ, зміну прав і повідомлення про підозру інциденту. Запишіть визначення, передачу й завершення. Строки та обов’язки встановлює відповідна правова процедура. Не видаляйте всі записи без оцінки мети й зберігання.",
+            "На вигаданому прикладі відпрацюйте отримання запиту учасника, передачу уповноваженій особі та підтвердження рішення. Запишіть відсутні відомості й наступний крок; строки та обсяг відповіді визначаються для відповідної юрисдикції."
           ]
         }
       ],
@@ -266,8 +318,17 @@
         [
           "Чи вирішує відповідна CRM всі обов’язки клубу?",
           "Ні. Потрібно перевірити фактичне використання, ролі, цілі й процеси оператора."
+        ],
+        [
+          "Чи номер учасника автоматично є анонімним?",
+          "Ні. Якщо особу можна визначити прямо або опосередковано, ідентифікатор може залишатися персональними даними."
+        ],
+        [
+          "Чи одна згода охоплює всі цілі?",
+          "Не припускайте цього. Цілі, правові підстави й інформування людей потрібно окремо оцінити з відповідним фахівцем."
         ]
       ]
     }
   }
 }
+
