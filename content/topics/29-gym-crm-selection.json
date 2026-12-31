@@ -38,25 +38,29 @@
         {
           "heading": "Zdefiniuj podstawowe rekordy",
           "paragraphs": [
-            "Rozróżnij zainteresowanego, kupującego i aktywnego członka oraz etapy weryfikowane przez poszczególne systemy. Opisz, kto może zmienić status i jakie zdarzenie go aktualizuje. Osobno przechowuj informację o celu komunikacji. Aktywne członkostwo nie powinno być jednym uniwersalnym znacznikiem dla wszystkich procesów."
+            "Rozróżnij zainteresowanego, kupującego i aktywnego członka oraz etapy weryfikowane przez poszczególne systemy. Opisz, kto może zmienić status i jakie zdarzenie go aktualizuje. Osobno przechowuj informację o celu komunikacji. Aktywne członkostwo nie powinno być jednym uniwersalnym znacznikiem dla wszystkich procesów.",
+            "Dla każdego statusu zapisz źródło, dozwolone przejścia i osobę rozstrzygającą rozbieżności. Przygotuj przykładową kartę ze sztucznymi danymi, bez używania danych rzeczywistych członków."
           ]
         },
         {
           "heading": "Przetestuj pełną sprawę członka",
           "paragraphs": [
-            "Na danych próbnych przejdź zapis, aktywację, zawieszenie, zmianę danych i zakończenie członkostwa. Dodaj duplikat rekordu, opóźnienie integracji oraz niedokończoną płatność. Sprawdź, co widzi obsługa i jak wyjaśnia rozbieżność bez ręcznego nadpisywania historii."
+            "Na danych próbnych przejdź zapis, aktywację, zawieszenie, zmianę danych i zakończenie członkostwa. Dodaj duplikat rekordu, opóźnienie integracji oraz niedokończoną płatność. Sprawdź, co widzi obsługa i jak wyjaśnia rozbieżność bez ręcznego nadpisywania historii.",
+            "Przykład fikcyjny: płatność oczekuje, a aktywacja członkostwa jest opóźniona. Sprawdź, jaki status widzi obsługa, gdzie trafia zgłoszenie oraz co pozostaje do wyjaśnienia przed decyzją."
           ]
         },
         {
           "heading": "Dopasuj role i pracę zespołu",
           "paragraphs": [
-            "Rozpisz, jakie dane i działania są potrzebne obsłudze, księgowości, trenerowi i administratorowi. Poproś o pokazanie nadawania oraz odbierania uprawnień, przekazania sprawy i historii zmian. Cel, zakres i okres przechowywania danych ustal z osobą odpowiedzialną za ochronę danych; sama instalacja CRM tego nie rozstrzyga."
+            "Rozpisz, jakie dane i działania są potrzebne obsłudze, księgowości, trenerowi i administratorowi. Poproś o pokazanie nadawania oraz odbierania uprawnień, przekazania sprawy i historii zmian. Cel, zakres i okres przechowywania danych ustal z osobą odpowiedzialną za ochronę danych; sama instalacja CRM tego nie rozstrzyga.",
+            "Porównuj uprawnienia według zadań, w tym dostęp do eksportu i historii zmian. Zakres dostępu, czas przechowywania i podstawy komunikacji wymagają osobnej oceny właściwej dla rynku."
           ]
         },
         {
           "heading": "Sprawdź migrację i możliwość wyjścia",
           "paragraphs": [
-            "Uzgodnij pola, formaty, identyfikatory i próbny import oraz eksport. Porównaj liczbę rekordów i znaczenie statusów, nie tylko otwarcie pliku. Zapisz odpowiedzialność za czyszczenie duplikatów, błędy i zakończenie starej usługi. Przed zakupem potwierdź ograniczenia oraz koszty eksportu."
+            "Uzgodnij pola, formaty, identyfikatory i próbny import oraz eksport. Porównaj liczbę rekordów i znaczenie statusów, nie tylko otwarcie pliku. Zapisz odpowiedzialność za czyszczenie duplikatów, błędy i zakończenie starej usługi. Przed zakupem potwierdź ograniczenia oraz koszty eksportu.",
+            "Na małej próbce fikcyjnych danych wykonaj import i eksport, porównaj pola oraz znaczenie statusów, a błędy zapisz z właścicielem i terminem. Sam plik eksportu nie dowodzi kompletnego przeniesienia."
           ]
         }
       ],
@@ -70,6 +74,14 @@
         [
           "Czy każdy CRM obejmuje rozliczenia i kontrolę dostępu?",
           "Nie. Trzeba sprawdzić zakres produktu, integracje i odpowiedzialność za każdy proces."
+        ],
+        [
+          "Czy CRM sam zapewnia zgodność ochrony danych?",
+          "Nie. Wymaga to odpowiednich decyzji, ustawień i procesów ocenionych dla danego rynku."
+        ],
+        [
+          "Co sprawdzić przed migracją?",
+          "Mapowanie pól i statusów, uprawnienia, próbny import i eksport, liczbę rekordów oraz sposób obsługi błędów."
         ]
       ]
     },
@@ -87,25 +99,29 @@
         {
           "heading": "Define the core records",
           "paragraphs": [
-            "Distinguish prospects, purchasers and active members, including stages verified by other systems. Define who changes each status and which event updates it. Keep communication purpose separate. One active-member flag should not stand in for every process."
+            "Distinguish prospects, purchasers and active members, including stages verified by other systems. Define who changes each status and which event updates it. Keep communication purpose separate. One active-member flag should not stand in for every process.",
+            "For each status record its source, permitted transitions and owner for discrepancies. Prepare a sample record with fictitious data rather than real member information."
           ]
         },
         {
           "heading": "Test a complete member case",
           "paragraphs": [
-            "Use test data for sign-up, activation, suspension, detail changes and termination. Add duplicates, delayed integration and incomplete payment. Check staff visibility and reconciliation without silently overwriting history."
+            "Use test data for sign-up, activation, suspension, detail changes and termination. Add duplicates, delayed integration and incomplete payment. Check staff visibility and reconciliation without silently overwriting history.",
+            "Fictional example: payment is pending and membership activation is delayed. Check what staff see, where the case goes and what remains unresolved before a decision."
           ]
         },
         {
           "heading": "Match roles to work",
           "paragraphs": [
-            "Map the information and actions needed by support, accounting, trainers and administrators. Demonstrate granting and revoking permissions, case handover and change history. Establish purposes, data scope and retention with the data-protection owner; installing a CRM does not decide them."
+            "Map the information and actions needed by support, accounting, trainers and administrators. Demonstrate granting and revoking permissions, case handover and change history. Establish purposes, data scope and retention with the data-protection owner; installing a CRM does not decide them.",
+            "Compare permissions by task, including export and change-history access. Access scope, retention and communication grounds require separate assessment for the relevant market."
           ]
         },
         {
           "heading": "Verify migration and exit",
           "paragraphs": [
-            "Agree fields, formats, identifiers and trial import/export. Reconcile record counts and status meanings, not merely file readability. Assign duplicate resolution, errors and old-service closure. Confirm export limits and costs before purchase."
+            "Agree fields, formats, identifiers and trial import/export. Reconcile record counts and status meanings, not merely file readability. Assign duplicate resolution, errors and old-service closure. Confirm export limits and costs before purchase.",
+            "Import and export a small fictitious sample, compare fields and status meanings, and record errors with an owner and deadline. An exported file alone does not prove a complete migration."
           ]
         }
       ],
@@ -119,6 +135,14 @@
         [
           "Does every CRM include billing and access control?",
           "No. Check product scope, integrations and ownership of each process."
+        ],
+        [
+          "Does CRM itself ensure data protection compliance?",
+          "No. Appropriate decisions, settings and processes require assessment for the relevant market."
+        ],
+        [
+          "What should be checked before migration?",
+          "Field and status mapping, permissions, a trial import and export, record counts and error handling."
         ]
       ]
     },
@@ -136,25 +160,29 @@
         {
           "heading": "Grundlegende Datensätze definieren",
           "paragraphs": [
-            "Trennen Sie Interessenten, Käufer und aktive Mitglieder sowie Schritte anderer Systeme. Legen Sie Statusänderungen, Befugnisse und auslösende Ereignisse fest. Kommunikationszwecke bleiben getrennt. Ein Aktiv-Kennzeichen ersetzt nicht alle Prozesszustände."
+            "Trennen Sie Interessenten, Käufer und aktive Mitglieder sowie Schritte anderer Systeme. Legen Sie Statusänderungen, Befugnisse und auslösende Ereignisse fest. Kommunikationszwecke bleiben getrennt. Ein Aktiv-Kennzeichen ersetzt nicht alle Prozesszustände.",
+            "Dokumentieren Sie je Status Quelle, erlaubte Übergänge und Zuständigkeit bei Abweichungen. Erstellen Sie einen Musterdatensatz mit fiktiven statt echten Mitgliederdaten."
           ]
         },
         {
           "heading": "Einen vollständigen Fall testen",
           "paragraphs": [
-            "Prüfen Sie Anmeldung, Aktivierung, Pause, Datenänderung und Ende mit Testdaten. Ergänzen Sie Dubletten, verzögerte Schnittstellen und offene Zahlungen. Prüfen Sie Sichtbarkeit und Klärung ohne stilles Überschreiben der Historie."
+            "Prüfen Sie Anmeldung, Aktivierung, Pause, Datenänderung und Ende mit Testdaten. Ergänzen Sie Dubletten, verzögerte Schnittstellen und offene Zahlungen. Prüfen Sie Sichtbarkeit und Klärung ohne stilles Überschreiben der Historie.",
+            "Fiktives Beispiel: Die Zahlung ist offen und die Aktivierung verzögert. Prüfen Sie die Ansicht des Teams, den Weg der Meldung und offene Fragen vor einer Entscheidung."
           ]
         },
         {
           "heading": "Rollen an Aufgaben ausrichten",
           "paragraphs": [
-            "Ordnen Sie Betreuung, Buchhaltung, Training und Administration erforderliche Daten und Aktionen zu. Lassen Sie Rechtevergabe, Entzug, Übergabe und Änderungshistorie zeigen. Zwecke, Datenumfang und Aufbewahrung klären Sie mit Datenschutzverantwortlichen; die Installation entscheidet sie nicht."
+            "Ordnen Sie Betreuung, Buchhaltung, Training und Administration erforderliche Daten und Aktionen zu. Lassen Sie Rechtevergabe, Entzug, Übergabe und Änderungshistorie zeigen. Zwecke, Datenumfang und Aufbewahrung klären Sie mit Datenschutzverantwortlichen; die Installation entscheidet sie nicht.",
+            "Vergleichen Sie Berechtigungen nach Aufgaben einschließlich Export und Änderungshistorie. Zugriffsumfang, Speicherdauer und Kommunikationsgrundlagen sind für den Markt gesondert zu prüfen."
           ]
         },
         {
           "heading": "Migration und Ausstieg prüfen",
           "paragraphs": [
-            "Vereinbaren Sie Felder, Formate, Kennungen und Probeimport samt Export. Vergleichen Sie Datensatzanzahl und Statusbedeutung statt nur Lesbarkeit. Verteilen Sie Dublettenklärung, Fehler und Abschaltung des Altanbieters. Exportgrenzen und Kosten vor Kauf bestätigen lassen."
+            "Vereinbaren Sie Felder, Formate, Kennungen und Probeimport samt Export. Vergleichen Sie Datensatzanzahl und Statusbedeutung statt nur Lesbarkeit. Verteilen Sie Dublettenklärung, Fehler und Abschaltung des Altanbieters. Exportgrenzen und Kosten vor Kauf bestätigen lassen.",
+            "Importieren und exportieren Sie eine kleine fiktive Stichprobe, vergleichen Sie Felder und Statusbedeutungen und erfassen Sie Fehler mit Zuständigkeit und Frist. Eine Exportdatei allein belegt keine vollständige Migration."
           ]
         }
       ],
@@ -168,6 +196,14 @@
         [
           "Enthält jedes CRM Abrechnung und Zutrittskontrolle?",
           "Nein. Leistungsumfang, Schnittstellen und Prozessverantwortung müssen geprüft werden."
+        ],
+        [
+          "Gewährleistet CRM selbst Datenschutzkonformität?",
+          "Nein. Entscheidungen, Einstellungen und Abläufe müssen für den jeweiligen Markt beurteilt werden."
+        ],
+        [
+          "Was ist vor der Migration zu prüfen?",
+          "Feld- und Statuszuordnung, Berechtigungen, Probeimport und -export, Datensatzanzahl und Fehlerbehandlung."
         ]
       ]
     },
@@ -185,25 +221,29 @@
         {
           "heading": "Définir les fiches principales",
           "paragraphs": [
-            "Distinguez prospect, acheteur et adhérent actif ainsi que les étapes vérifiées ailleurs. Définissez qui modifie les statuts et l’événement déclencheur. Séparez la finalité des communications. Un indicateur actif unique ne remplace pas tous les états."
+            "Distinguez prospect, acheteur et adhérent actif ainsi que les étapes vérifiées ailleurs. Définissez qui modifie les statuts et l’événement déclencheur. Séparez la finalité des communications. Un indicateur actif unique ne remplace pas tous les états.",
+            "Pour chaque statut, notez la source, les transitions autorisées et le responsable des écarts. Préparez une fiche fictive sans utiliser les données réelles des membres."
           ]
         },
         {
           "heading": "Tester un dossier complet",
           "paragraphs": [
-            "Sur données fictives, testez inscription, activation, suspension, modification et fin. Ajoutez doublons, retard d’intégration et paiement incomplet. Vérifiez visibilité et résolution sans effacer silencieusement l’historique."
+            "Sur données fictives, testez inscription, activation, suspension, modification et fin. Ajoutez doublons, retard d’intégration et paiement incomplet. Vérifiez visibilité et résolution sans effacer silencieusement l’historique.",
+            "Exemple fictif : le paiement est en attente et l’activation du membre retardée. Vérifiez ce que voit l’équipe, où va la demande et les points à éclaircir avant décision."
           ]
         },
         {
           "heading": "Adapter les droits au travail",
           "paragraphs": [
-            "Associez assistance, comptabilité, entraîneurs et administrateurs aux données et actions nécessaires. Faites montrer attribution, retrait, transmission et historique. Définissez finalités, périmètre et conservation avec le responsable de protection des données ; le CRM ne les décide pas."
+            "Associez assistance, comptabilité, entraîneurs et administrateurs aux données et actions nécessaires. Faites montrer attribution, retrait, transmission et historique. Définissez finalités, périmètre et conservation avec le responsable de protection des données ; le CRM ne les décide pas.",
+            "Comparez les droits par tâche, y compris l’export et l’historique des modifications. L’accès, la conservation et les bases de communication nécessitent une évaluation distincte pour le marché concerné."
           ]
         },
         {
           "heading": "Vérifier migration et sortie",
           "paragraphs": [
-            "Convenez des champs, formats, identifiants et essais d’import/export. Rapprochez effectifs et sens des statuts, pas seulement la lisibilité. Attribuez doublons, erreurs et fermeture de l’ancien service. Confirmez limites et frais d’export avant achat."
+            "Convenez des champs, formats, identifiants et essais d’import/export. Rapprochez effectifs et sens des statuts, pas seulement la lisibilité. Attribuez doublons, erreurs et fermeture de l’ancien service. Confirmez limites et frais d’export avant achat.",
+            "Importez et exportez un petit échantillon fictif, comparez champs et signification des statuts, puis attribuez chaque erreur et son délai. Un fichier exporté ne prouve pas une migration complète."
           ]
         }
       ],
@@ -217,6 +257,14 @@
         [
           "Tout CRM inclut-il facturation et accès ?",
           "Non. Vérifiez périmètre, intégrations et responsabilités de chaque processus."
+        ],
+        [
+          "Le CRM garantit-il à lui seul la conformité des données ?",
+          "Non. Les décisions, réglages et processus doivent être évalués pour le marché concerné."
+        ],
+        [
+          "Que vérifier avant la migration ?",
+          "Correspondance des champs et statuts, droits, import et export d’essai, nombre de fiches et traitement des erreurs."
         ]
       ]
     },
@@ -234,25 +282,29 @@
         {
           "heading": "Визначте головні записи",
           "paragraphs": [
-            "Розрізняйте зацікавленого, покупця й активного учасника та етапи інших систем. Визначте, хто змінює статус і яка подія його оновлює. Мета комунікації має бути окремою. Один прапорець активності не замінює всіх станів."
+            "Розрізняйте зацікавленого, покупця й активного учасника та етапи інших систем. Визначте, хто змінює статус і яка подія його оновлює. Мета комунікації має бути окремою. Один прапорець активності не замінює всіх станів.",
+            "Для кожного статусу запишіть джерело, дозволені переходи та відповідального за розбіжності. Підготуйте приклад із вигаданими, а не справжніми даними членів."
           ]
         },
         {
           "heading": "Протестуйте повну справу",
           "paragraphs": [
-            "На пробних даних пройдіть запис, активацію, паузу, зміну та завершення. Додайте дублікати, затримку інтеграції й незавершений платіж. Перевірте видимість і узгодження без тихого перезапису історії."
+            "На пробних даних пройдіть запис, активацію, паузу, зміну та завершення. Додайте дублікати, затримку інтеграції й незавершений платіж. Перевірте видимість і узгодження без тихого перезапису історії.",
+            "Умовний приклад: платіж очікує, а активація членства затримується. Перевірте, що бачить команда, куди надходить звернення та що потрібно з’ясувати до рішення."
           ]
         },
         {
           "heading": "Узгодьте ролі з роботою",
           "paragraphs": [
-            "Вкажіть дані й дії підтримки, бухгалтерії, тренерів та адміністратора. Покажіть надання, скасування прав, передачу й історію. Мету, обсяг і строки даних визначте з відповідальним за захист; встановлення CRM не вирішує їх."
+            "Вкажіть дані й дії підтримки, бухгалтерії, тренерів та адміністратора. Покажіть надання, скасування прав, передачу й історію. Мету, обсяг і строки даних визначте з відповідальним за захист; встановлення CRM не вирішує їх.",
+            "Порівняйте права за завданнями, зокрема доступ до експорту та історії змін. Обсяг доступу, строки зберігання й підстави комунікації потребують окремої оцінки для відповідного ринку."
           ]
         },
         {
           "heading": "Перевірте міграцію й вихід",
           "paragraphs": [
-            "Погодьте поля, формати, ідентифікатори й пробний імпорт та експорт. Зіставте кількість записів і значення статусів, не лише відкриття файла. Призначте обробку дублікатів, помилок і закриття старої послуги. Підтвердьте обмеження й ціну експорту."
+            "Погодьте поля, формати, ідентифікатори й пробний імпорт та експорт. Зіставте кількість записів і значення статусів, не лише відкриття файла. Призначте обробку дублікатів, помилок і закриття старої послуги. Підтвердьте обмеження й ціну експорту.",
+            "Імпортуйте й експортуйте невелику вигадану вибірку, порівняйте поля та значення статусів, а помилки запишіть із відповідальним і строком. Сам файл експорту не доводить повного перенесення."
           ]
         }
       ],
@@ -266,8 +318,17 @@
         [
           "Чи кожна CRM включає платежі й доступ?",
           "Ні. Перевірте обсяг, інтеграції та відповідальних за кожний процес."
+        ],
+        [
+          "Чи гарантує CRM сама по собі захист даних?",
+          "Ні. Рішення, налаштування й процеси потрібно оцінити для відповідного ринку."
+        ],
+        [
+          "Що перевірити до міграції?",
+          "Відповідність полів і статусів, права, пробний імпорт та експорт, кількість записів і обробку помилок."
         ]
       ]
     }
   }
 }
+

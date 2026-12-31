@@ -9,7 +9,16 @@
     "gym-crm-selection",
     "gym-contract-review"
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "UK NCSC: assessing supply chain security — UK guidance",
+      "url": "https://www.ncsc.gov.uk/collection/supply-chain-security/assessing-supply-chain-management-practice"
+    },
+    {
+      "name": "EDPB: data controller or processor — EU GDPR context",
+      "url": "https://www.edpb.europa.eu/sme/learn-the-basics/data-controller-or-data-processor_en"
+    }
+  ],
   "locales": {
     "pl": {
       "slug": "checklista-dostawcy-automatyzacji-silowni",
@@ -25,25 +34,29 @@
         {
           "heading": "Przygotuj wspólną kartę wymagań",
           "paragraphs": [
-            "Zapisz proces, oczekiwany efekt, użytkownika i priorytet. Oddziel wymaganie konieczne od preferencji i pomysłu na później. Dla każdej odpowiedzi poproś o oznaczenie: standard, płatny dodatek, integracja zewnętrzna albo plan rozwoju. Funkcja na mapie rozwoju nie powinna bezwarunkowo spełniać wymagania otwarcia."
+            "Zapisz proces, oczekiwany efekt, użytkownika i priorytet. Oddziel wymaganie konieczne od preferencji i pomysłu na później. Dla każdej odpowiedzi poproś o oznaczenie: standard, płatny dodatek, integracja zewnętrzna albo plan rozwoju. Funkcja na mapie rozwoju nie powinna bezwarunkowo spełniać wymagania otwarcia.",
+            "Dla każdego wymagania zapisz dowód, właściciela decyzji i termin odpowiedzi. Porównuj te same scenariusze i wersje ofert; „planowane” nie oznacza dostępne przed otwarciem."
           ]
         },
         {
           "heading": "Sprawdź granice integracji",
           "paragraphs": [
-            "Poproś o pokazanie aktywacji członkostwa, zmiany statusu, płatności i cofnięcia dostępu na danych testowych. Zapisz, który system jest źródłem prawdy oraz kto obsługuje błędy synchronizacji. Ustal odpowiedzialność między dostawcami; sformułowanie „mamy API” nie określa zakresu gotowego połączenia ani kosztu jego utrzymania."
+            "Poproś o pokazanie aktywacji członkostwa, zmiany statusu, płatności i cofnięcia dostępu na danych testowych. Zapisz, który system jest źródłem prawdy oraz kto obsługuje błędy synchronizacji. Ustal odpowiedzialność między dostawcami; sformułowanie „mamy API” nie określa zakresu gotowego połączenia ani kosztu jego utrzymania.",
+            "Na fikcyjnym koncie sprawdź, co dzieje się po nieudanej synchronizacji i kto otrzymuje zgłoszenie. Dokumentuj wynik bez kopiowania danych członków ani ujawniania kodów dostępu."
           ]
         },
         {
           "heading": "Porównaj wsparcie i pełny koszt",
           "paragraphs": [
-            "Zestaw wdrożenie, sprzęt, licencje, limity, integracje, szkolenie, wsparcie i eksport. Potwierdź godziny oraz rozróżnienie między przyjęciem zgłoszenia a rozwiązaniem. Poproś o procedurę zmian i zgłaszania przerw. Uwzględnij koszty pracy operatora, który będzie wyjaśniał wyjątki."
+            "Zestaw wdrożenie, sprzęt, licencje, limity, integracje, szkolenie, wsparcie i eksport. Potwierdź godziny oraz rozróżnienie między przyjęciem zgłoszenia a rozwiązaniem. Poproś o procedurę zmian i zgłaszania przerw. Uwzględnij koszty pracy operatora, który będzie wyjaśniał wyjątki.",
+            "Wspólny arkusz powinien rozróżniać opłaty jednorazowe i cykliczne, limity, koszty zmian oraz założenia dotyczące skali. Brak wyceny oznacz jako nieznany, nie jako zero."
           ]
         },
         {
           "heading": "Uzgodnij odbiór i zakończenie",
           "paragraphs": [
-            "Przed decyzją określ scenariusze odbioru, dowody, usterki blokujące i osobę akceptującą. Poproś o przykładowy eksport oraz plan przekazania danych i konfiguracji po zakończeniu współpracy. Wynik porównania przenieś do przeglądu umowy. Karta wymagań nie zastępuje potwierdzonych zobowiązań dostawcy."
+            "Przed decyzją określ scenariusze odbioru, dowody, usterki blokujące i osobę akceptującą. Poproś o przykładowy eksport oraz plan przekazania danych i konfiguracji po zakończeniu współpracy. Wynik porównania przenieś do przeglądu umowy. Karta wymagań nie zastępuje potwierdzonych zobowiązań dostawcy.",
+            "Przed podpisaniem uzgodnij kryteria odbioru, format próbnego eksportu i odpowiedzialność za przekazanie. Pytania o przetwarzanie danych oraz warunki umowy omów z właściwym doradcą dla danego rynku."
           ]
         }
       ],
@@ -57,6 +70,14 @@
         [
           "Czy prezentacja dowodzi gotowości integracji?",
           "Nie. Potrzebne są uzgodniony zakres, testy, odpowiedzialność i warunki utrzymania."
+        ],
+        [
+          "Czy prezentacja wystarcza do wyboru?",
+          "Nie. Porównaj pisemny zakres, dowody testów, koszty oraz warunki wsparcia i wyjścia."
+        ],
+        [
+          "Jak sprawdzić nieudaną integrację?",
+          "Na fikcyjnych danych uzgodnij scenariusz, sprawdź zgłoszenie i przypisz osobę odpowiedzialną za jego rozwiązanie."
         ]
       ]
     },
@@ -74,25 +95,29 @@
         {
           "heading": "Use a shared requirements card",
           "paragraphs": [
-            "Record process, expected outcome, user and priority. Separate essentials, preferences and later ideas. Ask whether each response is standard functionality, a paid add-on, external integration or roadmap item. Future functionality should not unconditionally satisfy an opening requirement."
+            "Record process, expected outcome, user and priority. Separate essentials, preferences and later ideas. Ask whether each response is standard functionality, a paid add-on, external integration or roadmap item. Future functionality should not unconditionally satisfy an opening requirement.",
+            "Record the evidence, decision owner and response date for each requirement. Compare equivalent scenarios and proposal versions; a planned feature is not necessarily available before opening."
           ]
         },
         {
           "heading": "Examine integration boundaries",
           "paragraphs": [
-            "Demonstrate activation, status changes, payment and access revocation using test data. Identify the authoritative system and owner of synchronisation errors. Allocate responsibility between suppliers. Having an API does not define a finished integration or its maintenance cost."
+            "Demonstrate activation, status changes, payment and access revocation using test data. Identify the authoritative system and owner of synchronisation errors. Allocate responsibility between suppliers. Having an API does not define a finished integration or its maintenance cost.",
+            "Using a fictitious account, check what happens after a failed synchronisation and who receives the case. Document the result without copying member data or exposing access codes."
           ]
         },
         {
           "heading": "Compare support and total costs",
           "paragraphs": [
-            "Include deployment, hardware, licences, limits, integrations, training, support and export. Confirm coverage and the difference between acknowledging and resolving a case. Request change and outage notification arrangements. Budget operator effort spent resolving exceptions."
+            "Include deployment, hardware, licences, limits, integrations, training, support and export. Confirm coverage and the difference between acknowledging and resolving a case. Request change and outage notification arrangements. Budget operator effort spent resolving exceptions.",
+            "Separate one-off and recurring charges, limits, change costs and scale assumptions in a common worksheet. Mark an absent quote as unknown, not zero."
           ]
         },
         {
           "heading": "Agree acceptance and exit",
           "paragraphs": [
-            "Define test scenarios, evidence, blocking defects and acceptance ownership. Request a sample export and handover plan for data and configuration at termination. Transfer comparison results into contract review. A requirements card alone creates no confirmed supplier commitment."
+            "Define test scenarios, evidence, blocking defects and acceptance ownership. Request a sample export and handover plan for data and configuration at termination. Transfer comparison results into contract review. A requirements card alone creates no confirmed supplier commitment.",
+            "Before signing, agree acceptance criteria, a sample export format and handover responsibilities. Discuss data processing and contractual terms with appropriate advisers for the relevant market."
           ]
         }
       ],
@@ -106,6 +131,14 @@
         [
           "Does a demo prove an integration is ready?",
           "No. Agree scope, tests, ownership and maintenance terms."
+        ],
+        [
+          "Is a demonstration enough to choose?",
+          "No. Compare the written scope, test evidence, costs, support and exit terms."
+        ],
+        [
+          "How can a failed integration be checked?",
+          "Agree a scenario using fictitious data, check the resulting case and assign an owner for resolution."
         ]
       ]
     },
@@ -123,25 +156,29 @@
         {
           "heading": "Gemeinsame Anforderungskarte nutzen",
           "paragraphs": [
-            "Notieren Sie Prozess, Ergebnis, Nutzer und Priorität. Trennen Sie Muss, Wunsch und spätere Idee. Antworten unterscheiden Standard, Zusatzmodul, Fremdintegration und Entwicklungsplan. Geplante Funktionen erfüllen eine Eröffnungsanforderung nicht vorbehaltlos."
+            "Notieren Sie Prozess, Ergebnis, Nutzer und Priorität. Trennen Sie Muss, Wunsch und spätere Idee. Antworten unterscheiden Standard, Zusatzmodul, Fremdintegration und Entwicklungsplan. Geplante Funktionen erfüllen eine Eröffnungsanforderung nicht vorbehaltlos.",
+            "Halten Sie Nachweis, Entscheidungsverantwortung und Antworttermin je Anforderung fest. Vergleichen Sie gleiche Szenarien und Angebotsstände; geplant bedeutet nicht vor der Eröffnung verfügbar."
           ]
         },
         {
           "heading": "Schnittstellengrenzen prüfen",
           "paragraphs": [
-            "Lassen Sie Aktivierung, Statuswechsel, Zahlung und Zutrittsentzug mit Testdaten zeigen. Bestimmen Sie führendes System und Zuständige für Synchronisationsfehler. Regeln Sie Verantwortung zwischen Anbietern. Eine API beschreibt weder fertige Verbindung noch Wartungskosten."
+            "Lassen Sie Aktivierung, Statuswechsel, Zahlung und Zutrittsentzug mit Testdaten zeigen. Bestimmen Sie führendes System und Zuständige für Synchronisationsfehler. Regeln Sie Verantwortung zwischen Anbietern. Eine API beschreibt weder fertige Verbindung noch Wartungskosten.",
+            "Prüfen Sie mit einem fiktiven Konto eine fehlgeschlagene Synchronisation und die Zuständigkeit für die Meldung. Dokumentieren Sie Ergebnisse ohne Mitgliederdaten oder Zugangscodes."
           ]
         },
         {
           "heading": "Betreuung und Gesamtkosten vergleichen",
           "paragraphs": [
-            "Erfassen Sie Einführung, Geräte, Lizenzen, Grenzen, Schnittstellen, Schulung, Hilfe und Export. Bestätigen Sie Zeiten und Unterschied zwischen Annahme und Lösung. Fragen Sie nach Änderungs- und Ausfallmeldungen. Planen Sie Betreiberaufwand für Ausnahmen ein."
+            "Erfassen Sie Einführung, Geräte, Lizenzen, Grenzen, Schnittstellen, Schulung, Hilfe und Export. Bestätigen Sie Zeiten und Unterschied zwischen Annahme und Lösung. Fragen Sie nach Änderungs- und Ausfallmeldungen. Planen Sie Betreiberaufwand für Ausnahmen ein.",
+            "Trennen Sie einmalige und laufende Gebühren, Grenzen, Änderungskosten und Mengenannahmen in einer gemeinsamen Tabelle. Eine fehlende Preisauskunft ist unbekannt, nicht null."
           ]
         },
         {
           "heading": "Abnahme und Wechsel vereinbaren",
           "paragraphs": [
-            "Definieren Sie Szenarien, Nachweise, blockierende Mängel und Abnahmezuständigkeit. Fordern Sie Beispiel-Export und Übergabe von Daten und Konfiguration bei Vertragsende. Übertragen Sie Ergebnisse in die Vertragsprüfung. Anforderungen allein sind keine bestätigte Zusage."
+            "Definieren Sie Szenarien, Nachweise, blockierende Mängel und Abnahmezuständigkeit. Fordern Sie Beispiel-Export und Übergabe von Daten und Konfiguration bei Vertragsende. Übertragen Sie Ergebnisse in die Vertragsprüfung. Anforderungen allein sind keine bestätigte Zusage.",
+            "Vereinbaren Sie vor Vertragsabschluss Abnahmekriterien, ein Exportmuster und Übergabeverantwortung. Klären Sie Datenverarbeitung und Vertragsbedingungen mit geeigneter Beratung im jeweiligen Markt."
           ]
         }
       ],
@@ -155,6 +192,14 @@
         [
           "Beweist die Vorführung eine fertige Integration?",
           "Nein. Umfang, Tests, Verantwortung und Wartung sind zu vereinbaren."
+        ],
+        [
+          "Reicht eine Demonstration für die Auswahl?",
+          "Nein. Vergleichen Sie schriftlichen Umfang, Testnachweise, Kosten, Support und Ausstiegsbedingungen."
+        ],
+        [
+          "Wie prüft man eine fehlgeschlagene Integration?",
+          "Vereinbaren Sie ein Szenario mit fiktiven Daten, prüfen Sie die Meldung und bestimmen Sie eine zuständige Person."
         ]
       ]
     },
@@ -172,25 +217,29 @@
         {
           "heading": "Utiliser une fiche commune",
           "paragraphs": [
-            "Notez processus, résultat, utilisateur et priorité. Séparez indispensable, préférence et idée future. Faites distinguer standard, option payante, intégration externe et feuille de route. Une fonction future ne satisfait pas sans réserve un besoin d’ouverture."
+            "Notez processus, résultat, utilisateur et priorité. Séparez indispensable, préférence et idée future. Faites distinguer standard, option payante, intégration externe et feuille de route. Une fonction future ne satisfait pas sans réserve un besoin d’ouverture.",
+            "Notez pour chaque exigence la preuve, le décideur et la date de réponse. Comparez les mêmes scénarios et versions d’offres ; une fonction prévue n’est pas nécessairement disponible avant l’ouverture."
           ]
         },
         {
           "heading": "Examiner les limites d’intégration",
           "paragraphs": [
-            "Faites démontrer activation, changement de statut, paiement et retrait d’accès avec des données d’essai. Identifiez système de référence et responsable des erreurs. Répartissez les rôles entre fournisseurs. Une API ne définit ni connexion prête ni maintenance."
+            "Faites démontrer activation, changement de statut, paiement et retrait d’accès avec des données d’essai. Identifiez système de référence et responsable des erreurs. Répartissez les rôles entre fournisseurs. Une API ne définit ni connexion prête ni maintenance.",
+            "Avec un compte fictif, vérifiez une synchronisation échouée et la personne qui reçoit le signalement. Documentez le résultat sans copier de données de membres ni exposer de codes d’accès."
           ]
         },
         {
           "heading": "Comparer assistance et coût complet",
           "paragraphs": [
-            "Incluez déploiement, matériel, licences, limites, intégrations, formation, assistance et export. Confirmez horaires et distinction entre prise en compte et résolution. Demandez information des changements et pannes. Budgétez l’effort d’exploitation consacré aux exceptions."
+            "Incluez déploiement, matériel, licences, limites, intégrations, formation, assistance et export. Confirmez horaires et distinction entre prise en compte et résolution. Demandez information des changements et pannes. Budgétez l’effort d’exploitation consacré aux exceptions.",
+            "Distinguez frais uniques et récurrents, limites, coûts de modification et hypothèses de volume dans un tableau commun. Un prix manquant reste inconnu, pas égal à zéro."
           ]
         },
         {
           "heading": "Convenir de réception et sortie",
           "paragraphs": [
-            "Fixez scénarios, preuves, anomalies bloquantes et responsable de réception. Demandez exemple d’export et transmission des données et réglages en fin de contrat. Reportez les résultats dans l’examen contractuel. La fiche seule ne vaut pas engagement confirmé."
+            "Fixez scénarios, preuves, anomalies bloquantes et responsable de réception. Demandez exemple d’export et transmission des données et réglages en fin de contrat. Reportez les résultats dans l’examen contractuel. La fiche seule ne vaut pas engagement confirmé.",
+            "Avant signature, convenez des critères de réception, d’un export d’essai et des responsabilités de transfert. Examinez traitement des données et contrat avec les conseillers compétents du marché concerné."
           ]
         }
       ],
@@ -204,6 +253,14 @@
         [
           "Une démonstration prouve-t-elle l’intégration ?",
           "Non. Il faut convenir du périmètre, des tests, des responsabilités et de la maintenance."
+        ],
+        [
+          "Une démonstration suffit-elle pour choisir ?",
+          "Non. Comparez périmètre écrit, preuves de test, coûts, assistance et conditions de sortie."
+        ],
+        [
+          "Comment vérifier une intégration défaillante ?",
+          "Convenez d’un scénario avec des données fictives, vérifiez le signalement et désignez un responsable de sa résolution."
         ]
       ]
     },
@@ -221,25 +278,29 @@
         {
           "heading": "Підготуйте спільну картку вимог",
           "paragraphs": [
-            "Запишіть процес, результат, користувача й пріоритет. Розділіть необхідне, бажане та майбутні ідеї. Нехай відповідь позначає стандарт, платний модуль, зовнішню інтеграцію чи план. Майбутня функція не задовольняє безумовно вимогу відкриття."
+            "Запишіть процес, результат, користувача й пріоритет. Розділіть необхідне, бажане та майбутні ідеї. Нехай відповідь позначає стандарт, платний модуль, зовнішню інтеграцію чи план. Майбутня функція не задовольняє безумовно вимогу відкриття.",
+            "Для кожної вимоги запишіть доказ, відповідального за рішення та дату відповіді. Порівнюйте однакові сценарії й версії пропозицій; запланована функція не обов’язково доступна до відкриття."
           ]
         },
         {
           "heading": "Перевірте межі інтеграцій",
           "paragraphs": [
-            "Покажіть активацію, статуси, платіж і скасування доступу на тестових даних. Визначте головну систему й відповідального за помилки синхронізації. Розділіть обов’язки постачальників. Наявність API не визначає готового зв’язку чи його підтримки."
+            "Покажіть активацію, статуси, платіж і скасування доступу на тестових даних. Визначте головну систему й відповідального за помилки синхронізації. Розділіть обов’язки постачальників. Наявність API не визначає готового зв’язку чи його підтримки.",
+            "На вигаданому обліковому записі перевірте невдалу синхронізацію та отримувача звернення. Зафіксуйте результат без копіювання даних членів або розкриття кодів доступу."
           ]
         },
         {
           "heading": "Порівняйте підтримку й повну ціну",
           "paragraphs": [
-            "Врахуйте впровадження, обладнання, ліцензії, ліміти, інтеграції, навчання, підтримку й експорт. Розрізняйте прийняття та розв’язання заявки. Попросіть порядок змін і повідомлень про збої. Врахуйте працю оператора з винятками."
+            "Врахуйте впровадження, обладнання, ліцензії, ліміти, інтеграції, навчання, підтримку й експорт. Розрізняйте прийняття та розв’язання заявки. Попросіть порядок змін і повідомлень про збої. Врахуйте працю оператора з винятками.",
+            "У спільній таблиці розділіть разові й регулярні платежі, ліміти, витрати на зміни та припущення про масштаб. Відсутня ціна залишається невідомою, а не нульовою."
           ]
         },
         {
           "heading": "Погодьте приймання й завершення",
           "paragraphs": [
-            "Визначте сценарії, докази, блокувальні дефекти й відповідального. Попросіть приклад експорту та передачу даних і налаштувань після завершення. Перенесіть висновки до перевірки договору. Картка вимог сама не є підтвердженим зобов’язанням."
+            "Визначте сценарії, докази, блокувальні дефекти й відповідального. Попросіть приклад експорту та передачу даних і налаштувань після завершення. Перенесіть висновки до перевірки договору. Картка вимог сама не є підтвердженим зобов’язанням.",
+            "До підписання узгодьте критерії приймання, зразок експорту й відповідальність за передачу. Питання обробки даних і договору обговоріть із належними радниками відповідного ринку."
           ]
         }
       ],
@@ -253,8 +314,17 @@
         [
           "Чи доводить демонстрація готовність інтеграції?",
           "Ні. Потрібні погоджені обсяг, тести, відповідальність і підтримка."
+        ],
+        [
+          "Чи достатньо демонстрації для вибору?",
+          "Ні. Порівняйте письмовий обсяг, докази тестування, витрати, підтримку й умови виходу."
+        ],
+        [
+          "Як перевірити збій інтеграції?",
+          "Узгодьте сценарій із вигаданими даними, перевірте звернення та призначте відповідального за вирішення."
         ]
       ]
     }
   }
 }
+
