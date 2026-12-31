@@ -1,0 +1,290 @@
+{
+  "id": "franchise-territory-evaluation",
+  "publication_date": "2027-05-21",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-franchise-agreement-questions",
+    "location-selection",
+    "multi-unit-gym-expansion"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "terytorium-franczyzowe-definicje-wylaczenia",
+      "title": "Terytorium franczyzowe: definicje i wyłączenia",
+      "meta": "Sprawdź opis obszaru, kanały, wyjątki i zasady zmian przed porównaniem terytoriów.",
+      "dek": "Mapa obszaru i określenie „wyłączność” mogą opisywać różne zobowiązania. Najpierw ustal, jakie działanie, podmiot i kanał obejmuje konkretny dokument.",
+      "intro": "Mapa obszaru i określenie „wyłączność” mogą opisywać różne zobowiązania. Najpierw ustal, jakie działanie, podmiot i kanał obejmuje konkretny dokument.",
+      "category": "Analiza franczyzy",
+      "excerpt": "Sprawdź opis obszaru, kanały, wyjątki i zasady zmian przed porównaniem terytoriów.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Sprawdź granice i wersję",
+          "paragraphs": [
+            "Poproś o jednoznaczny opis obszaru wraz z mapą lub innym wskazanym sposobem identyfikacji. Zapisz datę, wersję i pierwszeństwo dokumentów w razie rozbieżności jako pytanie do doradcy. Osobno zaznacz potencjalną lokalizację i obszar rzeczywistego dojazdu klientów; to różne informacje."
+          ]
+        },
+        {
+          "heading": "Rozdziel podmioty i kanały",
+          "paragraphs": [
+            "Przygotuj pytania o placówki marki, innych operatorów, usługi cyfrowe, sprzedaż firmową i inne formaty. Nie zakładaj, że jedno słowo obejmuje wszystkie kanały lub każdą przyszłą usługę. Odpowiedź powinna prowadzić do zakresu i wyłączeń w aktualnej dokumentacji."
+          ]
+        },
+        {
+          "heading": "Zbadaj zmianę i warunki",
+          "paragraphs": [
+            "Zapisz, czy i jak opisano relokację, nową lokalizację, granice czasowe, warunki utrzymania lub zmianę zakresu. Nie przedstawiaj tych mechanizmów jako ustalonych bez dokumentu. Pytania o skutki i zgodność ograniczeń wymagają właściwej analizy prawnej dla kraju oraz transakcji."
+          ]
+        },
+        {
+          "heading": "Połącz obszar z wykonalnością",
+          "paragraphs": [
+            "Oceń dojazd, konkurencję, potrzeby i warunki lokalu niezależnie od opisu terytorium. Sam obszar nie dowodzi lokalnego popytu, akceptacji lokalu ani możliwości otwarcia. Wnioski oraz brakujące dane przenieś do oceny wykonalności i decyzji o ewentualnej kolejnej placówce."
+          ]
+        },
+        {
+          "heading": "Przykład pytania",
+          "paragraphs": [
+            "Gdy mapa pokazuje granicę, zapytaj, jak dokument traktuje klienta mieszkającego po drugiej stronie i korzystającego z oferty cyfrowej. To pytanie do wyjaśnienia zakresu, nie propozycja ograniczenia obsługi. Nie potwierdza dostępnego terytorium Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Obszar i wersja są identyfikowalne.",
+        "Kanały i podmioty są rozdzielone.",
+        "Zmiany i ograniczenia kieruje się do analizy prawnej."
+      ],
+      "faq": [
+        [
+          "Czy wyłączność na mapie oznacza brak konkurencji?",
+          "Nie należy tego zakładać. Trzeba sprawdzić zakres, wyłączenia i faktyczne warunki rynku."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "franchise-territory-definitions-exclusions",
+      "title": "Franchise territories: definitions and exclusions",
+      "meta": "Review boundaries, channels, exceptions and changes before comparing territories.",
+      "dek": "A map and the word “exclusive” may describe different commitments. Identify the action, party and channel addressed by the actual documents.",
+      "intro": "A map and the word “exclusive” may describe different commitments. Identify the action, party and channel addressed by the actual documents.",
+      "category": "Franchise review",
+      "excerpt": "Review boundaries, channels, exceptions and changes before comparing territories.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Identify boundaries and versions",
+          "paragraphs": [
+            "Request a clear area description and referenced map or identifiers. Record dates and document precedence as a review question. Separate the proposed site from customers’ practical travel area; these are different facts."
+          ]
+        },
+        {
+          "heading": "Separate parties and channels",
+          "paragraphs": [
+            "Ask about brand outlets, other operators, digital services, corporate sales and formats. One word does not automatically cover all channels or future services. Locate scope and exclusions in current documents."
+          ]
+        },
+        {
+          "heading": "Examine change conditions",
+          "paragraphs": [
+            "Check how relocation, additional sites, time limits and continuing conditions are described. Do not treat mechanisms as agreed without documentation. Country- and transaction-specific counsel should assess effects and legality of restrictions."
+          ]
+        },
+        {
+          "heading": "Connect territory to feasibility",
+          "paragraphs": [
+            "Assess travel, competition, needs and premises independently. Territory does not establish demand, site approval or opening feasibility. Transfer evidence and gaps into site and expansion reviews."
+          ]
+        },
+        {
+          "heading": "A scope question",
+          "paragraphs": [
+            "If a map shows a boundary, ask how documents address a member across it using digital services. This clarifies scope rather than proposing a service restriction. It confirms no available Oaklane Gym territory."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Boundaries and versions are identifiable.",
+        "Parties and channels are distinct.",
+        "Restrictions receive appropriate legal review."
+      ],
+      "faq": [
+        [
+          "Does a mapped exclusive area mean no competition?",
+          "Do not assume so. Review scope, exclusions and actual market conditions."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "franchisegebiet-definitionen-ausnahmen",
+      "title": "Franchisegebiet: Definitionen und Ausnahmen",
+      "meta": "Grenzen, Kanäle, Ausnahmen und Änderungen vergleichen.",
+      "dek": "Karte und „Exklusivität“ können unterschiedliche Zusagen beschreiben. Entscheidend sind Handlung, Beteiligte und Kanal im Dokument.",
+      "intro": "Karte und „Exklusivität“ können unterschiedliche Zusagen beschreiben. Entscheidend sind Handlung, Beteiligte und Kanal im Dokument.",
+      "category": "Franchiseprüfung",
+      "excerpt": "Grenzen, Kanäle, Ausnahmen und Änderungen vergleichen.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Grenzen identifizieren",
+          "paragraphs": [
+            "Fordern Sie Beschreibung und referenzierte Karte an. Notieren Sie Version und Vorrangfragen. Trennen Sie Standort und tatsächliches Einzugsgebiet der Kunden."
+          ]
+        },
+        {
+          "heading": "Kanäle und Beteiligte trennen",
+          "paragraphs": [
+            "Fragen Sie nach Markenstandorten, anderen Betreibern, Digitalangeboten, Firmenkunden und Formaten. Ein Begriff umfasst nicht automatisch alles. Verorten Sie Umfang und Ausnahmen in aktuellen Unterlagen."
+          ]
+        },
+        {
+          "heading": "Änderungen prüfen",
+          "paragraphs": [
+            "Erfassen Sie Umzug, weitere Standorte, Laufzeit und Bedingungen. Ohne Unterlagen gilt nichts als vereinbart. Wirkungen und Zulässigkeit von Beschränkungen beurteilt passende Rechtsberatung für Land und Geschäft."
+          ]
+        },
+        {
+          "heading": "Mit Machbarkeit verbinden",
+          "paragraphs": [
+            "Prüfen Sie Anreise, Wettbewerb, Bedarf und Räume unabhängig. Gebiet belegt keine Nachfrage, Standortzusage oder Öffnungsmöglichkeit. Übernehmen Sie Nachweise und Lücken in die Standortprüfung."
+          ]
+        },
+        {
+          "heading": "Beispielfrage",
+          "paragraphs": [
+            "Wie behandeln Unterlagen Mitglieder jenseits der Grenze bei digitalen Leistungen? Das klärt Umfang, schlägt keine Beschränkung vor und bestätigt kein verfügbares Oaklane-Gym-Gebiet."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Grenzen und Version sind klar.",
+        "Kanäle sind getrennt.",
+        "Beschränkungen werden rechtlich geprüft."
+      ],
+      "faq": [
+        [
+          "Bedeutet Exklusivität keine Konkurrenz?",
+          "Nicht voraussetzen. Umfang, Ausnahmen und Markt prüfen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "territoire-franchise-definitions-exclusions",
+      "title": "Territoire de franchise : définitions et exclusions",
+      "meta": "Comparer limites, canaux, exceptions et changements.",
+      "dek": "Carte et « exclusivité » peuvent décrire des engagements différents. Identifiez action, partie et canal concernés.",
+      "intro": "Carte et « exclusivité » peuvent décrire des engagements différents. Identifiez action, partie et canal concernés.",
+      "category": "Analyse de franchise",
+      "excerpt": "Comparer limites, canaux, exceptions et changements.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Identifier les limites",
+          "paragraphs": [
+            "Demandez description et carte référencée. Notez version et questions de priorité documentaire. Séparez implantation et zone réelle de déplacement des clients."
+          ]
+        },
+        {
+          "heading": "Séparer les canaux",
+          "paragraphs": [
+            "Interrogez sites de marque, autres opérateurs, numérique, entreprises et formats. Un mot ne couvre pas automatiquement tout. Retrouvez périmètre et exclusions dans les documents actuels."
+          ]
+        },
+        {
+          "heading": "Examiner les changements",
+          "paragraphs": [
+            "Relevez déplacement, sites supplémentaires, durée et conditions. Sans document, ne présentez rien comme convenu. Faites examiner effets et légalité des restrictions pour le pays et l’opération."
+          ]
+        },
+        {
+          "heading": "Relier à la faisabilité",
+          "paragraphs": [
+            "Évaluez trajet, concurrence, besoins et local indépendamment. Le territoire ne prouve ni demande ni acceptation du site. Reportez preuves et lacunes dans l’analyse."
+          ]
+        },
+        {
+          "heading": "Une question de périmètre",
+          "paragraphs": [
+            "Comment les documents traitent-ils un client au-delà de la frontière utilisant le numérique ? La question ne propose pas de restriction et ne confirme aucun territoire Oaklane Gym disponible."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Limites et versions sont identifiables.",
+        "Les canaux sont distincts.",
+        "Les restrictions sont examinées juridiquement."
+      ],
+      "faq": [
+        [
+          "Exclusivité signifie-t-elle absence de concurrence ?",
+          "Ne le supposez pas. Vérifiez périmètre, exclusions et marché."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "terytoriia-franshyzy-vyznachennia",
+      "title": "Територія франшизи: визначення й винятки",
+      "meta": "Перевірте межі, канали, винятки й зміни.",
+      "dek": "Карта й «ексклюзивність» можуть описувати різні зобов’язання. Визначте дію, сторону й канал документа.",
+      "intro": "Карта й «ексклюзивність» можуть описувати різні зобов’язання. Визначте дію, сторону й канал документа.",
+      "category": "Аналіз франшизи",
+      "excerpt": "Перевірте межі, канали, винятки й зміни.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Визначте межі",
+          "paragraphs": [
+            "Попросіть опис і зазначену карту. Запишіть версію та питання першості документів. Розділіть локацію й фактичну зону доїзду клієнтів."
+          ]
+        },
+        {
+          "heading": "Розділіть канали",
+          "paragraphs": [
+            "Запитайте про клуби бренду, інших операторів, цифрові послуги, компанії й формати. Одне слово не охоплює все автоматично. Знайдіть обсяг і винятки в документах."
+          ]
+        },
+        {
+          "heading": "Перевірте зміни",
+          "paragraphs": [
+            "Зафіксуйте переїзд, додаткові місця, строк і умови. Без документа не вважайте погодженим. Наслідки та законність обмежень оцінює належний радник країни й угоди."
+          ]
+        },
+        {
+          "heading": "Поєднайте зі здійсненністю",
+          "paragraphs": [
+            "Оцініть доїзд, конкуренцію, потреби й приміщення окремо. Територія не доводить попиту чи прийняття місця. Перенесіть докази й прогалини до аналізу."
+          ]
+        },
+        {
+          "heading": "Питання обсягу",
+          "paragraphs": [
+            "Як документи трактують клієнта за межею, який користується цифровими послугами? Це уточнення, не пропозиція обмеження й не підтвердження території Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Межі й версія зрозумілі.",
+        "Канали розділені.",
+        "Обмеження оцінюють юридично."
+      ],
+      "faq": [
+        [
+          "Чи ексклюзивність означає відсутність конкуренції?",
+          "Не припускайте цього. Перевірте обсяг, винятки й ринок."
+        ]
+      ]
+    }
+  }
+}

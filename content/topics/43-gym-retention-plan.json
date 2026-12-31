@@ -1,0 +1,290 @@
+{
+  "id": "gym-retention-plan",
+  "publication_date": "2027-05-07",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-membership-churn",
+    "gym-customer-service-automation",
+    "gym-member-onboarding"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "plan-retencji-klub-fitness",
+      "title": "Plan retencji klubu fitness: hipotezy i testy",
+      "meta": "Połącz rozpoznany problem członka, działanie obsługi i sposób oceny efektu bez obietnic wyniku.",
+      "dek": "Plan retencji zaczyna się od pytania, co utrudnia korzystanie z usługi. Samo zwiększenie liczby wiadomości nie pokazuje, czy problem został rozwiązany.",
+      "intro": "Plan retencji zaczyna się od pytania, co utrudnia korzystanie z usługi. Samo zwiększenie liczby wiadomości nie pokazuje, czy problem został rozwiązany.",
+      "category": "Członkostwo i obsługa",
+      "excerpt": "Połącz rozpoznany problem członka, działanie obsługi i sposób oceny efektu bez obietnic wyniku.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Wybierz konkretny problem",
+          "paragraphs": [
+            "Zbierz powtarzalne pytania i dobrowolne informacje zwrotne. Oddziel brak zrozumienia zasad od problemu technicznego lub zmiany potrzeb członka. Dla hipotezy zapisz obserwację, ograniczenia danych i osobę, która ją sprawdzi. Brak wejść nie jest automatycznie zgodą na ocenianie sytuacji osobistej."
+          ]
+        },
+        {
+          "heading": "Zaprojektuj pomoc",
+          "paragraphs": [
+            "Przypisz działanie odpowiadające problemowi: prostszą instrukcję, wyjaśnienie rozliczenia lub kontakt z obsługą. Ustal godziny i właściciela odpowiedzi. Nie utrudniaj rezygnacji ani nie przedstawiaj niepotwierdzonych korzyści. Działania i kanały komunikacji wymagają zgodnych z celem zasad kontaktu."
+          ]
+        },
+        {
+          "heading": "Ustal pomiar przed startem",
+          "paragraphs": [
+            "Zapisz grupę, okres, definicję ukończenia działania i wynik do obserwacji. Rozróżnij dostarczenie wiadomości, rozwiązanie sprawy i kontynuację członkostwa. Porównuj podobne grupy, a ograniczenia małej próby ujawnij w notatce. Nie przypisuj całej zmiany jednemu działaniu bez podstaw."
+          ]
+        },
+        {
+          "heading": "Zamknij test decyzją",
+          "paragraphs": [
+            "Określ kryteria kontynuacji, zmiany lub przerwania działania, uwzględniając skargi i obciążenie obsługi. Przejrzyj koszt pracy oraz niepożądane skutki. Wynik może wskazać potrzebę poprawy procesu zamiast kolejnej kampanii. Zachowuj możliwość rozmowy z człowiekiem przy sprawach wymagających oceny."
+          ]
+        },
+        {
+          "heading": "Przykład hipotezy",
+          "paragraphs": [
+            "Jeśli nowi członkowie pytają o wejście, przetestuj czytelniejszą instrukcję i sprawdź liczbę podobnych zgłoszeń. Spadek zgłoszeń nie dowodzi sam wzrostu retencji: członkowie mogli nadal potrzebować pomocy lub korzystać z innego kanału. Zapisz te alternatywne wyjaśnienia."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Hipoteza wynika z konkretnej obserwacji.",
+        "Pomiar rozdziela kontakt, rozwiązanie i członkostwo.",
+        "Test ma warunki zmiany lub zakończenia."
+      ],
+      "faq": [
+        [
+          "Czy mniej rezygnacji dowodzi skuteczności kampanii?",
+          "Nie samo w sobie. Potrzebne są porównywalne definicje, grupy i analiza innych zmian."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-retention-plan-hypotheses-tests",
+      "title": "A gym retention plan: hypotheses and tests",
+      "meta": "Connect a member problem, a service action and evidence of its effect.",
+      "dek": "Retention planning starts with what makes the service difficult to use. Sending more messages does not show that the underlying problem was resolved.",
+      "intro": "Retention planning starts with what makes the service difficult to use. Sending more messages does not show that the underlying problem was resolved.",
+      "category": "Membership and service",
+      "excerpt": "Connect a member problem, a service action and evidence of its effect.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Choose a specific problem",
+          "paragraphs": [
+            "Use repeated questions and voluntary feedback. Separate unclear instructions, technical faults and changed member needs. Record evidence, limitations and a reviewer for each hypothesis. Missing visits do not justify assumptions about someone’s personal circumstances."
+          ]
+        },
+        {
+          "heading": "Design relevant help",
+          "paragraphs": [
+            "Match the action to the issue: clearer guidance, a billing explanation or human support. Assign ownership and coverage. Do not obstruct cancellation or promise unverified benefits. Establish appropriate purpose and contact rules for each channel."
+          ]
+        },
+        {
+          "heading": "Define measurement first",
+          "paragraphs": [
+            "Specify group, period, completed action and outcome. Separate message delivery, case resolution and continued membership. Compare similar groups and disclose small-sample limits. Do not attribute every change to one intervention without evidence."
+          ]
+        },
+        {
+          "heading": "End with a decision",
+          "paragraphs": [
+            "Set conditions for continuing, changing or stopping, including complaints and staff workload. Review effort and unintended effects. Findings may call for process repair rather than another campaign. Keep human review available for cases needing judgment."
+          ]
+        },
+        {
+          "heading": "A practical hypothesis",
+          "paragraphs": [
+            "If new members ask about entry, test clearer guidance and track similar cases. Fewer tickets alone do not prove improved retention: people may use another channel or still need help. Record alternative explanations."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "The hypothesis follows an observation.",
+        "Contact, resolution and membership are distinct.",
+        "The test has review and stop conditions."
+      ],
+      "faq": [
+        [
+          "Do fewer cancellations prove campaign success?",
+          "Not alone. Compare definitions, groups and other changes."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "mitgliederbindung-fitnessstudio-testplan",
+      "title": "Mitgliederbindung: Hypothesen und Tests",
+      "meta": "Mitgliederproblem, Hilfsmaßnahme und Wirkung nachvollziehbar verbinden.",
+      "dek": "Bindung beginnt bei Nutzungshindernissen. Mehr Nachrichten belegen keine Problemlösung.",
+      "intro": "Bindung beginnt bei Nutzungshindernissen. Mehr Nachrichten belegen keine Problemlösung.",
+      "category": "Mitgliedschaft und Betreuung",
+      "excerpt": "Mitgliederproblem, Hilfsmaßnahme und Wirkung nachvollziehbar verbinden.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Problem auswählen",
+          "paragraphs": [
+            "Nutzen Sie Fragen und freiwillige Rückmeldungen. Trennen Sie unklare Hinweise, Störungen und veränderte Bedürfnisse. Dokumentieren Sie Belege, Grenzen und Prüfer. Fehlende Besuche erklären keine persönliche Situation."
+          ]
+        },
+        {
+          "heading": "Passende Hilfe planen",
+          "paragraphs": [
+            "Ordnen Sie Anleitung, Abrechnungserklärung oder Betreuung zu. Benennen Sie Zuständige und Zeiten. Erschweren Sie keine Kündigung und versprechen Sie nichts Unbelegtes. Kontaktzweck und Kanalregeln werden vorab geklärt."
+          ]
+        },
+        {
+          "heading": "Messung vorher definieren",
+          "paragraphs": [
+            "Legen Sie Gruppe, Zeitraum, Handlung und Ergebnis fest. Trennen Sie Zustellung, Lösung und Vertragsfortsetzung. Vergleichen Sie ähnliche Gruppen und benennen Sie kleine Stichproben. Änderungen sind nicht automatisch einer Maßnahme zuzuschreiben."
+          ]
+        },
+        {
+          "heading": "Test entscheiden",
+          "paragraphs": [
+            "Definieren Sie Fortführung, Änderung und Ende samt Beschwerden und Arbeitslast. Prüfen Sie Aufwand und Nebenwirkungen. Vielleicht braucht der Prozess eine Reparatur statt einer Kampagne. Halten Sie menschliche Prüfung verfügbar."
+          ]
+        },
+        {
+          "heading": "Eine Hypothese",
+          "paragraphs": [
+            "Testen Sie verständlichere Zutrittshinweise bei wiederkehrenden Fragen. Weniger Tickets beweisen keine höhere Bindung; andere Kanäle oder ungelöster Bedarf sind möglich. Dokumentieren Sie Alternativerklärungen."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Hypothese folgt Beobachtung.",
+        "Kontakt und Wirkung sind getrennt.",
+        "Test hat Entscheidungsbedingungen."
+      ],
+      "faq": [
+        [
+          "Beweisen weniger Kündigungen Kampagnenerfolg?",
+          "Nicht allein. Definitionen, Gruppen und andere Änderungen vergleichen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "plan-fidelisation-club-fitness-tests",
+      "title": "Fidélisation du club : hypothèses et tests",
+      "meta": "Relier problème d’usage, aide et observation de l’effet.",
+      "dek": "La fidélisation commence par les difficultés d’utilisation. Davantage de messages ne prouve pas leur résolution.",
+      "intro": "La fidélisation commence par les difficultés d’utilisation. Davantage de messages ne prouve pas leur résolution.",
+      "category": "Adhésion et service",
+      "excerpt": "Relier problème d’usage, aide et observation de l’effet.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Choisir un problème",
+          "paragraphs": [
+            "Utilisez questions récurrentes et retours volontaires. Séparez consignes floues, panne et nouveaux besoins. Notez preuves, limites et évaluateur. L’absence de visites n’explique pas la vie personnelle."
+          ]
+        },
+        {
+          "heading": "Concevoir l’aide",
+          "paragraphs": [
+            "Associez guide, explication de facture ou assistance. Attribuez responsable et horaires. Ne compliquez pas la résiliation et ne promettez rien de non vérifié. Définissez finalité et règles du canal."
+          ]
+        },
+        {
+          "heading": "Définir la mesure",
+          "paragraphs": [
+            "Fixez groupe, période, action et résultat. Distinguez livraison, résolution et poursuite d’adhésion. Comparez des groupes proches et signalez les petites séries. Toute variation n’est pas automatiquement l’effet de l’intervention."
+          ]
+        },
+        {
+          "heading": "Décider après le test",
+          "paragraphs": [
+            "Prévoyez poursuite, modification et arrêt, en intégrant plaintes et charge. Examinez effort et effets indésirables. Il faut parfois réparer un processus plutôt que lancer une campagne. Gardez un examen humain."
+          ]
+        },
+        {
+          "heading": "Une hypothèse pratique",
+          "paragraphs": [
+            "Testez des consignes d’entrée plus claires après des questions répétées. Moins de tickets ne prouve pas une meilleure fidélisation : autre canal ou besoin persistant restent possibles. Documentez ces explications."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "L’hypothèse suit une observation.",
+        "Contact et effet sont distingués.",
+        "Le test a des critères de décision."
+      ],
+      "faq": [
+        [
+          "Moins de résiliations prouve-t-il le succès ?",
+          "Pas seul. Comparez définitions, groupes et autres changements."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "plan-utrymannia-uchasnykiv-fitnes",
+      "title": "План утримання учасників: гіпотези й тести",
+      "meta": "Поєднайте проблему користування, допомогу й перевірку результату.",
+      "dek": "Утримання починається з перешкод користування. Більше повідомлень не доводить розв’язання проблеми.",
+      "intro": "Утримання починається з перешкод користування. Більше повідомлень не доводить розв’язання проблеми.",
+      "category": "Членство й підтримка",
+      "excerpt": "Поєднайте проблему користування, допомогу й перевірку результату.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Оберіть проблему",
+          "paragraphs": [
+            "Використайте повторні питання й добровільні відгуки. Розділіть незрозумілі інструкції, збій та зміну потреб. Запишіть докази, межі й оцінювача. Відсутність візитів не пояснює особистої ситуації."
+          ]
+        },
+        {
+          "heading": "Сплануйте допомогу",
+          "paragraphs": [
+            "Призначте інструкцію, пояснення оплати чи підтримку з власником і годинами. Не ускладнюйте припинення й не обіцяйте неперевіреного. Визначте мету та правила контакту."
+          ]
+        },
+        {
+          "heading": "Визначте вимір",
+          "paragraphs": [
+            "Запишіть групу, період, дію й результат. Розрізняйте доставку, розв’язання й продовження членства. Порівнюйте подібні групи, позначайте малі вибірки. Не приписуйте всі зміни одному заходу."
+          ]
+        },
+        {
+          "heading": "Завершіть рішенням",
+          "paragraphs": [
+            "Визначте продовження, зміну чи припинення з урахуванням скарг і навантаження. Оцініть витрати праці та побічні наслідки. Може бути потрібен ремонт процесу, а не кампанія. Збережіть людський розгляд."
+          ]
+        },
+        {
+          "heading": "Практична гіпотеза",
+          "paragraphs": [
+            "При питаннях про вхід перевірте зрозумілішу інструкцію. Менше заявок не доводить утримання: можливий інший канал чи невирішена потреба. Запишіть альтернативні пояснення."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Гіпотеза має спостереження.",
+        "Контакт і результат розділені.",
+        "Тест має критерії рішення."
+      ],
+      "faq": [
+        [
+          "Чи менше завершень доводить успіх?",
+          "Не саме по собі. Порівняйте правила, групи та інші зміни."
+        ]
+      ]
+    }
+  }
+}

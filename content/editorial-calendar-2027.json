@@ -420,7 +420,8 @@
       "cluster": "Acquisition and conversion",
       "working_title_pl": "Jak rozumieć rezygnacje z członkostwa bez pochopnych wniosków",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/42-gym-membership-churn.json"
     },
     {
       "sequence": 42,
@@ -429,7 +430,8 @@
       "cluster": "Acquisition and conversion",
       "working_title_pl": "Plan retencji dla klubu fitness: hipotezy, sygnały i testy",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/43-gym-retention-plan.json"
     },
     {
       "sequence": 43,
@@ -438,7 +440,8 @@
       "cluster": "Technology and automation",
       "working_title_pl": "Automatyzacja obsługi klienta w klubie fitness: granice i eskalacje",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/44-gym-customer-service-automation.json"
     },
     {
       "sequence": 44,
@@ -447,7 +450,8 @@
       "cluster": "24/7 operations",
       "working_title_pl": "Reakcja na incydent w klubie 24/7: odpowiedzialności i komunikacja",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/45-gym-incident-response.json"
     },
     {
       "sequence": 45,
@@ -456,7 +460,8 @@
       "cluster": "Franchise or own brand",
       "working_title_pl": "Pytania do umowy franczyzowej w fitness przed podpisaniem",
       "intent": "commercial-investigative",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/46-gym-franchise-agreement-questions.json"
     },
     {
       "sequence": 46,
@@ -465,7 +470,8 @@
       "cluster": "Franchise or own brand",
       "working_title_pl": "Terytorium franczyzowe: jak ocenić definicje i wyłączenia",
       "intent": "commercial-investigative",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/47-franchise-territory-evaluation.json"
     },
     {
       "sequence": 47,
@@ -474,7 +480,8 @@
       "cluster": "Franchise or own brand",
       "working_title_pl": "Standardy marki w klubie fitness: co warto ustalić przed wdrożeniem",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/48-gym-brand-standards.json"
     },
     {
       "sequence": 48,
@@ -483,7 +490,8 @@
       "cluster": "Location and expansion",
       "working_title_pl": "Ekspansja do kolejnej lokalizacji: kryteria gotowości zamiast założeń",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/49-multi-unit-gym-expansion.json"
     },
     {
       "sequence": 49,

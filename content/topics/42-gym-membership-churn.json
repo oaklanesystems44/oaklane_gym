@@ -1,0 +1,290 @@
+{
+  "id": "gym-membership-churn",
+  "publication_date": "2027-05-04",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-retention-plan",
+    "gym-crm-selection",
+    "gym-member-pricing-model"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "rezygnacje-czlonkostwo-klub-fitness",
+      "title": "Jak rozumieć rezygnacje z członkostwa w klubie fitness",
+      "meta": "Zdefiniuj rezygnację, okres i grupę członków, zanim porównasz wskaźniki odpływu.",
+      "dek": "Raport rezygnacji pomaga stawiać pytania o usługę i dane. Sama liczba zakończonych umów nie wyjaśnia przyczyny ani nie pokazuje skuteczności działań retencyjnych.",
+      "intro": "Raport rezygnacji pomaga stawiać pytania o usługę i dane. Sama liczba zakończonych umów nie wyjaśnia przyczyny ani nie pokazuje skuteczności działań retencyjnych.",
+      "category": "Członkostwo i obsługa",
+      "excerpt": "Zdefiniuj rezygnację, okres i grupę członków, zanim porównasz wskaźniki odpływu.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Ustal, jakie zdarzenie liczysz",
+          "paragraphs": [
+            "Oddziel zgłoszenie zamiaru rezygnacji, skuteczne zakończenie, koniec umowy terminowej, zawieszenie i problem z płatnością. Wskaż datę oraz system źródłowy. Jeden status CRM nie powinien łączyć wszystkich tych sytuacji, jeśli wymagają innej obsługi i innego wyjaśnienia."
+          ]
+        },
+        {
+          "heading": "Nazwij mianownik i okres",
+          "paragraphs": [
+            "Wybierz definicję raportu i stosuj ją konsekwentnie. Możesz osobno analizować zakończenia wśród członkostw aktywnych na początku miesiąca. Nie mieszaj ich bez wyjaśnienia z nowymi zapisami w trakcie okresu. Przy porównaniu klubów lub miesięcy sprawdź identyczność reguł."
+          ]
+        },
+        {
+          "heading": "Sprawdź dane przed interpretacją",
+          "paragraphs": [
+            "Uzgodnij członkostwa z datami obowiązywania i rozliczeniami. Usuń błędy zduplikowanych rekordów według udokumentowanej reguły. Odróżnij korektę danych od rzeczywistej zmiany usługi. Niska liczba wizyt może wskazywać pytanie do sprawdzenia, lecz sama nie dowodzi zamiaru odejścia."
+          ]
+        },
+        {
+          "heading": "Zbieraj przyczyny ostrożnie",
+          "paragraphs": [
+            "Daj możliwość dobrowolnego wyjaśnienia i zachowaj kategorię „nie podano”. Nie zastępuj jej zgadywaną przyczyną. Porównuj grupy o podobnej długości członkostwa i warunkach oferty. Zbieżność rezygnacji z nową ceną nie dowodzi jeszcze, że cena była jedyną przyczyną."
+          ]
+        },
+        {
+          "heading": "Przykład definicji raportu",
+          "paragraphs": [
+            "Przykład edukacyjny: z 200 członkostw aktywnych na początku okresu 10 zakończyło się w tym okresie. Dla tej zdefiniowanej grupy to 5%. Nowe zapisy i zawieszenia raportuj oddzielnie. Ten wynik nie jest benchmarkiem, prognozą ani danymi Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Zdarzenia i daty są rozróżnione.",
+        "Mianownik ma stałą definicję.",
+        "Nieznane przyczyny pozostają oznaczone."
+      ],
+      "faq": [
+        [
+          "Czy wzrost rezygnacji dowodzi złej obsługi?",
+          "Nie. Najpierw sprawdź definicję, dane, grupę i kontekst, a następnie zbadaj możliwe przyczyny."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "understanding-gym-membership-churn",
+      "title": "Understanding gym membership churn",
+      "meta": "Define the event, period and member group before comparing churn figures.",
+      "dek": "Cancellation reporting raises questions about service and data. A count of ended memberships does not establish causes or demonstrate retention effectiveness.",
+      "intro": "Cancellation reporting raises questions about service and data. A count of ended memberships does not establish causes or demonstrate retention effectiveness.",
+      "category": "Membership and service",
+      "excerpt": "Define the event, period and member group before comparing churn figures.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Define the event",
+          "paragraphs": [
+            "Separate cancellation requests, effective endings, fixed-term expiry, freezes and payment problems. Name the date and source system. A single CRM state should not merge events needing different handling."
+          ]
+        },
+        {
+          "heading": "Name the denominator",
+          "paragraphs": [
+            "Choose a report definition and apply it consistently. One option is endings among memberships active at the start of the month. Keep new joins during that period distinct. Check identical rules before comparing months or clubs."
+          ]
+        },
+        {
+          "heading": "Validate before interpreting",
+          "paragraphs": [
+            "Reconcile membership records, effective dates and billing. Correct duplicates using a documented rule. Separate data corrections from real service changes. Low attendance can prompt a question but does not itself establish an intention to leave."
+          ]
+        },
+        {
+          "heading": "Collect reasons cautiously",
+          "paragraphs": [
+            "Allow voluntary feedback and retain “not provided” rather than guessing. Compare groups with similar tenure and offer terms. Cancellations occurring after a price change do not establish price as the only cause."
+          ]
+        },
+        {
+          "heading": "A defined example",
+          "paragraphs": [
+            "Illustration: 10 of 200 memberships active at the start end during the period. For that group the rate is 5%. Report new joins and freezes separately. This is not a benchmark, forecast or Oaklane Gym result."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Events and dates are distinct.",
+        "The denominator has a consistent definition.",
+        "Unknown reasons remain labelled."
+      ],
+      "faq": [
+        [
+          "Does higher churn prove poor support?",
+          "No. Check definitions, records, groups and context before investigating causes."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "kuendigungen-fitnessstudio-verstehen",
+      "title": "Kündigungen im Fitnessstudio richtig einordnen",
+      "meta": "Ereignis, Zeitraum und Mitgliedergruppe vor Kennzahlenvergleichen definieren.",
+      "dek": "Beendete Mitgliedschaften werfen Fragen auf. Ihre Anzahl erklärt weder Ursachen noch den Erfolg von Bindungsmaßnahmen.",
+      "intro": "Beendete Mitgliedschaften werfen Fragen auf. Ihre Anzahl erklärt weder Ursachen noch den Erfolg von Bindungsmaßnahmen.",
+      "category": "Mitgliedschaft und Betreuung",
+      "excerpt": "Ereignis, Zeitraum und Mitgliedergruppe vor Kennzahlenvergleichen definieren.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Ereignisse unterscheiden",
+          "paragraphs": [
+            "Trennen Sie Kündigungswunsch, wirksames Ende, Befristungsende, Pause und Zahlungsproblem. Benennen Sie Datum und Quellsystem. Ein CRM-Status darf unterschiedliche Bearbeitung nicht verdecken."
+          ]
+        },
+        {
+          "heading": "Bezugsgruppe festlegen",
+          "paragraphs": [
+            "Definieren Sie den Bericht einheitlich, etwa Enden unter den zu Monatsbeginn aktiven Mitgliedschaften. Neue Verträge bleiben getrennt. Prüfen Sie gleiche Regeln vor Monats- oder Standortvergleichen."
+          ]
+        },
+        {
+          "heading": "Daten zuerst prüfen",
+          "paragraphs": [
+            "Gleichen Sie Laufzeiten und Abrechnung ab. Korrigieren Sie Dubletten nach dokumentierter Regel. Trennen Sie Datenkorrektur und tatsächliche Veränderung. Wenige Besuche beweisen keinen Kündigungswillen."
+          ]
+        },
+        {
+          "heading": "Gründe vorsichtig erheben",
+          "paragraphs": [
+            "Erlauben Sie freiwillige Erklärung und „nicht angegeben“. Raten Sie keine Ursache. Vergleichen Sie ähnliche Vertragsdauer und Bedingungen. Zeitlicher Zusammenhang mit einer Preisänderung beweist keine alleinige Ursache."
+          ]
+        },
+        {
+          "heading": "Ein Rechenbeispiel",
+          "paragraphs": [
+            "Von 200 anfangs aktiven Verträgen enden 10 im Zeitraum: 5% für diese definierte Gruppe. Neuzugänge und Pausen getrennt ausweisen. Kein Benchmark, keine Prognose und kein Oaklane-Gym-Ergebnis."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Ereignisse und Daten sind getrennt.",
+        "Die Bezugsgruppe ist definiert.",
+        "Unbekannte Gründe bleiben erkennbar."
+      ],
+      "faq": [
+        [
+          "Beweist höhere Kündigung schlechte Betreuung?",
+          "Nein. Definitionen, Daten, Gruppen und Kontext zuerst prüfen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "comprendre-resiliations-club-fitness",
+      "title": "Comprendre les résiliations d’un club fitness",
+      "meta": "Définir événement, période et groupe avant de comparer les départs.",
+      "dek": "Le nombre de contrats terminés pose des questions sans établir les causes ni l’efficacité de la fidélisation.",
+      "intro": "Le nombre de contrats terminés pose des questions sans établir les causes ni l’efficacité de la fidélisation.",
+      "category": "Adhésion et service",
+      "excerpt": "Définir événement, période et groupe avant de comparer les départs.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Distinguer les événements",
+          "paragraphs": [
+            "Séparez demande, fin effective, échéance, suspension et problème de paiement. Identifiez date et système source. Un statut unique ne doit pas masquer des traitements différents."
+          ]
+        },
+        {
+          "heading": "Définir le dénominateur",
+          "paragraphs": [
+            "Fixez une règle constante, par exemple les fins parmi les adhésions actives au début du mois. Distinguez les nouveaux inscrits. Vérifiez les mêmes règles entre périodes et sites."
+          ]
+        },
+        {
+          "heading": "Vérifier les données",
+          "paragraphs": [
+            "Rapprochez adhésions, dates et facturation. Corrigez les doublons selon une règle documentée. Séparez correction et changement réel. Une faible fréquentation n’établit pas l’intention de partir."
+          ]
+        },
+        {
+          "heading": "Recueillir les raisons prudemment",
+          "paragraphs": [
+            "Laissez l’explication volontaire et la catégorie « non renseigné ». Ne devinez pas. Comparez anciennetés et conditions proches. Une hausse après changement de prix ne prouve pas une cause unique."
+          ]
+        },
+        {
+          "heading": "Un exemple défini",
+          "paragraphs": [
+            "Sur 200 adhésions initialement actives, 10 se terminent dans la période : 5% pour ce groupe. Séparez inscriptions et suspensions. Ce n’est ni référence, ni prévision, ni résultat Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Événements et dates sont distincts.",
+        "Le groupe est défini.",
+        "Les raisons inconnues restent visibles."
+      ],
+      "faq": [
+        [
+          "Plus de départs prouve-t-il une mauvaise assistance ?",
+          "Non. Vérifiez définitions, données, groupes et contexte avant les causes."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "yak-rozumity-prypynennia-chlenstva",
+      "title": "Як розуміти припинення членства в клубі",
+      "meta": "Визначте подію, період і групу до порівняння показників відтоку.",
+      "dek": "Кількість завершених договорів ставить питання, але не доводить причин або ефективності утримання.",
+      "intro": "Кількість завершених договорів ставить питання, але не доводить причин або ефективності утримання.",
+      "category": "Членство й підтримка",
+      "excerpt": "Визначте подію, період і групу до порівняння показників відтоку.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Розділіть події",
+          "paragraphs": [
+            "Відокремте намір, фактичне завершення, кінець строку, паузу й платіжну проблему. Вкажіть дату та систему. Один статус не повинен приховувати різну обробку."
+          ]
+        },
+        {
+          "heading": "Визначте знаменник",
+          "paragraphs": [
+            "Дотримуйтеся одного правила, наприклад завершення серед активних на початок місяця. Нові записи рахуйте окремо. Перевірте однаковість правил між періодами й клубами."
+          ]
+        },
+        {
+          "heading": "Спочатку перевірте дані",
+          "paragraphs": [
+            "Зіставте членство, строки й облік. Виправте дублікати за документованим правилом. Відокремте корекцію від реальної зміни. Мало відвідувань не доводить наміру піти."
+          ]
+        },
+        {
+          "heading": "Обережно збирайте причини",
+          "paragraphs": [
+            "Дозвольте добровільне пояснення й «не вказано». Не вгадуйте. Порівнюйте подібні строки та умови. Зростання після зміни ціни не доводить єдиної причини."
+          ]
+        },
+        {
+          "heading": "Приклад визначення",
+          "paragraphs": [
+            "Із 200 активних на початок членств 10 завершилися: 5% для цієї групи. Нові записи й паузи окремо. Це не орієнтир, прогноз або результат Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Події й дати розділені.",
+        "Група має визначення.",
+        "Невідомі причини позначені."
+      ],
+      "faq": [
+        [
+          "Чи зростання відтоку доводить погану підтримку?",
+          "Ні. Спочатку перевірте правила, дані, групи й контекст."
+        ]
+      ]
+    }
+  }
+}

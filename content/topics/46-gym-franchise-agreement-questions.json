@@ -1,0 +1,295 @@
+{
+  "id": "gym-franchise-agreement-questions",
+  "publication_date": "2027-05-18",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "franchise-offer",
+    "franchise-territory-evaluation",
+    "gym-brand-standards"
+  ],
+  "sources": [
+    {
+      "name": "FTC: A Consumer’s Guide to Buying a Franchise — US context, not local legal advice",
+      "url": "https://www.ftc.gov/business-guidance/resources/consumers-guide-buying-franchise"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "pytania-do-umowy-franczyzowej-fitness",
+      "title": "Pytania do umowy franczyzowej w fitness przed podpisaniem",
+      "meta": "Przygotuj kompletny pakiet dokumentów i pytania o zakres, opłaty, zmiany i zakończenie współpracy.",
+      "dek": "Rozmowa o modelu nie zastępuje analizy konkretnej umowy. Dobre pytanie powinno prowadzić do aktualnego zapisu, załącznika albo wyraźnego oznaczenia, że kwestia nie została jeszcze uzgodniona.",
+      "intro": "Rozmowa o modelu nie zastępuje analizy konkretnej umowy. Dobre pytanie powinno prowadzić do aktualnego zapisu, załącznika albo wyraźnego oznaczenia, że kwestia nie została jeszcze uzgodniona.",
+      "category": "Analiza franczyzy",
+      "excerpt": "Przygotuj kompletny pakiet dokumentów i pytania o zakres, opłaty, zmiany i zakończenie współpracy.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Sprawdź komplet i wersję",
+          "paragraphs": [
+            "Zbierz projekt, załączniki, cenniki, standardy i dokumenty przywołane w treści. Zapisz datę oraz strony. Dla każdej obietnicy z prezentacji znajdź odpowiadający zapis lub poproś o wyjaśnienie. Nie zakładaj, że niezałączony podręcznik nie może wpływać na zakres obowiązków."
+          ]
+        },
+        {
+          "heading": "Rozpisz świadczenia i koszty",
+          "paragraphs": [
+            "Poproś o wskazanie, co otrzymuje operator, kiedy i przy jakich warunkach. Osobno zaznacz opłatę, zakupy obowiązkowe, szkolenie, wsparcie i koszty lokalne. Powiąż kwotę z podstawą naliczenia, terminem i wyłączeniami. Dane z innej lokalizacji nie są automatycznie wynikiem przyszłego klubu."
+          ]
+        },
+        {
+          "heading": "Przejdź przez zmianę i zakończenie",
+          "paragraphs": [
+            "Przygotuj pytania o aktualizacje standardów, terytorium, zmianę dostawcy, przeniesienie praw, odnowienie i zakończenie. Dla każdego tematu wskaż decyzję, procedurę, koszt i konsekwencję operacyjną do sprawdzenia. Oceny znaczenia prawnego dokonuje właściwy niezależny doradca."
+          ]
+        },
+        {
+          "heading": "Zamknij pytania przed decyzją",
+          "paragraphs": [
+            "Prowadź rejestr: punkt, odpowiedź, dokument, osoba potwierdzająca i kwestia otwarta. Przekaż komplet prawnikowi i doradcy finansowemu dla konkretnego kraju oraz transakcji. Źródło FTC dotyczy USA. Ten poradnik nie interpretuje umowy Oaklane Gym ani nie potwierdza dostępności franczyzy."
+          ]
+        },
+        {
+          "heading": "Przykład pytania",
+          "paragraphs": [
+            "Zamiast „czy wsparcie jest całodobowe?” poproś o zakres, kanał, godziny, termin przyjęcia oraz sposób eskalacji. Sprawdź, który element jest zobowiązaniem, a który planem. Odpowiedź zapisz wraz z właściwą wersją dokumentu."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Pakiet zawiera przywołane załączniki.",
+        "Koszty i świadczenia mają warunki.",
+        "Otwarte punkty są przekazane doradcom."
+      ],
+      "faq": [
+        [
+          "Czy obietnica z prezentacji wystarcza do oceny umowy?",
+          "Nie. Trzeba zestawić ją z dokumentami i wyjaśnić znaczenie z właściwym doradcą."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "fitness-franchise-agreement-questions",
+      "title": "Fitness franchise agreements: questions before signing",
+      "meta": "Prepare documents and questions about scope, fees, changes and exit.",
+      "dek": "A model discussion cannot replace review of a specific agreement. Questions should lead to current wording, a schedule or an explicit unresolved point.",
+      "intro": "A model discussion cannot replace review of a specific agreement. Questions should lead to current wording, a schedule or an explicit unresolved point.",
+      "category": "Franchise review",
+      "excerpt": "Prepare documents and questions about scope, fees, changes and exit.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Check completeness and versions",
+          "paragraphs": [
+            "Collect draft, schedules, prices, standards and incorporated documents. Identify dates and parties. Match presentation promises to wording or request clarification. An unprovided manual may still need examination for its effect on obligations."
+          ]
+        },
+        {
+          "heading": "Map services and costs",
+          "paragraphs": [
+            "Ask what the operator receives, when and under which conditions. Separate fees, required purchases, training, support and local costs. Link amounts to calculation basis, due dates and exclusions. Another site’s figures do not establish this club’s outcome."
+          ]
+        },
+        {
+          "heading": "Review change and exit scenarios",
+          "paragraphs": [
+            "List standards updates, territory, supplier changes, transfer, renewal and termination. For each, identify decisions, procedure, cost and operational effects for review. Appropriate independent counsel assesses legal meaning."
+          ]
+        },
+        {
+          "heading": "Close questions before deciding",
+          "paragraphs": [
+            "Log question, answer, document, confirmer and open issues. Give the complete pack to legal and financial advisers for the country and transaction. The FTC reference concerns the US. This is not interpretation of an Oaklane Gym agreement or confirmation of franchise availability."
+          ]
+        },
+        {
+          "heading": "A practical question",
+          "paragraphs": [
+            "Replace “is support 24/7?” with scope, channel, hours, acknowledgement and escalation. Distinguish commitments from plans and record the relevant document version."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Referenced documents are included.",
+        "Costs and services have conditions.",
+        "Open points reach advisers."
+      ],
+      "faq": [
+        [
+          "Is a presentation promise enough to assess an agreement?",
+          "No. Compare documents and clarify meaning with appropriate advisers."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "fragen-franchisevertrag-fitness",
+      "title": "Fitness-Franchisevertrag: Fragen vor Unterzeichnung",
+      "meta": "Unterlagen und Fragen zu Umfang, Kosten, Änderungen und Ende vorbereiten.",
+      "dek": "Ein Modellgespräch ersetzt keine Vertragsprüfung. Fragen führen zu geltendem Text, Anlagen oder offen benannten Punkten.",
+      "intro": "Ein Modellgespräch ersetzt keine Vertragsprüfung. Fragen führen zu geltendem Text, Anlagen oder offen benannten Punkten.",
+      "category": "Franchiseprüfung",
+      "excerpt": "Unterlagen und Fragen zu Umfang, Kosten, Änderungen und Ende vorbereiten.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Vollständigkeit prüfen",
+          "paragraphs": [
+            "Sammeln Sie Entwurf, Anlagen, Preise, Standards und Verweise mit Datum und Parteien. Ordnen Sie Präsentationszusagen einem Text zu. Auch ein fehlendes Handbuch kann auf Auswirkungen zu prüfen sein."
+          ]
+        },
+        {
+          "heading": "Leistung und Kosten ordnen",
+          "paragraphs": [
+            "Klären Sie was, wann und unter welchen Bedingungen geleistet wird. Trennen Sie Gebühren, Pflichtkäufe, Schulung, Hilfe und örtliche Kosten. Verbinden Sie Betrag und Grundlage. Fremde Standortzahlen belegen keinen eigenen Erfolg."
+          ]
+        },
+        {
+          "heading": "Änderung und Ende durchspielen",
+          "paragraphs": [
+            "Erfassen Sie Standards, Gebiet, Anbieterwechsel, Übertragung, Verlängerung und Ende. Fragen Sie nach Entscheidung, Ablauf, Kosten und Betriebsfolgen. Die rechtliche Bedeutung bewertet unabhängige passende Beratung."
+          ]
+        },
+        {
+          "heading": "Fragen abschließen",
+          "paragraphs": [
+            "Führen Sie Frage, Antwort, Dokument, Bestätigung und Offenpunkt. Übergeben Sie alles an Rechts- und Finanzberatung für Land und Geschäft. FTC betrifft die USA. Keine Auslegung eines Oaklane-Gym-Vertrags oder Verfügbarkeitszusage."
+          ]
+        },
+        {
+          "heading": "Eine konkrete Frage",
+          "paragraphs": [
+            "Ersetzen Sie „Hilfe rund um die Uhr?“ durch Umfang, Kanal, Zeiten, Annahme und Eskalation. Trennen Sie Zusage und Plan und notieren Sie die Version."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Verweise sind vollständig.",
+        "Leistungen und Kosten haben Bedingungen.",
+        "Offenes geht an Beratung."
+      ],
+      "faq": [
+        [
+          "Reicht eine Präsentationszusage zur Vertragsbewertung?",
+          "Nein. Unterlagen und Bedeutung sind fachkundig zu prüfen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "questions-contrat-franchise-fitness",
+      "title": "Contrat de franchise fitness : questions avant signature",
+      "meta": "Préparer documents, périmètre, coûts, changements et sortie.",
+      "dek": "Un échange sur le modèle ne remplace pas l’examen du contrat. Chaque question mène à un texte, une annexe ou un point ouvert.",
+      "intro": "Un échange sur le modèle ne remplace pas l’examen du contrat. Chaque question mène à un texte, une annexe ou un point ouvert.",
+      "category": "Analyse de franchise",
+      "excerpt": "Préparer documents, périmètre, coûts, changements et sortie.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Vérifier le dossier",
+          "paragraphs": [
+            "Réunissez projet, annexes, prix, standards et références, dates et parties. Reliez promesses et clauses. Un manuel absent peut nécessiter un examen de ses effets."
+          ]
+        },
+        {
+          "heading": "Cartographier prestations et coûts",
+          "paragraphs": [
+            "Demandez quoi, quand et sous quelles conditions. Séparez frais, achats imposés, formation, aide et coûts locaux. Reliez montant, calcul et échéance. Les chiffres d’un autre site ne garantissent pas le résultat."
+          ]
+        },
+        {
+          "heading": "Examiner changement et fin",
+          "paragraphs": [
+            "Listez standards, territoire, fournisseur, transfert, renouvellement et sortie. Identifiez décision, procédure, coût et conséquence. Le sens juridique relève d’un conseil indépendant compétent."
+          ]
+        },
+        {
+          "heading": "Clore les questions",
+          "paragraphs": [
+            "Notez réponse, document, confirmation et ouvert. Transmettez le dossier aux conseils du pays et de l’opération. La FTC concerne les États-Unis. Ce guide n’interprète pas un contrat Oaklane Gym et ne confirme pas une disponibilité."
+          ]
+        },
+        {
+          "heading": "Une question concrète",
+          "paragraphs": [
+            "Remplacez « assistance permanente ? » par périmètre, canal, horaires, prise en compte et escalade. Distinguez engagement et projet avec version du document."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Les références sont complètes.",
+        "Prestations et coûts ont des conditions.",
+        "Les points ouverts sont examinés."
+      ],
+      "faq": [
+        [
+          "Une promesse de présentation suffit-elle ?",
+          "Non. Comparez les documents et faites clarifier leur sens."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "pytannia-dohovir-franshyzy-fitnes",
+      "title": "Договір франшизи: питання до підписання",
+      "meta": "Підготуйте документи, обсяг, витрати, зміни й завершення.",
+      "dek": "Розмова про модель не замінює перевірки договору. Питання ведуть до чинного тексту, додатка чи відкритого пункту.",
+      "intro": "Розмова про модель не замінює перевірки договору. Питання ведуть до чинного тексту, додатка чи відкритого пункту.",
+      "category": "Аналіз франшизи",
+      "excerpt": "Підготуйте документи, обсяг, витрати, зміни й завершення.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Перевірте комплект",
+          "paragraphs": [
+            "Зберіть проєкт, додатки, ціни, стандарти й посилання з датами та сторонами. Пов’яжіть презентаційні обіцянки з текстом. Відсутній посібник також потребує оцінки впливу."
+          ]
+        },
+        {
+          "heading": "Розпишіть послуги й витрати",
+          "paragraphs": [
+            "Уточніть що, коли та за яких умов. Розділіть збори, обов’язкові покупки, навчання й місцеві витрати. Пов’яжіть суму з підставою. Дані іншого клубу не доводять ваш результат."
+          ]
+        },
+        {
+          "heading": "Перевірте зміни й кінець",
+          "paragraphs": [
+            "Перелічіть стандарти, територію, постачальника, передачу, поновлення й завершення. Запитайте рішення, процедуру, ціну й наслідки. Правове значення оцінює незалежний належний радник."
+          ]
+        },
+        {
+          "heading": "Закрийте питання",
+          "paragraphs": [
+            "Запишіть відповідь, документ, підтвердження й відкрите. Передайте комплект правовим і фінансовим радникам країни та угоди. FTC стосується США. Це не тлумачення договору Oaklane Gym чи підтвердження доступності."
+          ]
+        },
+        {
+          "heading": "Конкретне питання",
+          "paragraphs": [
+            "Замість «підтримка цілодобова?» уточніть обсяг, канал, години, прийняття й ескалацію. Розрізняйте план і зобов’язання з версією документа."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Посилання повні.",
+        "Послуги й витрати мають умови.",
+        "Відкрите передано радникам."
+      ],
+      "faq": [
+        [
+          "Чи достатньо обіцянки презентації?",
+          "Ні. Порівняйте документи й уточніть значення з радником."
+        ]
+      ]
+    }
+  }
+}

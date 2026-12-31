@@ -1,0 +1,290 @@
+{
+  "id": "gym-brand-standards",
+  "publication_date": "2027-05-25",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-franchise-agreement-questions",
+    "gym-equipment-planning",
+    "multi-unit-gym-expansion"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "standardy-marki-klub-fitness",
+      "title": "Standardy marki w klubie fitness: co ustalić przed wdrożeniem",
+      "meta": "Przypisz wersje, zakres, odbiór i sposób zmian standardów marki przed ich zastosowaniem w klubie.",
+      "dek": "Standard może dotyczyć oznakowania, obsługi, wyposażenia albo raportowania. Żeby go wdrożyć, operator potrzebuje mierzalnego wymagania, aktualnego dokumentu i uzgodnionego sposobu sprawdzenia.",
+      "intro": "Standard może dotyczyć oznakowania, obsługi, wyposażenia albo raportowania. Żeby go wdrożyć, operator potrzebuje mierzalnego wymagania, aktualnego dokumentu i uzgodnionego sposobu sprawdzenia.",
+      "category": "Analiza franczyzy",
+      "excerpt": "Przypisz wersje, zakres, odbiór i sposób zmian standardów marki przed ich zastosowaniem w klubie.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Podziel standardy na obszary",
+          "paragraphs": [
+            "Oddziel identyfikację wizualną, komunikację, procesy obsługi, wyposażenie i dane. Dla punktu zapisz źródło, wersję, właściciela oraz powiązanie z umową. Nie zakładaj, że prezentacja koncepcyjna jest obowiązującą specyfikacją. Lokalne wymogi obiektu i prawa wymagają odrębnej właściwej oceny."
+          ]
+        },
+        {
+          "heading": "Przełóż opis na odbiór",
+          "paragraphs": [
+            "Dla wymagania określ oczekiwany rezultat i dowód: zatwierdzony materiał, protokół, instrukcję lub sprawdzony scenariusz usługi. Wskaż osobę akceptującą oraz sposób odnotowania odchylenia. Samo podobieństwo wizualne nie potwierdza zgodności procesu obsługi lub właściwości technicznych."
+          ]
+        },
+        {
+          "heading": "Zaplanuj koszt i zmianę",
+          "paragraphs": [
+            "Zapytaj, kto zatwierdza aktualizacje, kiedy zaczynają obowiązywać i jak rozwiązuje się kolizję ze stanem lokalu lub dokumentami. Przenieś przewidywane zakupy, szkolenia i przestoje do budżetu. Zapisz niewiadome. Zakres obowiązku i skutki zmiany standardu powinny wynikać z przeanalizowanych dokumentów, nie domysłu."
+          ]
+        },
+        {
+          "heading": "Utrzymuj jedną obowiązującą wersję",
+          "paragraphs": [
+            "Ustal repozytorium instrukcji, dostęp zespołu i wycofywanie starych materiałów. Po zmianie sprawdź dostawców, szkolenie i odbiór. Przy kolejnej lokalizacji porównuj wersje oraz różnice zatwierdzone dla obiektu. Nie kopiuj wyjątku z jednego klubu jako ogólnej zasady."
+          ]
+        },
+        {
+          "heading": "Przykład wdrożenia",
+          "paragraphs": [
+            "Jeżeli aktualizuje się sposób powitania członka, połącz nową treść, ekran systemu i ćwiczenie zespołu. Zapisz datę oraz potwierdzenie wdrożenia. To przykład planowania, a nie opis istniejącego podręcznika lub wdrożonego standardu Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Standardy mają źródło, wersję i właściciela.",
+        "Wymagania mają kryterium odbioru.",
+        "Zmiany obejmują koszt i szkolenie."
+      ],
+      "faq": [
+        [
+          "Czy jeden wzorcowy klub wystarcza do wdrożenia standardu?",
+          "Nie. Potrzebne są aktualne wymagania, ocena konkretnego obiektu i udokumentowany odbiór."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-brand-standards-implementation",
+      "title": "Gym brand standards: clarify before implementation",
+      "meta": "Assign versions, scope, acceptance and change handling to brand requirements.",
+      "dek": "Standards may cover signs, service, equipment or reporting. Implementation needs a measurable requirement, a current document and an agreed way to verify it.",
+      "intro": "Standards may cover signs, service, equipment or reporting. Implementation needs a measurable requirement, a current document and an agreed way to verify it.",
+      "category": "Franchise review",
+      "excerpt": "Assign versions, scope, acceptance and change handling to brand requirements.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Separate standard areas",
+          "paragraphs": [
+            "Distinguish identity, communication, service, equipment and data. Record source, version, owner and contractual link. A concept presentation is not automatically an operative specification. Site and legal requirements need their own appropriate review."
+          ]
+        },
+        {
+          "heading": "Translate descriptions into acceptance",
+          "paragraphs": [
+            "Define expected outcome and evidence: approved artwork, record, instruction or tested service scenario. Assign acceptance and deviations. Visual similarity does not establish service-process conformity or technical properties."
+          ]
+        },
+        {
+          "heading": "Plan cost and change",
+          "paragraphs": [
+            "Ask who approves updates, when they apply and how conflicts with premises or documents are resolved. Budget purchases, training and downtime, marking unknowns. Obligations and change consequences belong in reviewed documents, not assumptions."
+          ]
+        },
+        {
+          "heading": "Maintain one current version",
+          "paragraphs": [
+            "Establish instruction storage, staff access and withdrawal of old materials. Recheck suppliers, training and acceptance after changes. Compare versions and authorised site differences before expansion. Do not copy one site’s exception into a general rule."
+          ]
+        },
+        {
+          "heading": "An implementation example",
+          "paragraphs": [
+            "A revised welcome process connects wording, software screens and team practice, with date and confirmation. This illustrates planning, not an existing Oaklane Gym manual or deployed standard."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Standards have sources, versions and owners.",
+        "Requirements have acceptance criteria.",
+        "Changes cover cost and training."
+      ],
+      "faq": [
+        [
+          "Is one model club enough to implement a standard?",
+          "No. Use current requirements, site assessment and documented acceptance."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "markenstandards-fitnessstudio-umsetzung",
+      "title": "Markenstandards im Studio umsetzen",
+      "meta": "Version, Umfang, Abnahme und Änderung von Vorgaben klären.",
+      "dek": "Standards können Beschilderung, Betreuung, Geräte oder Berichte betreffen. Umsetzung braucht prüfbare Anforderungen und aktuelle Unterlagen.",
+      "intro": "Standards können Beschilderung, Betreuung, Geräte oder Berichte betreffen. Umsetzung braucht prüfbare Anforderungen und aktuelle Unterlagen.",
+      "category": "Franchiseprüfung",
+      "excerpt": "Version, Umfang, Abnahme und Änderung von Vorgaben klären.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Bereiche trennen",
+          "paragraphs": [
+            "Erfassen Sie Gestaltung, Kommunikation, Betreuung, Geräte und Daten mit Quelle, Version, Verantwortung und Vertragsbezug. Ein Konzept ist nicht automatisch Spezifikation. Standort- und Rechtsfragen sind gesondert zu prüfen."
+          ]
+        },
+        {
+          "heading": "Abnahme definieren",
+          "paragraphs": [
+            "Benennen Sie Ergebnis und Nachweis: Material, Protokoll, Anleitung oder Serviceszenario. Ordnen Sie Abnahme und Abweichungen zu. Optische Ähnlichkeit beweist weder Prozesskonformität noch technische Eigenschaften."
+          ]
+        },
+        {
+          "heading": "Kosten und Änderungen planen",
+          "paragraphs": [
+            "Klären Sie Freigabe, Geltungsbeginn und Konflikte mit Räumen oder Dokumenten. Budgetieren Sie Kauf, Schulung und Stillstand. Pflichten und Änderungsfolgen brauchen geprüfte Unterlagen statt Vermutungen."
+          ]
+        },
+        {
+          "heading": "Gültige Version pflegen",
+          "paragraphs": [
+            "Regeln Sie Ablage, Zugriff und Rücknahme alter Materialien. Prüfen Sie Anbieter, Schulung und Abnahme nach Änderungen. Vergleichen Sie Versionen und genehmigte Standortunterschiede. Eine Ausnahme wird nicht automatisch Regel."
+          ]
+        },
+        {
+          "heading": "Umsetzungsbeispiel",
+          "paragraphs": [
+            "Neue Begrüßung verbindet Text, Systemansicht und Teamübung mit Datum und Bestätigung. Das beschreibt Planung, kein bestehendes Oaklane-Gym-Handbuch."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Quelle und Version sind bekannt.",
+        "Abnahmekriterien sind klar.",
+        "Änderungen umfassen Kosten und Schulung."
+      ],
+      "faq": [
+        [
+          "Reicht ein Musterstudio?",
+          "Nein. Aktuelle Vorgaben, Standortprüfung und Abnahme sind nötig."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "standards-marque-club-fitness",
+      "title": "Standards de marque : préparer leur application",
+      "meta": "Clarifier versions, périmètre, réception et changements.",
+      "dek": "Les standards peuvent couvrir signalétique, service, matériel et rapports. Il faut une exigence vérifiable et un document actuel.",
+      "intro": "Les standards peuvent couvrir signalétique, service, matériel et rapports. Il faut une exigence vérifiable et un document actuel.",
+      "category": "Analyse de franchise",
+      "excerpt": "Clarifier versions, périmètre, réception et changements.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Séparer les domaines",
+          "paragraphs": [
+            "Distinguez identité, communication, service, matériel et données avec source, version, responsable et lien contractuel. Un concept n’est pas automatiquement une spécification. Site et droit demandent leur examen."
+          ]
+        },
+        {
+          "heading": "Définir la réception",
+          "paragraphs": [
+            "Associez résultat et preuve : visuel validé, fiche, instruction ou scénario. Attribuez acceptation et écarts. La ressemblance visuelle ne confirme ni processus ni propriétés techniques."
+          ]
+        },
+        {
+          "heading": "Planifier coût et changement",
+          "paragraphs": [
+            "Précisez approbation, date et conflits avec local ou documents. Budgétez achats, formation et interruption. Obligations et conséquences relèvent des documents examinés, pas d’hypothèses."
+          ]
+        },
+        {
+          "heading": "Garder une version courante",
+          "paragraphs": [
+            "Fixez stockage, accès et retrait des anciens supports. Revoyez fournisseurs, formation et réception après modification. Comparez versions et différences autorisées. Une exception locale n’est pas une règle générale."
+          ]
+        },
+        {
+          "heading": "Exemple d’application",
+          "paragraphs": [
+            "Un nouvel accueil relie texte, écran et exercice avec date et confirmation. C’est un exemple, pas un manuel Oaklane Gym existant."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Source et version sont connues.",
+        "La réception est définie.",
+        "Les changements incluent coût et formation."
+      ],
+      "faq": [
+        [
+          "Un club modèle suffit-il ?",
+          "Non. Il faut exigences actuelles, examen du site et réception documentée."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "standarty-brendu-fitnes-klubu",
+      "title": "Стандарти бренду: підготовка впровадження",
+      "meta": "Уточніть версію, обсяг, приймання та зміни стандартів.",
+      "dek": "Стандарти охоплюють позначення, підтримку, обладнання чи звіти. Потрібні перевірні вимоги й актуальний документ.",
+      "intro": "Стандарти охоплюють позначення, підтримку, обладнання чи звіти. Потрібні перевірні вимоги й актуальний документ.",
+      "category": "Аналіз франшизи",
+      "excerpt": "Уточніть версію, обсяг, приймання та зміни стандартів.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Розділіть напрями",
+          "paragraphs": [
+            "Вкажіть ідентичність, комунікацію, підтримку, обладнання й дані з джерелом, версією та договором. Концепція не є автоматично специфікацією. Вимоги об’єкта й права оцінюють окремо."
+          ]
+        },
+        {
+          "heading": "Визначте приймання",
+          "paragraphs": [
+            "Поєднайте результат із доказом: матеріалом, протоколом, інструкцією чи сценарієм. Призначте приймання й відхилення. Зовнішня схожість не доводить процесу чи технічних властивостей."
+          ]
+        },
+        {
+          "heading": "Сплануйте ціну й зміни",
+          "paragraphs": [
+            "Уточніть погодження, початок і суперечності з приміщенням або документами. Врахуйте покупки, навчання й простій. Обов’язки та наслідки беруть із перевірених документів, не припущень."
+          ]
+        },
+        {
+          "heading": "Підтримуйте версію",
+          "paragraphs": [
+            "Визначте сховище, доступ і вилучення старого. Перевіряйте постачальників, навчання й приймання після змін. Порівнюйте версії та погоджені відмінності. Один виняток не стає загальним правилом."
+          ]
+        },
+        {
+          "heading": "Приклад впровадження",
+          "paragraphs": [
+            "Нове привітання поєднує текст, екран і вправу з датою та підтвердженням. Це приклад, не чинний посібник Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Відомі джерело й версія.",
+        "Є критерій приймання.",
+        "Зміни охоплюють ціну й навчання."
+      ],
+      "faq": [
+        [
+          "Чи достатньо зразкового клубу?",
+          "Ні. Потрібні актуальні вимоги, оцінка місця й приймання."
+        ]
+      ]
+    }
+  }
+}

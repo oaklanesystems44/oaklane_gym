@@ -1,0 +1,295 @@
+{
+  "id": "gym-incident-response",
+  "publication_date": "2027-05-14",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-customer-service-automation",
+    "24-7-gym-security",
+    "gym-health-safety-plan"
+  ],
+  "sources": [
+    {
+      "name": "EU-OSHA OiRA: occupational risk assessment roles and responsibilities",
+      "url": "https://oira.osha.europa.eu/en/roles-and-responsibilities"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "reakcja-incydent-klub-24-7",
+      "title": "Reakcja na incydent w klubie 24/7: role i komunikacja",
+      "meta": "Przygotuj przyjęcie zgłoszenia, koordynację, przekazanie i przegląd zdarzenia w klubie.",
+      "dek": "Plan reakcji łączy procedury bezpieczeństwa z pracą dyżuru. Powinien pokazywać, kto przejmuje sprawę i potwierdza kolejne kroki także przy niedostępności pierwszego kontaktu.",
+      "intro": "Plan reakcji łączy procedury bezpieczeństwa z pracą dyżuru. Powinien pokazywać, kto przejmuje sprawę i potwierdza kolejne kroki także przy niedostępności pierwszego kontaktu.",
+      "category": "Członkostwo i obsługa",
+      "excerpt": "Przygotuj przyjęcie zgłoszenia, koordynację, przekazanie i przegląd zdarzenia w klubie.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Ustal kategorie i granice",
+          "paragraphs": [
+            "Rozróżnij zwykłą usterkę, problem obsługi oraz sytuację mogącą zagrażać ludziom. Dla ostatniej przygotuj właściwą lokalną procedurę z kompetentnymi osobami i drogę uzyskania pomocy alarmowej. Ogólny formularz serwisowy ani chatbot nie powinny opóźniać pilnej pomocy. Ten poradnik nie jest instrukcją medyczną."
+          ]
+        },
+        {
+          "heading": "Nazwij koordynatora i zastępstwo",
+          "paragraphs": [
+            "Wskaż przyjęcie zgłoszenia, decyzje w obiekcie, kontakt z właściwymi służbami lub serwisem i informowanie zespołu. Określ godziny oraz zastępstwo przy braku odpowiedzi. Każde przekazanie powinno mieć potwierdzenie odbioru; samo wysłanie wiadomości nie ustala właściciela sprawy."
+          ]
+        },
+        {
+          "heading": "Zachowaj zwięzły zapis",
+          "paragraphs": [
+            "Zanotuj czas, miejsce, opis obserwacji, podjęte kroki i osobę odpowiedzialną. Oddziel fakt od relacji i przypuszczenia. Dostęp do danych oraz dalsze udostępnienie ustal w właściwym procesie. Komunikat dla innych członków powinien dotyczyć dostępności usługi i potrzebnych działań, bez ujawniania prywatnych szczegółów."
+          ]
+        },
+        {
+          "heading": "Potwierdź zamknięcie i poprawki",
+          "paragraphs": [
+            "Dalsze korzystanie ze strefy lub sprzętu wymaga właściwej oceny zgodnie z procedurą. Zapisz podstawę decyzji, ograniczenia i osobę akceptującą. Po zdarzeniu przejrzyj komunikację, zasoby oraz wykonanie. Działania korygujące mają termin i dowód, nie tylko status „omówiono”."
+          ]
+        },
+        {
+          "heading": "Przykład ćwiczenia",
+          "paragraphs": [
+            "Na spotkaniu przejdź fikcyjne zgłoszenie przy niedostępnym koordynatorze. Sprawdź kontakt zastępczy, przekazanie faktów i potwierdzenie odbioru. Nie wywołuj prawdziwej awarii ani próbnego wezwania służb. Ćwiczenie ujawnia lukę organizacyjną przed rzeczywistym użyciem."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Sprawy pilne mają odrębną procedurę.",
+        "Przekazanie ma odbiorcę i potwierdzenie.",
+        "Zamknięcie oraz poprawki są udokumentowane."
+      ],
+      "faq": [
+        [
+          "Czy wysłany alert oznacza przejęcie sprawy?",
+          "Nie. Trzeba wiedzieć, kto przyjął odpowiedzialność i jaki jest następny uzgodniony krok."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "24-7-gym-incident-response",
+      "title": "24/7 gym incidents: ownership and communication",
+      "meta": "Prepare reporting, coordination, handover and post-incident review.",
+      "dek": "A response plan connects safety procedures and duty coverage. It identifies who takes ownership even when the first contact is unavailable.",
+      "intro": "A response plan connects safety procedures and duty coverage. It identifies who takes ownership even when the first contact is unavailable.",
+      "category": "Membership and service",
+      "excerpt": "Prepare reporting, coordination, handover and post-incident review.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Define categories and limits",
+          "paragraphs": [
+            "Separate routine faults, service problems and possible danger to people. Prepare an appropriate local emergency procedure with competent professionals and an emergency-help route. A service form or chatbot must not delay urgent assistance. This is not medical instruction."
+          ]
+        },
+        {
+          "heading": "Name coordinator and backup",
+          "paragraphs": [
+            "Assign report intake, site decisions, appropriate services and team updates. Specify hours and backup when unanswered. Require acknowledged handover; a sent message alone does not establish ownership."
+          ]
+        },
+        {
+          "heading": "Keep a concise record",
+          "paragraphs": [
+            "Capture time, place, observations, actions and owner. Separate fact, report and assumption. Control access and disclosure through the appropriate process. Member updates should explain service availability and necessary actions without private details."
+          ]
+        },
+        {
+          "heading": "Verify closure and improvements",
+          "paragraphs": [
+            "Area or equipment reuse needs appropriate assessment under the procedure. Record basis, restrictions and acceptance owner. Review communication, resources and performance. Corrective actions need deadlines and evidence, not merely “discussed”."
+          ]
+        },
+        {
+          "heading": "A tabletop exercise",
+          "paragraphs": [
+            "Use a fictional case with an unavailable coordinator. Check backup contact, factual handover and acknowledgement. Do not cause a real fault or place test emergency calls. The exercise exposes organisational gaps before use."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Urgent cases have a separate procedure.",
+        "Handover is acknowledged.",
+        "Closure and corrections are documented."
+      ],
+      "faq": [
+        [
+          "Does a sent alert mean ownership was accepted?",
+          "No. Identify who accepted responsibility and the agreed next step."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "vorfallreaktion-fitnessstudio-24-7",
+      "title": "Vorfälle im 24/7-Studio: Zuständigkeit und Kommunikation",
+      "meta": "Meldung, Koordination, Übergabe und Nachprüfung vorbereiten.",
+      "dek": "Der Reaktionsplan verbindet Sicherheitsverfahren und Bereitschaft. Er benennt Übernahme auch bei unerreichbarem Erstkontakt.",
+      "intro": "Der Reaktionsplan verbindet Sicherheitsverfahren und Bereitschaft. Er benennt Übernahme auch bei unerreichbarem Erstkontakt.",
+      "category": "Mitgliedschaft und Betreuung",
+      "excerpt": "Meldung, Koordination, Übergabe und Nachprüfung vorbereiten.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Kategorien und Grenzen klären",
+          "paragraphs": [
+            "Trennen Sie Defekt, Servicefrage und mögliche Personengefahr. Bereiten Sie Notfallverfahren und Hilfeweg örtlich mit Fachleuten vor. Formular oder Bot dürfen dringende Hilfe nicht verzögern. Dies ist keine medizinische Anleitung."
+          ]
+        },
+        {
+          "heading": "Koordination und Ersatz benennen",
+          "paragraphs": [
+            "Ordnen Sie Annahme, Standortentscheidung, passende Dienste und Teaminformation zu. Definieren Sie Zeiten und Ersatz. Übergabe braucht Bestätigung; Versand allein begründet keine Fallübernahme."
+          ]
+        },
+        {
+          "heading": "Knapp dokumentieren",
+          "paragraphs": [
+            "Notieren Sie Zeit, Ort, Beobachtung, Handlung und Zuständige. Trennen Sie Fakt, Aussage und Vermutung. Regeln Sie Zugriff und Weitergabe passend. Mitgliederinformation betrifft Verfügbarkeit und Maßnahmen statt privater Einzelheiten."
+          ]
+        },
+        {
+          "heading": "Abschluss prüfen",
+          "paragraphs": [
+            "Wiederverwendung braucht die passende verfahrensgerechte Bewertung. Erfassen Sie Grundlage, Grenzen und Freigabe. Prüfen Sie Kommunikation und Ressourcen. Korrekturen bekommen Termin und Nachweis statt nur „besprochen“."
+          ]
+        },
+        {
+          "heading": "Planspiel",
+          "paragraphs": [
+            "Nutzen Sie einen erfundenen Fall mit fehlender Koordination. Prüfen Sie Ersatz, Faktenübergabe und Empfang. Keine echte Störung oder Testnotrufe. Die Übung zeigt Organisationslücken."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Dringendes hat eigenes Verfahren.",
+        "Übergabe wird bestätigt.",
+        "Abschluss ist dokumentiert."
+      ],
+      "faq": [
+        [
+          "Bedeutet versandter Alarm Übernahme?",
+          "Nein. Verantwortliche und nächster Schritt müssen feststehen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "incident-club-24-7-reponse",
+      "title": "Incidents du club : responsabilités et communication",
+      "meta": "Préparer signalement, coordination, relais et réexamen.",
+      "dek": "Le plan relie sécurité et astreinte. Il précise la reprise même si le premier contact est absent.",
+      "intro": "Le plan relie sécurité et astreinte. Il précise la reprise même si le premier contact est absent.",
+      "category": "Adhésion et service",
+      "excerpt": "Préparer signalement, coordination, relais et réexamen.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Définir les catégories",
+          "paragraphs": [
+            "Séparez défaut, assistance et danger possible. Préparez procédure locale d’urgence et aide avec les personnes compétentes. Formulaire et robot ne doivent pas retarder une aide urgente. Ce guide n’est pas une instruction médicale."
+          ]
+        },
+        {
+          "heading": "Désigner coordination et remplacement",
+          "paragraphs": [
+            "Attribuez réception, décisions du site, services appropriés et information. Fixez horaires et remplacement. Exigez l’accusé de reprise ; envoyer ne suffit pas."
+          ]
+        },
+        {
+          "heading": "Documenter sobrement",
+          "paragraphs": [
+            "Notez heure, lieu, observations, actions et responsable. Séparez faits, témoignages et suppositions. Gérez accès et transmission dans le processus adapté. Informez les adhérents de disponibilité et actions sans détails privés."
+          ]
+        },
+        {
+          "heading": "Vérifier la clôture",
+          "paragraphs": [
+            "La réutilisation exige l’évaluation prévue. Notez base, limites et acceptation. Examinez communication et moyens. Les corrections ont échéance et preuve plutôt que « discuté »."
+          ]
+        },
+        {
+          "heading": "Un exercice sur table",
+          "paragraphs": [
+            "Simulez un cas fictif avec coordinateur absent. Vérifiez remplacement, faits et réception. Ne provoquez ni panne réelle ni appel d’urgence d’essai. L’exercice révèle les lacunes."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "L’urgence a sa procédure.",
+        "Le relais est confirmé.",
+        "La clôture est documentée."
+      ],
+      "faq": [
+        [
+          "Une alerte envoyée signifie-t-elle prise en charge ?",
+          "Non. Il faut un responsable qui accepte et une suite convenue."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "reahuvannia-na-intsydent-klub-24-7",
+      "title": "Інцидент у клубі: ролі й комунікація",
+      "meta": "Підготуйте звернення, координацію, передачу та перегляд події.",
+      "dek": "План поєднує безпеку й чергування. Він визначає прийняття справи навіть при недоступності першого контакту.",
+      "intro": "План поєднує безпеку й чергування. Він визначає прийняття справи навіть при недоступності першого контакту.",
+      "category": "Членство й підтримка",
+      "excerpt": "Підготуйте звернення, координацію, передачу та перегляд події.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Визначте категорії",
+          "paragraphs": [
+            "Розділіть несправність, підтримку й можливу загрозу людям. Із фахівцями підготуйте місцеву надзвичайну процедуру й допомогу. Форма або бот не повинні затримувати термінову допомогу. Це не медична інструкція."
+          ]
+        },
+        {
+          "heading": "Призначте координацію й заміну",
+          "paragraphs": [
+            "Визначте прийняття, рішення на місці, належні служби й команду. Запишіть години та заміну. Передача потребує підтвердження; надсилання не дорівнює прийняттю."
+          ]
+        },
+        {
+          "heading": "Записуйте стисло",
+          "paragraphs": [
+            "Фіксуйте час, місце, спостереження, дії й власника. Розділяйте факт, повідомлення й припущення. Доступ і передачу регулює належний процес. Учасникам повідомляйте доступність і дії без приватних деталей."
+          ]
+        },
+        {
+          "heading": "Перевірте завершення",
+          "paragraphs": [
+            "Повторне використання потребує належної оцінки. Запишіть підставу, межі й погодження. Оцініть комунікацію та ресурси. Виправлення мають строк і доказ, не лише «обговорено»."
+          ]
+        },
+        {
+          "heading": "Настільна вправа",
+          "paragraphs": [
+            "Використайте вигадану справу без координатора. Перевірте заміну, передачу фактів і прийняття. Не створюйте збою чи пробного екстреного виклику. Вправа показує прогалини."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Термінове має окрему процедуру.",
+        "Передача підтверджена.",
+        "Завершення документоване."
+      ],
+      "faq": [
+        [
+          "Чи надісланий сигнал означає прийняття?",
+          "Ні. Потрібні відповідальний і погоджений наступний крок."
+        ]
+      ]
+    }
+  }
+}

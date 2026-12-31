@@ -1,0 +1,290 @@
+{
+  "id": "multi-unit-gym-expansion",
+  "publication_date": "2027-05-28",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "franchise-territory-evaluation",
+    "gym-brand-standards",
+    "gym-site-feasibility"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "kolejna-lokalizacja-klubu-kryteria-gotowosci",
+      "title": "Kolejna lokalizacja klubu fitness: kryteria gotowości",
+      "meta": "Porównaj dowody z pierwszego obiektu, zasoby i wykonalność nowego miejsca przed decyzją o ekspansji.",
+      "dek": "Powtórzenie układu lokalu nie oznacza powtórzenia wyniku. Decyzja o kolejnej placówce wymaga sprawdzenia, co rzeczywiście działa, a co zależało od ludzi, rynku lub warunków jednego obiektu.",
+      "intro": "Powtórzenie układu lokalu nie oznacza powtórzenia wyniku. Decyzja o kolejnej placówce wymaga sprawdzenia, co rzeczywiście działa, a co zależało od ludzi, rynku lub warunków jednego obiektu.",
+      "category": "Lokalizacje i rozwój",
+      "excerpt": "Porównaj dowody z pierwszego obiektu, zasoby i wykonalność nowego miejsca przed decyzją o ekspansji.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Zbierz dowody, nie sam wynik",
+          "paragraphs": [
+            "Przygotuj okres i definicje danych: obsada, awarie, koszty, przepływy, członkostwa i obsługa. Oddziel zdarzenia jednorazowe oraz pracę właściciela niewidoczną w modelu. Jeśli pierwszy obiekt jest dopiero w przygotowaniu, zapisz brak dowodów operacyjnych zamiast traktować założenia jako potwierdzony model."
+          ]
+        },
+        {
+          "heading": "Oceń zasoby wspólne",
+          "paragraphs": [
+            "Sprawdź, kto poprowadzi drugi projekt i co stanie się z obsługą pierwszego. Rozpisz dyżury, zarządzanie dostawcami, finanse i zastępstwa. Wspólny system nie dowodzi wolnej zdolności zespołu. Ustal warunki wstrzymania prac, jeśli krytyczne zasoby nie są dostępne."
+          ]
+        },
+        {
+          "heading": "Zbadaj nowy lokal niezależnie",
+          "paragraphs": [
+            "Powtórz ocenę potrzeb, konkurencji, dojazdu, warunków technicznych i umów. Zweryfikuj terytorium oraz właściwe wymagania z doradcami. Skopiowana liczba członków, koszt adaptacji lub termin dostawy nie jest dowodem dla nowego rynku. Każde przeniesione założenie oznacz do sprawdzenia."
+          ]
+        },
+        {
+          "heading": "Porównaj scenariusze i zobowiązania",
+          "paragraphs": [
+            "Zestaw opóźnienie nowego projektu, większy koszt i dodatkowe obciążenie wspólne. Przenieś daty do przepływów każdej lokalizacji oraz całości, unikając podwójnego liczenia przesunięć wewnętrznych. Zapisz warunki decyzji i jej przeglądu z właściwymi doradcami. Ten materiał nie rekomenduje konkretnej inwestycji."
+          ]
+        },
+        {
+          "heading": "Przykład punktu decyzyjnego",
+          "paragraphs": [
+            "Jeśli drugi obiekt zależy od jednej osoby obsługującej już pierwszy, nazwij tę zależność i sprawdź zastępstwo przed zobowiązaniem. Możliwym wynikiem analizy jest odłożenie projektu. Poradnik nie potwierdza istniejącej sieci ani wyników operacyjnych Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Dane i założenia są odróżnione.",
+        "Zasoby mają właścicieli i zastępstwa.",
+        "Nowe miejsce ma własną ocenę i warunki decyzji."
+      ],
+      "faq": [
+        [
+          "Czy dobry pierwszy miesiąc wystarcza do ekspansji?",
+          "Sam nie rozstrzyga gotowości. Sprawdź okres, sezonowość, zasoby, niepewności i wykonalność nowej lokalizacji."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "next-gym-location-readiness",
+      "title": "A second gym location: readiness criteria",
+      "meta": "Review first-site evidence, shared capacity and new-site feasibility before expansion.",
+      "dek": "Repeating a layout does not repeat results. Identify what actually works and what depends on particular people, markets or premises.",
+      "intro": "Repeating a layout does not repeat results. Identify what actually works and what depends on particular people, markets or premises.",
+      "category": "Sites and expansion",
+      "excerpt": "Review first-site evidence, shared capacity and new-site feasibility before expansion.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Collect evidence, not one result",
+          "paragraphs": [
+            "Define periods and data for staffing, faults, costs, cash, memberships and support. Separate one-offs and owner effort hidden from the model. If the first site is still planned, record missing operating evidence rather than treating assumptions as a proven model."
+          ]
+        },
+        {
+          "heading": "Assess shared capacity",
+          "paragraphs": [
+            "Identify who leads the next project and preserves first-site service. Map duty coverage, suppliers, finance and backup. A shared system does not establish spare team capacity. Define pause conditions when critical resources are unavailable."
+          ]
+        },
+        {
+          "heading": "Assess the new site independently",
+          "paragraphs": [
+            "Repeat needs, competition, travel, technical and contractual review. Verify territory and requirements with advisers. Copied membership numbers, fit-out cost or delivery dates are not evidence for a new market. Mark transferred assumptions for validation."
+          ]
+        },
+        {
+          "heading": "Compare scenarios and commitments",
+          "paragraphs": [
+            "Model delays, higher cost and shared workload. Map dates to each site and combined cash flow, avoiding double-counted internal transfers. Record decision and review conditions with appropriate advisers. This guide recommends no specific investment."
+          ]
+        },
+        {
+          "heading": "A decision gate",
+          "paragraphs": [
+            "If both sites depend on one person, identify that dependency and test backup before committing. Deferral is a possible conclusion. This guide confirms neither an operating Oaklane Gym network nor its operating results."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Evidence and assumptions are distinct.",
+        "Capacity has owners and backup.",
+        "The new site has its own assessment."
+      ],
+      "faq": [
+        [
+          "Is a strong first month enough to expand?",
+          "Not alone. Review period, seasonality, capacity, uncertainty and new-site feasibility."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "weiterer-fitnessstandort-bereitschaft",
+      "title": "Ein weiterer Studiostandort: Bereitschaft prüfen",
+      "meta": "Nachweise, gemeinsame Kapazität und neue Machbarkeit vor Expansion prüfen.",
+      "dek": "Gleicher Grundriss bedeutet kein gleiches Ergebnis. Klären Sie Abhängigkeiten von Menschen, Markt und Gebäude.",
+      "intro": "Gleicher Grundriss bedeutet kein gleiches Ergebnis. Klären Sie Abhängigkeiten von Menschen, Markt und Gebäude.",
+      "category": "Standorte und Entwicklung",
+      "excerpt": "Nachweise, gemeinsame Kapazität und neue Machbarkeit vor Expansion prüfen.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Nachweise sammeln",
+          "paragraphs": [
+            "Definieren Sie Perioden für Personal, Fehler, Kosten, Liquidität, Mitglieder und Betreuung. Trennen Sie Einmaleffekte und verdeckte Eigentümerarbeit. Vor Eröffnung fehlen Betriebsnachweise; Annahmen sind kein bewiesenes Modell."
+          ]
+        },
+        {
+          "heading": "Kapazität prüfen",
+          "paragraphs": [
+            "Benennen Sie Projektleitung und Sicherung des ersten Betriebs. Planen Sie Bereitschaft, Anbieter, Finanzen und Ersatz. Gemeinsame Software belegt keine freie Kapazität. Definieren Sie Stoppbedingungen bei fehlenden Ressourcen."
+          ]
+        },
+        {
+          "heading": "Neuen Standort selbstständig bewerten",
+          "paragraphs": [
+            "Wiederholen Sie Bedarf, Konkurrenz, Anreise, Technik und Verträge. Prüfen Sie Gebiet und Anforderungen mit Beratung. Kopierte Mitgliederzahlen, Kosten und Termine sind keine Marktnachweise. Übertragene Annahmen werden geprüft."
+          ]
+        },
+        {
+          "heading": "Szenarien vergleichen",
+          "paragraphs": [
+            "Modellieren Sie Verzögerung, Mehrkosten und gemeinsame Last. Bilden Sie Einzel- und Gesamtliquidität ohne doppelte interne Transfers ab. Dokumentieren Sie Entscheidung und Prüfung mit Beratung. Keine Empfehlung einer konkreten Investition."
+          ]
+        },
+        {
+          "heading": "Ein Entscheidungspunkt",
+          "paragraphs": [
+            "Hängen beide Studios an einer Person, prüfen Sie Ersatz vor Bindung. Aufschub ist ein mögliches Ergebnis. Keine Bestätigung eines bestehenden Oaklane-Gym-Netzes oder seiner Betriebsergebnisse."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Nachweise und Annahmen sind getrennt.",
+        "Kapazität hat Zuständige.",
+        "Der neue Standort wird eigenständig geprüft."
+      ],
+      "faq": [
+        [
+          "Reicht ein guter erster Monat?",
+          "Nicht allein. Zeitraum, Saison, Kapazität, Unsicherheit und Machbarkeit prüfen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "deuxieme-club-fitness-preparation",
+      "title": "Un deuxième club : critères de préparation",
+      "meta": "Examiner preuves, moyens partagés et faisabilité avant expansion.",
+      "dek": "Répéter un plan ne répète pas un résultat. Identifiez les dépendances aux personnes, au marché et au bâtiment.",
+      "intro": "Répéter un plan ne répète pas un résultat. Identifiez les dépendances aux personnes, au marché et au bâtiment.",
+      "category": "Implantation et développement",
+      "excerpt": "Examiner preuves, moyens partagés et faisabilité avant expansion.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Rassembler les preuves",
+          "paragraphs": [
+            "Définissez périodes pour équipe, défauts, coûts, trésorerie, adhésions et aide. Séparez effets ponctuels et travail invisible du propriétaire. Un premier site encore prévu n’apporte pas de preuve d’exploitation."
+          ]
+        },
+        {
+          "heading": "Évaluer la capacité",
+          "paragraphs": [
+            "Attribuez projet et maintien du premier service. Cartographiez astreinte, fournisseurs, finances et remplacement. Un logiciel partagé ne prouve pas une capacité libre. Fixez conditions de pause si les moyens manquent."
+          ]
+        },
+        {
+          "heading": "Étudier le nouveau site",
+          "paragraphs": [
+            "Reprenez besoins, concurrence, trajet, technique et contrats. Vérifiez territoire et exigences avec les conseils. Copier adhésions, coûts et dates ne démontre rien pour un nouveau marché. Marquez les hypothèses transférées."
+          ]
+        },
+        {
+          "heading": "Comparer les scénarios",
+          "paragraphs": [
+            "Modélisez retard, surcoût et charge commune. Reliez flux de chaque site et ensemble sans doubler les transferts internes. Documentez décision et revue avec les conseils. Aucune recommandation d’investissement particulier."
+          ]
+        },
+        {
+          "heading": "Un point de décision",
+          "paragraphs": [
+            "Si les deux sites dépendent d’une personne, vérifiez le remplacement avant engagement. Reporter peut être la conclusion. Le guide ne confirme ni réseau Oaklane Gym exploité ni résultats."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Preuves et hypothèses sont distinctes.",
+        "Les moyens sont attribués.",
+        "Le nouveau site a sa propre étude."
+      ],
+      "faq": [
+        [
+          "Un bon premier mois suffit-il ?",
+          "Pas seul. Examinez période, saison, moyens, incertitude et faisabilité."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "nastupna-lokatsiia-fitnes-kryterii",
+      "title": "Наступна локація клубу: критерії готовності",
+      "meta": "Перевірте докази, спільні ресурси й нове місце до розширення.",
+      "dek": "Повторення плану не повторює результат. Визначте залежність від людей, ринку та приміщення.",
+      "intro": "Повторення плану не повторює результат. Визначте залежність від людей, ринку та приміщення.",
+      "category": "Локації та розвиток",
+      "excerpt": "Перевірте докази, спільні ресурси й нове місце до розширення.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Зберіть докази",
+          "paragraphs": [
+            "Вкажіть періоди для команди, збоїв, витрат, потоків, членства й підтримки. Розділіть разове та приховану працю власника. Перший клуб у підготовці ще не має операційних доказів; припущення не є доведеною моделлю."
+          ]
+        },
+        {
+          "heading": "Оцініть ресурси",
+          "paragraphs": [
+            "Призначте керівника й збереження першої послуги. Розпишіть чергування, постачальників, фінанси й заміну. Спільна програма не доводить вільної команди. Визначте паузу при нестачі критичних ресурсів."
+          ]
+        },
+        {
+          "heading": "Оцініть місце окремо",
+          "paragraphs": [
+            "Повторіть потреби, конкуренцію, доїзд, техніку й договори. Перевірте територію та вимоги з радниками. Скопійовані учасники, ціни й строки не доводять нового ринку. Позначте перенесені припущення."
+          ]
+        },
+        {
+          "heading": "Порівняйте сценарії",
+          "paragraphs": [
+            "Змоделюйте затримку, перевитрати й спільне навантаження. Поєднайте окремі та загальні потоки без подвійних внутрішніх переказів. Запишіть рішення й перегляд із радниками. Це не рекомендація конкретної інвестиції."
+          ]
+        },
+        {
+          "heading": "Точка рішення",
+          "paragraphs": [
+            "Якщо обидва клуби залежать від однієї особи, перевірте заміну до зобов’язання. Результатом може бути відкладення. Матеріал не підтверджує чинної мережі чи результатів Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Докази й припущення розділені.",
+        "Ресурси мають відповідальних.",
+        "Нове місце має власну оцінку."
+      ],
+      "faq": [
+        [
+          "Чи достатньо доброго першого місяця?",
+          "Не самого по собі. Перевірте період, сезон, ресурси, невизначеність і здійсненність."
+        ]
+      ]
+    }
+  }
+}
