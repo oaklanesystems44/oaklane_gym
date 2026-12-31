@@ -9,7 +9,16 @@
     "gym-member-pricing-model",
     "gym-site-feasibility"
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "U.S. Small Business Administration: plan your business (US context)",
+      "url": "https://www.sba.gov/counseling/plan-your-business/"
+    },
+    {
+      "name": "business.gov.uk: testing and validating your business idea (UK context)",
+      "url": "https://www.business.gov.uk/support/ideas-planning-strategy/testing-and-validating-your-business-idea/"
+    }
+  ],
   "locales": {
     "pl": {
       "slug": "analiza-lokalnej-konkurencji-silowni",
@@ -25,19 +34,22 @@
         {
           "heading": "Zdefiniuj obszar porównania",
           "paragraphs": [
-            "Wyjdź od tras potencjalnych klientów do planowanego lokalu, a nie od dowolnego promienia na mapie. Uwzględnij kluby o innym formacie, zajęcia i alternatywne sposoby treningu. Zapisz, dlaczego dany obiekt jest porównywalny i jakie bariery dojazdu zmieniają jego znaczenie."
+            "Wyjdź od tras potencjalnych klientów do planowanego lokalu, a nie od dowolnego promienia na mapie. Uwzględnij kluby o innym formacie, zajęcia i alternatywne sposoby treningu. Zapisz, dlaczego dany obiekt jest porównywalny i jakie bariery dojazdu zmieniają jego znaczenie.",
+            "Zapisz punkt startowy, godzinę, środek transportu i źródło czasu dojazdu. Sprawdź warianty w porze, w której dana grupa faktycznie podróżuje; rzeka, brak przejścia lub ograniczony transport mogą znaczyć więcej niż odległość w linii prostej. Do zestawienia dodaj także rozwiązania zastępcze, z których odbiorca już korzysta, na przykład trening domowy lub zajęcia w pracy."
           ]
         },
         {
           "heading": "Zbieraj porównywalne informacje",
           "paragraphs": [
-            "Dla każdego miejsca zapisz datę, źródło, godziny, zakres usług i pełne dostępne warunki ceny. Oddziel promocję od stawki regularnej i informację potwierdzoną od braku danych. Publiczne opinie mogą wskazywać tematy do rozmów, lecz nie są reprezentatywnym pomiarem jakości. Obserwacja ruchu nie ustala liczby członków ani zysku konkurenta."
+            "Dla każdego miejsca zapisz datę, źródło, godziny, zakres usług i pełne dostępne warunki ceny. Oddziel promocję od stawki regularnej i informację potwierdzoną od braku danych. Publiczne opinie mogą wskazywać tematy do rozmów, lecz nie są reprezentatywnym pomiarem jakości. Obserwacja ruchu nie ustala liczby członków ani zysku konkurenta.",
+            "Przygotuj wiersz dla każdej oferty: link i data, grupa odbiorców, dostępne godziny, zakres, opłata początkowa, okres umowy, zasady rezygnacji oraz cena po promocji. W przykładzie wyłącznie ilustracyjnym A kosztuje 100 jednostek miesięcznie i 20 na start, a B 90 miesięcznie i 60 na start: przy sześciu miesiącach i podanych założeniach to 620 i 600. Wynik nie obejmuje nieznanych opłat, podatków ani innych okresów; brak danych oznacz jako brak, nie zero."
           ]
         },
         {
           "heading": "Zamień porównanie w hipotezę",
           "paragraphs": [
-            "Zamiast kopiować najniższą cenę, wskaż potrzebę, którą planowany klub miałby obsłużyć, i dowód jej istnienia. Sprawdź ją rozmowami z różnymi grupami odbiorców. Zapisz koszt proponowanej różnicy i wpływ na model działania. Jeśli dowody są słabe, pozostaw hipotezę otwartą i uwzględnij ją w ocenie wykonalności."
+            "Zamiast kopiować najniższą cenę, wskaż potrzebę, którą planowany klub miałby obsłużyć, i dowód jej istnienia. Sprawdź ją rozmowami z różnymi grupami odbiorców. Zapisz koszt proponowanej różnicy i wpływ na model działania. Jeśli dowody są słabe, pozostaw hipotezę otwartą i uwzględnij ją w ocenie wykonalności.",
+            "Przeprowadź krótkie rozmowy z osobami z różnych grup i pytaj o ostatnie rzeczywiste wybory, trasę oraz trudności, zamiast pytać wyłącznie, czy podoba im się pomysł. Zapisz liczebność i sposób doboru rozmówców; mała lub wygodna próba nie jest reprezentatywnym pomiarem. Hipoteza „potrzebny jest dostęp po pracy” wymaga sprawdzenia konkretnych godzin, alternatyw i kosztu obsługi, zanim stanie się podstawą decyzji."
           ]
         }
       ],
@@ -51,6 +63,14 @@
         [
           "Czy ten model przewiduje wynik klubu?",
           "Nie. Porządkuje dane i pytania; wynik zależy od zweryfikowanych założeń i rzeczywistych warunków."
+        ],
+        [
+          "Czy najtańszy abonament wyznacza cenę nowego klubu?",
+          "Nie. Porównuj pełen dostępny koszt, okres umowy, zakres i potrzeby odbiorców; brakujące warunki sprawdź przed wyciągnięciem wniosku."
+        ],
+        [
+          "Czy kilka rozmów dowodzi popytu?",
+          "Nie. Rozmowy pomagają tworzyć i korygować hipotezy; sposób doboru i mała liczba uczestników ograniczają możliwość uogólniania."
         ]
       ]
     },
@@ -68,19 +88,22 @@
         {
           "heading": "Define the comparison area",
           "paragraphs": [
-            "Start with prospective members’ journeys to the site, not an arbitrary map radius. Include other club formats, classes and training alternatives. Explain why each option is comparable and how travel barriers affect its relevance."
+            "Start with prospective members’ journeys to the site, not an arbitrary map radius. Include other club formats, classes and training alternatives. Explain why each option is comparable and how travel barriers affect its relevance.",
+            "Record the starting point, time, travel mode and source of each journey estimate. Check alternatives at the times relevant to that audience: a river, missing crossing or limited transport may matter more than straight-line distance. Include substitutes people already use, such as home workouts or classes at work."
           ]
         },
         {
           "heading": "Collect comparable evidence",
           "paragraphs": [
-            "Record date, source, hours, services and available full pricing terms. Separate promotions from regular rates and confirmed information from missing data. Reviews can suggest interview topics but are not a representative quality measure. Observed footfall does not establish membership or profit."
+            "Record date, source, hours, services and available full pricing terms. Separate promotions from regular rates and confirmed information from missing data. Reviews can suggest interview topics but are not a representative quality measure. Observed footfall does not establish membership or profit.",
+            "Create one row per offer: link and date, audience, available hours, inclusions, joining fee, contract term, cancellation conditions and post-promotion price. In an illustration only, A costs 100 units monthly plus 20 upfront and B costs 90 monthly plus 60 upfront: over six months on these assumptions, the totals are 620 and 600. The example excludes unknown fees, taxes and other periods; record missing information as unknown, not zero."
           ]
         },
         {
           "heading": "Turn comparisons into hypotheses",
           "paragraphs": [
-            "Instead of copying the lowest price, identify a customer need and evidence for it. Test it with different audience groups. Record the cost of the proposed difference and its operational implications. Keep weakly supported assumptions open in the feasibility assessment."
+            "Instead of copying the lowest price, identify a customer need and evidence for it. Test it with different audience groups. Record the cost of the proposed difference and its operational implications. Keep weakly supported assumptions open in the feasibility assessment.",
+            "Interview people from different groups about their last real choice, journey and difficulties rather than only asking whether they like an idea. Record the number of participants and recruitment method; a small or convenience sample is not a representative measure. A hypothesis such as ‘access after work is needed’ still requires evidence about specific hours, alternatives and the cost of service before a decision."
           ]
         }
       ],
@@ -94,6 +117,14 @@
         [
           "Does this model predict a club’s results?",
           "No. It organises evidence and questions; outcomes depend on verified assumptions and actual conditions."
+        ],
+        [
+          "Does the cheapest membership set the new club’s price?",
+          "No. Compare the available full cost, contract term, inclusions and audience needs; verify missing conditions before drawing conclusions."
+        ],
+        [
+          "Do a few interviews prove demand?",
+          "No. Interviews help form and revise hypotheses; recruitment and a small sample limit generalisation."
         ]
       ]
     },
@@ -111,19 +142,22 @@
         {
           "heading": "Vergleichsgebiet definieren",
           "paragraphs": [
-            "Beginnen Sie mit Wegen möglicher Mitglieder statt einem beliebigen Radius. Beziehen Sie andere Studioformate, Kurse und Trainingsalternativen ein. Begründen Sie Vergleichbarkeit und die Wirkung von Verkehrsbarrieren."
+            "Beginnen Sie mit Wegen möglicher Mitglieder statt einem beliebigen Radius. Beziehen Sie andere Studioformate, Kurse und Trainingsalternativen ein. Begründen Sie Vergleichbarkeit und die Wirkung von Verkehrsbarrieren.",
+            "Notieren Sie Startpunkt, Uhrzeit, Verkehrsmittel und Quelle der Fahrzeit. Prüfen Sie Alternativen zu den für die Zielgruppe relevanten Zeiten: Ein Fluss, eine fehlende Querung oder begrenzte Verkehrsverbindungen können wichtiger sein als die Luftlinie. Erfassen Sie auch bereits genutzte Alternativen wie Training zu Hause oder Kurse am Arbeitsplatz."
           ]
         },
         {
           "heading": "Vergleichbare Informationen sammeln",
           "paragraphs": [
-            "Notieren Sie Datum, Quelle, Öffnungszeiten, Leistungen und vollständige verfügbare Preisbedingungen. Trennen Sie Aktion und Regelpreis sowie Nachweise und Datenlücken. Bewertungen liefern Gesprächsthemen, aber keine repräsentative Qualitätsmessung. Beobachteter Verkehr belegt weder Mitgliederzahl noch Gewinn."
+            "Notieren Sie Datum, Quelle, Öffnungszeiten, Leistungen und vollständige verfügbare Preisbedingungen. Trennen Sie Aktion und Regelpreis sowie Nachweise und Datenlücken. Bewertungen liefern Gesprächsthemen, aber keine repräsentative Qualitätsmessung. Beobachteter Verkehr belegt weder Mitgliederzahl noch Gewinn.",
+            "Erstellen Sie je Angebot eine Zeile mit Link und Datum, Zielgruppe, Zugangszeiten, Leistungen, Aufnahmegebühr, Laufzeit, Kündigungsbedingungen und Preis nach der Aktion. Ein rein fiktives Beispiel: A kostet monatlich 100 Einheiten plus 20 zu Beginn, B monatlich 90 plus 60 zu Beginn. Unter diesen Annahmen ergeben sechs Monate 620 beziehungsweise 600. Unbekannte Gebühren, Steuern und andere Laufzeiten sind nicht enthalten; fehlende Angaben bleiben unbekannt, nicht null."
           ]
         },
         {
           "heading": "Hypothesen ableiten",
           "paragraphs": [
-            "Kopieren Sie nicht einfach den niedrigsten Preis. Benennen Sie ein Kundenbedürfnis und dessen Nachweise. Prüfen Sie es mit unterschiedlichen Gruppen. Dokumentieren Sie Kosten und betriebliche Folgen der geplanten Abgrenzung. Schwach belegte Annahmen bleiben in der Machbarkeitsprüfung offen."
+            "Kopieren Sie nicht einfach den niedrigsten Preis. Benennen Sie ein Kundenbedürfnis und dessen Nachweise. Prüfen Sie es mit unterschiedlichen Gruppen. Dokumentieren Sie Kosten und betriebliche Folgen der geplanten Abgrenzung. Schwach belegte Annahmen bleiben in der Machbarkeitsprüfung offen.",
+            "Fragen Sie Menschen aus unterschiedlichen Gruppen nach ihrer letzten tatsächlichen Entscheidung, ihrem Weg und Schwierigkeiten, statt nur nach Gefallen zu fragen. Dokumentieren Sie Teilnehmerzahl und Auswahl; eine kleine oder leicht erreichbare Stichprobe ist nicht repräsentativ. Die Hypothese „Zugang nach der Arbeit wird gebraucht“ erfordert vor einer Entscheidung Nachweise zu konkreten Zeiten, Alternativen und Betreuungskosten."
           ]
         }
       ],
@@ -137,6 +171,14 @@
         [
           "Sagt dieses Modell das Studioergebnis voraus?",
           "Nein. Es ordnet Nachweise und Fragen. Ergebnisse hängen von geprüften Annahmen und tatsächlichen Bedingungen ab."
+        ],
+        [
+          "Bestimmt die günstigste Mitgliedschaft den Preis des neuen Studios?",
+          "Nein. Vergleichen Sie vollständige verfügbare Kosten, Laufzeit, Leistungen und Bedürfnisse; prüfen Sie fehlende Bedingungen vor einer Schlussfolgerung."
+        ],
+        [
+          "Beweisen wenige Gespräche eine Nachfrage?",
+          "Nein. Gespräche helfen bei Hypothesen; Auswahl und geringe Stichprobe begrenzen die Übertragbarkeit."
         ]
       ]
     },
@@ -154,19 +196,22 @@
         {
           "heading": "Définir la zone de comparaison",
           "paragraphs": [
-            "Partez des trajets des adhérents potentiels plutôt que d’un rayon arbitraire. Incluez autres formats, cours et alternatives d’entraînement. Justifiez la comparabilité et l’effet des obstacles de transport."
+            "Partez des trajets des adhérents potentiels plutôt que d’un rayon arbitraire. Incluez autres formats, cours et alternatives d’entraînement. Justifiez la comparabilité et l’effet des obstacles de transport.",
+            "Notez point de départ, heure, mode de transport et source de chaque temps de trajet. Vérifiez les variantes aux heures pertinentes pour le public : un cours d’eau, l’absence de traversée ou une offre de transport limitée peuvent compter davantage que la distance à vol d’oiseau. Incluez les solutions déjà utilisées, comme l’entraînement à domicile ou les cours au travail."
           ]
         },
         {
           "heading": "Recueillir des informations comparables",
           "paragraphs": [
-            "Notez date, source, horaires, prestations et conditions tarifaires complètes disponibles. Distinguez promotion, tarif normal et données manquantes. Les avis suggèrent des sujets d’entretien sans mesurer représentativement la qualité. Le passage observé ne révèle ni effectif ni bénéfice."
+            "Notez date, source, horaires, prestations et conditions tarifaires complètes disponibles. Distinguez promotion, tarif normal et données manquantes. Les avis suggèrent des sujets d’entretien sans mesurer représentativement la qualité. Le passage observé ne révèle ni effectif ni bénéfice.",
+            "Créez une ligne par offre : lien et date, public, horaires d’accès, prestations, frais d’inscription, durée, résiliation et prix après promotion. À titre fictif, A coûte 100 unités par mois plus 20 au départ et B 90 par mois plus 60 au départ : sur six mois, selon ces hypothèses, les totaux sont de 620 et 600. Les frais inconnus, taxes et autres durées sont exclus ; une donnée manquante reste inconnue, pas nulle."
           ]
         },
         {
           "heading": "Formuler une hypothèse",
           "paragraphs": [
-            "Au lieu de copier le prix minimal, identifiez un besoin et ses preuves. Interrogez différents publics. Notez le coût de la différence envisagée et ses conséquences opérationnelles. Conservez les hypothèses fragiles parmi les points ouverts de l’étude de faisabilité."
+            "Au lieu de copier le prix minimal, identifiez un besoin et ses preuves. Interrogez différents publics. Notez le coût de la différence envisagée et ses conséquences opérationnelles. Conservez les hypothèses fragiles parmi les points ouverts de l’étude de faisabilité.",
+            "Interrogez différents publics sur leur dernier choix réel, leur trajet et leurs difficultés, plutôt que de demander seulement si l’idée leur plaît. Consignez le nombre de participants et leur recrutement ; un petit échantillon de convenance n’est pas représentatif. L’hypothèse « un accès après le travail est nécessaire » exige encore des éléments sur les horaires précis, les alternatives et le coût de service avant une décision."
           ]
         }
       ],
@@ -180,6 +225,14 @@
         [
           "Ce modèle prédit-il les résultats du club ?",
           "Non. Il organise preuves et questions ; les résultats dépendent des hypothèses vérifiées et des conditions réelles."
+        ],
+        [
+          "L’abonnement le moins cher fixe-t-il le prix du nouveau club ?",
+          "Non. Comparez coût total disponible, durée, prestations et besoins ; vérifiez les conditions manquantes avant de conclure."
+        ],
+        [
+          "Quelques entretiens prouvent-ils la demande ?",
+          "Non. Ils servent à formuler et ajuster des hypothèses ; le recrutement et un petit échantillon limitent toute généralisation."
         ]
       ]
     },
@@ -197,19 +250,22 @@
         {
           "heading": "Визначте зону порівняння",
           "paragraphs": [
-            "Почніть із маршрутів потенційних учасників, а не довільного радіуса. Врахуйте інші формати, заняття й альтернативи тренування. Поясніть порівнюваність і вплив транспортних перешкод."
+            "Почніть із маршрутів потенційних учасників, а не довільного радіуса. Врахуйте інші формати, заняття й альтернативи тренування. Поясніть порівнюваність і вплив транспортних перешкод.",
+            "Запишіть початкову точку, час, вид транспорту та джерело оцінки тривалості поїздки. Перевірте варіанти в години, важливі для цієї групи: річка, відсутній перехід або обмежений транспорт можуть важити більше за відстань навпростець. Включіть також звичні альтернативи, наприклад домашні тренування чи заняття на роботі."
           ]
         },
         {
           "heading": "Збирайте зіставні дані",
           "paragraphs": [
-            "Запишіть дату, джерело, години, послуги й повні доступні цінові умови. Розділіть акції, звичайні ціни й відсутні дані. Відгуки підказують теми розмов, але не репрезентативну оцінку якості. Спостереження потоку не визначає кількості учасників або прибутку."
+            "Запишіть дату, джерело, години, послуги й повні доступні цінові умови. Розділіть акції, звичайні ціни й відсутні дані. Відгуки підказують теми розмов, але не репрезентативну оцінку якості. Спостереження потоку не визначає кількості учасників або прибутку.",
+            "Для кожної пропозиції створіть рядок: посилання й дата, аудиторія, години доступу, послуги, вступний внесок, строк договору, умови припинення та ціна після акції. У суто умовному прикладі А коштує 100 одиниць щомісяця плюс 20 на початку, а Б — 90 щомісяця плюс 60 на початку: за шість місяців за цих умов це 620 і 600. Невідомі внески, податки та інші строки не враховані; відсутні дані позначайте як невідомі, а не як нуль."
           ]
         },
         {
           "heading": "Сформулюйте гіпотезу",
           "paragraphs": [
-            "Замість копіювання найнижчої ціни визначте потребу клієнта та її докази. Перевірте її серед різних груп. Запишіть вартість запланованої відмінності та операційні наслідки. Слабкі припущення залишайте відкритими в оцінці здійсненності."
+            "Замість копіювання найнижчої ціни визначте потребу клієнта та її докази. Перевірте її серед різних груп. Запишіть вартість запланованої відмінності та операційні наслідки. Слабкі припущення залишайте відкритими в оцінці здійсненності.",
+            "Поспілкуйтеся з людьми з різних груп про їхній останній реальний вибір, маршрут і труднощі, а не лише про те, чи подобається ідея. Запишіть кількість учасників і спосіб добору; мала або зручна вибірка не є репрезентативною. Гіпотеза «потрібен доступ після роботи» потребує даних про конкретні години, альтернативи й вартість обслуговування до ухвалення рішення."
           ]
         }
       ],
@@ -223,8 +279,17 @@
         [
           "Чи прогнозує модель результат клубу?",
           "Ні. Вона впорядковує докази й питання; результат залежить від перевірених припущень і фактичних умов."
+        ],
+        [
+          "Чи визначає найдешевший абонемент ціну нового клубу?",
+          "Ні. Порівнюйте доступну повну вартість, строк договору, послуги й потреби аудиторії; перевірте відсутні умови перед висновком."
+        ],
+        [
+          "Чи доводять кілька розмов наявність попиту?",
+          "Ні. Вони допомагають формувати й коригувати гіпотези; добір і мала вибірка обмежують узагальнення."
         ]
       ]
     }
   }
 }
+
