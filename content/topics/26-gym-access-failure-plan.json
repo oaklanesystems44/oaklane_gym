@@ -9,7 +9,16 @@
     "24-7-gym-security",
     "gym-automation-vendor-checklist"
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "UK NCSC: cyber incident response processes — communications and coordination; UK context, not every outage is a cyber incident",
+      "url": "https://www.ncsc.gov.uk/collection/incident-management/cyber-incident-response-processes"
+    },
+    {
+      "name": "UK HSE: emergency procedures — UK workplace guidance; local requirements need separate review",
+      "url": "https://www.hse.gov.uk/workplace-health/emergency-procedures.htm"
+    }
+  ],
   "locales": {
     "pl": {
       "slug": "awaria-dostepu-silownia-plan-reakcji",
@@ -25,25 +34,29 @@
         {
           "heading": "Rozróżnij rodzaje zgłoszeń",
           "paragraphs": [
-            "Osobno opisz problem pojedynczego członka, awarię czytnika, brak łączności i szerszą niedostępność usługi. Zbierz czas, lokalizację, widoczny komunikat i skalę problemu. Nie proś o hasło, pełne dane płatnicze ani zdjęcia dokumentów w zwykłym zgłoszeniu. Weryfikację tożsamości uzgodnij w zatwierdzonej procedurze."
+            "Osobno opisz problem pojedynczego członka, awarię czytnika, brak łączności i szerszą niedostępność usługi. Zbierz czas, lokalizację, widoczny komunikat i skalę problemu. Nie proś o hasło, pełne dane płatnicze ani zdjęcia dokumentów w zwykłym zgłoszeniu. Weryfikację tożsamości uzgodnij w zatwierdzonej procedurze.",
+            "Zapisz, czy problem dotyczy jednej osoby, jednego punktu czy wielu lokalizacji, oraz kiedy go po raz pierwszy zauważono. W statusie oddziel potwierdzone fakty od hipotez; brak danych o przyczynie nie oznacza ataku ani uprawnia do zmiany ustawień dostępu."
           ]
         },
         {
           "heading": "Ustal kontakt i przejęcie sprawy",
           "paragraphs": [
-            "Wskaż kanał dostępny również bez zalogowania do aplikacji, dyżurnego i zastępstwo. Opisz, kiedy sprawa trafia do dostawcy i kto informuje członka. Odróżnij zgłoszenie problemu wejścia od sytuacji zagrożenia życia lub zdrowia, dla której obowiązuje osobna procedura lokalna."
+            "Wskaż kanał dostępny również bez zalogowania do aplikacji, dyżurnego i zastępstwo. Opisz, kiedy sprawa trafia do dostawcy i kto informuje członka. Odróżnij zgłoszenie problemu wejścia od sytuacji zagrożenia życia lub zdrowia, dla której obowiązuje osobna procedura lokalna.",
+            "Przygotuj szablon komunikatu: co wiadomo, kogo dotyczy, gdzie zgłosić problem i kiedy planowana jest kolejna aktualizacja. Jeżeli termin naprawy nie jest potwierdzony, nie podawaj go jako pewnego. Przy braku odpowiedzi przekaż zgłoszenie zastępcy zgodnie z uzgodnioną ścieżką."
           ]
         },
         {
           "heading": "Uzgodnij działanie w czasie przerwy",
           "paragraphs": [
-            "Z dostawcą i operatorem określ dopuszczalne opcje, warunki ich użycia oraz osobę zatwierdzającą. Nie traktuj trybu offline jako funkcji gwarantowanej w każdej ofercie. Brak wejścia nie może być podstawą do samodzielnej zmiany zasad wyjścia awaryjnego. Nie publikuj szczegółów pozwalających obejść kontrolę."
+            "Z dostawcą i operatorem określ dopuszczalne opcje, warunki ich użycia oraz osobę zatwierdzającą. Nie traktuj trybu offline jako funkcji gwarantowanej w każdej ofercie. Brak wejścia nie może być podstawą do samodzielnej zmiany zasad wyjścia awaryjnego. Nie publikuj szczegółów pozwalających obejść kontrolę.",
+            "Przykład fikcyjny: kilka osób nie może wejść, a system obsługi zgłoszeń jest niedostępny. Osoba dyżurna przyjmuje informację uzgodnionym kanałem zastępczym, potwierdza przejęcie i kontaktuje się z dostawcą. Alternatywy dla członków należy wcześniej zatwierdzić dla obiektu; nie opisuj publicznie szczegółów zabezpieczeń."
           ]
         },
         {
           "heading": "Potwierdź przywrócenie i zamknij zgłoszenie",
           "paragraphs": [
-            "Uprawniona osoba sprawdza uzgodniony scenariusz, stan integracji i komunikat dla członków. Zapisz czas przywrócenia, pozostałe ograniczenia i osobę akceptującą. Porównaj przebieg z warunkami wsparcia dostawcy, przydziel poprawki i aktualizuj plan. Samo zniknięcie alertu nie jest potwierdzeniem rozwiązania."
+            "Uprawniona osoba sprawdza uzgodniony scenariusz, stan integracji i komunikat dla członków. Zapisz czas przywrócenia, pozostałe ograniczenia i osobę akceptującą. Porównaj przebieg z warunkami wsparcia dostawcy, przydziel poprawki i aktualizuj plan. Samo zniknięcie alertu nie jest potwierdzeniem rozwiązania.",
+            "Przed zamknięciem sprawy upoważniona osoba sprawdza uzgodnione scenariusze dostępu i komunikacji, potwierdza pozostałe ograniczenia oraz uzgadnia przekazanie do normalnej obsługi. Zapisuj tylko potrzebne informacje; ćwiczenie przy stole z użyciem fikcyjnych danych pozwala sprawdzić kontakty i odpowiedzialności bez zakłócania faktycznych zabezpieczeń."
           ]
         }
       ],
@@ -57,6 +70,14 @@
         [
           "Czy plan awarii ma zawierać uniwersalny kod wejścia?",
           "Nie. Dostęp awaryjny wymaga zatwierdzonych zasad; wspólne kody mogą osłabiać kontrolę i rozliczalność."
+        ],
+        [
+          "Czy każda awaria oznacza incydent cyberbezpieczeństwa?",
+          "Nie. Przyczynę należy ustalić na podstawie danych; w razie podejrzenia incydentu stosuj właściwą procedurę organizacji."
+        ],
+        [
+          "Czy informacja o zniknięciu błędu wystarczy do zamknięcia?",
+          "Nie. Upoważniona osoba powinna zweryfikować uzgodnione scenariusze, ograniczenia i komunikację z członkami."
         ]
       ]
     },
@@ -74,25 +95,29 @@
         {
           "heading": "Distinguish report types",
           "paragraphs": [
-            "Separate a single-member issue, reader failure, connectivity loss and wider service outage. Collect time, site, displayed message and scope. Do not request passwords, full payment details or identity-document photographs in routine tickets. Agree identity checks in an approved procedure."
+            "Separate a single-member issue, reader failure, connectivity loss and wider service outage. Collect time, site, displayed message and scope. Do not request passwords, full payment details or identity-document photographs in routine tickets. Agree identity checks in an approved procedure.",
+            "Record whether the problem affects one person, one entry point or multiple sites, and when it was first observed. Separate verified facts from hypotheses in the status update; an unknown cause does not establish an attack or authorise changes to access settings."
           ]
         },
         {
           "heading": "Assign contact and case ownership",
           "paragraphs": [
-            "Provide a contact route usable without signing into the app, a duty contact and backup. Define supplier escalation and member updates. Distinguish an entry problem from an immediate threat to life or health, which follows a separate local emergency procedure."
+            "Provide a contact route usable without signing into the app, a duty contact and backup. Define supplier escalation and member updates. Distinguish an entry problem from an immediate threat to life or health, which follows a separate local emergency procedure.",
+            "Prepare an update template: what is known, who is affected, where to report the issue and when the next update is planned. Do not present an unconfirmed repair time as certain. If there is no acknowledgement, pass the case to the backup through the agreed escalation route."
           ]
         },
         {
           "heading": "Agree interruption arrangements",
           "paragraphs": [
-            "With supplier and operator, document permitted options, conditions and authorisation. Do not assume offline operation is included in every proposal. Entry failure does not authorise changing emergency-exit arrangements. Keep operational details that could bypass controls out of public instructions."
+            "With supplier and operator, document permitted options, conditions and authorisation. Do not assume offline operation is included in every proposal. Entry failure does not authorise changing emergency-exit arrangements. Keep operational details that could bypass controls out of public instructions.",
+            "Fictional example: several people cannot enter and the ticketing service is unavailable. The duty contact receives the report through an agreed alternative channel, acknowledges ownership and contacts the supplier. Member alternatives must be approved for the site beforehand; do not publish security-sensitive operational details."
           ]
         },
         {
           "heading": "Verify recovery before closing",
           "paragraphs": [
-            "An authorised person checks the agreed scenario, integration state and member message. Record restoration time, remaining limits and acceptance owner. Review support commitments, assign improvements and update the plan. A cleared alert alone does not demonstrate resolution."
+            "An authorised person checks the agreed scenario, integration state and member message. Record restoration time, remaining limits and acceptance owner. Review support commitments, assign improvements and update the plan. A cleared alert alone does not demonstrate resolution.",
+            "Before closure an authorised person checks agreed access and communications scenarios, confirms remaining limits and agrees handover to normal support. Record only necessary information. A tabletop exercise using fictitious data can test contacts and responsibilities without disrupting real safeguards."
           ]
         }
       ],
@@ -106,6 +131,14 @@
         [
           "Should a plan include a universal entry code?",
           "No. Contingency access needs approved arrangements; shared codes can undermine control and accountability."
+        ],
+        [
+          "Does every outage mean a cyber incident?",
+          "No. Establish the cause from evidence; if a security incident is suspected, follow the organisation’s relevant procedure."
+        ],
+        [
+          "Is a cleared error enough to close the case?",
+          "No. An authorised person should verify the agreed scenarios, remaining limits and member communication."
         ]
       ]
     },
@@ -123,25 +156,29 @@
         {
           "heading": "Meldungen unterscheiden",
           "paragraphs": [
-            "Trennen Sie Einzelproblem, Leserdefekt, Verbindungs- und Dienstausfall. Erfassen Sie Zeit, Standort, Meldung und Umfang. Fordern Sie im normalen Ticket keine Passwörter, vollständigen Zahlungsdaten oder Ausweisfotos an. Identitätsprüfung gehört in ein freigegebenes Verfahren."
+            "Trennen Sie Einzelproblem, Leserdefekt, Verbindungs- und Dienstausfall. Erfassen Sie Zeit, Standort, Meldung und Umfang. Fordern Sie im normalen Ticket keine Passwörter, vollständigen Zahlungsdaten oder Ausweisfotos an. Identitätsprüfung gehört in ein freigegebenes Verfahren.",
+            "Halten Sie fest, ob eine Person, ein Zugangspunkt oder mehrere Standorte betroffen sind und wann das Problem erstmals auffiel. Trennen Sie bestätigte Fakten von Vermutungen; eine unbekannte Ursache beweist keinen Angriff und berechtigt nicht zu Änderungen der Zutrittseinstellungen."
           ]
         },
         {
           "heading": "Kontakt und Übernahme regeln",
           "paragraphs": [
-            "Ein Hilfekanal muss ohne App-Anmeldung erreichbar sein. Benennen Sie Bereitschaft und Vertretung, Anbietereskalation und Mitgliederinformation. Unterscheiden Sie Einlassprobleme von unmittelbarer Gefahr für Menschen mit eigenem örtlichem Notfallverfahren."
+            "Ein Hilfekanal muss ohne App-Anmeldung erreichbar sein. Benennen Sie Bereitschaft und Vertretung, Anbietereskalation und Mitgliederinformation. Unterscheiden Sie Einlassprobleme von unmittelbarer Gefahr für Menschen mit eigenem örtlichem Notfallverfahren.",
+            "Bereiten Sie eine Meldung vor: Was ist bekannt, wer ist betroffen, wo kann man sich melden und wann ist die nächste Information geplant? Nennen Sie einen unbestätigten Reparaturtermin nicht als sicher. Ohne Übernahmebestätigung geht der Fall über den vereinbarten Eskalationsweg an die Vertretung."
           ]
         },
         {
           "heading": "Unterbrechungsbetrieb vereinbaren",
           "paragraphs": [
-            "Dokumentieren Sie mit Anbieter und Betrieb zulässige Optionen, Bedingungen und Freigabe. Offline-Betrieb ist nicht immer enthalten. Einlassausfall erlaubt keine eigenmächtige Änderung von Notausgängen. Veröffentlichen Sie keine Details zum Umgehen der Kontrolle."
+            "Dokumentieren Sie mit Anbieter und Betrieb zulässige Optionen, Bedingungen und Freigabe. Offline-Betrieb ist nicht immer enthalten. Einlassausfall erlaubt keine eigenmächtige Änderung von Notausgängen. Veröffentlichen Sie keine Details zum Umgehen der Kontrolle.",
+            "Fiktives Beispiel: Mehrere Personen kommen nicht hinein und das Ticketsystem ist nicht erreichbar. Die Bereitschaft nimmt die Meldung über einen vereinbarten Ersatzkanal an, bestätigt die Übernahme und kontaktiert den Anbieter. Alternativen für Mitglieder müssen zuvor für den Standort freigegeben sein; veröffentlichen Sie keine sicherheitskritischen Betriebsdetails."
           ]
         },
         {
           "heading": "Wiederherstellung bestätigen",
           "paragraphs": [
-            "Befugte prüfen vereinbartes Szenario, Schnittstellenstatus und Kommunikation. Erfassen Sie Zeitpunkt, Grenzen und Abnahme. Prüfen Sie Unterstützungszusagen und vergeben Sie Verbesserungen. Ein verschwundener Alarm allein bestätigt keine Behebung."
+            "Befugte prüfen vereinbartes Szenario, Schnittstellenstatus und Kommunikation. Erfassen Sie Zeitpunkt, Grenzen und Abnahme. Prüfen Sie Unterstützungszusagen und vergeben Sie Verbesserungen. Ein verschwundener Alarm allein bestätigt keine Behebung.",
+            "Vor Abschluss prüft eine befugte Person vereinbarte Zutritts- und Kommunikationsszenarien, bestätigt verbleibende Einschränkungen und vereinbart die Übergabe an den Regelbetrieb. Erfassen Sie nur notwendige Angaben. Eine Tischübung mit fiktiven Daten prüft Kontakte und Zuständigkeiten, ohne echte Schutzmaßnahmen zu stören."
           ]
         }
       ],
@@ -155,6 +192,14 @@
         [
           "Gehört ein allgemeiner Zutrittscode in den Plan?",
           "Nein. Ersatzverfahren brauchen Freigaben; gemeinsame Codes können Kontrolle und Nachvollziehbarkeit schwächen."
+        ],
+        [
+          "Ist jede Störung ein Cybervorfall?",
+          "Nein. Die Ursache ist anhand von Informationen zu klären; bei Verdacht gilt das zuständige Verfahren der Organisation."
+        ],
+        [
+          "Reicht eine verschwundene Fehlermeldung zum Abschluss?",
+          "Nein. Eine befugte Person prüft die vereinbarten Szenarien, verbleibende Einschränkungen und Mitgliederinformation."
         ]
       ]
     },
@@ -172,25 +217,29 @@
         {
           "heading": "Distinguer les signalements",
           "paragraphs": [
-            "Séparez cas individuel, lecteur défaillant, coupure réseau et panne générale. Relevez heure, site, message et périmètre. Ne demandez ni mot de passe, ni données complètes de paiement, ni photo d’identité dans un ticket courant. La vérification d’identité suit une procédure approuvée."
+            "Séparez cas individuel, lecteur défaillant, coupure réseau et panne générale. Relevez heure, site, message et périmètre. Ne demandez ni mot de passe, ni données complètes de paiement, ni photo d’identité dans un ticket courant. La vérification d’identité suit une procédure approuvée.",
+            "Notez si le problème touche une personne, un point d’entrée ou plusieurs sites, ainsi que l’heure du premier constat. Distinguez faits vérifiés et hypothèses dans le suivi ; une cause inconnue ne prouve pas une attaque et n’autorise pas à modifier les paramètres d’accès."
           ]
         },
         {
           "heading": "Attribuer la prise en charge",
           "paragraphs": [
-            "Prévoyez un contact accessible sans connexion à l’application, une astreinte et un remplaçant. Définissez escalade fournisseur et information de l’adhérent. Une menace immédiate pour les personnes relève d’une procédure d’urgence locale distincte."
+            "Prévoyez un contact accessible sans connexion à l’application, une astreinte et un remplaçant. Définissez escalade fournisseur et information de l’adhérent. Une menace immédiate pour les personnes relève d’une procédure d’urgence locale distincte.",
+            "Préparez un message indiquant les faits connus, les personnes concernées, le contact et l’heure prévue de la prochaine information. Ne présentez pas un délai de réparation non confirmé comme certain. Sans accusé de prise en charge, transmettez au remplaçant selon la procédure convenue."
           ]
         },
         {
           "heading": "Convenir du fonctionnement dégradé",
           "paragraphs": [
-            "Documentez options permises, conditions et validation avec fournisseur et exploitant. Ne présumez pas un mode hors ligne. Une panne d’entrée n’autorise pas à modifier les sorties de secours. Ne publiez pas de détails permettant de contourner le contrôle."
+            "Documentez options permises, conditions et validation avec fournisseur et exploitant. Ne présumez pas un mode hors ligne. Une panne d’entrée n’autorise pas à modifier les sorties de secours. Ne publiez pas de détails permettant de contourner le contrôle.",
+            "Exemple fictif : plusieurs personnes ne peuvent pas entrer et le service de tickets est indisponible. L’astreinte reçoit le signalement par un canal alternatif convenu, confirme sa prise en charge et contacte le fournisseur. Les solutions proposées aux adhérents doivent être approuvées au préalable pour le site ; ne publiez pas de détails sensibles sur les protections."
           ]
         },
         {
           "heading": "Vérifier le rétablissement",
           "paragraphs": [
-            "Une personne habilitée contrôle scénario convenu, intégrations et message aux adhérents. Notez heure, limites et acceptation. Examinez engagements de support et corrections. La disparition d’une alerte seule ne prouve pas la résolution."
+            "Une personne habilitée contrôle scénario convenu, intégrations et message aux adhérents. Notez heure, limites et acceptation. Examinez engagements de support et corrections. La disparition d’une alerte seule ne prouve pas la résolution.",
+            "Avant clôture, une personne habilitée vérifie les scénarios d’accès et de communication convenus, confirme les limites restantes et organise le retour à l’assistance habituelle. Ne consignez que les informations nécessaires. Un exercice sur table avec des données fictives permet de tester contacts et responsabilités sans perturber les protections réelles."
           ]
         }
       ],
@@ -204,6 +253,14 @@
         [
           "Faut-il prévoir un code d’entrée universel ?",
           "Non. L’accès de secours nécessite des règles approuvées ; un code partagé peut affaiblir contrôle et traçabilité."
+        ],
+        [
+          "Toute panne est-elle un incident de cybersécurité ?",
+          "Non. Il faut établir la cause à partir des informations disponibles ; en cas de suspicion, suivez la procédure adaptée de l’organisation."
+        ],
+        [
+          "La disparition de l’erreur suffit-elle à clôturer ?",
+          "Non. Une personne habilitée vérifie les scénarios convenus, les limites restantes et l’information des adhérents."
         ]
       ]
     },
@@ -221,25 +278,29 @@
         {
           "heading": "Розділіть типи звернень",
           "paragraphs": [
-            "Окремо опишіть проблему учасника, зчитувача, зв’язку та загальну недоступність. Зберіть час, локацію, повідомлення й масштаб. Не просіть пароль, повні платіжні дані чи фото документів у звичайній заявці. Перевірку особи визначає затверджена процедура."
+            "Окремо опишіть проблему учасника, зчитувача, зв’язку та загальну недоступність. Зберіть час, локацію, повідомлення й масштаб. Не просіть пароль, повні платіжні дані чи фото документів у звичайній заявці. Перевірку особи визначає затверджена процедура.",
+            "Запишіть, чи проблема стосується однієї особи, одного входу чи кількох об’єктів, а також час її першого виявлення. У повідомленні відокремте підтверджені факти від припущень; невідома причина не доводить атаки й не дає дозволу змінювати налаштування доступу."
           ]
         },
         {
           "heading": "Визначте контакт і прийняття",
           "paragraphs": [
-            "Передбачте канал без входу до застосунку, чергового й заміну. Опишіть ескалацію постачальнику та повідомлення учаснику. Безпосередня загроза людям має окрему місцеву надзвичайну процедуру."
+            "Передбачте канал без входу до застосунку, чергового й заміну. Опишіть ескалацію постачальнику та повідомлення учаснику. Безпосередня загроза людям має окрему місцеву надзвичайну процедуру.",
+            "Підготуйте шаблон повідомлення: що відомо, кого це стосується, куди звертатися та коли планується наступне оновлення. Не подавайте непідтверджений строк ремонту як певний. Якщо прийняття не підтверджено, передайте справу заміні узгодженим шляхом ескалації."
           ]
         },
         {
           "heading": "Погодьте дії під час перерви",
           "paragraphs": [
-            "Із постачальником та оператором запишіть дозволені варіанти, умови й погодження. Не вважайте автономний режим гарантованим. Збій входу не дозволяє самостійно змінювати аварійні виходи. Не публікуйте деталей обходу контролю."
+            "Із постачальником та оператором запишіть дозволені варіанти, умови й погодження. Не вважайте автономний режим гарантованим. Збій входу не дозволяє самостійно змінювати аварійні виходи. Не публікуйте деталей обходу контролю.",
+            "Умовний приклад: кілька осіб не можуть увійти, а система заявок недоступна. Черговий отримує повідомлення погодженим запасним каналом, підтверджує прийняття та зв’язується з постачальником. Варіанти для учасників мають бути заздалегідь погоджені для об’єкта; не публікуйте чутливих подробиць захисту."
           ]
         },
         {
           "heading": "Перевірте відновлення",
           "paragraphs": [
-            "Уповноважена особа перевіряє сценарій, інтеграції й повідомлення. Запишіть час, обмеження та приймання. Порівняйте підтримку з умовами й призначте виправлення. Зникнення сигналу саме по собі не доводить розв’язання."
+            "Уповноважена особа перевіряє сценарій, інтеграції й повідомлення. Запишіть час, обмеження та приймання. Порівняйте підтримку з умовами й призначте виправлення. Зникнення сигналу саме по собі не доводить розв’язання.",
+            "Перед закриттям уповноважена особа перевіряє погоджені сценарії доступу й повідомлень, підтверджує залишкові обмеження та передачу до звичайної підтримки. Записуйте лише необхідні відомості. Настільна вправа з вигаданими даними дає змогу перевірити контакти й відповідальність без порушення справжнього захисту."
           ]
         }
       ],
@@ -253,8 +314,17 @@
         [
           "Чи потрібен універсальний код входу?",
           "Ні. Резервний доступ потребує погоджених правил; спільні коди послаблюють контроль і відповідальність."
+        ],
+        [
+          "Чи кожен збій означає кіберінцидент?",
+          "Ні. Причину встановлюють за наявними даними; за підозри інциденту дотримуйтеся відповідної процедури організації."
+        ],
+        [
+          "Чи достатньо зникнення помилки для закриття?",
+          "Ні. Уповноважена особа має перевірити погоджені сценарії, залишкові обмеження й повідомлення учасникам."
         ]
       ]
     }
   }
 }
+
