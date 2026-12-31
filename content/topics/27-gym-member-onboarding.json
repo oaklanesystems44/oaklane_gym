@@ -9,7 +9,16 @@
     "gym-crm-selection",
     "gym-member-pricing-model"
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "W3C WAI: Forms tutorial — accessible instructions, progress and feedback",
+      "url": "https://www.w3.org/WAI/tutorials/forms/"
+    },
+    {
+      "name": "UK Office for National Statistics: Help users to correct errors — service design guidance",
+      "url": "https://service-manual.ons.gov.uk/design-system/patterns/correct-errors"
+    }
+  ],
   "locales": {
     "pl": {
       "slug": "wdrozenie-czlonka-klubu-24-7",
@@ -25,25 +34,29 @@
         {
           "heading": "Rozpisz etapy zamiast jednej wiadomości",
           "paragraphs": [
-            "Oddziel wybór karnetu, przyjęcie warunków, płatność, aktywację i pierwszy dostęp. Przy każdym kroku wskaż system będący źródłem statusu oraz osobę odpowiedzialną za wyjątek. Potwierdzenie wpłaty nie powinno być automatycznie utożsamiane z zakończeniem wszystkich pozostałych etapów."
+            "Oddziel wybór karnetu, przyjęcie warunków, płatność, aktywację i pierwszy dostęp. Przy każdym kroku wskaż system będący źródłem statusu oraz osobę odpowiedzialną za wyjątek. Potwierdzenie wpłaty nie powinno być automatycznie utożsamiane z zakończeniem wszystkich pozostałych etapów.",
+            "Dla każdego etapu zapisz, jaki sygnał potwierdza jego zakończenie, gdzie widoczny jest stan oczekiwania i kto rozstrzyga rozbieżność. Jeśli aktywacja wymaga dodatkowego kroku, podaj go w potwierdzeniu; nie obiecuj czasu uruchomienia bez sprawdzenia procesu."
           ]
         },
         {
           "heading": "Przekaż informacje w odpowiednim momencie",
           "paragraphs": [
-            "Przed wizytą pokaż lokalizację wejścia, godziny wynikające z karnetu, zasady pierwszego użycia i kanał pomocy. W klubie zapewnij zrozumiałe oznaczenia oraz właściwe instrukcje. Nie ukrywaj istotnych informacji wyłącznie w aplikacji. Sprawdź język i dostępność komunikacji z osobami spoza zespołu."
+            "Przed wizytą pokaż lokalizację wejścia, godziny wynikające z karnetu, zasady pierwszego użycia i kanał pomocy. W klubie zapewnij zrozumiałe oznaczenia oraz właściwe instrukcje. Nie ukrywaj istotnych informacji wyłącznie w aplikacji. Sprawdź język i dostępność komunikacji z osobami spoza zespołu.",
+            "Przygotuj krótką listę przed wizytą: adres właściwego wejścia, dostępne godziny, podstawowe zasady oraz sposób zgłoszenia problemu. Podaj faktyczne godziny pracy pomocy i dostępną alternatywę; jeżeli całodobowe wsparcie nie zostało potwierdzone, nie deklaruj go."
           ]
         },
         {
           "heading": "Obsłuż sytuacje niedokończone",
           "paragraphs": [
-            "Zaprojektuj brak wiadomości, błędny adres kontaktowy, płatność oczekującą i odmowę wejścia. Komunikat powinien wyjaśniać stan oraz następny krok, bez ujawniania wrażliwych szczegółów na ekranie wspólnym. Ustal, kto sprawdzi rozbieżność między członkostwem, płatnością i dostępem."
+            "Zaprojektuj brak wiadomości, błędny adres kontaktowy, płatność oczekującą i odmowę wejścia. Komunikat powinien wyjaśniać stan oraz następny krok, bez ujawniania wrażliwych szczegółów na ekranie wspólnym. Ustal, kto sprawdzi rozbieżność między członkostwem, płatnością i dostępem.",
+            "Przykład fikcyjny: płatność widnieje jako oczekująca, a dostęp pozostaje nieaktywny. Komunikat podaje stan i bezpieczny kanał kontaktu; upoważniona osoba sprawdza aktualny status w odpowiednich systemach, zanim podejmie decyzję. Nie wysyłaj kodów dostępu ani danych płatniczych na publiczny ekran."
           ]
         },
         {
           "heading": "Zmierz ukończenie ścieżki",
           "paragraphs": [
-            "Testuj na kontach próbnych i zapisuj, gdzie uczestnik potrzebuje pomocy. Oddziel wysłanie wiadomości od jej skutecznego dostarczenia oraz pierwsze wejście od satysfakcji. Poprawiaj instrukcje na podstawie powtarzalnych pytań. Nie uruchamiaj automatycznych wiadomości sprzedażowych bez osobnego ustalenia celu i zasad komunikacji."
+            "Testuj na kontach próbnych i zapisuj, gdzie uczestnik potrzebuje pomocy. Oddziel wysłanie wiadomości od jej skutecznego dostarczenia oraz pierwsze wejście od satysfakcji. Poprawiaj instrukcje na podstawie powtarzalnych pytań. Nie uruchamiaj automatycznych wiadomości sprzedażowych bez osobnego ustalenia celu i zasad komunikacji.",
+            "Do ćwiczeń użyj fikcyjnych danych i osobnych kont testowych. Zdefiniuj liczbę osób, które rozpoczęły dany etap, oraz liczbę, która go ukończyła, z okresem i sposobem pomiaru; wynik wskazuje miejsce do sprawdzenia, ale nie dowodzi przyczyny problemu ani zadowolenia członków."
           ]
         }
       ],
@@ -57,6 +70,14 @@
         [
           "Czy wysłanie powitania kończy wdrożenie?",
           "Nie. Trzeba sprawdzić, czy członek rozumie warunki, potrafi skorzystać z dostępu i wie, gdzie szukać pomocy."
+        ],
+        [
+          "Co zrobić, jeśli płatność i dostęp pokazują różne statusy?",
+          "Przekaż sprawę osobie upoważnionej do weryfikacji danych w systemach i poinformuj członka o następnym kroku; samo potwierdzenie płatności nie rozstrzyga pozostałych etapów."
+        ],
+        [
+          "Czy pierwszy dostęp dowodzi, że członek jest zadowolony?",
+          "Nie. To odrębne zdarzenie; doświadczenie warto zbadać dobrowolną informacją zwrotną bez wyciągania wniosków z jednego wejścia."
         ]
       ]
     },
@@ -74,25 +95,29 @@
         {
           "heading": "Map stages, not one message",
           "paragraphs": [
-            "Separate plan selection, terms acceptance, payment, activation and first access. Name the source system for each status and the owner of exceptions. Payment confirmation should not automatically mean every other stage is complete."
+            "Separate plan selection, terms acceptance, payment, activation and first access. Name the source system for each status and the owner of exceptions. Payment confirmation should not automatically mean every other stage is complete.",
+            "For each stage record the evidence that completes it, where a pending status appears and who resolves a mismatch. If activation needs another step, state it in the confirmation; do not promise an activation time without checking the process."
           ]
         },
         {
           "heading": "Provide information when needed",
           "paragraphs": [
-            "Before arrival show the entrance, plan-specific access hours, first-use guidance and support route. Provide understandable signs and appropriate instructions on site. Do not hide essential information solely in an app. Test language and accessibility with people outside the project team."
+            "Before arrival show the entrance, plan-specific access hours, first-use guidance and support route. Provide understandable signs and appropriate instructions on site. Do not hide essential information solely in an app. Test language and accessibility with people outside the project team.",
+            "Prepare a short pre-visit list: the correct entrance address, available hours, basic rules and how to report a problem. Give the actual support hours and an available alternative; do not claim round-the-clock support unless it has been confirmed."
           ]
         },
         {
           "heading": "Handle incomplete journeys",
           "paragraphs": [
-            "Plan missing messages, incorrect contact details, pending payments and refused entry. Explain state and next steps without exposing sensitive details on shared screens. Assign reconciliation of membership, payment and access records."
+            "Plan missing messages, incorrect contact details, pending payments and refused entry. Explain state and next steps without exposing sensitive details on shared screens. Assign reconciliation of membership, payment and access records.",
+            "Fictional example: a payment is pending and access remains inactive. The message explains the status and a safe support route; an authorised person checks current records in the relevant systems before deciding. Do not send access codes or payment data to a public screen."
           ]
         },
         {
           "heading": "Measure completion",
           "paragraphs": [
-            "Use test accounts and record where help is needed. Distinguish message dispatch from delivery and first entry from satisfaction. Improve guidance using recurring questions. Define purpose and communication requirements separately before adding automated sales messages."
+            "Use test accounts and record where help is needed. Distinguish message dispatch from delivery and first entry from satisfaction. Improve guidance using recurring questions. Define purpose and communication requirements separately before adding automated sales messages.",
+            "Use fictional data and separate test accounts for exercises. Define how many people started the stage and how many completed it, together with the measurement period and method; the result points to a step to investigate but does not establish a cause or member satisfaction."
           ]
         }
       ],
@@ -106,6 +131,14 @@
         [
           "Does a welcome message complete onboarding?",
           "No. Check understanding, usable access and knowledge of support routes."
+        ],
+        [
+          "What if payment and access show different statuses?",
+          "Refer the case to someone authorised to check the relevant systems and explain the next step to the member; a payment confirmation does not resolve every stage."
+        ],
+        [
+          "Does first access prove a member is satisfied?",
+          "No. It is a separate event; ask for voluntary feedback rather than inferring experience from one entry."
         ]
       ]
     },
@@ -123,25 +156,29 @@
         {
           "heading": "Schritte statt Einzelmail planen",
           "paragraphs": [
-            "Trennen Sie Tarifwahl, Annahme der Bedingungen, Zahlung, Aktivierung und Erstzutritt. Bestimmen Sie je Status das führende System und Zuständige für Ausnahmen. Zahlungsbestätigung bedeutet nicht automatisch Abschluss aller Schritte."
+            "Trennen Sie Tarifwahl, Annahme der Bedingungen, Zahlung, Aktivierung und Erstzutritt. Bestimmen Sie je Status das führende System und Zuständige für Ausnahmen. Zahlungsbestätigung bedeutet nicht automatisch Abschluss aller Schritte.",
+            "Halten Sie je Schritt fest, welcher Nachweis den Abschluss belegt, wo ein offener Status erscheint und wer Abweichungen klärt. Benötigt die Aktivierung einen weiteren Schritt, nennen Sie ihn in der Bestätigung; nennen Sie keine Aktivierungszeit ohne Prozessprüfung."
           ]
         },
         {
           "heading": "Informationen passend bereitstellen",
           "paragraphs": [
-            "Zeigen Sie vor Ankunft Eingang, Tarifzeiten, Anleitung und Hilfekanal. Vor Ort braucht es verständliche Hinweise und geeignete Anweisungen. Wesentliches darf nicht nur in einer App stehen. Testen Sie Sprache und Zugänglichkeit mit Außenstehenden."
+            "Zeigen Sie vor Ankunft Eingang, Tarifzeiten, Anleitung und Hilfekanal. Vor Ort braucht es verständliche Hinweise und geeignete Anweisungen. Wesentliches darf nicht nur in einer App stehen. Testen Sie Sprache und Zugänglichkeit mit Außenstehenden.",
+            "Erstellen Sie eine kurze Liste vor dem Besuch: Adresse des richtigen Eingangs, verfügbare Zeiten, Grundregeln und Meldemöglichkeit bei Problemen. Nennen Sie tatsächliche Betreuungszeiten und eine verfügbare Alternative; eine Rund-um-die-Uhr-Betreuung nur bei Bestätigung zusagen."
           ]
         },
         {
           "heading": "Unvollständige Abläufe behandeln",
           "paragraphs": [
-            "Planen Sie fehlende Nachrichten, falsche Kontaktdaten, offene Zahlung und verweigerten Zutritt. Erklären Sie Zustand und nächsten Schritt ohne sensible Angaben auf gemeinsam sichtbaren Bildschirmen. Klären Sie Zuständigkeit für widersprüchliche Systemstände."
+            "Planen Sie fehlende Nachrichten, falsche Kontaktdaten, offene Zahlung und verweigerten Zutritt. Erklären Sie Zustand und nächsten Schritt ohne sensible Angaben auf gemeinsam sichtbaren Bildschirmen. Klären Sie Zuständigkeit für widersprüchliche Systemstände.",
+            "Fiktives Beispiel: Eine Zahlung ist offen und der Zutritt bleibt inaktiv. Die Nachricht erklärt Status und sicheren Kontaktweg; eine berechtigte Person prüft vor der Entscheidung aktuelle Einträge in den relevanten Systemen. Zugangscodes oder Zahlungsdaten gehören nicht auf einen öffentlichen Bildschirm."
           ]
         },
         {
           "heading": "Abschluss messen",
           "paragraphs": [
-            "Testen Sie mit Probekonten und erfassen Sie Hilfebedarf. Versand ist nicht Zustellung; erster Zutritt ist nicht Zufriedenheit. Verbessern Sie Hinweise anhand wiederkehrender Fragen. Automatische Verkaufsnachrichten brauchen gesonderte Zweck- und Regelprüfung."
+            "Testen Sie mit Probekonten und erfassen Sie Hilfebedarf. Versand ist nicht Zustellung; erster Zutritt ist nicht Zufriedenheit. Verbessern Sie Hinweise anhand wiederkehrender Fragen. Automatische Verkaufsnachrichten brauchen gesonderte Zweck- und Regelprüfung.",
+            "Verwenden Sie für Übungen fiktive Daten und getrennte Testkonten. Definieren Sie Anzahl der Personen, die den Schritt begonnen und abgeschlossen haben, samt Zeitraum und Messmethode; das Ergebnis zeigt Prüfbedarf, belegt aber weder Ursache noch Zufriedenheit."
           ]
         }
       ],
@@ -155,6 +192,14 @@
         [
           "Schließt die Willkommensnachricht das Onboarding ab?",
           "Nein. Verständnis, nutzbarer Zugang und bekannte Hilfewege müssen geprüft werden."
+        ],
+        [
+          "Was bei abweichendem Zahlungs- und Zutrittsstatus?",
+          "Eine berechtigte Person prüft die betreffenden Systeme und informiert über den nächsten Schritt; eine Zahlungsbestätigung schließt nicht alle anderen Schritte ab."
+        ],
+        [
+          "Beweist der erste Zutritt Zufriedenheit?",
+          "Nein. Er ist ein eigenes Ereignis; freiwillige Rückmeldungen helfen, statt aus einem Zutritt auf die Erfahrung zu schließen."
         ]
       ]
     },
@@ -172,25 +217,29 @@
         {
           "heading": "Décomposer le parcours",
           "paragraphs": [
-            "Séparez formule, acceptation des conditions, paiement, activation et première entrée. Désignez système de référence et responsable des exceptions. Une confirmation de paiement ne signifie pas que toutes les étapes sont achevées."
+            "Séparez formule, acceptation des conditions, paiement, activation et première entrée. Désignez système de référence et responsable des exceptions. Une confirmation de paiement ne signifie pas que toutes les étapes sont achevées.",
+            "Pour chaque étape, notez la preuve d’achèvement, l’endroit où l’état en attente apparaît et la personne qui traite un écart. Si l’activation exige une action supplémentaire, indiquez-la dans la confirmation ; n’annoncez pas de délai sans vérifier le processus."
           ]
         },
         {
           "heading": "Informer au bon moment",
           "paragraphs": [
-            "Avant l’arrivée, indiquez entrée, horaires liés à la formule, consignes initiales et contact. Sur place, prévoyez signalétique compréhensible et instructions adaptées. Ne réservez pas l’essentiel à une application. Testez langue et accessibilité avec des personnes extérieures au projet."
+            "Avant l’arrivée, indiquez entrée, horaires liés à la formule, consignes initiales et contact. Sur place, prévoyez signalétique compréhensible et instructions adaptées. Ne réservez pas l’essentiel à une application. Testez langue et accessibilité avec des personnes extérieures au projet.",
+            "Préparez une courte liste avant la visite : adresse de la bonne entrée, horaires accessibles, règles de base et moyen de signaler un problème. Indiquez les horaires réels de l’assistance et une solution disponible ; ne promettez pas une aide permanente sans confirmation."
           ]
         },
         {
           "heading": "Traiter les parcours inachevés",
           "paragraphs": [
-            "Prévoyez message absent, coordonnées incorrectes, paiement en attente et accès refusé. Expliquez état et suite sans exposer de détails sensibles sur un écran partagé. Attribuez la résolution des divergences entre adhésion, paiement et accès."
+            "Prévoyez message absent, coordonnées incorrectes, paiement en attente et accès refusé. Expliquez état et suite sans exposer de détails sensibles sur un écran partagé. Attribuez la résolution des divergences entre adhésion, paiement et accès.",
+            "Exemple fictif : un paiement est en attente et l’accès reste inactif. Le message précise l’état et un canal d’aide sûr ; une personne habilitée vérifie les données actuelles des systèmes concernés avant de décider. N’envoyez pas de codes d’accès ni de données de paiement sur un écran public."
           ]
         },
         {
           "heading": "Mesurer l’achèvement",
           "paragraphs": [
-            "Utilisez des comptes d’essai et relevez les besoins d’aide. Envoi n’est pas livraison ; première entrée n’est pas satisfaction. Améliorez selon les questions récurrentes. Définissez séparément finalité et règles avant tout message commercial automatisé."
+            "Utilisez des comptes d’essai et relevez les besoins d’aide. Envoi n’est pas livraison ; première entrée n’est pas satisfaction. Améliorez selon les questions récurrentes. Définissez séparément finalité et règles avant tout message commercial automatisé.",
+            "Utilisez des données fictives et des comptes de test distincts pour les exercices. Définissez le nombre de personnes ayant commencé et terminé l’étape, la période et la méthode de mesure ; le résultat indique un point à examiner, sans prouver la cause ni la satisfaction."
           ]
         }
       ],
@@ -204,6 +253,14 @@
         [
           "Le message de bienvenue suffit-il ?",
           "Non. Vérifiez compréhension, accès utilisable et connaissance de l’assistance."
+        ],
+        [
+          "Que faire si paiement et accès affichent des états différents ?",
+          "Confiez le contrôle des systèmes à une personne habilitée et expliquez la suite à l’adhérent ; la confirmation du paiement ne termine pas les autres étapes."
+        ],
+        [
+          "La première entrée prouve-t-elle la satisfaction ?",
+          "Non. C’est un événement distinct ; sollicitez un retour volontaire plutôt que de déduire l’expérience d’une seule entrée."
         ]
       ]
     },
@@ -221,25 +278,29 @@
         {
           "heading": "Розпишіть етапи",
           "paragraphs": [
-            "Розділіть вибір тарифу, прийняття умов, платіж, активацію та перший вхід. Для статусів визначте головну систему й відповідального за винятки. Підтвердження платежу не означає завершення всіх етапів."
+            "Розділіть вибір тарифу, прийняття умов, платіж, активацію та перший вхід. Для статусів визначте головну систему й відповідального за винятки. Підтвердження платежу не означає завершення всіх етапів.",
+            "Для кожного етапу запишіть доказ завершення, де видно стан очікування та хто усуває розбіжність. Якщо активація потребує додаткової дії, вкажіть її в підтвердженні; не обіцяйте строк активації без перевірки процесу."
           ]
         },
         {
           "heading": "Інформуйте вчасно",
           "paragraphs": [
-            "До візиту покажіть вхід, години тарифу, початкові інструкції та канал допомоги. На місці потрібні зрозумілі позначення й належні інструкції. Не залишайте головне лише в застосунку. Перевірте мову й доступність зі сторонніми людьми."
+            "До візиту покажіть вхід, години тарифу, початкові інструкції та канал допомоги. На місці потрібні зрозумілі позначення й належні інструкції. Не залишайте головне лише в застосунку. Перевірте мову й доступність зі сторонніми людьми.",
+            "Підготуйте короткий перелік перед візитом: адресу потрібного входу, доступні години, основні правила й спосіб повідомити про проблему. Зазначте фактичні години підтримки та доступну альтернативу; не обіцяйте цілодобової допомоги без підтвердження."
           ]
         },
         {
           "heading": "Опрацюйте незавершені шляхи",
           "paragraphs": [
-            "Передбачте відсутній лист, помилкові контакти, очікування платежу та відмову входу. Пояснюйте стан і наступний крок без чутливих деталей на спільному екрані. Призначте узгодження розбіжностей членства, платежу й доступу."
+            "Передбачте відсутній лист, помилкові контакти, очікування платежу та відмову входу. Пояснюйте стан і наступний крок без чутливих деталей на спільному екрані. Призначте узгодження розбіжностей членства, платежу й доступу.",
+            "Умовний приклад: платіж очікує обробки, а доступ залишається неактивним. Повідомлення пояснює стан і безпечний канал підтримки; уповноважена особа перевіряє актуальні записи у відповідних системах перед рішенням. Не надсилайте коди доступу чи платіжні дані на публічний екран."
           ]
         },
         {
           "heading": "Вимірюйте завершення",
           "paragraphs": [
-            "Тестуйте пробними записами й фіксуйте потребу в допомозі. Відправлення не дорівнює доставці, перший вхід — задоволенню. Поліпшуйте інструкції за питаннями. Мету й правила рекламних повідомлень визначайте окремо до автоматизації."
+            "Тестуйте пробними записами й фіксуйте потребу в допомозі. Відправлення не дорівнює доставці, перший вхід — задоволенню. Поліпшуйте інструкції за питаннями. Мету й правила рекламних повідомлень визначайте окремо до автоматизації.",
+            "Для вправ використовуйте вигадані дані та окремі тестові записи. Визначте кількість людей, які почали й завершили етап, період та спосіб вимірювання; результат вказує, що перевірити, але не доводить причину проблеми чи задоволеність учасників."
           ]
         }
       ],
@@ -253,8 +314,17 @@
         [
           "Чи завершує привітання впровадження?",
           "Ні. Перевірте розуміння, робочий доступ і знання каналу допомоги."
+        ],
+        [
+          "Що робити, якщо статуси платежу та доступу різняться?",
+          "Передайте перевірку відповідних систем уповноваженій особі й поясніть учаснику наступний крок; підтвердження платежу не завершує інші етапи."
+        ],
+        [
+          "Чи перший вхід доводить задоволеність?",
+          "Ні. Це окрема подія; краще попросити добровільний відгук, ніж робити висновок з одного входу."
         ]
       ]
     }
   }
 }
+
