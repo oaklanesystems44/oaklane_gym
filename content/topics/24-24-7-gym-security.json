@@ -17,6 +17,10 @@
     {
       "name": "EU-OSHA OiRA: roles and responsibilities in occupational risk assessment",
       "url": "https://oira.osha.europa.eu/en/roles-and-responsibilities"
+    },
+    {
+      "name": "HSE: emergency procedures — UK workplace guidance; local requirements need separate review",
+      "url": "https://www.hse.gov.uk/workplace-health/emergency-procedures.htm"
     }
   ],
   "locales": {
@@ -34,25 +38,29 @@
         {
           "heading": "Opisz scenariusze i osoby narażone",
           "paragraphs": [
-            "Przejdź przez wejście, trening, szatnie, sprzątanie i prace serwisowe. Zapisz możliwe zagrożenia dla członków, zespołu i wykonawców oraz istniejące środki kontroli. Uwzględnij godziny bez stałej obecności obsługi. Ocenę obiektu i dobór środków powierz osobom mającym właściwe kompetencje; plan ogólny nie zastępuje oceny lokalnej."
+            "Przejdź przez wejście, trening, szatnie, sprzątanie i prace serwisowe. Zapisz możliwe zagrożenia dla członków, zespołu i wykonawców oraz istniejące środki kontroli. Uwzględnij godziny bez stałej obecności obsługi. Ocenę obiektu i dobór środków powierz osobom mającym właściwe kompetencje; plan ogólny nie zastępuje oceny lokalnej.",
+            "Zapisz w rejestrze sytuację, osoby narażone, istniejące środki i dowód ich działania, a także datę następnego przeglądu. Zapytaj pracowników i wykonawców o zadania poza godzinami obsługi; lista zagrożeń bez lokalnej oceny i planu kontroli nie jest potwierdzeniem bezpieczeństwa."
           ]
         },
         {
           "heading": "Przypisz decyzje i zastępstwa",
           "paragraphs": [
-            "Dla każdego scenariusza wskaż osobę przyjmującą zgłoszenie, decydenta i zastępstwo. Oddziel pomoc członkowi od interwencji technicznej i sytuacji nagłej. Zapisz godziny dostępności oraz sposób eskalacji przy braku odpowiedzi. Samo wysłanie alertu nie jest dowodem, że sprawę przejęła osoba uprawniona do działania."
+            "Dla każdego scenariusza wskaż osobę przyjmującą zgłoszenie, decydenta i zastępstwo. Oddziel pomoc członkowi od interwencji technicznej i sytuacji nagłej. Zapisz godziny dostępności oraz sposób eskalacji przy braku odpowiedzi. Samo wysłanie alertu nie jest dowodem, że sprawę przejęła osoba uprawniona do działania.",
+            "W tabeli kontaktów rozdziel przyjęcie zgłoszenia, decyzję o ograniczeniu dostępu, wezwanie pomocy i przywrócenie działania. Przy każdej roli określ zastępstwo, dostępność oraz sposób potwierdzenia przejęcia; jeśli pokrycie nie zostało uzgodnione, oznacz lukę zamiast zakładać całodobową reakcję."
           ]
         },
         {
           "heading": "Sprawdź procedury bez narażania ludzi",
           "paragraphs": [
-            "Przeprowadź ćwiczenie przy stole: utrata łączności, niedostępny dyżurny, zgłoszenie zagrożenia i konieczność wyłączenia części obiektu. Nie wywołuj rzeczywistej awarii zabezpieczeń. Zapisz oczekiwane działania, kanał komunikacji i niewyjaśnione zależności. Zasady ewakuacji oraz sytuacji nagłych uzgodnij oddzielnie z właściwymi specjalistami."
+            "Przeprowadź ćwiczenie przy stole: utrata łączności, niedostępny dyżurny, zgłoszenie zagrożenia i konieczność wyłączenia części obiektu. Nie wywołuj rzeczywistej awarii zabezpieczeń. Zapisz oczekiwane działania, kanał komunikacji i niewyjaśnione zależności. Zasady ewakuacji oraz sytuacji nagłych uzgodnij oddzielnie z właściwymi specjalistami.",
+            "Przykład fikcyjny: członek zgłasza uszkodzone urządzenie, gdy dyżurny jest niedostępny. W ćwiczeniu sprawdź, komu przekazać informację, kto ma uprawnienia do ograniczenia użycia i jak poinformować kolejnego odpowiedzialnego. Nie dopuszczaj do użytkowania tylko dlatego, że wiadomość została wysłana; zasady izolacji ustal wcześniej z kompetentnymi osobami."
           ]
         },
         {
           "heading": "Zamykaj działania i wracaj do oceny",
           "paragraphs": [
-            "Po ćwiczeniu przydziel poprawki z terminem i dowodem wykonania. Zaplanuj przegląd po zmianie lokalu, wyposażenia, dostawcy lub godzin obsługi. Prowadź krótki rejestr zdarzeń i działań korygujących, z dostępem odpowiednim do danych. Plan bezpieczeństwa nie potwierdza jeszcze gotowości konkretnego klubu do otwarcia."
+            "Po ćwiczeniu przydziel poprawki z terminem i dowodem wykonania. Zaplanuj przegląd po zmianie lokalu, wyposażenia, dostawcy lub godzin obsługi. Prowadź krótki rejestr zdarzeń i działań korygujących, z dostępem odpowiednim do danych. Plan bezpieczeństwa nie potwierdza jeszcze gotowości konkretnego klubu do otwarcia.",
+            "Po ćwiczeniu zapisz obserwację, osobę odpowiedzialną, termin oraz dowód zamknięcia. Sprawdź dostępność aktualnych instrukcji i kontaktów także po zmianie dostawcy. Informacje o incydentach ogranicz do potrzebnych osób i zakresu; lokalne zasady ochrony danych i przechowywania skonsultuj ze specjalistą."
           ]
         }
       ],
@@ -66,6 +74,14 @@
         [
           "Czy monitoring zastępuje plan reakcji?",
           "Nie. Trzeba określić, kto reaguje, w jakich godzinach i z jakim zakresem uprawnień."
+        ],
+        [
+          "Co zrobić, jeśli nikt nie potwierdził przyjęcia zgłoszenia?",
+          "Traktuj to jako lukę w procedurze i użyj uzgodnionej ścieżki eskalacji; nie uznawaj samego wysłania za reakcję."
+        ],
+        [
+          "Czy ćwiczenie potwierdza pełne bezpieczeństwo klubu?",
+          "Nie. Wskazuje luki w scenariuszu i decyzjach; nie zastępuje oceny obiektu ani uzgodnień z właściwymi specjalistami."
         ]
       ]
     },
@@ -83,25 +99,29 @@
         {
           "heading": "Map scenarios and people exposed",
           "paragraphs": [
-            "Walk through entry, training, changing areas, cleaning and maintenance. Record potential hazards affecting members, staff and contractors, along with existing controls. Include periods without continuous staffing. Use competent professionals for site assessment and control selection; a general plan cannot replace local assessment."
+            "Walk through entry, training, changing areas, cleaning and maintenance. Record potential hazards affecting members, staff and contractors, along with existing controls. Include periods without continuous staffing. Use competent professionals for site assessment and control selection; a general plan cannot replace local assessment.",
+            "Record the situation, people exposed, existing controls and evidence that they work, together with the next review date. Ask staff and contractors about tasks outside staffed hours; a hazard list without local assessment and controls does not establish safety."
           ]
         },
         {
           "heading": "Assign decisions and backup cover",
           "paragraphs": [
-            "For each scenario name the report recipient, decision-maker and backup. Distinguish member support, technical intervention and emergencies. Record coverage hours and escalation when no one answers. Sending an alert alone does not demonstrate that an authorised person has accepted responsibility."
+            "For each scenario name the report recipient, decision-maker and backup. Distinguish member support, technical intervention and emergencies. Record coverage hours and escalation when no one answers. Sending an alert alone does not demonstrate that an authorised person has accepted responsibility.",
+            "In a contact table separate receiving a report, deciding on restricted access, requesting help and restoring operation. For each role record cover, availability and how acceptance is confirmed. If coverage is not agreed, record a gap rather than assuming a round-the-clock response."
           ]
         },
         {
           "heading": "Exercise procedures without creating danger",
           "paragraphs": [
-            "Use a tabletop exercise covering lost connectivity, an unavailable duty contact, a reported hazard and a proposed area closure. Do not create real safety-system failures. Record expected actions, communication routes and unresolved dependencies. Agree emergency and evacuation arrangements separately with competent specialists."
+            "Use a tabletop exercise covering lost connectivity, an unavailable duty contact, a reported hazard and a proposed area closure. Do not create real safety-system failures. Record expected actions, communication routes and unresolved dependencies. Agree emergency and evacuation arrangements separately with competent specialists.",
+            "Fictional example: a member reports damaged equipment while the duty contact is unavailable. In a tabletop exercise check who receives the information, who may restrict use and how the next responsible person is informed. Do not treat a sent message as permission to use equipment; agree isolation arrangements with competent people beforehand."
           ]
         },
         {
           "heading": "Close actions and review changes",
           "paragraphs": [
-            "Assign corrective actions, deadlines and completion evidence. Review after changes to premises, equipment, suppliers or coverage. Keep an appropriately restricted incident and action log. A safety plan alone does not establish that a specific gym is ready to open."
+            "Assign corrective actions, deadlines and completion evidence. Review after changes to premises, equipment, suppliers or coverage. Keep an appropriately restricted incident and action log. A safety plan alone does not establish that a specific gym is ready to open.",
+            "After an exercise record the observation, owner, deadline and completion evidence. Recheck access to current instructions and contacts after a supplier change. Limit incident information to the people and scope needed; consult a specialist about local data protection and retention rules."
           ]
         }
       ],
@@ -115,6 +135,14 @@
         [
           "Does monitoring replace a response plan?",
           "No. Define who responds, when they are available and what they are authorised to do."
+        ],
+        [
+          "What if nobody acknowledges a report?",
+          "Treat this as a procedural gap and use the agreed escalation route; sending a message alone is not a response."
+        ],
+        [
+          "Does an exercise establish that the gym is fully safe?",
+          "No. It identifies gaps in the scenario and decisions; it does not replace a site assessment or agreement with competent specialists."
         ]
       ]
     },
@@ -132,25 +160,29 @@
         {
           "heading": "Szenarien und Betroffene erfassen",
           "paragraphs": [
-            "Gehen Sie Zutritt, Training, Umkleiden, Reinigung und Wartung durch. Dokumentieren Sie mögliche Gefährdungen für Mitglieder, Beschäftigte und Auftragnehmer sowie vorhandene Maßnahmen. Berücksichtigen Sie Zeiten ohne ständige Besetzung. Fachkundige Personen beurteilen Standort und Maßnahmen; ein allgemeiner Plan ersetzt keine örtliche Prüfung."
+            "Gehen Sie Zutritt, Training, Umkleiden, Reinigung und Wartung durch. Dokumentieren Sie mögliche Gefährdungen für Mitglieder, Beschäftigte und Auftragnehmer sowie vorhandene Maßnahmen. Berücksichtigen Sie Zeiten ohne ständige Besetzung. Fachkundige Personen beurteilen Standort und Maßnahmen; ein allgemeiner Plan ersetzt keine örtliche Prüfung.",
+            "Dokumentieren Sie Situation, betroffene Personen, vorhandene Maßnahmen und Wirksamkeitsnachweise sowie den nächsten Prüftermin. Fragen Sie Beschäftigte und Auftragnehmer nach Aufgaben außerhalb der Besetzung; eine Gefährdungsliste ohne örtliche Bewertung und Maßnahmen belegt keine Sicherheit."
           ]
         },
         {
           "heading": "Entscheidungen und Vertretung festlegen",
           "paragraphs": [
-            "Benennen Sie je Szenario Meldungsempfänger, Entscheidungsbefugte und Vertretung. Trennen Sie Mitgliederhilfe, technischen Einsatz und Notfall. Notieren Sie Verfügbarkeit und Eskalation bei ausbleibender Antwort. Ein versandter Alarm belegt noch keine Übernahme durch eine befugte Person."
+            "Benennen Sie je Szenario Meldungsempfänger, Entscheidungsbefugte und Vertretung. Trennen Sie Mitgliederhilfe, technischen Einsatz und Notfall. Notieren Sie Verfügbarkeit und Eskalation bei ausbleibender Antwort. Ein versandter Alarm belegt noch keine Übernahme durch eine befugte Person.",
+            "Trennen Sie in einer Kontakttabelle Meldungsannahme, Entscheidung über Zugangsbeschränkung, Anforderung von Hilfe und Wiederaufnahme. Halten Sie Vertretung, Erreichbarkeit und Bestätigung der Übernahme fest. Ist eine Abdeckung nicht vereinbart, kennzeichnen Sie die Lücke statt eine Reaktion rund um die Uhr anzunehmen."
           ]
         },
         {
           "heading": "Abläufe gefahrlos üben",
           "paragraphs": [
-            "Besprechen Sie Verbindungsausfall, unerreichbare Bereitschaft, Gefahrenmeldung und mögliche Bereichssperrung als Planspiel. Lösen Sie keine echten Ausfälle von Schutzeinrichtungen aus. Halten Sie Schritte, Kommunikation und offene Abhängigkeiten fest. Notfall- und Evakuierungsverfahren stimmen Sie gesondert mit Fachleuten ab."
+            "Besprechen Sie Verbindungsausfall, unerreichbare Bereitschaft, Gefahrenmeldung und mögliche Bereichssperrung als Planspiel. Lösen Sie keine echten Ausfälle von Schutzeinrichtungen aus. Halten Sie Schritte, Kommunikation und offene Abhängigkeiten fest. Notfall- und Evakuierungsverfahren stimmen Sie gesondert mit Fachleuten ab.",
+            "Fiktives Beispiel: Ein Mitglied meldet ein beschädigtes Gerät, während die Bereitschaft nicht erreichbar ist. Prüfen Sie im Planspiel, wer die Meldung erhält, wer die Nutzung beschränken darf und wie die nächste zuständige Person informiert wird. Eine gesendete Nachricht erlaubt die Nutzung nicht; Sperrverfahren vorher fachkundig abstimmen."
           ]
         },
         {
           "heading": "Maßnahmen abschließen und prüfen",
           "paragraphs": [
-            "Vergeben Sie Korrekturen mit Termin und Nachweis. Überprüfen Sie den Plan bei Änderungen an Räumen, Geräten, Anbietern oder Besetzung. Führen Sie ein angemessen zugriffsbeschränktes Vorfallsprotokoll. Ein Sicherheitsplan bestätigt allein keine Eröffnungsbereitschaft."
+            "Vergeben Sie Korrekturen mit Termin und Nachweis. Überprüfen Sie den Plan bei Änderungen an Räumen, Geräten, Anbietern oder Besetzung. Führen Sie ein angemessen zugriffsbeschränktes Vorfallsprotokoll. Ein Sicherheitsplan bestätigt allein keine Eröffnungsbereitschaft.",
+            "Erfassen Sie nach der Übung Beobachtung, Verantwortung, Frist und Abschlussnachweis. Prüfen Sie nach einem Anbieterwechsel den Zugang zu aktuellen Anweisungen und Kontakten. Beschränken Sie Vorfallsdaten auf erforderliche Personen und Angaben; Datenschutz und Aufbewahrung örtlich fachkundig klären."
           ]
         }
       ],
@@ -164,6 +196,14 @@
         [
           "Ersetzt Überwachung einen Reaktionsplan?",
           "Nein. Zuständigkeit, Verfügbarkeit und Entscheidungsbefugnisse müssen feststehen."
+        ],
+        [
+          "Was gilt, wenn niemand die Meldung bestätigt?",
+          "Als Verfahrenslücke behandeln und den vereinbarten Eskalationsweg nutzen; das Senden allein ist keine Reaktion."
+        ],
+        [
+          "Beweist eine Übung vollständige Sicherheit?",
+          "Nein. Sie zeigt Lücken im Szenario und in Entscheidungen, ersetzt aber keine Standortprüfung oder fachliche Abstimmung."
         ]
       ]
     },
@@ -181,25 +221,29 @@
         {
           "heading": "Recenser situations et personnes exposées",
           "paragraphs": [
-            "Parcourez entrée, entraînement, vestiaires, nettoyage et maintenance. Notez dangers possibles pour adhérents, salariés et prestataires, ainsi que mesures existantes. Incluez les heures sans présence continue. Confiez l’évaluation du site et le choix des mesures à des personnes compétentes ; un plan général ne remplace pas l’examen local."
+            "Parcourez entrée, entraînement, vestiaires, nettoyage et maintenance. Notez dangers possibles pour adhérents, salariés et prestataires, ainsi que mesures existantes. Incluez les heures sans présence continue. Confiez l’évaluation du site et le choix des mesures à des personnes compétentes ; un plan général ne remplace pas l’examen local.",
+            "Consignez situation, personnes exposées, mesures existantes, preuve de leur fonctionnement et date de revue. Interrogez salariés et prestataires sur les tâches hors présence ; une liste de dangers sans évaluation locale ni mesures ne prouve pas la sécurité."
           ]
         },
         {
           "heading": "Attribuer décisions et remplacements",
           "paragraphs": [
-            "Désignez pour chaque situation réceptionnaire, décideur et remplaçant. Distinguez assistance, intervention technique et urgence. Précisez horaires et escalade en l’absence de réponse. Envoyer une alerte ne prouve pas sa prise en charge par une personne habilitée."
+            "Désignez pour chaque situation réceptionnaire, décideur et remplaçant. Distinguez assistance, intervention technique et urgence. Précisez horaires et escalade en l’absence de réponse. Envoyer une alerte ne prouve pas sa prise en charge par une personne habilitée.",
+            "Dans un tableau de contacts, distinguez réception du signalement, décision de limiter l’accès, demande d’aide et reprise. Précisez remplacement, disponibilité et confirmation de prise en charge. Si la couverture n’est pas convenue, signalez la lacune sans supposer une réponse permanente."
           ]
         },
         {
           "heading": "Répéter sans créer de danger",
           "paragraphs": [
-            "Simulez sur table coupure réseau, astreinte injoignable, danger signalé et fermeture éventuelle d’une zone. Ne provoquez pas de panne réelle des protections. Consignez actions attendues, communication et dépendances ouvertes. Faites examiner séparément urgence et évacuation par les spécialistes compétents."
+            "Simulez sur table coupure réseau, astreinte injoignable, danger signalé et fermeture éventuelle d’une zone. Ne provoquez pas de panne réelle des protections. Consignez actions attendues, communication et dépendances ouvertes. Faites examiner séparément urgence et évacuation par les spécialistes compétents.",
+            "Exemple fictif : un adhérent signale un appareil endommagé alors que l’astreinte est injoignable. Dans un exercice sur table, vérifiez qui reçoit l’information, qui peut en limiter l’usage et comment prévenir le responsable suivant. Un message envoyé n’autorise pas l’usage ; convenez au préalable de la mise hors service avec des personnes compétentes."
           ]
         },
         {
           "heading": "Clore les actions puis réexaminer",
           "paragraphs": [
-            "Attribuez corrections, échéances et preuves. Revoyez le plan après changement de locaux, d’équipements, de prestataires ou de couverture. Restreignez correctement l’accès au registre d’incidents. Le plan ne prouve pas à lui seul qu’un club précis est prêt à ouvrir."
+            "Attribuez corrections, échéances et preuves. Revoyez le plan après changement de locaux, d’équipements, de prestataires ou de couverture. Restreignez correctement l’accès au registre d’incidents. Le plan ne prouve pas à lui seul qu’un club précis est prêt à ouvrir.",
+            "Après l’exercice, notez observation, responsable, échéance et preuve de clôture. Vérifiez l’accès aux instructions et contacts actualisés après un changement de prestataire. Limitez les données d’incident aux personnes et informations nécessaires ; consultez un spécialiste local pour la protection et la conservation des données."
           ]
         }
       ],
@@ -213,6 +257,14 @@
         [
           "La surveillance remplace-t-elle un plan de réaction ?",
           "Non. Il faut définir intervenant, disponibilité et pouvoir de décision."
+        ],
+        [
+          "Que faire si personne ne confirme la réception ?",
+          "Traitez ce point comme une lacune et appliquez la voie d’escalade convenue ; l’envoi seul n’est pas une réponse."
+        ],
+        [
+          "Un exercice prouve-t-il que le club est entièrement sûr ?",
+          "Non. Il révèle des lacunes de scénario et de décision sans remplacer l’évaluation du site et les échanges avec les spécialistes compétents."
         ]
       ]
     },
@@ -230,25 +282,29 @@
         {
           "heading": "Опишіть сценарії та людей під ризиком",
           "paragraphs": [
-            "Пройдіть вхід, тренування, роздягальні, прибирання й сервіс. Зафіксуйте можливі небезпеки для учасників, команди й підрядників та наявні заходи. Врахуйте години без постійного персоналу. Оцінку об’єкта й вибір заходів доручіть компетентним фахівцям; загальний план не замінює місцевої оцінки."
+            "Пройдіть вхід, тренування, роздягальні, прибирання й сервіс. Зафіксуйте можливі небезпеки для учасників, команди й підрядників та наявні заходи. Врахуйте години без постійного персоналу. Оцінку об’єкта й вибір заходів доручіть компетентним фахівцям; загальний план не замінює місцевої оцінки.",
+            "Запишіть ситуацію, людей під ризиком, наявні заходи й докази їхньої роботи та дату наступного перегляду. Запитайте працівників і підрядників про завдання поза годинами присутності; перелік небезпек без місцевої оцінки й заходів не підтверджує безпеки."
           ]
         },
         {
           "heading": "Призначте рішення й заміну",
           "paragraphs": [
-            "Для кожного сценарію вкажіть отримувача звернення, уповноваженого на рішення та заміну. Розділіть підтримку, технічне втручання й надзвичайну ситуацію. Запишіть години та ескалацію за відсутності відповіді. Надісланий сигнал не доводить прийняття відповідальності уповноваженою особою."
+            "Для кожного сценарію вкажіть отримувача звернення, уповноваженого на рішення та заміну. Розділіть підтримку, технічне втручання й надзвичайну ситуацію. Запишіть години та ескалацію за відсутності відповіді. Надісланий сигнал не доводить прийняття відповідальності уповноваженою особою.",
+            "У таблиці контактів розділіть приймання повідомлення, рішення про обмеження доступу, виклик допомоги й відновлення роботи. Для кожної ролі запишіть заміну, доступність і підтвердження прийняття. Якщо чергування не погоджено, позначте прогалину, а не припускайте цілодобової реакції."
           ]
         },
         {
           "heading": "Тренуйте процедури без небезпеки",
           "paragraphs": [
-            "Проведіть настільне обговорення втрати зв’язку, недоступного чергового, повідомлення про загрозу та можливого закриття зони. Не створюйте справжніх збоїв захисту. Запишіть дії, комунікацію й відкриті залежності. Евакуацію та надзвичайні процедури окремо погодьте з фахівцями."
+            "Проведіть настільне обговорення втрати зв’язку, недоступного чергового, повідомлення про загрозу та можливого закриття зони. Не створюйте справжніх збоїв захисту. Запишіть дії, комунікацію й відкриті залежності. Евакуацію та надзвичайні процедури окремо погодьте з фахівцями.",
+            "Умовний приклад: учасник повідомляє про пошкоджений тренажер, а черговий недоступний. У настільному обговоренні перевірте, хто отримує повідомлення, хто може обмежити використання і як сповістити наступного відповідального. Надіслане повідомлення не є дозволом користуватися обладнанням; порядок виведення з роботи заздалегідь узгодьте з компетентними особами."
           ]
         },
         {
           "heading": "Закривайте дії та переглядайте план",
           "paragraphs": [
-            "Призначте виправлення зі строками й доказами. Переглядайте план після змін приміщення, обладнання, постачальника або чергувань. Обмежте доступ до журналу подій відповідно до даних. План сам по собі не підтверджує готовності конкретного клубу."
+            "Призначте виправлення зі строками й доказами. Переглядайте план після змін приміщення, обладнання, постачальника або чергувань. Обмежте доступ до журналу подій відповідно до даних. План сам по собі не підтверджує готовності конкретного клубу.",
+            "Після вправи запишіть спостереження, відповідального, строк і доказ завершення. Після зміни постачальника перевірте доступ до актуальних інструкцій і контактів. Обмежте дані про подію необхідними особами й відомостями; місцеві правила захисту та зберігання даних узгодьте з фахівцем."
           ]
         }
       ],
@@ -262,8 +318,17 @@
         [
           "Чи замінює спостереження план реагування?",
           "Ні. Потрібно визначити відповідального, години доступності та повноваження."
+        ],
+        [
+          "Що робити, якщо ніхто не підтвердив звернення?",
+          "Позначте прогалину в процедурі й застосуйте погоджений шлях ескалації; саме надсилання не є реакцією."
+        ],
+        [
+          "Чи доводить вправа повну безпеку клубу?",
+          "Ні. Вона виявляє прогалини сценарію та рішень, але не замінює оцінку об’єкта й погодження з фахівцями."
         ]
       ]
     }
   }
 }
+
