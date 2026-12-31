@@ -13,6 +13,10 @@
     {
       "name": "PCI Security Standards Council: merchant resources for payment-data security",
       "url": "https://www.pcisecuritystandards.org/merchants/"
+    },
+    {
+      "name": "Stripe: reports and payout reconciliation — provider-specific example",
+      "url": "https://docs.stripe.com/stripe-reports"
     }
   ],
   "locales": {
@@ -30,25 +34,29 @@
         {
           "heading": "Rozrysuj drogę płatności",
           "paragraphs": [
-            "Oddziel zlecenie, potwierdzenie, rozliczenie z dostawcą i wpływ na rachunek. Zapisz identyfikator łączący operację z właściwym członkostwem. Wskaż system będący źródłem statusu finansowego. Komunikat w przeglądarce ani zmiana ekranu aplikacji nie powinny samodzielnie przesądzać o rozliczeniu."
+            "Oddziel zlecenie, potwierdzenie, rozliczenie z dostawcą i wpływ na rachunek. Zapisz identyfikator łączący operację z właściwym członkostwem. Wskaż system będący źródłem statusu finansowego. Komunikat w przeglądarce ani zmiana ekranu aplikacji nie powinny samodzielnie przesądzać o rozliczeniu.",
+            "W rejestrze oznacz czas, walutę, identyfikator operacji oraz osobę wyjaśniającą niezgodność. Stan oczekujący pozostaje otwarty do potwierdzenia przez właściwy system; status członkostwa sprawdź osobno."
           ]
         },
         {
           "heading": "Sprawdź wyjątki na danych próbnych",
           "paragraphs": [
-            "Przetestuj przerwanie procesu, odmowę, opóźnione potwierdzenie, ponowienie i zwrot. Ustal, jak obsługa rozpoznaje próbę od wykonanej operacji i zapobiega podwójnemu rozliczeniu sprawy. Nie opisuj każdej odmowy jako długu ani automatycznie nie zmieniaj dostępu bez uzgodnionej reguły i przeglądu warunków członkostwa."
+            "Przetestuj przerwanie procesu, odmowę, opóźnione potwierdzenie, ponowienie i zwrot. Ustal, jak obsługa rozpoznaje próbę od wykonanej operacji i zapobiega podwójnemu rozliczeniu sprawy. Nie opisuj każdej odmowy jako długu ani automatycznie nie zmieniaj dostępu bez uzgodnionej reguły i przeglądu warunków członkostwa.",
+            "Użyj danych fikcyjnych i zapisz oczekiwany oraz rzeczywisty wynik dla ponowienia, zwrotu i opóźnionego potwierdzenia. Przed kolejną próbą sprawdź istniejącą operację w raporcie dostawcy według uzgodnionego procesu."
           ]
         },
         {
           "heading": "Porównaj rozliczenia i koszt",
           "paragraphs": [
-            "Poproś o przykładowy raport pokazujący kwotę, opłatę, zwrot i wypłatę. Zestaw prowizję, opłaty stałe, koszty zwrotów, spornych transakcji i integracji. Terminy oraz ewentualne wstrzymanie wypłat przenieś do scenariusza gotówki. Sposób księgowania uzgodnij z księgowym."
+            "Poproś o przykładowy raport pokazujący kwotę, opłatę, zwrot i wypłatę. Zestaw prowizję, opłaty stałe, koszty zwrotów, spornych transakcji i integracji. Terminy oraz ewentualne wstrzymanie wypłat przenieś do scenariusza gotówki. Sposób księgowania uzgodnij z księgowym.",
+            "Przykład wyłącznie ilustracyjny: przy płatności 100 jednostek i uzgodnionej opłacie 3 jednostek raport może pokazać 97 przed pozostałymi korektami. Rzeczywista wypłata zależy od umowy, terminu, zwrotów i innych pozycji; nie odejmuj tej samej opłaty ponownie."
           ]
         },
         {
           "heading": "Ustal granice danych i odpowiedzialności",
           "paragraphs": [
-            "Z dostawcą określ, gdzie wprowadzane są dane płatnicze i jakie informacje wracają do klubu. Nie proś członków o pełne dane karty w zgłoszeniach. Zakres obowiązków ochrony danych płatniczych potwierdź z dostawcą i właściwym podmiotem rozliczającym; sam wybór zewnętrznego formularza nie rozstrzyga wszystkich obowiązków."
+            "Z dostawcą określ, gdzie wprowadzane są dane płatnicze i jakie informacje wracają do klubu. Nie proś członków o pełne dane karty w zgłoszeniach. Zakres obowiązków ochrony danych płatniczych potwierdź z dostawcą i właściwym podmiotem rozliczającym; sam wybór zewnętrznego formularza nie rozstrzyga wszystkich obowiązków.",
+            "Poproś dostawcę o pisemne wskazanie podziału obowiązków, osób kontaktowych, obsługi incydentów i ograniczeń eksportu. Dokumentacja PCI jest wskazówką dotyczącą bezpieczeństwa kart, a sposób rozliczeń zależy od wybranej usługi."
           ]
         }
       ],
@@ -62,6 +70,14 @@
         [
           "Czy potwierdzenie zakupu oznacza wpływ na rachunek klubu?",
           "Nie zawsze. Terminy i stany rozliczenia należy odróżnić oraz potwierdzić w raportach dostawcy."
+        ],
+        [
+          "Czy komunikat o zakończeniu zamówienia dowodzi wypłaty na rachunek?",
+          "Nie. Sprawdź potwierdzony status płatności, raport rozliczeniowy oraz rzeczywisty wpływ zgodnie z zasadami dostawcy."
+        ],
+        [
+          "Jak porównać dwóch dostawców?",
+          "Poproś o ten sam zestaw scenariuszy, raportów, opłat i warunków obsługi wyjątków; brak danych oznacz jako nieznany."
         ]
       ]
     },
@@ -79,25 +95,29 @@
         {
           "heading": "Map the payment journey",
           "paragraphs": [
-            "Separate initiation, confirmation, provider settlement and bank receipt. Record an identifier linking the transaction to the membership. Identify the authoritative financial status. A browser message or app screen alone should not establish settlement."
+            "Separate initiation, confirmation, provider settlement and bank receipt. Record an identifier linking the transaction to the membership. Identify the authoritative financial status. A browser message or app screen alone should not establish settlement.",
+            "Record the time, currency, transaction identifier and owner of any discrepancy. A pending state stays open until the relevant system confirms it; check membership status separately."
           ]
         },
         {
           "heading": "Test exceptions with sample data",
           "paragraphs": [
-            "Exercise interruption, decline, delayed confirmation, retry and refund. Define how staff distinguish attempts from completed transactions and avoid handling a case twice. Do not equate every decline with debt or automatically change access without agreed rules and reviewed membership terms."
+            "Exercise interruption, decline, delayed confirmation, retry and refund. Define how staff distinguish attempts from completed transactions and avoid handling a case twice. Do not equate every decline with debt or automatically change access without agreed rules and reviewed membership terms.",
+            "Use fictitious data and record expected and actual outcomes for a retry, refund and delayed confirmation. Before another attempt, check the existing transaction in the provider’s report using the agreed process."
           ]
         },
         {
           "heading": "Compare reconciliation and cost",
           "paragraphs": [
-            "Request a sample report showing amounts, fees, refunds and payouts. Compare transaction charges, fixed fees, refund and dispute costs and integration. Put payout timing and possible holds into cash-flow scenarios. Agree accounting treatment with an accountant."
+            "Request a sample report showing amounts, fees, refunds and payouts. Compare transaction charges, fixed fees, refund and dispute costs and integration. Put payout timing and possible holds into cash-flow scenarios. Agree accounting treatment with an accountant.",
+            "Illustrative example only: a payment of 100 units with an agreed fee of 3 units may show 97 before other adjustments. The actual payout depends on the contract, timing, refunds and other items; do not subtract the same fee twice."
           ]
         },
         {
           "heading": "Define data and responsibility boundaries",
           "paragraphs": [
-            "Establish where payment details are entered and what the club receives. Do not request full card details in support tickets. Confirm payment-data responsibilities with the provider and appropriate acquiring party; an external payment form alone does not settle every obligation."
+            "Establish where payment details are entered and what the club receives. Do not request full card details in support tickets. Confirm payment-data responsibilities with the provider and appropriate acquiring party; an external payment form alone does not settle every obligation.",
+            "Ask the provider for written responsibilities, contacts, incident handling and export limitations. PCI guidance concerns payment-card security; settlement details depend on the chosen service."
           ]
         }
       ],
@@ -111,6 +131,14 @@
         [
           "Does purchase confirmation mean cash reached the club?",
           "Not necessarily. Distinguish settlement states and dates using provider reports."
+        ],
+        [
+          "Does a completed order message prove a bank payout?",
+          "No. Check the confirmed payment status, settlement report and actual receipt under the provider’s process."
+        ],
+        [
+          "How should two providers be compared?",
+          "Request the same scenarios, reports, fees and exception-handling terms; mark missing information as unknown."
         ]
       ]
     },
@@ -128,25 +156,29 @@
         {
           "heading": "Zahlungsweg abbilden",
           "paragraphs": [
-            "Trennen Sie Auftrag, Bestätigung, Anbieterabrechnung und Bankeingang. Verknüpfen Sie Vorgang und Mitgliedschaft über eine Kennung. Bestimmen Sie den maßgeblichen Finanzstatus. Eine Browsermeldung allein bestätigt keine Abrechnung."
+            "Trennen Sie Auftrag, Bestätigung, Anbieterabrechnung und Bankeingang. Verknüpfen Sie Vorgang und Mitgliedschaft über eine Kennung. Bestimmen Sie den maßgeblichen Finanzstatus. Eine Browsermeldung allein bestätigt keine Abrechnung.",
+            "Erfassen Sie Zeit, Währung, Vorgangskennung und Zuständigkeit für Abweichungen. Ein ausstehender Status bleibt bis zur Bestätigung im zuständigen System offen; den Mitgliedsstatus getrennt prüfen."
           ]
         },
         {
           "heading": "Ausnahmen mit Testdaten prüfen",
           "paragraphs": [
-            "Prüfen Sie Abbruch, Ablehnung, späte Bestätigung, Wiederholung und Erstattung. Unterscheiden Sie Versuche und ausgeführte Vorgänge gegen Doppelbearbeitung. Nicht jede Ablehnung ist eine Schuld. Zutrittsfolgen brauchen vereinbarte Regeln und geprüfte Vertragsbedingungen."
+            "Prüfen Sie Abbruch, Ablehnung, späte Bestätigung, Wiederholung und Erstattung. Unterscheiden Sie Versuche und ausgeführte Vorgänge gegen Doppelbearbeitung. Nicht jede Ablehnung ist eine Schuld. Zutrittsfolgen brauchen vereinbarte Regeln und geprüfte Vertragsbedingungen.",
+            "Nutzen Sie fiktive Daten und dokumentieren Sie Soll- und Ist-Ergebnis für Wiederholung, Erstattung und verzögerte Bestätigung. Vor einem weiteren Versuch den bestehenden Vorgang nach vereinbartem Verfahren im Anbieterbericht prüfen."
           ]
         },
         {
           "heading": "Abgleich und Kosten vergleichen",
           "paragraphs": [
-            "Fordern Sie einen Bericht mit Beträgen, Gebühren, Erstattungen und Auszahlungen. Erfassen Sie fixe und variable Gebühren, Rückzahlungen, Streitfälle und Integration. Übertragen Sie Termine und mögliche Auszahlungssperren in die Liquidität. Buchung mit der Buchhaltung abstimmen."
+            "Fordern Sie einen Bericht mit Beträgen, Gebühren, Erstattungen und Auszahlungen. Erfassen Sie fixe und variable Gebühren, Rückzahlungen, Streitfälle und Integration. Übertragen Sie Termine und mögliche Auszahlungssperren in die Liquidität. Buchung mit der Buchhaltung abstimmen.",
+            "Nur ein Rechenbeispiel: Bei einer Zahlung von 100 Einheiten und vereinbarter Gebühr von 3 können vor weiteren Korrekturen 97 verbleiben. Die Auszahlung hängt von Vertrag, Termin, Erstattungen und weiteren Posten ab; dieselbe Gebühr nicht doppelt abziehen."
           ]
         },
         {
           "heading": "Daten und Verantwortung abgrenzen",
           "paragraphs": [
-            "Klären Sie Eingabeort der Zahlungsdaten und Rückmeldungen ans Studio. Fordern Sie keine vollständigen Kartendaten in Tickets an. Bestätigen Sie Verantwortlichkeiten mit Anbieter und zuständigem Zahlungsabwickler; ein externes Formular klärt nicht alle Pflichten."
+            "Klären Sie Eingabeort der Zahlungsdaten und Rückmeldungen ans Studio. Fordern Sie keine vollständigen Kartendaten in Tickets an. Bestätigen Sie Verantwortlichkeiten mit Anbieter und zuständigem Zahlungsabwickler; ein externes Formular klärt nicht alle Pflichten.",
+            "Bitten Sie den Anbieter schriftlich um Zuständigkeiten, Kontakte, Störungsbearbeitung und Exportgrenzen. PCI-Hinweise betreffen Kartendatensicherheit; die Abrechnung hängt vom gewählten Dienst ab."
           ]
         }
       ],
@@ -160,6 +192,14 @@
         [
           "Bedeutet Kaufbestätigung bereits Geldeingang?",
           "Nicht unbedingt. Status und Termine anhand der Anbieterberichte unterscheiden."
+        ],
+        [
+          "Beweist eine abgeschlossene Bestellung den Bankeingang?",
+          "Nein. Prüfen Sie bestätigten Zahlungsstatus, Abrechnungsbericht und tatsächlichen Eingang nach dem Verfahren des Anbieters."
+        ],
+        [
+          "Wie vergleicht man zwei Anbieter?",
+          "Fordern Sie gleiche Szenarien, Berichte, Gebühren und Bedingungen für Ausnahmen an; fehlende Angaben bleiben unbekannt."
         ]
       ]
     },
@@ -177,25 +217,29 @@
         {
           "heading": "Tracer le parcours du paiement",
           "paragraphs": [
-            "Séparez initiation, confirmation, règlement fournisseur et réception bancaire. Reliez opération et adhésion par un identifiant. Désignez le statut financier de référence. Un message du navigateur seul ne confirme pas le règlement."
+            "Séparez initiation, confirmation, règlement fournisseur et réception bancaire. Reliez opération et adhésion par un identifiant. Désignez le statut financier de référence. Un message du navigateur seul ne confirme pas le règlement.",
+            "Consignez l’heure, la devise, l’identifiant de l’opération et le responsable des écarts. Un état en attente reste ouvert jusqu’à confirmation par le système compétent ; vérifiez séparément le statut d’adhésion."
           ]
         },
         {
           "heading": "Tester les exceptions",
           "paragraphs": [
-            "Sur données fictives, testez interruption, refus, confirmation tardive, nouvelle tentative et remboursement. Distinguez tentatives et opérations réalisées pour éviter les doubles traitements. Un refus ne prouve pas une dette ; ses conséquences sur l’accès exigent règles convenues et conditions examinées."
+            "Sur données fictives, testez interruption, refus, confirmation tardive, nouvelle tentative et remboursement. Distinguez tentatives et opérations réalisées pour éviter les doubles traitements. Un refus ne prouve pas une dette ; ses conséquences sur l’accès exigent règles convenues et conditions examinées.",
+            "Utilisez des données fictives et notez résultat attendu et réel pour une nouvelle tentative, un remboursement et une confirmation différée. Avant une autre tentative, vérifiez l’opération existante dans le rapport du prestataire selon la procédure convenue."
           ]
         },
         {
           "heading": "Comparer rapprochement et coût",
           "paragraphs": [
-            "Demandez un rapport avec montants, frais, remboursements et versements. Comparez frais fixes, variables, litiges et intégrations. Reportez délais et blocages éventuels des versements dans la trésorerie. Convenez du traitement comptable avec le comptable."
+            "Demandez un rapport avec montants, frais, remboursements et versements. Comparez frais fixes, variables, litiges et intégrations. Reportez délais et blocages éventuels des versements dans la trésorerie. Convenez du traitement comptable avec le comptable.",
+            "Exemple purement illustratif : un paiement de 100 unités avec des frais convenus de 3 peut laisser 97 avant autres ajustements. Le versement réel dépend du contrat, du délai, des remboursements et autres postes ; ne déduisez pas deux fois les mêmes frais."
           ]
         },
         {
           "heading": "Délimiter données et responsabilités",
           "paragraphs": [
-            "Précisez où sont saisis les moyens de paiement et ce que reçoit le club. Ne réclamez pas de données complètes de carte dans les tickets. Confirmez responsabilités avec prestataire et acquéreur concerné ; un formulaire externe ne règle pas toutes les obligations."
+            "Précisez où sont saisis les moyens de paiement et ce que reçoit le club. Ne réclamez pas de données complètes de carte dans les tickets. Confirmez responsabilités avec prestataire et acquéreur concerné ; un formulaire externe ne règle pas toutes les obligations.",
+            "Demandez au prestataire une répartition écrite des responsabilités, contacts, traitement des incidents et limites d’export. Les indications PCI concernent la sécurité des cartes ; le règlement dépend du service choisi."
           ]
         }
       ],
@@ -209,6 +253,14 @@
         [
           "Confirmation d’achat signifie-t-elle fonds reçus ?",
           "Pas nécessairement. Distinguez états et dates grâce aux rapports du prestataire."
+        ],
+        [
+          "Un message de commande terminée prouve-t-il le versement bancaire ?",
+          "Non. Vérifiez le statut confirmé, le rapport de règlement et la réception réelle selon la procédure du prestataire."
+        ],
+        [
+          "Comment comparer deux prestataires ?",
+          "Demandez les mêmes scénarios, rapports, frais et conditions de traitement des exceptions ; indiquez les données manquantes comme inconnues."
         ]
       ]
     },
@@ -226,25 +278,29 @@
         {
           "heading": "Розпишіть шлях платежу",
           "paragraphs": [
-            "Розділіть ініціювання, підтвердження, розрахунок постачальника й надходження. Пов’яжіть операцію з членством ідентифікатором. Визначте головний фінансовий статус. Повідомлення браузера саме не підтверджує розрахунку."
+            "Розділіть ініціювання, підтвердження, розрахунок постачальника й надходження. Пов’яжіть операцію з членством ідентифікатором. Визначте головний фінансовий статус. Повідомлення браузера саме не підтверджує розрахунку.",
+            "Зафіксуйте час, валюту, ідентифікатор операції та відповідального за розбіжність. Статус очікування залишається відкритим до підтвердження відповідною системою; статус членства перевіряйте окремо."
           ]
         },
         {
           "heading": "Протестуйте винятки",
           "paragraphs": [
-            "На пробних даних перевірте переривання, відмову, запізніле підтвердження, повтор і повернення. Розрізняйте спробу й виконану операцію проти подвійної обробки. Відмова не доводить боргу; вплив на доступ потребує погоджених правил і перевірених умов."
+            "На пробних даних перевірте переривання, відмову, запізніле підтвердження, повтор і повернення. Розрізняйте спробу й виконану операцію проти подвійної обробки. Відмова не доводить боргу; вплив на доступ потребує погоджених правил і перевірених умов.",
+            "Використайте вигадані дані та запишіть очікуваний і фактичний результат для повторної спроби, повернення й затриманого підтвердження. Перед новою спробою перевірте наявну операцію у звіті постачальника за узгодженою процедурою."
           ]
         },
         {
           "heading": "Порівняйте звіряння й ціну",
           "paragraphs": [
-            "Попросіть звіт із сумами, комісіями, поверненнями й виплатами. Порівняйте постійні, змінні витрати, спори та інтеграцію. Перенесіть строки й можливі затримання виплат до потоків. Облік погодьте з бухгалтером."
+            "Попросіть звіт із сумами, комісіями, поверненнями й виплатами. Порівняйте постійні, змінні витрати, спори та інтеграцію. Перенесіть строки й можливі затримання виплат до потоків. Облік погодьте з бухгалтером.",
+            "Лише умовний приклад: за платежу 100 одиниць і погодженої комісії 3 може залишитися 97 до інших коригувань. Фактична виплата залежить від договору, строку, повернень та інших позицій; не віднімайте ту саму комісію двічі."
           ]
         },
         {
           "heading": "Визначте дані й обов’язки",
           "paragraphs": [
-            "Уточніть місце введення платіжних даних і відомості клубу. Не просіть повних даних картки в заявках. Підтвердьте обов’язки з постачальником і відповідним еквайром; зовнішня форма не вирішує всіх вимог."
+            "Уточніть місце введення платіжних даних і відомості клубу. Не просіть повних даних картки в заявках. Підтвердьте обов’язки з постачальником і відповідним еквайром; зовнішня форма не вирішує всіх вимог.",
+            "Попросіть постачальника письмово визначити відповідальність, контакти, обробку інцидентів та обмеження експорту. Рекомендації PCI стосуються безпеки карткових даних; розрахунки залежать від обраної послуги."
           ]
         }
       ],
@@ -258,8 +314,17 @@
         [
           "Чи означає підтвердження покупки надходження коштів?",
           "Не завжди. Розрізняйте стани й дати за звітами постачальника."
+        ],
+        [
+          "Чи повідомлення про завершення замовлення доводить надходження на рахунок?",
+          "Ні. Перевірте підтверджений статус платежу, звіт розрахунків і фактичне надходження за процедурою постачальника."
+        ],
+        [
+          "Як порівняти двох постачальників?",
+          "Запитайте однакові сценарії, звіти, комісії й умови обробки винятків; відсутні дані позначте невідомими."
         ]
       ]
     }
   }
 }
+
