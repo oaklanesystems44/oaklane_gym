@@ -9,7 +9,16 @@
     "gym-build-out-risk",
     "gym-cash-flow-model"
   ],
-  "sources": [],
+  "sources": [
+    {
+      "name": "U.S. Small Business Administration: choosing a business location (US context)",
+      "url": "https://www.sba.gov/counseling/launch-your-business/"
+    },
+    {
+      "name": "business.gov.uk: finding a business property (UK context)",
+      "url": "https://www.business.gov.uk/support/ideas-planning-strategy/finding-a-business-property/"
+    }
+  ],
   "locales": {
     "pl": {
       "slug": "ocena-wykonalnosci-lokalizacji-silownia",
@@ -25,25 +34,33 @@
         {
           "heading": "Zbierz cztery rodzaje dowodów",
           "paragraphs": [
-            "W jednym zestawieniu połącz analizę klientów i konkurencji, ocenę techniczną lokalu, warunki korzystania z nieruchomości oraz scenariusz finansowy. Przy każdym dokumencie zapisz datę, autora, zakres i niewiadome. Dobry wynik jednej części nie zastępuje krytycznej luki w innej."
+            "W jednym zestawieniu połącz analizę klientów i konkurencji, ocenę techniczną lokalu, warunki korzystania z nieruchomości oraz scenariusz finansowy. Przy każdym dokumencie zapisz datę, autora, zakres i niewiadome. Dobry wynik jednej części nie zastępuje krytycznej luki w innej.",
+            "Ułóż kartę obiektu: adres, planowaną funkcję i godziny, obszar dojazdu oraz datę i źródło danych. Dla każdej hipotezy o popycie zapisz sposób jej sprawdzenia; liczba mieszkańców i przejść obok lokalu nie jest liczbą przyszłych członków.",
+            "Oddziel dokumenty od deklaracji: sprawdź stan lokalu, dostępność, moc i warunki mediów, drogi dostępu oraz zakres odpowiedzialności za naprawy. Pytania o nośność, akustykę i wentylację przekaż odpowiednim specjalistom — sam opis ogłoszenia nie jest ich oceną."
           ]
         },
         {
           "heading": "Ustal warunki decyzji",
           "paragraphs": [
-            "Dla kluczowych punktów określ wymagany dowód, osobę sprawdzającą oraz termin. Oddziel warunki konieczne od preferencji. Nie twórz średniej punktowej, która ukrywa brak możliwości spełnienia istotnego wymagania. Wymogi obiektu i umów powinny ocenić właściwe osoby dla danego rynku."
+            "Dla kluczowych punktów określ wymagany dowód, osobę sprawdzającą oraz termin. Oddziel warunki konieczne od preferencji. Nie twórz średniej punktowej, która ukrywa brak możliwości spełnienia istotnego wymagania. Wymogi obiektu i umów powinny ocenić właściwe osoby dla danego rynku.",
+            "Wprowadź statusy: potwierdzone z dowodem, otwarte albo niespełnione. Warunek konieczny wymaga zdefiniowania zakresu, osoby weryfikującej i dokumentu, który wystarczy do decyzji; gdy dowód nie istnieje, wstrzymaj decyzję zależną od niego.",
+            "Przykład hipotetyczny: właściciel dopuszcza klub, ale zakres planowanych prac i godzin używania nie został potwierdzony na piśmie. Zapisz pytanie i termin uzgodnienia z właścicielem oraz lokalnymi doradcami, zanim przyjmiesz, że lokal jest gotowy."
           ]
         },
         {
           "heading": "Porównaj warianty i zależności",
           "paragraphs": [
-            "Przygotuj wariant bazowy, opóźniony i z większym kosztem adaptacji. Przenieś zmiany dat oraz kwot do przepływów pieniężnych. Porównaj lokal z alternatywą lub odłożeniem projektu. Wskaż zobowiązania, które powstałyby przed rozstrzygnięciem pozostałych pytań."
+            "Przygotuj wariant bazowy, opóźniony i z większym kosztem adaptacji. Przenieś zmiany dat oraz kwot do przepływów pieniężnych. Porównaj lokal z alternatywą lub odłożeniem projektu. Wskaż zobowiązania, które powstałyby przed rozstrzygnięciem pozostałych pytań.",
+            "Porównuj opcje względem wspólnego punktu odniesienia i dokumentuj różnice w założeniach, w tym przesunięcia dat, zakres oraz koszty, wraz ze źródłami. Rozdziel koszt początkowy, cykliczny oraz nieznane pozycje; rezerwa nie zamienia braku oferty w potwierdzoną cenę.",
+            "W wariancie opóźnienia przesuń otwarcie i przewidywane wpływy, ale osobno zachowaj płatności, które zgodnie z przyjętymi warunkami nadal przypadają wcześniej. Ustal, czy finansowanie pokryje lukę w każdym analizowanym scenariuszu, bez obiecywania wyniku."
           ]
         },
         {
           "heading": "Zapisz decyzję i jej ograniczenia",
           "paragraphs": [
-            "Wynik może oznaczać dalszą analizę, zgodę pod warunkami lub rezygnację. Zapisz przesłanki, brakujące dowody, właścicieli działań i moment ponownego przeglądu. Sama analiza nie jest zgodą administracyjną, technicznym odbiorem ani potwierdzeniem przyjęcia lokalizacji do Oaklane Gym."
+            "Wynik może oznaczać dalszą analizę, zgodę pod warunkami lub rezygnację. Zapisz przesłanki, brakujące dowody, właścicieli działań i moment ponownego przeglądu. Sama analiza nie jest zgodą administracyjną, technicznym odbiorem ani potwierdzeniem przyjęcia lokalizacji do Oaklane Gym.",
+            "Notatka decyzyjna powinna wskazywać wariant, datę, właściciela decyzji, przesłanki i warunki dalszego działania. Określ, kto zbierze brakujące dokumenty, do kiedy i co spowoduje ponowne rozpatrzenie.",
+            "Wskazówki SBA dotyczą wyboru lokalizacji w USA, a business.gov.uk — nieruchomości w Wielkiej Brytanii; nie zastępują lokalnej oceny prawnej, technicznej ani finansowej w innych krajach."
           ]
         }
       ],
@@ -52,12 +69,21 @@
         "Zbierz cztery rodzaje dowodów",
         "Ustal warunki decyzji",
         "Porównaj warianty i zależności",
-        "Zapisz decyzję i jej ograniczenia"
+        "Zapisz decyzję i jej ograniczenia",
+        "Przypisz brakujące dowody i datę ponownej decyzji"
       ],
       "faq": [
         [
           "Czy ten model przewiduje wynik klubu?",
           "Nie. Porządkuje dane i pytania; wynik zależy od zweryfikowanych założeń i rzeczywistych warunków."
+        ],
+        [
+          "Czy dobra lokalizacja wystarczy do zatwierdzenia projektu?",
+          "Nie. Krytyczne warunki techniczne, umowne i finansowe wymagają odrębnych dowodów i oceny."
+        ],
+        [
+          "Jak traktować brak potwierdzenia właściciela?",
+          "Jako otwarty warunek z odpowiedzialną osobą i terminem, a nie zgodę ani podstawę do nieodwracalnego zobowiązania."
         ]
       ]
     },
@@ -75,25 +101,33 @@
         {
           "heading": "Collect four evidence groups",
           "paragraphs": [
-            "Combine customer and competitor research, technical site review, property-use terms and financial scenarios. Date each document and identify author, scope and unknowns. Strength in one area cannot substitute for a critical gap elsewhere."
+            "Combine customer and competitor research, technical site review, property-use terms and financial scenarios. Date each document and identify author, scope and unknowns. Strength in one area cannot substitute for a critical gap elsewhere.",
+            "Create a site sheet with the address, intended use and hours, travel area, and the date and source of each input. For every demand hypothesis record how it will be tested; resident counts and passers-by are not counts of future members.",
+            "Separate documents from statements: review the property's condition, accessibility, utility capacity and terms, access routes and repair responsibilities. Ask suitable specialists about floor loading, acoustics and ventilation; an advertisement is not a technical assessment."
           ]
         },
         {
           "heading": "Set decision conditions",
           "paragraphs": [
-            "Assign required evidence, reviewer and deadline to each essential question. Separate mandatory conditions from preferences. Do not use an average score to conceal failure of a critical requirement. Appropriate local professionals should assess building and contractual obligations."
+            "Assign required evidence, reviewer and deadline to each essential question. Separate mandatory conditions from preferences. Do not use an average score to conceal failure of a critical requirement. Appropriate local professionals should assess building and contractual obligations.",
+            "Use statuses such as evidenced, open and unmet. For each essential condition define its scope, reviewer and the evidence needed for a decision; if evidence is missing, pause the decision that depends on it.",
+            "Illustrative example: a landlord accepts a gym in principle, but the intended works and operating hours have not been confirmed in writing. Record the question and a deadline to resolve it with the landlord and local advisers before treating the site as ready."
           ]
         },
         {
           "heading": "Compare options and dependencies",
           "paragraphs": [
-            "Model the base case, delay and higher fit-out expenditure. Transfer dates and costs to cash flow. Compare an alternative site or postponement. Identify commitments that would arise before unresolved questions can be answered."
+            "Model the base case, delay and higher fit-out expenditure. Transfer dates and costs to cash flow. Compare an alternative site or postponement. Identify commitments that would arise before unresolved questions can be answered.",
+            "Compare options against a common baseline and document differences in assumptions, including shifted dates, scope and costs, together with their sources. Separate one-off and recurring costs from unknown items; a contingency does not turn an absent quotation into a confirmed price.",
+            "In a delay scenario move the expected opening and receipts while separately retaining payments that still fall due earlier under the assumed terms. Check whether funding covers the gap in each scenario without promising an outcome."
           ]
         },
         {
           "heading": "Document the decision’s limits",
           "paragraphs": [
-            "The outcome may be further research, conditional progress or rejection. Record reasons, missing evidence, action owners and review triggers. The assessment is not permission, technical acceptance or confirmation that Oaklane Gym has accepted the site."
+            "The outcome may be further research, conditional progress or rejection. Record reasons, missing evidence, action owners and review triggers. The assessment is not permission, technical acceptance or confirmation that Oaklane Gym has accepted the site.",
+            "A decision note should identify the option, date, decision owner, evidence and conditions for proceeding. Assign the missing documents, a deadline and the trigger for another review.",
+            "The cited SBA guidance concerns choosing a location in the United States; business.gov.uk concerns property in the United Kingdom. Neither replaces local legal, technical or financial advice in another country."
           ]
         }
       ],
@@ -102,12 +136,21 @@
         "Collect four evidence groups",
         "Set decision conditions",
         "Compare options and dependencies",
-        "Document the decision’s limits"
+        "Document the decision’s limits",
+        "Assign missing evidence and a decision review date"
       ],
       "faq": [
         [
           "Does this model predict a club’s results?",
           "No. It organises evidence and questions; outcomes depend on verified assumptions and actual conditions."
+        ],
+        [
+          "Does a promising location approve the project?",
+          "No. Critical technical, contractual and financial conditions need separate evidence and assessment."
+        ],
+        [
+          "What if landlord confirmation is missing?",
+          "Record an open condition with an owner and deadline, not consent or a basis for an irreversible commitment."
         ]
       ]
     },
@@ -125,25 +168,33 @@
         {
           "heading": "Vier Nachweisgruppen bündeln",
           "paragraphs": [
-            "Verbinden Sie Kunden- und Wettbewerbsanalyse, technische Prüfung, Nutzungsbedingungen und Finanzszenarien. Erfassen Sie Datum, Verfasser, Umfang und offene Fragen. Eine starke Teilbewertung ersetzt keine kritische Lücke."
+            "Verbinden Sie Kunden- und Wettbewerbsanalyse, technische Prüfung, Nutzungsbedingungen und Finanzszenarien. Erfassen Sie Datum, Verfasser, Umfang und offene Fragen. Eine starke Teilbewertung ersetzt keine kritische Lücke.",
+            "Erstellen Sie ein Standortblatt mit Adresse, geplanter Nutzung und Öffnungszeit, Einzugsgebiet sowie Datum und Quelle der Daten. Halten Sie für jede Nachfragehypothese den Prüfweg fest; Einwohner und Passanten sind keine Zahl künftiger Mitglieder.",
+            "Trennen Sie Unterlagen von Aussagen: Prüfen Sie Zustand, Zugänglichkeit, Medienkapazität und -bedingungen, Zugangswege und Verantwortung für Reparaturen. Fragen zu Tragfähigkeit, Akustik und Lüftung gehören zu geeigneten Fachleuten; ein Inserat ist kein technisches Gutachten."
           ]
         },
         {
           "heading": "Entscheidungsbedingungen festlegen",
           "paragraphs": [
-            "Bestimmen Sie Nachweis, Prüfer und Termin für wesentliche Fragen. Trennen Sie notwendige Bedingungen von Wünschen. Ein Durchschnittswert darf unerfüllte kritische Anforderungen nicht verdecken. Gebäude- und Vertragspflichten prüfen geeignete örtliche Fachleute."
+            "Bestimmen Sie Nachweis, Prüfer und Termin für wesentliche Fragen. Trennen Sie notwendige Bedingungen von Wünschen. Ein Durchschnittswert darf unerfüllte kritische Anforderungen nicht verdecken. Gebäude- und Vertragspflichten prüfen geeignete örtliche Fachleute.",
+            "Nutzen Sie Status wie belegt, offen und nicht erfüllt. Legen Sie für jede notwendige Bedingung Umfang, prüfende Person und erforderlichen Nachweis fest; fehlt dieser, setzen Sie die davon abhängige Entscheidung aus.",
+            "Fiktives Beispiel: Der Vermieter akzeptiert ein Studio grundsätzlich, aber geplante Arbeiten und Öffnungszeiten sind nicht schriftlich bestätigt. Dokumentieren Sie Frage und Termin zur Klärung mit Vermieter und örtlichen Beratern, bevor Sie den Standort als bereit ansehen."
           ]
         },
         {
           "heading": "Varianten und Abhängigkeiten prüfen",
           "paragraphs": [
-            "Rechnen Sie Basisfall, Verzögerung und teureren Ausbau. Übertragen Sie Termine und Beträge in die Liquidität. Vergleichen Sie Alternativstandort oder Aufschub. Benennen Sie Verpflichtungen, die vor Klärung offener Fragen entstehen."
+            "Rechnen Sie Basisfall, Verzögerung und teureren Ausbau. Übertragen Sie Termine und Beträge in die Liquidität. Vergleichen Sie Alternativstandort oder Aufschub. Benennen Sie Verpflichtungen, die vor Klärung offener Fragen entstehen.",
+            "Vergleichen Sie Varianten anhand einer gemeinsamen Ausgangsbasis und dokumentieren Sie abweichende Annahmen zu verschobenen Terminen, Umfang und Kosten samt Quellen. Trennen Sie einmalige, laufende und unbekannte Positionen; eine Reserve macht aus einem fehlenden Angebot keinen bestätigten Preis.",
+            "Verschieben Sie im Verzögerungsszenario Eröffnung und erwartete Einzahlungen; weiterhin früher fällige Zahlungen bleiben nach den angenommenen Bedingungen separat erhalten. Prüfen Sie, ob die Finanzierung die Lücke in jedem Szenario deckt, ohne ein Ergebnis zu versprechen."
           ]
         },
         {
           "heading": "Entscheidung mit Grenzen dokumentieren",
           "paragraphs": [
-            "Das Ergebnis kann weitere Prüfung, bedingtes Fortfahren oder Absage sein. Halten Sie Gründe, fehlende Nachweise, Zuständige und Prüfanlässe fest. Die Analyse ist weder Genehmigung noch technische Abnahme oder Standortzusage durch Oaklane Gym."
+            "Das Ergebnis kann weitere Prüfung, bedingtes Fortfahren oder Absage sein. Halten Sie Gründe, fehlende Nachweise, Zuständige und Prüfanlässe fest. Die Analyse ist weder Genehmigung noch technische Abnahme oder Standortzusage durch Oaklane Gym.",
+            "Ein Entscheidungsvermerk nennt Variante, Datum, verantwortliche Person, Nachweise und Bedingungen für das weitere Vorgehen. Weisen Sie fehlende Unterlagen, Fristen und den Anlass einer erneuten Prüfung zu.",
+            "Die zitierte SBA-Hilfe betrifft die Standortwahl in den USA; business.gov.uk behandelt Immobilien im Vereinigten Königreich. Beides ersetzt keine lokale Rechts-, Technik- oder Finanzberatung in anderen Ländern."
           ]
         }
       ],
@@ -152,12 +203,21 @@
         "Vier Nachweisgruppen bündeln",
         "Entscheidungsbedingungen festlegen",
         "Varianten und Abhängigkeiten prüfen",
-        "Entscheidung mit Grenzen dokumentieren"
+        "Entscheidung mit Grenzen dokumentieren",
+        "Fehlende Nachweise und Termin der erneuten Entscheidung zuweisen"
       ],
       "faq": [
         [
           "Sagt dieses Modell das Studioergebnis voraus?",
           "Nein. Es ordnet Nachweise und Fragen. Ergebnisse hängen von geprüften Annahmen und tatsächlichen Bedingungen ab."
+        ],
+        [
+          "Genügt ein guter Standort für die Projektfreigabe?",
+          "Nein. Kritische technische, vertragliche und finanzielle Bedingungen benötigen eigene Nachweise und Prüfung."
+        ],
+        [
+          "Was gilt bei fehlender Bestätigung des Vermieters?",
+          "Erfassen Sie eine offene Bedingung mit Zuständigkeit und Termin; behandeln Sie sie nicht als Zustimmung oder Grundlage einer unwiderruflichen Verpflichtung."
         ]
       ]
     },
@@ -175,25 +235,33 @@
         {
           "heading": "Réunir quatre groupes de preuves",
           "paragraphs": [
-            "Combinez recherche clients et concurrence, examen technique, conditions d’usage du local et scénarios financiers. Datez documents, auteurs, périmètres et inconnues. Un bon résultat partiel ne compense pas une lacune critique."
+            "Combinez recherche clients et concurrence, examen technique, conditions d’usage du local et scénarios financiers. Datez documents, auteurs, périmètres et inconnues. Un bon résultat partiel ne compense pas une lacune critique.",
+            "Créez une fiche indiquant adresse, usage et horaires envisagés, zone de déplacement ainsi que date et source des données. Pour chaque hypothèse de demande, définissez comment la tester ; habitants et passants ne sont pas des nombres de futurs adhérents.",
+            "Distinguez documents et déclarations : examinez l’état, l’accessibilité, la capacité et les conditions des réseaux, les accès et la responsabilité des réparations. Confiez les questions de charge du plancher, d’acoustique et de ventilation aux spécialistes ; une annonce n’est pas une expertise."
           ]
         },
         {
           "heading": "Fixer les conditions de décision",
           "paragraphs": [
-            "Définissez preuve, examinateur et échéance pour les questions essentielles. Séparez conditions impératives et préférences. Une moyenne ne doit pas masquer une exigence critique non satisfaite. Faites examiner bâtiment et contrats par des professionnels locaux compétents."
+            "Définissez preuve, examinateur et échéance pour les questions essentielles. Séparez conditions impératives et préférences. Une moyenne ne doit pas masquer une exigence critique non satisfaite. Faites examiner bâtiment et contrats par des professionnels locaux compétents.",
+            "Utilisez des états tels que justifié, ouvert et non satisfait. Pour chaque condition essentielle, définissez périmètre, examinateur et preuve nécessaire ; si elle manque, suspendez la décision qui en dépend.",
+            "Exemple fictif : le bailleur accepte le principe d’une salle, mais les travaux et horaires envisagés ne sont pas confirmés par écrit. Consignez la question et une échéance pour la résoudre avec le bailleur et les conseillers locaux avant de considérer le local prêt."
           ]
         },
         {
           "heading": "Comparer variantes et dépendances",
           "paragraphs": [
-            "Modélisez base, retard et travaux plus coûteux. Reportez dates et montants en trésorerie. Comparez autre local ou report du projet. Identifiez les engagements pris avant résolution des questions ouvertes."
+            "Modélisez base, retard et travaux plus coûteux. Reportez dates et montants en trésorerie. Comparez autre local ou report du projet. Identifiez les engagements pris avant résolution des questions ouvertes.",
+            "Comparez les options à une référence commune et documentez les différences d’hypothèses, notamment les dates décalées, le périmètre et les coûts, avec leurs sources. Séparez coûts initiaux, coûts récurrents et montants inconnus ; une réserve ne transforme pas un devis manquant en prix confirmé.",
+            "Dans le scénario de retard, décalez ouverture et encaissements prévus, tout en conservant séparément les paiements qui restent dus plus tôt selon les conditions retenues. Vérifiez si le financement couvre le besoin dans chaque scénario, sans promettre de résultat."
           ]
         },
         {
           "heading": "Documenter les limites de la décision",
           "paragraphs": [
-            "Le résultat peut être analyse supplémentaire, poursuite conditionnelle ou abandon. Notez raisons, preuves manquantes, responsables et déclencheurs de revue. L’étude ne vaut ni autorisation, ni réception technique, ni acceptation du local par Oaklane Gym."
+            "Le résultat peut être analyse supplémentaire, poursuite conditionnelle ou abandon. Notez raisons, preuves manquantes, responsables et déclencheurs de revue. L’étude ne vaut ni autorisation, ni réception technique, ni acceptation du local par Oaklane Gym.",
+            "Une note de décision précise option, date, responsable, preuves et conditions de poursuite. Attribuez les documents manquants, une échéance et un déclencheur de réexamen.",
+            "Les recommandations SBA citées concernent le choix d’un site aux États-Unis ; business.gov.uk traite des locaux au Royaume-Uni. Elles ne remplacent pas un conseil juridique, technique ou financier local dans un autre pays."
           ]
         }
       ],
@@ -202,12 +270,21 @@
         "Réunir quatre groupes de preuves",
         "Fixer les conditions de décision",
         "Comparer variantes et dépendances",
-        "Documenter les limites de la décision"
+        "Documenter les limites de la décision",
+        "Attribuer les preuves manquantes et une date de réexamen"
       ],
       "faq": [
         [
           "Ce modèle prédit-il les résultats du club ?",
           "Non. Il organise preuves et questions ; les résultats dépendent des hypothèses vérifiées et des conditions réelles."
+        ],
+        [
+          "Un bon emplacement suffit-il à valider le projet ?",
+          "Non. Les conditions techniques, contractuelles et financières critiques nécessitent chacune des preuves et un examen."
+        ],
+        [
+          "Que faire sans confirmation du bailleur ?",
+          "Inscrivez une condition ouverte avec un responsable et une échéance ; ce n’est ni un accord ni une base pour un engagement irréversible."
         ]
       ]
     },
@@ -225,25 +302,33 @@
         {
           "heading": "Зберіть чотири групи доказів",
           "paragraphs": [
-            "Поєднайте дослідження клієнтів і конкурентів, технічну оцінку, умови використання та фінансові сценарії. Запишіть дату, автора, обсяг і невідомі питання документів. Сильна частина не компенсує критичної прогалини в іншій."
+            "Поєднайте дослідження клієнтів і конкурентів, технічну оцінку, умови використання та фінансові сценарії. Запишіть дату, автора, обсяг і невідомі питання документів. Сильна частина не компенсує критичної прогалини в іншій.",
+            "Створіть картку з адресою, запланованим використанням і годинами роботи, зоною доїзду, датою та джерелом даних. Для кожної гіпотези попиту визначте спосіб перевірки; кількість мешканців і перехожих не дорівнює числу майбутніх членів клубу.",
+            "Відокремте документи від усних тверджень: перевірте стан, доступність, потужність і умови комунальних послуг, шляхи доступу та відповідальність за ремонт. Питання навантаження на перекриття, акустики й вентиляції передайте відповідним фахівцям; оголошення не є технічною оцінкою."
           ]
         },
         {
           "heading": "Визначте умови рішення",
           "paragraphs": [
-            "Для ключових питань вкажіть доказ, перевіряльника й строк. Відокремте обов’язкові умови від побажань. Середня оцінка не повинна приховувати невиконану критичну вимогу. Будівлю й договори оцінюють відповідні місцеві фахівці."
+            "Для ключових питань вкажіть доказ, перевіряльника й строк. Відокремте обов’язкові умови від побажань. Середня оцінка не повинна приховувати невиконану критичну вимогу. Будівлю й договори оцінюють відповідні місцеві фахівці.",
+            "Використовуйте стани «підтверджено доказом», «відкрито» та «не виконано». Для кожної необхідної умови визначте обсяг, перевіряльника й потрібний доказ; якщо його немає, призупиніть залежне рішення.",
+            "Умовний приклад: власник загалом погоджується на клуб, але заплановані роботи й години ще не підтверджені письмово. Запишіть питання та строк узгодження з власником і місцевими радниками, перш ніж вважати приміщення готовим."
           ]
         },
         {
           "heading": "Порівняйте варіанти й залежності",
           "paragraphs": [
-            "Змоделюйте базовий випадок, затримку та дорожчу адаптацію. Перенесіть дати й суми до потоків. Порівняйте інше приміщення або відкладення. Вкажіть зобов’язання, що виникнуть до закриття питань."
+            "Змоделюйте базовий випадок, затримку та дорожчу адаптацію. Перенесіть дати й суми до потоків. Порівняйте інше приміщення або відкладення. Вкажіть зобов’язання, що виникнуть до закриття питань.",
+            "Порівнюйте варіанти зі спільною базою та документуйте відмінності припущень, зокрема перенесення дат, обсяг і витрати, разом із джерелами. Розділяйте одноразові, поточні й невідомі витрати; резерв не перетворює відсутню пропозицію на підтверджену ціну.",
+            "У сценарії затримки перенесіть очікуване відкриття й надходження, окремо залишивши платежі, які за прийнятими умовами все одно настануть раніше. Перевірте, чи фінансування покриває розрив у кожному сценарії, не обіцяючи результату."
           ]
         },
         {
           "heading": "Зафіксуйте межі рішення",
           "paragraphs": [
-            "Результат може означати додаткове дослідження, умовне продовження або відмову. Запишіть причини, відсутні докази, відповідальних і умови перегляду. Оцінка не є дозволом, технічним прийманням або підтвердженням прийняття локації Oaklane Gym."
+            "Результат може означати додаткове дослідження, умовне продовження або відмову. Запишіть причини, відсутні докази, відповідальних і умови перегляду. Оцінка не є дозволом, технічним прийманням або підтвердженням прийняття локації Oaklane Gym.",
+            "У записі рішення зазначте варіант, дату, відповідального, докази й умови подальших дій. Призначте відповідальних за відсутні документи, строки та події для повторного перегляду.",
+            "Наведені рекомендації SBA стосуються вибору локації у США, а business.gov.uk — нерухомості у Великій Британії. Вони не замінюють місцевих юридичних, технічних чи фінансових консультацій в інших країнах."
           ]
         }
       ],
@@ -252,14 +337,24 @@
         "Зберіть чотири групи доказів",
         "Визначте умови рішення",
         "Порівняйте варіанти й залежності",
-        "Зафіксуйте межі рішення"
+        "Зафіксуйте межі рішення",
+        "Призначте відповідальних за відсутні докази й дату повторного рішення"
       ],
       "faq": [
         [
           "Чи прогнозує модель результат клубу?",
           "Ні. Вона впорядковує докази й питання; результат залежить від перевірених припущень і фактичних умов."
+        ],
+        [
+          "Чи достатньо перспективної локації для схвалення проєкту?",
+          "Ні. Критичні технічні, договірні й фінансові умови потребують окремих доказів та оцінки."
+        ],
+        [
+          "Що робити без підтвердження власника?",
+          "Зафіксуйте відкриту умову з відповідальним і строком; це не згода й не підстава для незворотного зобов’язання."
         ]
       ]
     }
   }
 }
+
