@@ -18,6 +18,13 @@
 
 ## Published multilingual guides
 
+### location-selection (2027-01-01)
+- [Polski: Jak wybrać lokalizację pod klub fitness? Checklista przed podpisaniem najmu](https://oaklanegym.com/jak-wybrac-lokalizacje-pod-klub-fitness/)
+- [English: How to choose a fitness-club location: a checklist before signing a lease](https://oaklanegym.com/en/how-to-choose-a-fitness-club-location/)
+- [Deutsch: Wie wählt man einen Fitnessstudio-Standort? Checkliste vor dem Mietvertrag](https://oaklanegym.com/de/fitnessstudio-standort-waehlen/)
+- [Français: Comment choisir l’emplacement d’un club fitness ? Checklist avant de signer le bail](https://oaklanegym.com/fr/choisir-emplacement-club-fitness/)
+- [Українська: Як вибрати локацію для фітнес-клубу? Чекліст перед підписанням оренди](https://oaklanegym.com/ua/yak-vybraty-lokatsiiu-dlia-fitnes-klubu/)
+
 ### break-even (2026-12-29)
 - [Polski: Jak obliczyć próg rentowności siłowni? Założenia ważniejsze niż wynik](https://oaklanegym.com/prog-rentownosci-silowni/)
 - [English: How to calculate a gym break-even point? Assumptions matter more than the output](https://oaklanegym.com/en/gym-break-even-point/)
