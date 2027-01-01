@@ -2,7 +2,7 @@
   "id": "location-selection",
   "publication_date": "2027-01-01",
   "updated_date": "2026-12-15",
-  "status": "scheduled",
+  "status": "published",
   "editorial_status": "approved",
   "related": ["gym-business-plan", "opening-cost", "unattended-gym"],
   "sources": [{"name": "European Commission: Your Europe for businesses", "url": "https://europa.eu/youreurope/business/index_en.htm"}],
