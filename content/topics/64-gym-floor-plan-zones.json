@@ -1,0 +1,290 @@
+{
+  "id": "gym-floor-plan-zones",
+  "publication_date": "2027-07-20",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-recovery-area-feasibility",
+    "gym-equipment-vendor-comparison",
+    "gym-accessibility-design"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "strefy-funkcjonalne-plan-silowni",
+      "title": "Strefy funkcjonalne siłowni: przepływ, dostępność i serwis",
+      "meta": "Przygotuj opis funkcji oraz dróg użytkownika i obsługi przed zatwierdzeniem układu wyposażenia.",
+      "dek": "Plan stref powinien wyjaśniać, jak klub działa także w czasie dostawy, sprzątania i awarii. Wizualizacja nie zastępuje wymiarowanego projektu oraz oceny warunków konkretnego budynku.",
+      "intro": "Plan stref powinien wyjaśniać, jak klub działa także w czasie dostawy, sprzątania i awarii. Wizualizacja nie zastępuje wymiarowanego projektu oraz oceny warunków konkretnego budynku.",
+      "category": "Projekt i wyposażenie",
+      "excerpt": "Przygotuj opis funkcji oraz dróg użytkownika i obsługi przed zatwierdzeniem układu wyposażenia.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Opisz funkcje przed modelami urządzeń",
+          "paragraphs": [
+            "Wypisz aktywności, użytkowników, godziny i potrzebne zaplecze. Oddziel trening, komunikację, przechowywanie, wsparcie i dostęp techniczny. Zapisz założenia liczby osób i ograniczenia, które trzeba sprawdzić. Nie traktuj maksymalnej liczby sprzętów na rysunku jako potwierdzonej pojemności klubu."
+          ]
+        },
+        {
+          "heading": "Przejdź różne drogi",
+          "paragraphs": [
+            "Na tej samej wersji planu prześledź pierwszą wizytę, zmianę strefy, szatnię, wyjście, sprzątanie i dostawę. Zanotuj miejsca wymagające wyjaśnienia. Dostępność i ewakuację oceń z właściwymi specjalistami; jedna wygodna trasa nie dowodzi poprawności całego układu."
+          ]
+        },
+        {
+          "heading": "Sprawdź dane techniczne",
+          "paragraphs": [
+            "Połącz wymiary, masę, instrukcje i wymagania instalacyjne urządzeń z oceną projektanta. Uwzględnij przestrzeń obsługi oraz dojście serwisowe zgodne z właściwą dokumentacją. Nośność, akustyka, media i wentylacja wymagają oceny dla obiektu. Nie stosuj jednego domyślnego odstępu do wszystkich urządzeń."
+          ]
+        },
+        {
+          "heading": "Zarządzaj zmianą rysunku",
+          "paragraphs": [
+            "Wskaż numer wersji, autora, decyzje i otwarte pytania. Po przesunięciu urządzenia sprawdź zależności, zamiast traktować zmianę jako wyłącznie estetyczną. Uzgodnij, kto zatwierdza plan i odbiera wykonanie. Aktualny układ musi trafić do zespołu, serwisu i właściwych procedur."
+          ]
+        },
+        {
+          "heading": "Przykład przeglądu",
+          "paragraphs": [
+            "Większy model urządzenia pasuje w obrys, lecz ogranicza planowany dostęp do obsługi. Zapisz kolizję i skieruj ją do oceny przed zakupem. Samo dopasowanie prostokąta nie potwierdza możliwości montażu, używania ani napraw."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Plan wynika z funkcji i użytkowników.",
+        "Drogi oraz warunki techniczne są sprawdzone.",
+        "Rysunek ma wersję i zasady zmian."
+      ],
+      "faq": [
+        [
+          "Czy wizualizacja potwierdza gotowość układu?",
+          "Nie. Potrzebne są odpowiedni projekt, oceny i odbiory dla obiektu."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-floor-plan-zones-flow",
+      "title": "Gym floor-plan zones: flow, access and maintenance",
+      "meta": "Describe functions and user/service routes before approving equipment layout.",
+      "dek": "A zoning plan should explain deliveries, cleaning and faults as well as training. A visual does not replace a dimensioned design and site assessment.",
+      "intro": "A zoning plan should explain deliveries, cleaning and faults as well as training. A visual does not replace a dimensioned design and site assessment.",
+      "category": "Design and equipment",
+      "excerpt": "Describe functions and user/service routes before approving equipment layout.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Define functions first",
+          "paragraphs": [
+            "List activities, users, hours and support space. Separate training, circulation, storage, assistance and technical access. Label occupancy assumptions for review. The largest equipment count on a drawing is not confirmed capacity."
+          ]
+        },
+        {
+          "heading": "Walk different journeys",
+          "paragraphs": [
+            "Trace first visits, changing, exits, cleaning and delivery on the same plan revision. Record questions. Review accessibility and evacuation with appropriate specialists; one usable route does not validate the whole layout."
+          ]
+        },
+        {
+          "heading": "Verify technical inputs",
+          "paragraphs": [
+            "Connect dimensions, weight, instructions and installation needs with designer review. Include documented operating and service clearances. Assess loading, acoustics, utilities and ventilation for the site. Do not apply one assumed clearance universally."
+          ]
+        },
+        {
+          "heading": "Control drawing changes",
+          "paragraphs": [
+            "Record revision, author, decisions and open issues. Moving equipment can affect more than appearance. Assign approval and acceptance. Give current layouts to staff, service providers and relevant procedures."
+          ]
+        },
+        {
+          "heading": "A review example",
+          "paragraphs": [
+            "A larger machine fits its footprint but restricts planned service access. Record and assess before purchase. Rectangle fit alone establishes neither installation nor usable maintenance."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Functions drive the layout.",
+        "Routes and technical inputs are reviewed.",
+        "Drawings have revision control."
+      ],
+      "faq": [
+        [
+          "Does a visual establish layout readiness?",
+          "No. Appropriate design, assessments and acceptance are needed."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "zonenplan-fitnessstudio-wege",
+      "title": "Studiozonen: Wege, Zugang und Wartung",
+      "meta": "Funktionen und Nutzer- sowie Servicewege vor Gerätefreigabe beschreiben.",
+      "dek": "Der Plan umfasst Lieferung, Reinigung und Ausfall. Visualisierung ersetzt keinen bemaßten Fachplan.",
+      "intro": "Der Plan umfasst Lieferung, Reinigung und Ausfall. Visualisierung ersetzt keinen bemaßten Fachplan.",
+      "category": "Planung und Ausstattung",
+      "excerpt": "Funktionen und Nutzer- sowie Servicewege vor Gerätefreigabe beschreiben.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Funktionen definieren",
+          "paragraphs": [
+            "Erfassen Sie Aktivitäten, Nutzer, Zeiten und Nebenräume. Trennen Sie Training, Wege, Lager und Technik. Belegungsannahmen bleiben prüfpflichtig; Gerätezahl ist keine Kapazität."
+          ]
+        },
+        {
+          "heading": "Wege durchgehen",
+          "paragraphs": [
+            "Prüfen Sie Erstbesuch, Umkleide, Ausgang, Reinigung und Lieferung auf derselben Version. Barrierefreiheit und Evakuierung prüfen Fachleute. Ein Weg bestätigt nicht alles."
+          ]
+        },
+        {
+          "heading": "Technik abgleichen",
+          "paragraphs": [
+            "Verbinden Sie Maße, Gewicht und Anleitungen mit Fachplanung. Betriebs- und Serviceflächen folgen Dokumentation. Tragfähigkeit, Akustik und Medien örtlich prüfen. Kein Universalabstand."
+          ]
+        },
+        {
+          "heading": "Änderungen steuern",
+          "paragraphs": [
+            "Notieren Sie Version, Autor, Entscheidungen und Fragen. Verschieben ist nicht nur Optik. Regeln Sie Freigabe und Abnahme und verteilen Sie aktuelle Pläne."
+          ]
+        },
+        {
+          "heading": "Beispiel",
+          "paragraphs": [
+            "Größeres Gerät passt in die Fläche, behindert aber Service. Vor Kauf fachlich prüfen. Passender Umriss belegt keinen nutzbaren Einbau."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Funktionen bestimmen den Plan.",
+        "Wege und Technik sind geprüft.",
+        "Versionen sind geregelt."
+      ],
+      "faq": [
+        [
+          "Bestätigt die Visualisierung Bereitschaft?",
+          "Nein. Fachplan, Prüfungen und Abnahmen sind nötig."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "zones-plan-salle-sport-flux",
+      "title": "Zones du club : circulation et maintenance",
+      "meta": "Décrire fonctions et parcours avant validation du matériel.",
+      "dek": "Le plan couvre livraison, nettoyage et panne. Une image ne remplace pas un projet coté et évalué.",
+      "intro": "Le plan couvre livraison, nettoyage et panne. Une image ne remplace pas un projet coté et évalué.",
+      "category": "Projet et équipements",
+      "excerpt": "Décrire fonctions et parcours avant validation du matériel.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Définir les fonctions",
+          "paragraphs": [
+            "Listez activités, usagers, horaires et espaces annexes. Séparez entraînement, circulation, stockage et technique. Les hypothèses d’occupation restent à vérifier."
+          ]
+        },
+        {
+          "heading": "Parcourir les trajets",
+          "paragraphs": [
+            "Testez visite, vestiaires, sortie, nettoyage et livraison sur la même version. Accessibilité et évacuation nécessitent les spécialistes. Un trajet ne valide pas tout."
+          ]
+        },
+        {
+          "heading": "Vérifier la technique",
+          "paragraphs": [
+            "Reliez dimensions, poids et notices à l’examen du concepteur. Les dégagements suivent la documentation. Charges, acoustique et réseaux sont évalués localement. Pas de distance universelle."
+          ]
+        },
+        {
+          "heading": "Gérer les versions",
+          "paragraphs": [
+            "Notez auteur, révision, décisions et questions. Déplacer ne change pas seulement l’esthétique. Attribuez validation et réception, puis diffusez le plan actuel."
+          ]
+        },
+        {
+          "heading": "Un exemple",
+          "paragraphs": [
+            "Un appareil plus grand tient mais bloque la maintenance. Faites examiner avant achat. Le contour ne prouve pas l’installation utilisable."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Les fonctions guident le plan.",
+        "Parcours et technique sont examinés.",
+        "Les versions sont gérées."
+      ],
+      "faq": [
+        [
+          "Une image valide-t-elle le plan ?",
+          "Non. Projet, examens et réceptions adaptés restent nécessaires."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "zony-planu-sportzalu-potoky",
+      "title": "Зони спортзалу: рух, доступ і сервіс",
+      "meta": "Опишіть функції та шляхи до погодження обладнання.",
+      "dek": "План охоплює доставку, прибирання й збій. Візуалізація не замінює розмірного проєкту.",
+      "intro": "План охоплює доставку, прибирання й збій. Візуалізація не замінює розмірного проєкту.",
+      "category": "Проєкт і обладнання",
+      "excerpt": "Опишіть функції та шляхи до погодження обладнання.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Визначте функції",
+          "paragraphs": [
+            "Перелічіть дії, людей, години й допоміжне. Розділіть тренування, рух, склад і техніку. Припущення кількості перевіряють; число пристроїв не є місткістю."
+          ]
+        },
+        {
+          "heading": "Пройдіть шляхи",
+          "paragraphs": [
+            "Перевірте візит, роздягальню, вихід, прибирання й доставку на одній версії. Доступність та евакуацію оцінюють фахівці. Один шлях не доводить усього."
+          ]
+        },
+        {
+          "heading": "Зіставте техніку",
+          "paragraphs": [
+            "Пов’яжіть розміри, вагу й інструкції з оцінкою проєктувальника. Простір роботи й сервісу відповідає документації. Навантаження, акустику й мережі оцінюють окремо."
+          ]
+        },
+        {
+          "heading": "Керуйте версіями",
+          "paragraphs": [
+            "Вкажіть автора, версію, рішення й питання. Переміщення не лише естетичне. Призначте погодження, приймання та передачу актуального плану."
+          ]
+        },
+        {
+          "heading": "Приклад",
+          "paragraphs": [
+            "Більший пристрій вміщується, але блокує сервіс. Оцініть до покупки. Контур не доводить можливості використання."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Функції визначають план.",
+        "Шляхи й техніка перевірені.",
+        "Версії контрольовані."
+      ],
+      "faq": [
+        [
+          "Чи зображення погоджує план?",
+          "Ні. Потрібні проєкт, оцінки й приймання."
+        ]
+      ]
+    }
+  }
+}

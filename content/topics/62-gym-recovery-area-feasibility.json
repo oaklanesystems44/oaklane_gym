@@ -1,0 +1,295 @@
+{
+  "id": "gym-recovery-area-feasibility",
+  "publication_date": "2027-07-13",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "boutique-vs-24-7-gym",
+    "gym-floor-plan-zones",
+    "gym-site-feasibility"
+  ],
+  "sources": [
+    {
+      "name": "HSE: spa-pool systems — UK guidance for this specific type of facility",
+      "url": "https://www.hse.gov.uk/legionnaires/spa-pools.htm"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "strefa-regeneracji-klub-fitness-wykonalnosc",
+      "title": "Strefa regeneracji w klubie fitness: ocena wykonalności",
+      "meta": "Określ usługę, potrzeby lokalu i utrzymanie przed dodaniem strefy regeneracji do projektu.",
+      "dek": "Nazwa strefy nie określa jej wymagań. Przestrzeń do odpoczynku, urządzenie i instalacja wodna to różne rozwiązania, które trzeba ocenić osobno wraz z obsługą i kosztami.",
+      "intro": "Nazwa strefy nie określa jej wymagań. Przestrzeń do odpoczynku, urządzenie i instalacja wodna to różne rozwiązania, które trzeba ocenić osobno wraz z obsługą i kosztami.",
+      "category": "Model usług",
+      "excerpt": "Określ usługę, potrzeby lokalu i utrzymanie przed dodaniem strefy regeneracji do projektu.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Opisz planowaną usługę",
+          "paragraphs": [
+            "Zapisz, z czego użytkownik miałby korzystać, w jakich godzinach i z jakim wsparciem. Oddziel zainteresowanie od potwierdzonego zapotrzebowania. Nie przypisuj urządzeniom efektów leczniczych, regeneracyjnych lub wyników treningowych bez właściwych dowodów i oceny komunikacji."
+          ]
+        },
+        {
+          "heading": "Sprawdź lokal i zależności",
+          "paragraphs": [
+            "Przekaż projektantowi zakres, wyposażenie oraz przewidywany sposób używania. Poproś o ocenę przestrzeni, mediów, wentylacji, wilgoci, dostępu i dróg wyjścia, stosownie do rozwiązania. Nie uznawaj wolnej powierzchni za potwierdzenie technicznej możliwości. Wymogi zależą od usługi i konkretnego obiektu."
+          ]
+        },
+        {
+          "heading": "Rozpisz codzienne utrzymanie",
+          "paragraphs": [
+            "Ustal sprzątanie, kontrolę stanu, serwis, materiały i odpowiedzialność za niedostępność. Przy rozwiązaniach wodnych potrzebna jest odpowiednia specjalistyczna ocena oraz plan prowadzenia i kontroli. Źródło HSE dotyczy spa-pool w kontekście UK, nie każdej strefy ani uniwersalnych parametrów eksploatacji."
+          ]
+        },
+        {
+          "heading": "Porównaj zakres z zasobami",
+          "paragraphs": [
+            "W budżecie oddziel zakup, adaptację, media, pracę, szkolenia i utrzymanie. Sprawdź wpływ awarii lub czasowego zamknięcia na resztę oferty. Zapisz warunki odbioru i decyzji. Możliwym wynikiem jest mniejszy zakres albo odłożenie strefy, jeśli brakuje potwierdzonych zasobów."
+          ]
+        },
+        {
+          "heading": "Przykład oceny",
+          "paragraphs": [
+            "Przed dopisaniem urządzenia do wizualizacji przygotuj kartę: funkcja, warunki instalacji, obsługa, serwis, koszt i brakujące potwierdzenia. Dopiero ten zestaw pozwala rozmawiać o wariancie projektu. Poradnik nie potwierdza strefy ani usługi Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Usługa jest określona dokładniej niż nazwa strefy.",
+        "Warunki oceniają właściwi specjaliści.",
+        "Budżet obejmuje codzienne utrzymanie."
+      ],
+      "faq": [
+        [
+          "Czy wolne miejsce oznacza możliwość dodania urządzenia?",
+          "Nie. Trzeba ocenić instalację, użytkowanie, utrzymanie i wymagania obiektu."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-recovery-area-feasibility",
+      "title": "A gym recovery area: assess feasibility first",
+      "meta": "Define the service, site requirements and upkeep before adding a recovery area.",
+      "dek": "A label does not define requirements. Rest space, equipment and a water installation are different proposals requiring separate operating and cost review.",
+      "intro": "A label does not define requirements. Rest space, equipment and a water installation are different proposals requiring separate operating and cost review.",
+      "category": "Service model",
+      "excerpt": "Define the service, site requirements and upkeep before adding a recovery area.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Define the service",
+          "paragraphs": [
+            "Specify what people use, hours and support. Separate interest from demonstrated need. Do not assign medical, recovery or performance benefits without appropriate evidence and communication review."
+          ]
+        },
+        {
+          "heading": "Check premises and dependencies",
+          "paragraphs": [
+            "Give designers scope, equipment and intended use. Request relevant assessment of space, utilities, ventilation, moisture, accessibility and exits. Empty floor space is not technical approval. Requirements depend on the service and site."
+          ]
+        },
+        {
+          "heading": "Map daily upkeep",
+          "paragraphs": [
+            "Assign cleaning, condition checks, maintenance, supplies and outage handling. Water-based services need suitable specialist assessment and control arrangements. HSE’s reference concerns spa-pool systems in the UK, not every recovery area or universal operating parameters."
+          ]
+        },
+        {
+          "heading": "Compare scope and resources",
+          "paragraphs": [
+            "Separate purchase, fit-out, utilities, labour, training and maintenance. Review how closure affects the wider offer. Define acceptance and decision conditions. A smaller scope or deferral is valid if resources remain unconfirmed."
+          ]
+        },
+        {
+          "heading": "A practical appraisal",
+          "paragraphs": [
+            "Before putting equipment in a visual, record function, installation conditions, support, service, cost and missing evidence. This supports design discussion, not confirmation of an Oaklane Gym area or service."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "The actual service is defined.",
+        "Competent specialists assess conditions.",
+        "Upkeep is included in cost."
+      ],
+      "faq": [
+        [
+          "Does spare space establish equipment feasibility?",
+          "No. Review installation, use, upkeep and site requirements."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "regenerationsbereich-fitnessstudio-machbarkeit",
+      "title": "Regenerationsbereich: Machbarkeit prüfen",
+      "meta": "Leistung, Standort und Betreuung vor Erweiterung bestimmen.",
+      "dek": "Ein Name erklärt keine Anforderungen. Ruhefläche, Gerät und Wasseranlage sind unterschiedliche Vorhaben.",
+      "intro": "Ein Name erklärt keine Anforderungen. Ruhefläche, Gerät und Wasseranlage sind unterschiedliche Vorhaben.",
+      "category": "Leistungsmodell",
+      "excerpt": "Leistung, Standort und Betreuung vor Erweiterung bestimmen.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Leistung beschreiben",
+          "paragraphs": [
+            "Definieren Sie Nutzung, Zeiten und Hilfe. Interesse ist kein Bedarfsnachweis. Keine Heil-, Regenerations- oder Leistungswirkung ohne geeignete Belege und Kommunikationsprüfung."
+          ]
+        },
+        {
+          "heading": "Gebäude prüfen",
+          "paragraphs": [
+            "Geben Sie Planung und Gerätenutzung weiter. Raum, Anschlüsse, Lüftung, Feuchte, Zugang und Ausgang werden passend bewertet. Freie Fläche ist keine technische Freigabe."
+          ]
+        },
+        {
+          "heading": "Betrieb planen",
+          "paragraphs": [
+            "Ordnen Sie Reinigung, Kontrolle, Wartung und Ausfall zu. Wasserangebote brauchen fachkundige Bewertung. HSE betrifft Spa-Pools im UK, keine allgemeingültigen Betriebswerte."
+          ]
+        },
+        {
+          "heading": "Ressourcen vergleichen",
+          "paragraphs": [
+            "Trennen Sie Kauf, Ausbau, Medien, Arbeit, Schulung und Wartung. Prüfen Sie Ausfallfolgen und Abnahme. Kleinerer Umfang oder Aufschub sind möglich."
+          ]
+        },
+        {
+          "heading": "Ein Beispiel",
+          "paragraphs": [
+            "Vor Visualisierung Funktion, Einbau, Betreuung, Wartung, Kosten und fehlende Nachweise erfassen. Das bestätigt keine Oaklane-Gym-Leistung."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Die Leistung ist konkret.",
+        "Fachleute prüfen Bedingungen.",
+        "Betriebskosten sind enthalten."
+      ],
+      "faq": [
+        [
+          "Reicht freie Fläche?",
+          "Nein. Einbau, Nutzung, Wartung und Standortanforderungen prüfen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "zone-recuperation-fitness-faisabilite",
+      "title": "Zone de récupération : étudier la faisabilité",
+      "meta": "Définir service, local et entretien avant extension.",
+      "dek": "Le nom ne définit pas les exigences. Repos, équipement et installation d’eau sont des projets différents.",
+      "intro": "Le nom ne définit pas les exigences. Repos, équipement et installation d’eau sont des projets différents.",
+      "category": "Modèle de service",
+      "excerpt": "Définir service, local et entretien avant extension.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Décrire le service",
+          "paragraphs": [
+            "Précisez usage, horaires et aide. L’intérêt ne prouve pas le besoin. N’attribuez pas d’effets médicaux ou de performance sans preuves et examen adaptés."
+          ]
+        },
+        {
+          "heading": "Examiner le lieu",
+          "paragraphs": [
+            "Transmettez périmètre et usage au concepteur. Faites évaluer espace, réseaux, ventilation, humidité, accès et sorties. Une surface libre n’est pas une validation."
+          ]
+        },
+        {
+          "heading": "Organiser l’entretien",
+          "paragraphs": [
+            "Attribuez nettoyage, contrôle, maintenance et indisponibilité. L’eau exige une évaluation spécialisée. HSE concerne les spa-pools au Royaume-Uni, pas des paramètres universels."
+          ]
+        },
+        {
+          "heading": "Comparer les moyens",
+          "paragraphs": [
+            "Séparez achat, travaux, fluides, personnel, formation et entretien. Prévoyez panne et réception. Réduire ou reporter le projet reste possible."
+          ]
+        },
+        {
+          "heading": "Un exemple",
+          "paragraphs": [
+            "Avant visualisation, notez fonction, installation, assistance, entretien, coût et preuves absentes. Aucune zone Oaklane Gym n’est confirmée."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Le service est précis.",
+        "Les conditions sont examinées.",
+        "L’entretien est budgété."
+      ],
+      "faq": [
+        [
+          "Une surface libre suffit-elle ?",
+          "Non. Installation, usage, entretien et exigences restent à vérifier."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "zona-vidnovlennia-fitnes-zdiisnennist",
+      "title": "Зона відновлення: оцінка здійсненності",
+      "meta": "Визначте послугу, приміщення й утримання до розширення.",
+      "dek": "Назва не визначає вимог. Відпочинок, пристрій і водна установка — різні проєкти.",
+      "intro": "Назва не визначає вимог. Відпочинок, пристрій і водна установка — різні проєкти.",
+      "category": "Модель послуг",
+      "excerpt": "Визначте послугу, приміщення й утримання до розширення.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Опишіть послугу",
+          "paragraphs": [
+            "Вкажіть використання, години й допомогу. Інтерес не доводить потреби. Не приписуйте лікувальних чи тренувальних ефектів без доказів і оцінки."
+          ]
+        },
+        {
+          "heading": "Оцініть місце",
+          "paragraphs": [
+            "Передайте обсяг і використання проєктувальнику. Перевірте простір, мережі, вентиляцію, вологу, доступ і виходи. Вільна площа не є погодженням."
+          ]
+        },
+        {
+          "heading": "Сплануйте утримання",
+          "paragraphs": [
+            "Призначте прибирання, контроль, сервіс і простій. Вода потребує фахової оцінки. HSE стосується spa-pool у UK, не універсальних параметрів."
+          ]
+        },
+        {
+          "heading": "Порівняйте ресурси",
+          "paragraphs": [
+            "Розділіть покупку, ремонт, мережі, працю, навчання й сервіс. Передбачте збої й приймання. Можна зменшити або відкласти обсяг."
+          ]
+        },
+        {
+          "heading": "Приклад",
+          "paragraphs": [
+            "До візуалізації вкажіть функцію, монтаж, допомогу, сервіс, ціну й відсутні докази. Це не підтвердження зони Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Послуга конкретна.",
+        "Умови оцінюють фахівці.",
+        "Утримання враховане."
+      ],
+      "faq": [
+        [
+          "Чи достатньо вільної площі?",
+          "Ні. Перевірте монтаж, роботу, утримання й вимоги."
+        ]
+      ]
+    }
+  }
+}

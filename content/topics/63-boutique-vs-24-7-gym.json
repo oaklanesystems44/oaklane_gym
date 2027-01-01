@@ -1,0 +1,290 @@
+{
+  "id": "boutique-vs-24-7-gym",
+  "publication_date": "2027-07-16",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-recovery-area-feasibility",
+    "gym-corporate-wellness",
+    "gym-floor-plan-zones"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "studio-butikowe-czy-klub-24-7",
+      "title": "Studio butikowe czy klub 24/7: porównanie modelu",
+      "meta": "Porównaj zakres usługi, godziny, zespół i ograniczenia lokalu według wspólnych założeń.",
+      "dek": "Nazwy formatów nie określają budżetu, udziału właściciela ani wyniku. Najpierw opisz dwa rzeczywiste warianty usługi, a dopiero później zestaw wymagania i scenariusze.",
+      "intro": "Nazwy formatów nie określają budżetu, udziału właściciela ani wyniku. Najpierw opisz dwa rzeczywiste warianty usługi, a dopiero później zestaw wymagania i scenariusze.",
+      "category": "Model usług",
+      "excerpt": "Porównaj zakres usługi, godziny, zespół i ograniczenia lokalu według wspólnych założeń.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Opisz obietnicę dla użytkownika",
+          "paragraphs": [
+            "Zapisz aktywności, godziny, formę wsparcia, rezerwacje i ograniczenia dostępu. Sprawdź, co wymaga obecności prowadzącego, a co samodzielnego korzystania. Nie zakładaj, że każdy format butikowy oznacza zajęcia ani że klub 24/7 nie potrzebuje ludzi. Porównuj plan, nie etykietę."
+          ]
+        },
+        {
+          "heading": "Rozpisz tydzień działania",
+          "paragraphs": [
+            "Dla każdego wariantu przygotuj grafik obsługi, sprzątania, serwisu i zastępstw. Oddziel godziny wejścia od godzin pomocy. Wskaż zależność od instruktora, specjalnego sprzętu lub dostawcy. Zapisz skutki nieobecności i przerwy w usłudze."
+          ]
+        },
+        {
+          "heading": "Sprawdź lokal i przepływ",
+          "paragraphs": [
+            "Z projektantem przejrzyj strefy, szatnie, kolejki, dostawy i dostęp techniczny. Oceń wymagania dla planowanych aktywności i liczby użytkowników w konkretnym obiekcie. Ta sama powierzchnia nie oznacza takiej samej zdolności działania. Dodatkowa strefa wymaga osobnego sprawdzenia."
+          ]
+        },
+        {
+          "heading": "Ujednolić scenariusz kosztów i popytu",
+          "paragraphs": [
+            "Użyj tego samego okresu i zakresu kosztów. Oddziel nakłady, koszty działania i terminy płatności. Przychody oprzyj na jawnych założeniach ceny, dostępności usługi i zainteresowania. Nie porównuj pełnego budżetu jednego wariantu z samym wyposażeniem drugiego ani nie zakładaj wyniku z formatu."
+          ]
+        },
+        {
+          "heading": "Przykład porównania",
+          "paragraphs": [
+            "Przetestuj oba warianty przy braku kluczowej osoby przez uzgodniony okres. Co pozostaje dostępne, kto pomaga i jakie są koszty zastępstwa? Taka próba ujawnia zależność operacyjną, której nie pokaże porównanie samych cen karnetów."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Oba warianty opisują konkretną usługę.",
+        "Godziny dostępu i wsparcia są rozdzielone.",
+        "Porównanie używa wspólnego okresu i zakresu."
+      ],
+      "faq": [
+        [
+          "Czy sam format wskazuje bardziej rentowny wariant?",
+          "Nie. Wynik zależy od zweryfikowanych założeń, warunków lokalu i rzeczywistego działania."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "boutique-or-24-7-gym-operating-model",
+      "title": "Boutique or 24/7 gym: compare the operating model",
+      "meta": "Compare services, hours, staffing and premises using consistent assumptions.",
+      "dek": "Format labels do not establish budget, owner workload or results. Define two actual service proposals before comparing scenarios.",
+      "intro": "Format labels do not establish budget, owner workload or results. Define two actual service proposals before comparing scenarios.",
+      "category": "Service model",
+      "excerpt": "Compare services, hours, staffing and premises using consistent assumptions.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Define the member promise",
+          "paragraphs": [
+            "Record activities, hours, support, booking and restrictions. Identify instructor-led and independent use. Not every boutique model means classes, and 24/7 does not mean no staff. Compare the plan, not the label."
+          ]
+        },
+        {
+          "heading": "Map an operating week",
+          "paragraphs": [
+            "Schedule support, cleaning, maintenance and backup for each model. Separate entry hours and assistance. Identify dependence on people, equipment and suppliers, including absences and outages."
+          ]
+        },
+        {
+          "heading": "Check premises and flow",
+          "paragraphs": [
+            "Review zones, changing areas, queues, deliveries and service access with designers. Assess planned activity and use for the specific building. Equal floor area does not establish equal operating capacity. Added services need separate review."
+          ]
+        },
+        {
+          "heading": "Use consistent cost and demand scenarios",
+          "paragraphs": [
+            "Align period and cost scope. Separate investment, running cost and payment dates. Label price, capacity and demand assumptions. Do not compare one full budget with equipment-only cost for the other or infer results from format."
+          ]
+        },
+        {
+          "heading": "A practical comparison",
+          "paragraphs": [
+            "Test both models without a key person for a defined period. What stays available, who helps and what does backup cost? This reveals dependencies that membership-price comparisons miss."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Both models define services.",
+        "Access and support hours are distinct.",
+        "Period and scope are consistent."
+      ],
+      "faq": [
+        [
+          "Does format identify the more profitable model?",
+          "No. Outcomes depend on verified assumptions, premises and actual operation."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "boutique-oder-24-7-fitnessstudio",
+      "title": "Boutique oder 24/7: Betriebsmodelle vergleichen",
+      "meta": "Leistung, Zeiten, Personal und Räume einheitlich bewerten.",
+      "dek": "Formatnamen belegen weder Budget noch Eigentümerarbeit oder Ergebnis. Beschreiben Sie echte Varianten.",
+      "intro": "Formatnamen belegen weder Budget noch Eigentümerarbeit oder Ergebnis. Beschreiben Sie echte Varianten.",
+      "category": "Leistungsmodell",
+      "excerpt": "Leistung, Zeiten, Personal und Räume einheitlich bewerten.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Leistung definieren",
+          "paragraphs": [
+            "Erfassen Sie Aktivitäten, Zeiten, Hilfe, Buchung und Grenzen. Was braucht Anleitung, was Selbstnutzung? Boutique bedeutet nicht immer Kurs, 24/7 nicht personalfrei."
+          ]
+        },
+        {
+          "heading": "Woche planen",
+          "paragraphs": [
+            "Ordnen Sie Betreuung, Reinigung, Service und Ersatz. Zugang ist nicht Hilfezeit. Erfassen Sie Personen- und Anbieterabhängigkeiten samt Ausfällen."
+          ]
+        },
+        {
+          "heading": "Räume prüfen",
+          "paragraphs": [
+            "Bewerten Sie Zonen, Umkleiden, Warteschlangen, Lieferung und Technikzugang fachkundig. Gleiche Fläche ist keine gleiche Kapazität. Zusätze brauchen eigene Bewertung."
+          ]
+        },
+        {
+          "heading": "Szenarien vereinheitlichen",
+          "paragraphs": [
+            "Nutzen Sie gleichen Zeitraum und Kostenumfang. Trennen Sie Investition, Betrieb und Zahlungen. Preis und Nachfrage bleiben Annahmen. Kein Vollbudget gegen reine Gerätekosten."
+          ]
+        },
+        {
+          "heading": "Ein Vergleich",
+          "paragraphs": [
+            "Prüfen Sie Ausfall einer Schlüsselperson in beiden Modellen: verfügbare Leistung, Hilfe und Ersatzkosten. Das zeigt mehr als Beitragspreise."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Leistung ist konkret.",
+        "Zugang und Hilfe sind getrennt.",
+        "Zeitraum und Umfang passen."
+      ],
+      "faq": [
+        [
+          "Bestimmt das Format Rentabilität?",
+          "Nein. Annahmen, Räume und Betrieb müssen geprüft werden."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "boutique-ou-club-24-7-modele",
+      "title": "Boutique ou club 24 h/24 : comparer le modèle",
+      "meta": "Comparer service, horaires, équipe et local sur les mêmes bases.",
+      "dek": "Le nom du format ne prouve ni budget, ni effort propriétaire, ni résultat.",
+      "intro": "Le nom du format ne prouve ni budget, ni effort propriétaire, ni résultat.",
+      "category": "Modèle de service",
+      "excerpt": "Comparer service, horaires, équipe et local sur les mêmes bases.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Décrire le service",
+          "paragraphs": [
+            "Notez activités, horaires, aide, réservation et limites. Distinguez encadrement et autonomie. Boutique ne signifie pas toujours cours, 24 h/24 pas absence de personnel."
+          ]
+        },
+        {
+          "heading": "Planifier une semaine",
+          "paragraphs": [
+            "Répartissez assistance, nettoyage, entretien et remplacement. Accès n’est pas disponibilité humaine. Identifiez dépendances et pannes."
+          ]
+        },
+        {
+          "heading": "Examiner les flux",
+          "paragraphs": [
+            "Vérifiez zones, vestiaires, files, livraison et maintenance avec le concepteur. Surface égale n’est pas capacité égale. Les ajouts sont examinés séparément."
+          ]
+        },
+        {
+          "heading": "Aligner les scénarios",
+          "paragraphs": [
+            "Même période et périmètre de coûts. Séparez investissement, exploitation et paiement. Prix et demande restent explicites. Pas de budget complet face au seul matériel."
+          ]
+        },
+        {
+          "heading": "Un exemple",
+          "paragraphs": [
+            "Simulez l’absence d’une personne clé : service restant, aide et coût du remplacement. Cela révèle plus que le prix de l’abonnement."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Les services sont définis.",
+        "Accès et aide sont distincts.",
+        "Les bases sont cohérentes."
+      ],
+      "faq": [
+        [
+          "Le format détermine-t-il la rentabilité ?",
+          "Non. Hypothèses, locaux et fonctionnement doivent être vérifiés."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "butik-chy-klub-24-7-model",
+      "title": "Бутик чи клуб 24/7: порівняння моделей",
+      "meta": "Порівняйте послуги, години, команду й приміщення на спільних умовах.",
+      "dek": "Назва не доводить бюджету, праці власника чи результату.",
+      "intro": "Назва не доводить бюджету, праці власника чи результату.",
+      "category": "Модель послуг",
+      "excerpt": "Порівняйте послуги, години, команду й приміщення на спільних умовах.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Опишіть послугу",
+          "paragraphs": [
+            "Вкажіть заняття, години, допомогу, запис і межі. Розділіть супровід та самостійність. Бутик не завжди заняття, 24/7 не відсутність людей."
+          ]
+        },
+        {
+          "heading": "Сплануйте тиждень",
+          "paragraphs": [
+            "Розпишіть підтримку, прибирання, сервіс і заміну. Доступ не є годинами допомоги. Визначте залежності та збої."
+          ]
+        },
+        {
+          "heading": "Оцініть потоки",
+          "paragraphs": [
+            "Перевірте зони, роздягальні, черги, доставку й сервіс із фахівцем. Однакова площа не означає однакової спроможності. Додатки оцінюють окремо."
+          ]
+        },
+        {
+          "heading": "Узгодьте сценарії",
+          "paragraphs": [
+            "Один період і обсяг витрат. Розділіть інвестиції, роботу й платежі. Ціна та попит мають явні припущення. Не порівнюйте весь бюджет із самим обладнанням."
+          ]
+        },
+        {
+          "heading": "Приклад",
+          "paragraphs": [
+            "Перевірте відсутність ключової особи: що працює, хто допомагає, скільки коштує заміна? Це показує більше за ціну абонемента."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Послуги визначені.",
+        "Доступ і допомога різні.",
+        "Умови порівнювані."
+      ],
+      "faq": [
+        [
+          "Чи формат визначає рентабельність?",
+          "Ні. Перевірте припущення, місце й роботу."
+        ]
+      ]
+    }
+  }
+}

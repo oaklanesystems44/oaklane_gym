@@ -590,7 +590,8 @@
       "cluster": "Acquisition and conversion",
       "working_title_pl": "Program poleceń dla siłowni: zasady, zgody i testowanie",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/59-gym-referral-program.json"
     },
     {
       "sequence": 59,
@@ -599,7 +600,8 @@
       "cluster": "Acquisition and conversion",
       "working_title_pl": "Partnerstwa B2B dla klubu fitness: kryteria i propozycje wartości",
       "intent": "commercial-investigative",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/60-gym-b2b-partnerships.json"
     },
     {
       "sequence": 60,
@@ -608,7 +610,8 @@
       "cluster": "Acquisition and conversion",
       "working_title_pl": "Oferta dla firm a klub fitness: zakres rozmów i ograniczenia",
       "intent": "commercial-investigative",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/61-gym-corporate-wellness.json"
     },
     {
       "sequence": 61,
@@ -617,7 +620,8 @@
       "cluster": "Location and expansion",
       "working_title_pl": "Strefa regeneracji w klubie fitness: ocena potrzeb i wymagań",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/62-gym-recovery-area-feasibility.json"
     },
     {
       "sequence": 62,
@@ -626,7 +630,8 @@
       "cluster": "Franchise or own brand",
       "working_title_pl": "Studio butikowe czy klub 24/7: jak porównać model operacyjny",
       "intent": "commercial-investigative",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/63-boutique-vs-24-7-gym.json"
     },
     {
       "sequence": 63,
@@ -635,7 +640,8 @@
       "cluster": "Investment and opening budget",
       "working_title_pl": "Strefy funkcjonalne w planie siłowni: przepływ, bezpieczeństwo i serwis",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/64-gym-floor-plan-zones.json"
     },
     {
       "sequence": 64,
@@ -644,7 +650,8 @@
       "cluster": "Investment and opening budget",
       "working_title_pl": "Porównanie dostawców wyposażenia siłowni: kryteria poza ceną",
       "intent": "commercial-investigative",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/65-gym-equipment-vendor-comparison.json"
     },
     {
       "sequence": 65,
@@ -653,7 +660,8 @@
       "cluster": "Opening process",
       "working_title_pl": "Pozwolenia i uzgodnienia przy otwarciu klubu fitness: jak przygotować listę",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/66-gym-opening-permits.json"
     },
     {
       "sequence": 66,
@@ -662,7 +670,8 @@
       "cluster": "Opening process",
       "working_title_pl": "Bezpieczeństwo pożarowe klubu fitness: pytania do projektanta i zarządcy",
       "intent": "informational",
-      "status": "planned"
+      "status": "scheduled",
+      "source_file": "content/topics/67-gym-fire-safety-questions.json"
     },
     {
       "sequence": 67,

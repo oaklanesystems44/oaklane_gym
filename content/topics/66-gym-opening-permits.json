@@ -1,0 +1,295 @@
+{
+  "id": "gym-opening-permits",
+  "publication_date": "2027-07-27",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-equipment-vendor-comparison",
+    "gym-fire-safety-questions",
+    "gym-opening-readiness"
+  ],
+  "sources": [
+    {
+      "name": "Your Europe: registration, permits and licences — country-specific EU context",
+      "url": "https://europa.eu/youreurope/business/lifecycle/starting/registration-permits-licences/index_en.htm"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "pozwolenia-uzgodnienia-otwarcie-klubu",
+      "title": "Pozwolenia i uzgodnienia: lista do otwarcia klubu fitness",
+      "meta": "Przygotuj rejestr wymagań dla konkretnej działalności, lokalu i zakresu prac.",
+      "dek": "Nie ma jednej listy dokumentów pasującej do każdego klubu i kraju. Użyteczny rejestr łączy planowane działania z pytaniem, kto potwierdzi właściwą procedurę i jaki dowód zamyka warunek.",
+      "intro": "Nie ma jednej listy dokumentów pasującej do każdego klubu i kraju. Użyteczny rejestr łączy planowane działania z pytaniem, kto potwierdzi właściwą procedurę i jaki dowód zamyka warunek.",
+      "category": "Projekt i wyposażenie",
+      "excerpt": "Przygotuj rejestr wymagań dla konkretnej działalności, lokalu i zakresu prac.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Opisz projekt do weryfikacji",
+          "paragraphs": [
+            "Zapisz lokalizację, obecne i planowane używanie, prace, usługi, wyposażenie oraz godziny. Uwzględnij dodatkowe strefy i model obsługi. Bez tego pytanie „jakie pozwolenia są potrzebne?” może prowadzić do odpowiedzi dla innego zakresu. Poprzedni najemca nie potwierdza automatycznie zgodności nowego projektu."
+          ]
+        },
+        {
+          "heading": "Rozdziel rodzaje potwierdzeń",
+          "paragraphs": [
+            "Oddziel dokumenty działalności, kwestie obiektu i robót, wymagania specjalistyczne oraz uzgodnienia umowne. Z projektantem, właściwymi doradcami i organami ustal, co rzeczywiście dotyczy projektu. Źródło Your Europe pokazuje kontekst UE i wskazuje różnice krajowe; nie jest kompletną listą dla konkretnej siłowni."
+          ]
+        },
+        {
+          "heading": "Nadaj warunkom właścicieli",
+          "paragraphs": [
+            "Dla pozycji zapisz podstawę do sprawdzenia, właściwy kontakt, dokumenty wejściowe, odpowiedzialnego i planowany termin. Oznacz pytanie, złożenie, odpowiedź i warunek wymagający wykonania. Samo wysłanie wniosku nie powinno być traktowane jako otrzymane potwierdzenie."
+          ]
+        },
+        {
+          "heading": "Połącz zależności z harmonogramem",
+          "paragraphs": [
+            "Wskaż, które decyzje muszą poprzedzić najem, prace, zamówienie lub uruchomienie. Terminy i skutki procedur potwierdź dla sprawy; nie kopiuj dat z innego obiektu. Zmiana układu lub usługi może wymagać ponownego sprawdzenia. Krytyczne braki pokaż w przeglądzie gotowości."
+          ]
+        },
+        {
+          "heading": "Przykład rozróżnienia",
+          "paragraphs": [
+            "Zgoda właściciela na prace i wymagane potwierdzenie właściwego organu to odrębne kwestie. Rejestr wskazuje osobno zakres, dokument i osobę weryfikującą. Poradnik nie stwierdza, że dany dokument jest zawsze wymagany, ani nie potwierdza gotowości Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Rejestr dotyczy opisanego projektu.",
+        "Procedury mają właściwe źródło i kontakt.",
+        "Wniosek, odpowiedź i wykonanie są rozdzielone."
+      ],
+      "faq": [
+        [
+          "Czy wcześniejsza siłownia w lokalu usuwa potrzebę sprawdzenia?",
+          "Nie. Trzeba ocenić aktualny zakres, stan i właściwe wymagania dla nowego projektu."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-opening-permits-register",
+      "title": "Gym opening permissions: prepare a requirements register",
+      "meta": "Map the actual activity, premises and works to the confirmations they need.",
+      "dek": "No document list fits every club and country. A useful register identifies who verifies the applicable process and what evidence closes each condition.",
+      "intro": "No document list fits every club and country. A useful register identifies who verifies the applicable process and what evidence closes each condition.",
+      "category": "Design and equipment",
+      "excerpt": "Map the actual activity, premises and works to the confirmations they need.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Describe the project",
+          "paragraphs": [
+            "Record site, current and proposed use, works, services, equipment and hours. Include added areas and staffing. Without scope, advice may address another project. Previous gym use does not automatically validate the new operation."
+          ]
+        },
+        {
+          "heading": "Separate confirmation types",
+          "paragraphs": [
+            "Distinguish business registration, premises and works, specialist matters and contractual consents. Establish applicability with designers, advisers and competent authorities. Your Europe addresses EU country differences, not a complete gym-specific checklist."
+          ]
+        },
+        {
+          "heading": "Assign condition owners",
+          "paragraphs": [
+            "Record basis for review, competent contact, inputs, owner and planned timing. Distinguish question, submission, response and required action. Filing an application is not the same as receiving confirmation."
+          ]
+        },
+        {
+          "heading": "Connect dependencies to timing",
+          "paragraphs": [
+            "Identify conditions preceding lease, works, purchasing and launch. Verify timelines for the actual case rather than copying another site. Changes may need reassessment. Keep critical gaps visible in readiness review."
+          ]
+        },
+        {
+          "heading": "A practical distinction",
+          "paragraphs": [
+            "Landlord consent and an applicable authority confirmation are separate questions. Record scope, document and reviewer for each. This establishes neither universal requirements nor Oaklane Gym readiness."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "The register matches a defined project.",
+        "Procedures have competent sources.",
+        "Submission, response and completion are distinct."
+      ],
+      "faq": [
+        [
+          "Does previous gym use remove the need for review?",
+          "No. Review current scope, conditions and applicable requirements."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "genehmigungen-studioeroeffnung-register",
+      "title": "Genehmigungen: Register für die Studioeröffnung",
+      "meta": "Tätigkeit, Räume und Arbeiten mit passenden Bestätigungen verbinden.",
+      "dek": "Keine Liste passt für jedes Land. Das Register benennt Prüfung und Abschlussnachweis.",
+      "intro": "Keine Liste passt für jedes Land. Das Register benennt Prüfung und Abschlussnachweis.",
+      "category": "Planung und Ausstattung",
+      "excerpt": "Tätigkeit, Räume und Arbeiten mit passenden Bestätigungen verbinden.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Projekt beschreiben",
+          "paragraphs": [
+            "Erfassen Sie Ort, aktuelle und geplante Nutzung, Arbeiten, Leistungen, Geräte und Zeiten. Zusätze einbeziehen. Frühere Studionutzung bestätigt das neue Projekt nicht automatisch."
+          ]
+        },
+        {
+          "heading": "Bestätigungen trennen",
+          "paragraphs": [
+            "Unterscheiden Sie Betrieb, Gebäude, Arbeiten, Fachfragen und Vertragszustimmung. Klären Sie Anwendbarkeit mit Planung, Beratung und Stellen. Your Europe zeigt EU-Länderunterschiede, keine vollständige Studioliste."
+          ]
+        },
+        {
+          "heading": "Zuständige bestimmen",
+          "paragraphs": [
+            "Notieren Sie Grundlage, Kontakt, Unterlagen, Verantwortung und Termin. Frage, Einreichung, Antwort und Ausführung sind verschieden. Antrag ist keine Bestätigung."
+          ]
+        },
+        {
+          "heading": "Abhängigkeiten planen",
+          "paragraphs": [
+            "Was muss vor Miete, Bau, Kauf und Start feststehen? Fristen fallbezogen prüfen. Änderungen können Neubewertung verlangen. Kritische Lücken bleiben sichtbar."
+          ]
+        },
+        {
+          "heading": "Ein Unterschied",
+          "paragraphs": [
+            "Vermieterzustimmung und einschlägige Behördenbestätigung getrennt erfassen. Das definiert keine Universalpflichten und bestätigt keine Oaklane-Gym-Bereitschaft."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Projekt ist beschrieben.",
+        "Quellen sind zuständig.",
+        "Einreichung und Ergebnis sind getrennt."
+      ],
+      "faq": [
+        [
+          "Genügt eine frühere Studionutzung?",
+          "Nein. Aktuelles Vorhaben und Anforderungen prüfen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "autorisations-ouverture-club-fitness",
+      "title": "Autorisations : préparer le registre d’ouverture",
+      "meta": "Relier activité, locaux et travaux aux confirmations adaptées.",
+      "dek": "Aucune liste ne convient à tous les pays. Identifiez vérificateur et preuve de clôture.",
+      "intro": "Aucune liste ne convient à tous les pays. Identifiez vérificateur et preuve de clôture.",
+      "category": "Projet et équipements",
+      "excerpt": "Relier activité, locaux et travaux aux confirmations adaptées.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Décrire le projet",
+          "paragraphs": [
+            "Notez lieu, usage actuel et prévu, travaux, services, matériel et horaires. Incluez ajouts. Un ancien club ne valide pas automatiquement le nouveau projet."
+          ]
+        },
+        {
+          "heading": "Séparer les confirmations",
+          "paragraphs": [
+            "Distinguez entreprise, bâtiment, travaux, spécialités et accords contractuels. Vérifiez avec concepteurs, conseils et autorités. Your Europe décrit les différences UE, pas une liste complète du club."
+          ]
+        },
+        {
+          "heading": "Attribuer les conditions",
+          "paragraphs": [
+            "Notez base, contact, pièces, responsable et date. Question, dépôt, réponse et réalisation diffèrent. Déposer n’est pas obtenir."
+          ]
+        },
+        {
+          "heading": "Planifier les dépendances",
+          "paragraphs": [
+            "Précisez ce qui précède bail, travaux, achats et lancement. Vérifiez les délais du cas. Les changements peuvent demander une revue. Gardez les blocages visibles."
+          ]
+        },
+        {
+          "heading": "Une distinction",
+          "paragraphs": [
+            "Accord du bailleur et confirmation de l’autorité sont distincts. Aucune obligation universelle ni préparation Oaklane Gym n’est confirmée."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Le projet est décrit.",
+        "Les sources sont compétentes.",
+        "Dépôt et résultat sont distincts."
+      ],
+      "faq": [
+        [
+          "Un ancien club suffit-il ?",
+          "Non. Examinez projet et exigences actuels."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "dozvoly-vidkryttia-klubu-reiestr",
+      "title": "Дозволи: реєстр відкриття клубу",
+      "meta": "Поєднайте діяльність, об’єкт і роботи з належними підтвердженнями.",
+      "dek": "Немає списку для всіх країн. Визначте перевіряльника й доказ закриття.",
+      "intro": "Немає списку для всіх країн. Визначте перевіряльника й доказ закриття.",
+      "category": "Проєкт і обладнання",
+      "excerpt": "Поєднайте діяльність, об’єкт і роботи з належними підтвердженнями.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Опишіть проєкт",
+          "paragraphs": [
+            "Вкажіть місце, чинне й планове використання, роботи, послуги, обладнання та години. Додайте нові зони. Попередній клуб не підтверджує новий автоматично."
+          ]
+        },
+        {
+          "heading": "Розділіть підтвердження",
+          "paragraphs": [
+            "Відокремте діяльність, будівлю, роботи, спеціальні питання й договори. Перевірте з проєктувальниками, радниками й органами. Your Europe описує відмінності ЄС, не повний список."
+          ]
+        },
+        {
+          "heading": "Призначте умови",
+          "paragraphs": [
+            "Запишіть основу, контакт, документи, власника й дату. Питання, подання, відповідь і виконання різні. Заява не є підтвердженням."
+          ]
+        },
+        {
+          "heading": "Сплануйте залежності",
+          "paragraphs": [
+            "Що передує оренді, роботам, покупці та старту? Строки перевірте для справи. Зміни можуть вимагати перегляду. Блокування лишаються видимими."
+          ]
+        },
+        {
+          "heading": "Відмінність",
+          "paragraphs": [
+            "Згода власника й належне підтвердження органу різні. Це не універсальний обов’язок чи готовність Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Проєкт описаний.",
+        "Джерела компетентні.",
+        "Подання й результат різні."
+      ],
+      "faq": [
+        [
+          "Чи достатньо попереднього клубу?",
+          "Ні. Перевірте чинний проєкт і вимоги."
+        ]
+      ]
+    }
+  }
+}

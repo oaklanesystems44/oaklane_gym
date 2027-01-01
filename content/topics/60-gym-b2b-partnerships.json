@@ -1,0 +1,290 @@
+{
+  "id": "gym-b2b-partnerships",
+  "publication_date": "2027-07-06",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-referral-program",
+    "gym-corporate-wellness",
+    "gym-contract-review"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "partnerstwa-b2b-klub-fitness",
+      "title": "Partnerstwa B2B dla klubu fitness: kryteria współpracy",
+      "meta": "Porównaj odbiorców, zakres wartości, obowiązki i sposób oceny proponowanego partnerstwa.",
+      "dek": "Wspólne logo nie pokazuje jeszcze, co otrzymuje odbiorca i kto dostarcza usługę. Rozmowa B2B powinna prowadzić do konkretnego zakresu, odpowiedzialności i warunków sprawdzenia.",
+      "intro": "Wspólne logo nie pokazuje jeszcze, co otrzymuje odbiorca i kto dostarcza usługę. Rozmowa B2B powinna prowadzić do konkretnego zakresu, odpowiedzialności i warunków sprawdzenia.",
+      "category": "Relacje i oferta",
+      "excerpt": "Porównaj odbiorców, zakres wartości, obowiązki i sposób oceny proponowanego partnerstwa.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Wybierz potrzebę i odbiorcę",
+          "paragraphs": [
+            "Opisz, komu współpraca ma pomóc i jaki problem rozwiązuje. Rozróżnij wzajemną informację, polecenia, wydarzenie, usługę dla firmy i wspólną sprzedaż. Każdy wariant wymaga innego procesu. Sprawdź zgodność grup, lokalizacji i dostępności, zamiast zakładać wartość z samej wielkości partnera."
+          ]
+        },
+        {
+          "heading": "Nazwij wkład obu stron",
+          "paragraphs": [
+            "Zapisz świadczenia, zasoby, terminy i osobę odpowiedzialną. Oddziel promocję od gwarantowanego wykonania usługi. Jeśli przewidujesz opłaty lub korzyści, wskaż sposób naliczenia, potwierdzenia i rozliczenia do sprawdzenia z doradcą. Nie ogłaszaj partnerstwa przed potwierdzeniem stron."
+          ]
+        },
+        {
+          "heading": "Uzgodnij kontakt i realizację",
+          "paragraphs": [
+            "Przejdź zgłoszenie, weryfikację uprawnienia, odpowiedź, rezerwację i ewentualny problem. Zasady danych, komunikacji i użycia znaków wymagają uzgodnienia. Nie zakładaj prawa do wymiany baz kontaktowych ani do publikowania wypowiedzi drugiej strony. Określ kontakt operacyjny i zastępstwo."
+          ]
+        },
+        {
+          "heading": "Przygotuj ograniczony test",
+          "paragraphs": [
+            "Wybierz zakres, okres i kryteria: dostarczone działania, właściwe zapytania, koszt pracy i zgłoszone problemy. Zapisz sposób kontynuacji, zmiany lub zakończenia. Rozdziel zainteresowanie od rzeczywistego użycia usługi. Test nie gwarantuje sprzedaży ani powtarzalności wyniku."
+          ]
+        },
+        {
+          "heading": "Przykład karty partnerstwa",
+          "paragraphs": [
+            "Dla wspólnego spotkania informacyjnego zapisz temat, gospodarza, odbiorców, zapisy, materiały i obsługę pytań. Potwierdź, co każda strona może komunikować. Lista obecności nie jest automatycznie zgodą na przekazanie kontaktów. To przykład, nie istniejąca współpraca Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Partnerstwo ma konkretny cel i odbiorcę.",
+        "Wkład, kontakt i oznaczenia są uzgodnione.",
+        "Test ma ocenę oraz warunki zakończenia."
+      ],
+      "faq": [
+        [
+          "Czy duży partner oznacza wysoki popyt?",
+          "Nie. Trzeba sprawdzić dopasowanie, realny zakres i wykonanie uzgodnionych działań."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-b2b-partnership-criteria",
+      "title": "B2B gym partnerships: criteria for cooperation",
+      "meta": "Compare audiences, value, responsibilities and evaluation before agreeing a partnership.",
+      "dek": "Shared logos do not establish the customer benefit or service owner. A B2B conversation needs scope, accountability and a way to test delivery.",
+      "intro": "Shared logos do not establish the customer benefit or service owner. A B2B conversation needs scope, accountability and a way to test delivery.",
+      "category": "Relationships and offers",
+      "excerpt": "Compare audiences, value, responsibilities and evaluation before agreeing a partnership.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Choose a need and audience",
+          "paragraphs": [
+            "Distinguish information sharing, referrals, events, corporate service and joint sales. Each needs different handling. Check audience, location and capacity rather than inferring value from partner size."
+          ]
+        },
+        {
+          "heading": "State both contributions",
+          "paragraphs": [
+            "Record services, resources, timing and ownership. Separate promotion and committed delivery. Define calculation and confirmation of any payment or benefit for adviser review. Do not announce a partnership before both parties confirm it."
+          ]
+        },
+        {
+          "heading": "Agree contact and fulfilment",
+          "paragraphs": [
+            "Walk through enquiry, eligibility, response, booking and problems. Agree data, communication and brand use. Do not assume permission to exchange contact lists or publish another party’s statements. Assign operational contact and backup."
+          ]
+        },
+        {
+          "heading": "Run a bounded test",
+          "paragraphs": [
+            "Set scope, period and criteria covering delivery, relevant enquiries, effort and problems. Define continuation, change and exit. Interest differs from use; a trial guarantees no sales or repeatability."
+          ]
+        },
+        {
+          "heading": "A partnership card",
+          "paragraphs": [
+            "For a joint information event record topic, host, audience, registration, material and question handling. Confirm public statements. Attendance is not automatic permission to share contacts. This is not an existing Oaklane Gym partnership."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Purpose and audience are specific.",
+        "Contributions and contact rules are agreed.",
+        "The test has review and exit conditions."
+      ],
+      "faq": [
+        [
+          "Does a large partner prove demand?",
+          "No. Check fit, scope and actual delivery."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "b2b-partnerschaften-fitnessstudio",
+      "title": "B2B-Partnerschaften fürs Studio prüfen",
+      "meta": "Zielgruppen, Nutzen, Aufgaben und Bewertung vergleichen.",
+      "dek": "Gemeinsame Logos belegen weder Kundennutzen noch Leistungserbringung. Zusammenarbeit braucht Umfang und Verantwortung.",
+      "intro": "Gemeinsame Logos belegen weder Kundennutzen noch Leistungserbringung. Zusammenarbeit braucht Umfang und Verantwortung.",
+      "category": "Beziehungen und Angebote",
+      "excerpt": "Zielgruppen, Nutzen, Aufgaben und Bewertung vergleichen.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Bedarf wählen",
+          "paragraphs": [
+            "Trennen Sie Information, Empfehlung, Veranstaltung, Firmenleistung und Vertrieb. Prüfen Sie Gruppe, Ort und Kapazität statt Partnergröße als Nutzenbeleg."
+          ]
+        },
+        {
+          "heading": "Beiträge benennen",
+          "paragraphs": [
+            "Notieren Sie Leistung, Aufwand, Termin und Zuständige. Werbung ist nicht Lieferzusage. Entgelt und Vorteile brauchen geprüfte Berechnung. Keine Ankündigung vor beiderseitiger Bestätigung."
+          ]
+        },
+        {
+          "heading": "Kontakt regeln",
+          "paragraphs": [
+            "Prüfen Sie Anfrage, Berechtigung, Antwort, Buchung und Störung. Vereinbaren Sie Daten, Kommunikation und Marken. Keine automatische Erlaubnis für Kontaktlisten oder Zitate. Benennen Sie Ersatz."
+          ]
+        },
+        {
+          "heading": "Begrenzt testen",
+          "paragraphs": [
+            "Legen Sie Umfang, Zeitraum, Lieferung, passende Anfragen, Arbeit und Probleme fest. Definieren Sie Fortführung und Ende. Interesse ist nicht Nutzung; kein Verkauf garantiert."
+          ]
+        },
+        {
+          "heading": "Beispielkarte",
+          "paragraphs": [
+            "Informationsveranstaltung: Thema, Gastgeber, Gruppe, Anmeldung, Unterlagen und Fragen. Öffentliche Aussagen abstimmen. Teilnahme erlaubt keine automatische Datenweitergabe. Keine bestehende Oaklane-Gym-Kooperation."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Ziel und Gruppe sind klar.",
+        "Beiträge sind vereinbart.",
+        "Test und Ende sind definiert."
+      ],
+      "faq": [
+        [
+          "Belegt ein großer Partner Nachfrage?",
+          "Nein. Passung, Umfang und Durchführung prüfen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "partenariats-b2b-club-fitness",
+      "title": "Partenariats B2B du club : critères",
+      "meta": "Comparer publics, valeur, tâches et évaluation.",
+      "dek": "Des logos communs ne prouvent pas le bénéfice ou le responsable du service. Il faut périmètre et responsabilité.",
+      "intro": "Des logos communs ne prouvent pas le bénéfice ou le responsable du service. Il faut périmètre et responsabilité.",
+      "category": "Relations et offre",
+      "excerpt": "Comparer publics, valeur, tâches et évaluation.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Choisir un besoin",
+          "paragraphs": [
+            "Séparez information, recommandation, événement, service d’entreprise et vente. Vérifiez public, lieu et capacité plutôt que taille du partenaire."
+          ]
+        },
+        {
+          "heading": "Définir les apports",
+          "paragraphs": [
+            "Notez prestations, moyens, dates et responsable. Promotion n’est pas livraison garantie. Faites vérifier rémunération et avantages. N’annoncez rien sans confirmation des parties."
+          ]
+        },
+        {
+          "heading": "Organiser le contact",
+          "paragraphs": [
+            "Parcourez demande, éligibilité, réponse, réservation et problème. Convenez des données, messages et marques. Aucun échange automatique de listes ou citations. Attribuez remplacement."
+          ]
+        },
+        {
+          "heading": "Tester avec limites",
+          "paragraphs": [
+            "Fixez périmètre, période, livraison, demandes, effort et problèmes. Prévoyez suite et fin. Intérêt n’est pas usage ; aucune vente garantie."
+          ]
+        },
+        {
+          "heading": "Une fiche exemple",
+          "paragraphs": [
+            "Événement : thème, hôte, public, inscription, documents et questions. Validez les communications. Présence n’autorise pas automatiquement le partage de contacts. Aucun partenariat Oaklane Gym confirmé."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Objectif et public sont précis.",
+        "Les apports sont convenus.",
+        "Test et sortie sont définis."
+      ],
+      "faq": [
+        [
+          "Un grand partenaire prouve-t-il la demande ?",
+          "Non. Vérifiez adéquation, périmètre et réalisation."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "b2b-partnerstva-fitnes-klubu",
+      "title": "B2B-партнерства клубу: критерії",
+      "meta": "Порівняйте аудиторії, цінність, обов’язки й оцінку.",
+      "dek": "Спільні логотипи не доводять користі чи відповідального. Потрібні обсяг і відповідальність.",
+      "intro": "Спільні логотипи не доводять користі чи відповідального. Потрібні обсяг і відповідальність.",
+      "category": "Відносини й пропозиція",
+      "excerpt": "Порівняйте аудиторії, цінність, обов’язки й оцінку.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Оберіть потребу",
+          "paragraphs": [
+            "Розділіть інформацію, рекомендацію, захід, корпоративну послугу й продаж. Перевірте групу, місце та ресурси замість розміру партнера."
+          ]
+        },
+        {
+          "heading": "Вкажіть внески",
+          "paragraphs": [
+            "Запишіть послуги, ресурси, дати й власника. Просування не є гарантією виконання. Винагороду перевірте з радником. Не оголошуйте без згоди сторін."
+          ]
+        },
+        {
+          "heading": "Погодьте контакт",
+          "paragraphs": [
+            "Пройдіть запит, право, відповідь, бронювання й проблему. Погодьте дані, повідомлення й бренд. Не припускайте обміну базами чи цитатами. Призначте заміну."
+          ]
+        },
+        {
+          "heading": "Обмежте тест",
+          "paragraphs": [
+            "Визначте обсяг, період, виконання, запити, працю й проблеми. Передбачте продовження та кінець. Інтерес не є використанням чи гарантією продажу."
+          ]
+        },
+        {
+          "heading": "Приклад картки",
+          "paragraphs": [
+            "Захід: тема, організатор, група, запис, матеріали й питання. Погодьте публічне. Участь не дозволяє автоматично передачі контактів. Це не партнерство Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Мета й група чіткі.",
+        "Внески погоджені.",
+        "Тест і кінець визначені."
+      ],
+      "faq": [
+        [
+          "Чи великий партнер доводить попит?",
+          "Ні. Перевірте відповідність, обсяг і виконання."
+        ]
+      ]
+    }
+  }
+}

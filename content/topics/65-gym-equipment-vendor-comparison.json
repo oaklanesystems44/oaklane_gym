@@ -1,0 +1,290 @@
+{
+  "id": "gym-equipment-vendor-comparison",
+  "publication_date": "2027-07-23",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-floor-plan-zones",
+    "gym-opening-permits",
+    "gym-maintenance-plan"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "porownanie-dostawcow-wyposazenia-silowni",
+      "title": "Porównanie dostawców wyposażenia siłowni: poza ceną",
+      "meta": "Ujednolić zakres ofert, dostawę, odbiór i serwis przed wyborem dostawcy wyposażenia.",
+      "dek": "Cena modelu to tylko część propozycji. Porównanie ma pokazywać, co faktycznie zostanie dostarczone, co wymaga pracy operatora i jak zostaną obsłużone braki.",
+      "intro": "Cena modelu to tylko część propozycji. Porównanie ma pokazywać, co faktycznie zostanie dostarczone, co wymaga pracy operatora i jak zostaną obsłużone braki.",
+      "category": "Projekt i wyposażenie",
+      "excerpt": "Ujednolić zakres ofert, dostawę, odbiór i serwis przed wyborem dostawcy wyposażenia.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Wyślij wspólny opis wymagań",
+          "paragraphs": [
+            "Przygotuj listę funkcji, modeli lub parametrów do potwierdzenia, plan stref oraz warunki dostawy. Zaznacz, co jest konieczne, a co dopuszcza wariant. Poproś o wykaz odstępstw. Sama deklaracja „równoważne” nie wyjaśnia różnic w wymiarach, przeznaczeniu lub utrzymaniu."
+          ]
+        },
+        {
+          "heading": "Rozbij pełny zakres ceny",
+          "paragraphs": [
+            "Osobno zapisz sprzęt, transport, wniesienie, montaż, uruchomienie, szkolenie i dokumentację. Porównuj jednolity sposób prezentacji podatków i waluty po sprawdzeniu z księgowym. Uwzględnij warunki zaliczek, reszty płatności i zmian. Brak ceny pozycji nie oznacza, że jest wliczona."
+          ]
+        },
+        {
+          "heading": "Sprawdź dostawę i odbiór",
+          "paragraphs": [
+            "Potwierdź dostęp do lokalu, odpowiedzialność za przygotowanie miejsca oraz sposób zgłaszania niezgodności. Ustal listę modeli, dokumenty, testy właściwe dla urządzeń i osobę akceptującą. Termin dostawy nie jest automatycznie terminem gotowości do używania."
+          ]
+        },
+        {
+          "heading": "Porównaj utrzymanie i wyjście",
+          "paragraphs": [
+            "Poproś o warunki gwarancji, serwisu, części, wyłączeń i obsługi poza standardowymi godzinami. Odróżnij przyjęcie zgłoszenia od naprawy. Sprawdź koszty przeglądów, wymiany, odbioru i zakończenia usługi. Zapisz zależności od konkretnego dostawcy oraz niewiadome."
+          ]
+        },
+        {
+          "heading": "Przykład zestawienia",
+          "paragraphs": [
+            "Oferta A zawiera sam sprzęt, B także montaż i instruktaż. Zanim porównasz sumy, uzupełnij brakujące pozycje i warunki. Niższa suma nie dowodzi niższego pełnego kosztu. Przykład nie wskazuje rekomendowanego dostawcy ani oferty Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Oferty odpowiadają wspólnym wymaganiom.",
+        "Cena obejmuje porównywalny zakres.",
+        "Dostawa, odbiór i serwis są rozdzielone."
+      ],
+      "faq": [
+        [
+          "Czy najniższa cena sprzętu oznacza najtańsze wdrożenie?",
+          "Nie. Trzeba porównać zakres, warunki płatności, montaż i utrzymanie."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-equipment-supplier-comparison",
+      "title": "Comparing gym equipment suppliers beyond price",
+      "meta": "Align quotation scope, delivery, acceptance and maintenance before selection.",
+      "dek": "A model price is only part of the proposal. Establish what arrives, what the operator must do and how deficiencies are handled.",
+      "intro": "A model price is only part of the proposal. Establish what arrives, what the operator must do and how deficiencies are handled.",
+      "category": "Design and equipment",
+      "excerpt": "Align quotation scope, delivery, acceptance and maintenance before selection.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Use common requirements",
+          "paragraphs": [
+            "Provide functions, models or verifiable specifications, zoning and delivery conditions. Mark essentials and alternatives. Request deviations. “Equivalent” alone does not explain size, use or maintenance differences."
+          ]
+        },
+        {
+          "heading": "Break down the full price",
+          "paragraphs": [
+            "Separate equipment, transport, handling, installation, commissioning, training and documents. Compare tax and currency presentation consistently with accounting review. Include deposits, balances and changes. An unpriced item is not necessarily included."
+          ]
+        },
+        {
+          "heading": "Verify delivery and acceptance",
+          "paragraphs": [
+            "Confirm site access, preparation ownership and discrepancy reporting. Agree models, documents, appropriate tests and acceptance owner. Delivery date is not automatically ready-for-use date."
+          ]
+        },
+        {
+          "heading": "Compare upkeep and exit",
+          "paragraphs": [
+            "Request warranty, service, parts, exclusions and support hours. Distinguish acknowledgement and repair. Check inspection, replacement, collection and termination costs. Record supplier dependencies and unknowns."
+          ]
+        },
+        {
+          "heading": "A quote example",
+          "paragraphs": [
+            "A includes equipment only, B also installation and training. Fill scope gaps before comparing totals. The lower sum does not establish lower whole-life cost. This recommends no supplier or Oaklane Gym offer."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Quotes share requirements.",
+        "Prices cover comparable scope.",
+        "Delivery, acceptance and service are distinct."
+      ],
+      "faq": [
+        [
+          "Does lowest equipment price mean cheapest implementation?",
+          "No. Compare scope, payment, installation and upkeep."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "fitnessgeraete-anbieter-vergleichen",
+      "title": "Geräteanbieter vergleichen: mehr als der Preis",
+      "meta": "Umfang, Lieferung, Abnahme und Wartung angleichen.",
+      "dek": "Der Gerätepreis ist nur ein Teil. Klären Sie Lieferung, Betreiberarbeit und Mängelverfahren.",
+      "intro": "Der Gerätepreis ist nur ein Teil. Klären Sie Lieferung, Betreiberarbeit und Mängelverfahren.",
+      "category": "Planung und Ausstattung",
+      "excerpt": "Umfang, Lieferung, Abnahme und Wartung angleichen.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Gemeinsame Anforderungen",
+          "paragraphs": [
+            "Geben Sie Funktionen, Modelle, Plan und Lieferung vor. Trennen Sie Muss und Variante. Fragen Sie Abweichungen ab. „Gleichwertig“ erklärt keine technischen Unterschiede."
+          ]
+        },
+        {
+          "heading": "Gesamtpreis aufteilen",
+          "paragraphs": [
+            "Trennen Sie Geräte, Transport, Einbringung, Montage, Start, Schulung und Unterlagen. Steuer und Währung einheitlich prüfen. Anzahlungen und Änderungen erfassen. Unbepreist ist nicht inklusive."
+          ]
+        },
+        {
+          "heading": "Lieferung prüfen",
+          "paragraphs": [
+            "Klären Sie Zugang, Vorbereitung und Abweichungen. Vereinbaren Sie Modelle, Unterlagen, passende Tests und Abnahme. Lieferung bedeutet nicht Nutzungsbereitschaft."
+          ]
+        },
+        {
+          "heading": "Wartung und Ende vergleichen",
+          "paragraphs": [
+            "Prüfen Sie Garantie, Teile, Ausschlüsse und Zeiten. Annahme ist nicht Reparatur. Erfassen Sie Prüf-, Austausch- und Endkosten sowie Abhängigkeiten."
+          ]
+        },
+        {
+          "heading": "Ein Beispiel",
+          "paragraphs": [
+            "A nur Geräte, B auch Montage und Einweisung: erst Umfang ergänzen, dann Summen vergleichen. Niedriger ist nicht automatisch günstiger insgesamt. Keine Anbieterempfehlung."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Anforderungen sind gleich.",
+        "Preise sind vergleichbar.",
+        "Lieferung und Abnahme sind getrennt."
+      ],
+      "faq": [
+        [
+          "Ist der niedrigste Preis das günstigste Projekt?",
+          "Nein. Umfang, Zahlung, Montage und Wartung vergleichen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "comparer-fournisseurs-equipements-fitness",
+      "title": "Comparer les fournisseurs au-delà du prix",
+      "meta": "Aligner périmètre, livraison, réception et maintenance.",
+      "dek": "Le prix de l’appareil n’est qu’une partie. Clarifiez livraison, travail de l’exploitant et défauts.",
+      "intro": "Le prix de l’appareil n’est qu’une partie. Clarifiez livraison, travail de l’exploitant et défauts.",
+      "category": "Projet et équipements",
+      "excerpt": "Aligner périmètre, livraison, réception et maintenance.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Exigences communes",
+          "paragraphs": [
+            "Fournissez fonctions, modèles, plan et livraison. Séparez essentiel et variante. Demandez les écarts. « Équivalent » n’explique pas les différences techniques."
+          ]
+        },
+        {
+          "heading": "Décomposer le prix",
+          "paragraphs": [
+            "Séparez matériel, transport, manutention, installation, formation et documents. Harmonisez taxes et devises avec le comptable. Notez acomptes et changements. Non chiffré ne signifie pas inclus."
+          ]
+        },
+        {
+          "heading": "Vérifier la livraison",
+          "paragraphs": [
+            "Précisez accès, préparation et anomalies. Convenez des modèles, notices, tests et réception. Livré ne signifie pas utilisable."
+          ]
+        },
+        {
+          "heading": "Comparer entretien et sortie",
+          "paragraphs": [
+            "Vérifiez garantie, pièces, exclusions et horaires. Prise en compte n’est pas réparation. Relevez inspection, remplacement et fin, avec dépendances."
+          ]
+        },
+        {
+          "heading": "Un exemple",
+          "paragraphs": [
+            "A matériel seul, B avec installation : complétez avant comparaison. Une somme inférieure ne prouve pas le coût total inférieur. Aucune recommandation de fournisseur."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Les exigences sont communes.",
+        "Les prix sont comparables.",
+        "Livraison et réception sont distinctes."
+      ],
+      "faq": [
+        [
+          "Le prix minimal est-il le projet le moins cher ?",
+          "Non. Comparez périmètre, paiement, installation et entretien."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "porivniannia-postachalnykiv-obladnannia",
+      "title": "Порівняння постачальників: більше за ціну",
+      "meta": "Узгодьте обсяг, доставку, приймання й сервіс.",
+      "dek": "Ціна пристрою — лише частина. Визначте доставку, роботу оператора й недоліки.",
+      "intro": "Ціна пристрою — лише частина. Визначте доставку, роботу оператора й недоліки.",
+      "category": "Проєкт і обладнання",
+      "excerpt": "Узгодьте обсяг, доставку, приймання й сервіс.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Спільні вимоги",
+          "paragraphs": [
+            "Надайте функції, моделі, план і доставку. Розділіть необхідне та варіант. Запитайте відхилення. «Еквівалент» не пояснює техніки."
+          ]
+        },
+        {
+          "heading": "Розбийте ціну",
+          "paragraphs": [
+            "Відокремте пристрої, транспорт, занесення, монтаж, навчання й документи. Податки та валюту узгодьте з бухгалтером. Вкажіть аванс і зміни. Без ціни не означає включено."
+          ]
+        },
+        {
+          "heading": "Перевірте доставку",
+          "paragraphs": [
+            "Уточніть доступ, підготовку й невідповідності. Погодьте моделі, документи, тести й приймання. Доставлене не означає готове."
+          ]
+        },
+        {
+          "heading": "Порівняйте сервіс і кінець",
+          "paragraphs": [
+            "Перевірте гарантію, деталі, винятки й години. Прийняття не є ремонтом. Запишіть огляди, заміну, завершення й залежності."
+          ]
+        },
+        {
+          "heading": "Приклад",
+          "paragraphs": [
+            "А лише обладнання, Б із монтажем: доповніть обсяг до порівняння. Менша сума не доводить нижчої повної ціни. Це не рекомендація."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Вимоги спільні.",
+        "Ціни порівнювані.",
+        "Доставка й приймання різні."
+      ],
+      "faq": [
+        [
+          "Чи мінімальна ціна означає дешевший проєкт?",
+          "Ні. Порівняйте обсяг, оплату, монтаж і сервіс."
+        ]
+      ]
+    }
+  }
+}

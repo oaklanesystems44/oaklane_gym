@@ -1,0 +1,295 @@
+{
+  "id": "gym-corporate-wellness",
+  "publication_date": "2027-07-09",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-b2b-partnerships",
+    "gym-referral-program",
+    "gym-data-protection"
+  ],
+  "sources": [
+    {
+      "name": "EDPB: data protection basics — GDPR context",
+      "url": "https://www.edpb.europa.eu/sme/learn-the-basics/data-protection-basics_en"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "oferta-dla-firm-klub-fitness",
+      "title": "Oferta dla firm a klub fitness: zakres rozmów i ograniczenia",
+      "meta": "Ustal użytkowników, płatnika, warunki dostępu i dane przed przygotowaniem propozycji dla firmy.",
+      "dek": "Firma kupująca lub współfinansująca dostęp i osoba korzystająca z klubu mają różne potrzeby. Propozycja powinna wyjaśniać oba procesy bez obiecywania efektów zdrowotnych lub produktywności.",
+      "intro": "Firma kupująca lub współfinansująca dostęp i osoba korzystająca z klubu mają różne potrzeby. Propozycja powinna wyjaśniać oba procesy bez obiecywania efektów zdrowotnych lub produktywności.",
+      "category": "Relacje i oferta",
+      "excerpt": "Ustal użytkowników, płatnika, warunki dostępu i dane przed przygotowaniem propozycji dla firmy.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Opisz usługę i uprawnienie",
+          "paragraphs": [
+            "Zapisz, czy rozmowa dotyczy dostępu, zajęć, wydarzenia czy informacji. Określ lokalizacje, godziny, zakres i sposób potwierdzenia uprawnienia. Oddziel zainteresowanie pracodawcy od decyzji konkretnej osoby o korzystaniu. Nie przedstawiaj planowanej usługi jako działającej."
+          ]
+        },
+        {
+          "heading": "Rozdziel umowę i obsługę osoby",
+          "paragraphs": [
+            "Ustal strony, płatnika, okres, aktywację, zmianę listy oraz zakończenie uprawnienia. Zapisz, kto wyjaśnia błąd lub niezgodność. Warunki prawne, podatkowe i rozliczeniowe trzeba sprawdzić dla konkretnej propozycji i rynku. Sam e-mail kontaktowy firmy nie rozstrzyga warunków członkostwa."
+          ]
+        },
+        {
+          "heading": "Zaprojektuj minimalny przepływ danych",
+          "paragraphs": [
+            "Zapytaj, jakie dane są niezbędne do potwierdzenia uprawnienia i czy pracodawca w ogóle potrzebuje raportu. Nie zakładaj prawa do przekazywania indywidualnych wizyt lub informacji zdrowotnych. Nawet podsumowanie małej grupy może ujawnić osobę. Zakres, podstawy i role wymagają właściwej oceny."
+          ]
+        },
+        {
+          "heading": "Uzgodnij realistyczny pilotaż",
+          "paragraphs": [
+            "Przygotuj okres, zakres obsługi, kanał pytań i sposób oceny. Osobno obserwuj aktywację, wykorzystanie uzgodnionej usługi i problemy procesu. Nie utożsamiaj wejść ze zmianą zdrowia, absencji lub efektywności pracy. Wyniki opisuj wraz z ograniczeniami i bez danych wykraczających poza cel."
+          ]
+        },
+        {
+          "heading": "Przykład wyjątku",
+          "paragraphs": [
+            "Pracownik traci uprawnienie w systemie firmy, ale widnieje jako aktywny w klubie. Test powinien wskazać źródło statusu, termin synchronizacji i właściciela wyjaśnienia. Przykład nie jest opisem wdrożonej integracji ani oferty korporacyjnej Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Usługa, użytkownik i płatnik są określeni.",
+        "Zmiany uprawnień mają właściciela.",
+        "Raportowanie nie ujawnia zbędnych danych."
+      ],
+      "faq": [
+        [
+          "Czy firma finansująca dostęp automatycznie otrzymuje historię wizyt?",
+          "Nie należy tego zakładać. Potrzebę, zakres i dopuszczalność danych trzeba osobno ocenić."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "corporate-fitness-offer-scope",
+      "title": "Corporate fitness offers: scope and boundaries",
+      "meta": "Define users, payer, access conditions and data before a corporate proposal.",
+      "dek": "A funding employer and a person using the club have different needs. Explain both journeys without promising health or productivity outcomes.",
+      "intro": "A funding employer and a person using the club have different needs. Explain both journeys without promising health or productivity outcomes.",
+      "category": "Relationships and offers",
+      "excerpt": "Define users, payer, access conditions and data before a corporate proposal.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Define service and eligibility",
+          "paragraphs": [
+            "Specify access, classes, an event or information, with sites, hours and scope. Define eligibility checks. Employer interest is not each employee’s choice to use the service. Planned services remain unconfirmed."
+          ]
+        },
+        {
+          "heading": "Separate contract and member support",
+          "paragraphs": [
+            "Identify parties, payer, period, activation, list changes and expiry. Assign errors and discrepancies. Review legal, tax and accounting terms for the actual proposal and market. A company contact email does not settle membership terms."
+          ]
+        },
+        {
+          "heading": "Minimise data flows",
+          "paragraphs": [
+            "Ask what eligibility data is needed and whether the employer needs a report at all. Do not assume permission to disclose visits or health details. Small-group summaries can identify people. Review purposes, grounds and roles appropriately."
+          ]
+        },
+        {
+          "heading": "Agree a bounded pilot",
+          "paragraphs": [
+            "Set period, service capacity, questions and evaluation. Separate activation, actual service use and process issues. Visits do not establish health, absence or productivity changes. Report limits without unnecessary personal data."
+          ]
+        },
+        {
+          "heading": "An exception example",
+          "paragraphs": [
+            "Employer eligibility ends but club membership still shows active. Identify authoritative status, synchronisation timing and case owner. This describes neither a deployed Oaklane Gym integration nor a corporate offer."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Service, user and payer are defined.",
+        "Eligibility changes have an owner.",
+        "Reporting avoids unnecessary data."
+      ],
+      "faq": [
+        [
+          "Does employer funding automatically permit visit reporting?",
+          "Do not assume so. Review necessity, scope and permissibility separately."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "firmenfitness-angebot-umfang",
+      "title": "Firmenfitness: Umfang und Grenzen klären",
+      "meta": "Nutzer, Zahler, Zugang und Daten vor dem Angebot festlegen.",
+      "dek": "Arbeitgeber und Nutzer haben unterschiedliche Bedürfnisse. Keine Gesundheits- oder Produktivitätswirkung versprechen.",
+      "intro": "Arbeitgeber und Nutzer haben unterschiedliche Bedürfnisse. Keine Gesundheits- oder Produktivitätswirkung versprechen.",
+      "category": "Beziehungen und Angebote",
+      "excerpt": "Nutzer, Zahler, Zugang und Daten vor dem Angebot festlegen.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Leistung definieren",
+          "paragraphs": [
+            "Erfassen Sie Zugang, Kurse oder Veranstaltung mit Standorten, Zeiten und Berechtigung. Firmeninteresse ist keine individuelle Nutzung. Geplantes bleibt unbestätigt."
+          ]
+        },
+        {
+          "heading": "Vertrag und Betreuung trennen",
+          "paragraphs": [
+            "Benennen Sie Parteien, Zahler, Beginn, Listenänderung und Ende. Ordnen Sie Fehler zu. Recht, Steuern und Abrechnung prüfen passende Berater. Eine Kontaktadresse klärt keine Mitgliedsbedingungen."
+          ]
+        },
+        {
+          "heading": "Daten minimieren",
+          "paragraphs": [
+            "Welche Angaben braucht Berechtigung, braucht die Firma überhaupt Berichte? Keine automatische Weitergabe von Besuchen oder Gesundheit. Kleine Gruppen können identifizierbar sein. Zwecke, Grundlagen und Rollen fachlich prüfen."
+          ]
+        },
+        {
+          "heading": "Begrenzt erproben",
+          "paragraphs": [
+            "Vereinbaren Sie Zeitraum, Betreuung und Auswertung. Aktivierung, Nutzung und Fehler getrennt messen. Besuche belegen keine Gesundheits- oder Arbeitswirkung. Grenzen ohne unnötige Daten berichten."
+          ]
+        },
+        {
+          "heading": "Ein Ausnahmefall",
+          "paragraphs": [
+            "Firmenberechtigung endet, Clubstatus bleibt aktiv. Definieren Sie Quelle, Synchronisierung und Zuständige. Keine bestehende Oaklane-Gym-Integration oder Firmenofferte."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Nutzer und Zahler sind klar.",
+        "Änderungen sind zugeordnet.",
+        "Berichte sind datenarm."
+      ],
+      "faq": [
+        [
+          "Erlaubt Finanzierung automatisch Besuchsberichte?",
+          "Nicht voraussetzen. Bedarf, Umfang und Zulässigkeit gesondert prüfen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "offre-fitness-entreprises-perimetre",
+      "title": "Fitness pour entreprises : périmètre et limites",
+      "meta": "Définir utilisateurs, payeur, accès et données avant proposition.",
+      "dek": "Entreprise et utilisateur ont des besoins distincts. N’annoncez pas d’effets sanitaires ou de productivité.",
+      "intro": "Entreprise et utilisateur ont des besoins distincts. N’annoncez pas d’effets sanitaires ou de productivité.",
+      "category": "Relations et offre",
+      "excerpt": "Définir utilisateurs, payeur, accès et données avant proposition.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Définir le service",
+          "paragraphs": [
+            "Précisez accès, cours ou événement, sites, horaires et éligibilité. L’intérêt de l’employeur n’est pas le choix individuel. Le prévu reste non confirmé."
+          ]
+        },
+        {
+          "heading": "Séparer contrat et assistance",
+          "paragraphs": [
+            "Identifiez parties, payeur, activation, changements et fin. Attribuez erreurs. Faites vérifier droit, fiscalité et comptabilité. Un contact ne règle pas l’adhésion."
+          ]
+        },
+        {
+          "heading": "Limiter les données",
+          "paragraphs": [
+            "Quelles données d’éligibilité sont nécessaires, un rapport est-il utile ? Pas de partage présumé des visites ou santé. Une petite synthèse peut identifier. Examinez finalités, bases et rôles."
+          ]
+        },
+        {
+          "heading": "Tester avec limites",
+          "paragraphs": [
+            "Fixez période, moyens et évaluation. Séparez activation, usage et problèmes. Les entrées ne prouvent pas santé ou productivité. Rapportez limites sans données inutiles."
+          ]
+        },
+        {
+          "heading": "Une exception",
+          "paragraphs": [
+            "Éligibilité employeur terminée, statut du club actif : définissez source, synchronisation et responsable. Aucune intégration ou offre Oaklane Gym confirmée."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Usager et payeur sont clairs.",
+        "Les changements sont attribués.",
+        "Les rapports minimisent les données."
+      ],
+      "faq": [
+        [
+          "Financer permet-il les rapports de visites ?",
+          "Ne le supposez pas. Examinez besoin, périmètre et autorisation."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "fitnes-propozytsiia-dlia-kompanii",
+      "title": "Фітнес для компаній: обсяг і межі",
+      "meta": "Визначте користувача, платника, доступ і дані до пропозиції.",
+      "dek": "Компанія й користувач мають різні потреби. Не обіцяйте медичних чи виробничих ефектів.",
+      "intro": "Компанія й користувач мають різні потреби. Не обіцяйте медичних чи виробничих ефектів.",
+      "category": "Відносини й пропозиція",
+      "excerpt": "Визначте користувача, платника, доступ і дані до пропозиції.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Опишіть послугу",
+          "paragraphs": [
+            "Вкажіть доступ, заняття чи захід, місця, години й право. Інтерес роботодавця не є вибором працівника. План залишається непідтвердженим."
+          ]
+        },
+        {
+          "heading": "Розділіть договір і допомогу",
+          "paragraphs": [
+            "Визначте сторони, платника, активацію, зміни й кінець. Призначте помилки. Право, податки й облік перевірте належно. Контакт не вирішує членства."
+          ]
+        },
+        {
+          "heading": "Мінімізуйте дані",
+          "paragraphs": [
+            "Що потрібно для права, чи потрібен звіт узагалі? Не припускайте передачі візитів чи здоров’я. Мала група може ідентифікувати. Оцініть мету, підстави й ролі."
+          ]
+        },
+        {
+          "heading": "Обмежте пілот",
+          "paragraphs": [
+            "Погодьте період, ресурси й оцінку. Розділіть активацію, використання й проблеми. Входи не доводять здоров’я чи продуктивності. Вказуйте межі без зайвих даних."
+          ]
+        },
+        {
+          "heading": "Виняток",
+          "paragraphs": [
+            "Право компанії завершилося, клуб активний: визначте джерело, синхронізацію й власника. Це не інтеграція чи пропозиція Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Користувач і платник чіткі.",
+        "Зміни призначені.",
+        "Звіти мінімізують дані."
+      ],
+      "faq": [
+        [
+          "Чи фінансування дозволяє історію візитів?",
+          "Не припускайте. Перевірте потребу, обсяг і допустимість."
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "id": "gym-fire-safety-questions",
+  "publication_date": "2027-07-30",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-opening-permits",
+    "gym-floor-plan-zones",
+    "24-7-gym-security"
+  ],
+  "sources": [
+    {
+      "name": "GOV.UK: workplace fire safety responsibilities — England and Wales context; other jurisdictions differ",
+      "url": "https://www.gov.uk/workplace-fire-safety-your-responsibilities"
+    }
+  ],
+  "locales": {
+    "pl": {
+      "slug": "bezpieczenstwo-pozarowe-klub-fitness-pytania",
+      "title": "Bezpieczeństwo pożarowe klubu fitness: pytania do projektu",
+      "meta": "Przygotuj dane obiektu, odpowiedzialność, dokumenty i pytania do właściwych specjalistów.",
+      "dek": "Ten poradnik pomaga zebrać informacje przed oceną, nie projektuje zabezpieczeń ani nie zatwierdza ewakuacji. Odpowiednie rozwiązania zależą od budynku, sposobu użytkowania i właściwych przepisów.",
+      "intro": "Ten poradnik pomaga zebrać informacje przed oceną, nie projektuje zabezpieczeń ani nie zatwierdza ewakuacji. Odpowiednie rozwiązania zależą od budynku, sposobu użytkowania i właściwych przepisów.",
+      "category": "Projekt i wyposażenie",
+      "excerpt": "Przygotuj dane obiektu, odpowiedzialność, dokumenty i pytania do właściwych specjalistów.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Opisz planowane użytkowanie",
+          "paragraphs": [
+            "Przekaż projektantowi i właściwemu specjaliście strefy, aktywności, godziny, model obsługi oraz przewidywane grupy użytkowników. Uwzględnij dostawy, sprzątanie i usługi dodatkowe. Pytaj, jakie założenia wymagają potwierdzenia. Nie kopiuj dopuszczalnej liczby osób z innego obiektu."
+          ]
+        },
+        {
+          "heading": "Wyjaśnij styki odpowiedzialności",
+          "paragraphs": [
+            "Z właścicielem i zarządcą ustal, kto dostarcza aktualne dokumenty oraz koordynuje części wspólne i instalacje. Poproś o wskazanie odpowiednich osób i zakresu ich roli. Podział zadań w umowie nie powinien być traktowany jako samodzielna interpretacja obowiązków prawnych."
+          ]
+        },
+        {
+          "heading": "Sprawdź dokumentację i zmiany",
+          "paragraphs": [
+            "Zapytaj o właściwe oceny, projekt, instrukcje, potwierdzenia i zasady przeglądów dla tego obiektu. Po zmianie układu, wyposażenia lub dostępu przeanalizuj wpływ z kompetentnymi osobami. Nie zmieniaj działania wyjść i zabezpieczeń jako sposobu rozwiązania problemu wejścia."
+          ]
+        },
+        {
+          "heading": "Połącz projekt z codzienną obsługą",
+          "paragraphs": [
+            "Uzgodnij właściwe procedury, informowanie, szkolenia i zgłaszanie nieprawidłowości. Dla ograniczenia lub przywrócenia użytkowania wskaż wymagane potwierdzenie i decydenta. Materiał GOV.UK dotyczy kontekstu Anglii i Walii, nie uniwersalnego zestawu wymagań dla wszystkich lokalizacji."
+          ]
+        },
+        {
+          "heading": "Przykład pytania po zmianie",
+          "paragraphs": [
+            "Na rysunku dodano urządzenie w pobliżu przejścia. Zanim zatwierdzisz zmianę, poproś właściwego projektanta o ocenę wpływu na plan i wymagane dokumenty. Samo zachowanie obrysu pomieszczenia nie potwierdza zgodności. Przykład nie jest odbiorem ani oceną pożarową Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Specjaliści otrzymują rzeczywisty zakres używania.",
+        "Dokumenty i części wspólne mają kontakty odpowiedzialne.",
+        "Zmiany przechodzą właściwą ocenę przed wdrożeniem."
+      ],
+      "faq": [
+        [
+          "Czy zgoda na zakup sprzętu potwierdza bezpieczeństwo układu?",
+          "Nie. Wpływ ustawienia na obiekt i właściwe wymagania trzeba osobno ocenić."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-fire-safety-design-questions",
+      "title": "Gym fire safety: questions for the design team",
+      "meta": "Prepare site information, responsibilities and documents for competent review.",
+      "dek": "This guide organises questions; it does not design safeguards or approve evacuation. Appropriate arrangements depend on the building, use and applicable law.",
+      "intro": "This guide organises questions; it does not design safeguards or approve evacuation. Appropriate arrangements depend on the building, use and applicable law.",
+      "category": "Design and equipment",
+      "excerpt": "Prepare site information, responsibilities and documents for competent review.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Describe intended use",
+          "paragraphs": [
+            "Provide zones, activities, hours, staffing and user groups to the designer and appropriate specialist. Include deliveries, cleaning and added services. Ask which assumptions need verification. Do not copy occupancy limits from another site."
+          ]
+        },
+        {
+          "heading": "Clarify responsibility boundaries",
+          "paragraphs": [
+            "With owner and building management, identify current-document providers and coordination of common areas and systems. Name appropriate people and roles. Contractual task allocation does not itself interpret legal responsibilities."
+          ]
+        },
+        {
+          "heading": "Review documents and changes",
+          "paragraphs": [
+            "Ask about applicable assessments, designs, instructions, records and review arrangements. Have competent people assess layout, equipment and access changes. Do not alter exits or safeguards to solve an entry problem."
+          ]
+        },
+        {
+          "heading": "Connect design and operation",
+          "paragraphs": [
+            "Agree appropriate procedures, information, training and defect reports. Identify confirmation and authority for restricting or resuming use. GOV.UK concerns England and Wales, not universal requirements for every country."
+          ]
+        },
+        {
+          "heading": "A change question",
+          "paragraphs": [
+            "Equipment is added near a route. Before approval request appropriate designer review and documentation. An unchanged room outline does not establish compliance. This is not an Oaklane Gym fire assessment or acceptance."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Specialists receive the actual use scope.",
+        "Documents and shared areas have named contacts.",
+        "Changes receive appropriate review."
+      ],
+      "faq": [
+        [
+          "Does purchase approval establish layout safety?",
+          "No. Review the placement’s effect and applicable requirements separately."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "brandschutz-fitnessstudio-planungsfragen",
+      "title": "Brandschutz: Fragen an die Studioplanung",
+      "meta": "Nutzung, Zuständigkeit und Unterlagen für die Fachprüfung vorbereiten.",
+      "dek": "Der Beitrag plant keine Schutzanlage und genehmigt keine Evakuierung. Gebäude, Nutzung und Regeln bestimmen die Bewertung.",
+      "intro": "Der Beitrag plant keine Schutzanlage und genehmigt keine Evakuierung. Gebäude, Nutzung und Regeln bestimmen die Bewertung.",
+      "category": "Planung und Ausstattung",
+      "excerpt": "Nutzung, Zuständigkeit und Unterlagen für die Fachprüfung vorbereiten.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Nutzung beschreiben",
+          "paragraphs": [
+            "Geben Sie Zonen, Aktivitäten, Zeiten, Personal und Gruppen weiter. Lieferung und Reinigung gehören dazu. Fragen Sie nach zu prüfenden Annahmen. Keine Übernahme fremder Belegungsgrenzen."
+          ]
+        },
+        {
+          "heading": "Zuständigkeiten klären",
+          "paragraphs": [
+            "Benennen Sie mit Eigentum und Verwaltung Dokumente, Gemeinschaftsflächen und Anlagen. Vertragsaufgaben ersetzen keine Auslegung rechtlicher Pflichten."
+          ]
+        },
+        {
+          "heading": "Änderungen prüfen",
+          "paragraphs": [
+            "Fragen Sie nach passenden Bewertungen, Plänen, Anweisungen und Nachweisen. Layout-, Geräte- und Zutrittsänderungen werden fachkundig bewertet. Ausgänge nicht zur Lösung von Einlassproblemen verändern."
+          ]
+        },
+        {
+          "heading": "Betrieb verbinden",
+          "paragraphs": [
+            "Vereinbaren Sie Verfahren, Information, Schulung und Mängelmeldung. Einschränkung und Wiederfreigabe brauchen zuständige Bestätigung. GOV.UK betrifft England und Wales, keine Universalvorgaben."
+          ]
+        },
+        {
+          "heading": "Ein Beispiel",
+          "paragraphs": [
+            "Gerät nahe einem Weg: Vor Freigabe passende Planung prüfen lassen. Gleicher Raumumriss beweist keine Konformität. Keine Oaklane-Gym-Brandschutzabnahme."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Nutzung ist fachlich beschrieben.",
+        "Kontakte sind benannt.",
+        "Änderungen werden geprüft."
+      ],
+      "faq": [
+        [
+          "Belegt Kaufzustimmung Layoutsicherheit?",
+          "Nein. Aufstellung und Anforderungen gesondert bewerten."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "securite-incendie-fitness-questions",
+      "title": "Sécurité incendie : questions au concepteur",
+      "meta": "Préparer usage, responsabilités et documents pour l’examen compétent.",
+      "dek": "Le guide ne conçoit pas les protections et ne valide pas l’évacuation. Le bâtiment, l’usage et les règles déterminent l’examen.",
+      "intro": "Le guide ne conçoit pas les protections et ne valide pas l’évacuation. Le bâtiment, l’usage et les règles déterminent l’examen.",
+      "category": "Projet et équipements",
+      "excerpt": "Préparer usage, responsabilités et documents pour l’examen compétent.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Décrire l’usage",
+          "paragraphs": [
+            "Transmettez zones, activités, horaires, présence et publics, avec livraison et nettoyage. Demandez les hypothèses à vérifier. Ne copiez pas l’effectif d’un autre site."
+          ]
+        },
+        {
+          "heading": "Clarifier les responsabilités",
+          "paragraphs": [
+            "Avec propriétaire et gestionnaire, identifiez documents, communs et installations. Les tâches contractuelles n’interprètent pas seules les obligations légales."
+          ]
+        },
+        {
+          "heading": "Vérifier les changements",
+          "paragraphs": [
+            "Demandez évaluations, plans, instructions et preuves adaptés. Faites examiner agencement, appareils et accès. Ne modifiez pas les sorties pour régler une entrée."
+          ]
+        },
+        {
+          "heading": "Relier à l’exploitation",
+          "paragraphs": [
+            "Convenez des procédures, informations, formations et signalements. Restriction et reprise demandent confirmation compétente. GOV.UK concerne Angleterre et pays de Galles, pas des règles universelles."
+          ]
+        },
+        {
+          "heading": "Un exemple",
+          "paragraphs": [
+            "Appareil près d’un passage : demandez examen avant accord. Un contour inchangé ne prouve pas la conformité. Aucune réception incendie Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "L’usage est décrit.",
+        "Les contacts sont identifiés.",
+        "Les changements sont examinés."
+      ],
+      "faq": [
+        [
+          "L’achat approuvé valide-t-il le plan ?",
+          "Non. Évaluez placement et exigences séparément."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "pozhezhna-bezpeka-fitnes-pytannia",
+      "title": "Пожежна безпека: питання проєктувальнику",
+      "meta": "Підготуйте використання, відповідальність і документи до фахової оцінки.",
+      "dek": "Матеріал не проєктує захист і не погоджує евакуацію. Оцінка залежить від будівлі, використання й правил.",
+      "intro": "Матеріал не проєктує захист і не погоджує евакуацію. Оцінка залежить від будівлі, використання й правил.",
+      "category": "Проєкт і обладнання",
+      "excerpt": "Підготуйте використання, відповідальність і документи до фахової оцінки.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Опишіть використання",
+          "paragraphs": [
+            "Передайте зони, дії, години, команду й групи з доставкою та прибиранням. Запитайте припущення для перевірки. Не копіюйте місткість іншого місця."
+          ]
+        },
+        {
+          "heading": "Уточніть відповідальність",
+          "paragraphs": [
+            "Із власником і керуючим визначте документи, спільні площі й установки. Договірні завдання не тлумачать автоматично правових обов’язків."
+          ]
+        },
+        {
+          "heading": "Перевірте зміни",
+          "paragraphs": [
+            "Попросіть належні оцінки, плани, інструкції й докази. Зони, обладнання та доступ оцінюють фахівці. Не змінюйте виходи для розв’язання входу."
+          ]
+        },
+        {
+          "heading": "Поєднайте з роботою",
+          "paragraphs": [
+            "Погодьте процедури, інформацію, навчання й повідомлення. Обмеження та відновлення потребують компетентного підтвердження. GOV.UK стосується Англії й Уельсу, не всіх країн."
+          ]
+        },
+        {
+          "heading": "Приклад",
+          "paragraphs": [
+            "Пристрій біля проходу: до згоди попросіть оцінку. Незмінний контур не доводить відповідності. Це не приймання пожежної безпеки Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Використання описане.",
+        "Контакти визначені.",
+        "Зміни оцінені."
+      ],
+      "faq": [
+        [
+          "Чи згода на покупку підтверджує план?",
+          "Ні. Розміщення й вимоги оцінюють окремо."
+        ]
+      ]
+    }
+  }
+}

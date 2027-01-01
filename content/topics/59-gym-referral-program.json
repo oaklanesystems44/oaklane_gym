@@ -1,0 +1,290 @@
+{
+  "id": "gym-referral-program",
+  "publication_date": "2027-07-02",
+  "updated_date": "2026-12-31",
+  "status": "scheduled",
+  "editorial_status": "approved",
+  "related": [
+    "gym-b2b-partnerships",
+    "gym-corporate-wellness",
+    "gym-retention-plan"
+  ],
+  "sources": [],
+  "locales": {
+    "pl": {
+      "slug": "program-polecen-silownia-zasady-test",
+      "title": "Program poleceń dla siłowni: zasady i testowanie",
+      "meta": "Przygotuj warunki polecenia, przypisanie zgłoszenia i ocenę kosztu przed uruchomieniem programu.",
+      "dek": "Polecenie i zakup to różne zdarzenia. Program powinien jasno pokazywać, kto może uczestniczyć, co trzeba wykonać i kiedy powstaje ewentualne uprawnienie do korzyści.",
+      "intro": "Polecenie i zakup to różne zdarzenia. Program powinien jasno pokazywać, kto może uczestniczyć, co trzeba wykonać i kiedy powstaje ewentualne uprawnienie do korzyści.",
+      "category": "Relacje i oferta",
+      "excerpt": "Przygotuj warunki polecenia, przypisanie zgłoszenia i ocenę kosztu przed uruchomieniem programu.",
+      "read_minutes": 2,
+      "notice": "Materiał edukacyjny do własnej analizy. Przykłady i propozycje procedur nie opisują potwierdzonych wyników ani wdrożonych usług Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Opisz regułę programu",
+          "paragraphs": [
+            "Zapisz uczestników, okres, kwalifikujące działanie i wyłączenia. Oddziel wysłanie zaproszenia, zapytanie i zawarcie członkostwa. Jeśli przewidujesz korzyść, opisz warunek, limit, sposób realizacji i sytuację cofnięcia lub zwrotu. Regulamin oraz rozliczenia sprawdź z właściwymi doradcami przed publikacją."
+          ]
+        },
+        {
+          "heading": "Pozwól zainteresowanemu na kontakt",
+          "paragraphs": [
+            "Zaprojektuj ścieżkę, w której polecona osoba sama może zapoznać się z informacją i wykonać krok. Nie proś uczestników o listy numerów znajomych. Zakres danych i zasady komunikacji oceń z odpowiedzialną osobą dla rynku. Polecenie nie powinno oznaczać automatycznego zapisu do wszystkich kampanii."
+          ]
+        },
+        {
+          "heading": "Przygotuj przypisanie i wyjątki",
+          "paragraphs": [
+            "Ustal identyfikator, regułę duplikatów, czas przypisania i drogę wyjaśnienia sporu. Na danych próbnych sprawdź powtórne zgłoszenie, istniejące członkostwo i niedokończoną płatność. Obsługa powinna znać podstawę decyzji, bez ujawniania prywatnej historii innej osoby."
+          ]
+        },
+        {
+          "heading": "Mierz efekt i pełny koszt",
+          "paragraphs": [
+            "Osobno raportuj kontakty, kwalifikujące działania, wydane korzyści i pracę zespołu. Ustal okres, właściciela przeglądu i warunki zmiany programu. Nie nazywaj każdego poleconego kontaktu pozyskanym członkiem. Oddziel program poleceń od proszenia o pozytywne recenzje."
+          ]
+        },
+        {
+          "heading": "Przykład testu",
+          "paragraphs": [
+            "Ta sama osoba pojawia się z dwóch poleceń. Zamiast automatycznie przyznać dwie korzyści, zastosuj opublikowaną regułę i sprawdź zapis zdarzeń. Jeśli reguły brakuje, oznacz lukę do poprawy przed uruchomieniem. To przykład planowania, nie obecny program Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Lista do sprawdzenia",
+      "checklist": [
+        "Kwalifikacja i korzyść mają jasne warunki.",
+        "Kontakt i dane są zaprojektowane świadomie.",
+        "Duplikaty i spory mają procedurę."
+      ],
+      "faq": [
+        [
+          "Czy zgłoszenie polecenia oznacza pozyskanie członka?",
+          "Nie. Trzeba odróżnić kontakt, kwalifikujące działanie i faktyczne członkostwo."
+        ]
+      ]
+    },
+    "en": {
+      "slug": "gym-referral-program-rules-tests",
+      "title": "A gym referral programme: rules and testing",
+      "meta": "Define eligibility, attribution and cost review before launch.",
+      "dek": "A referral is not a purchase. Explain who qualifies, what action is required and when any benefit becomes available.",
+      "intro": "A referral is not a purchase. Explain who qualifies, what action is required and when any benefit becomes available.",
+      "category": "Relationships and offers",
+      "excerpt": "Define eligibility, attribution and cost review before launch.",
+      "read_minutes": 2,
+      "notice": "Educational guidance for your own assessment. Examples and proposed procedures do not describe confirmed results or deployed Oaklane Gym services.",
+      "sections": [
+        {
+          "heading": "Define the rules",
+          "paragraphs": [
+            "Record participants, dates, qualifying action and exclusions. Separate invitation, enquiry and membership. Describe any benefit’s conditions, limits, fulfilment and reversals. Review terms and accounting with appropriate advisers before publication."
+          ]
+        },
+        {
+          "heading": "Let the interested person act",
+          "paragraphs": [
+            "Provide information and a voluntary next step for the referred person. Do not request friends’ contact lists. Review data scope and communication rules for the market. A referral should not automatically enrol someone in every campaign."
+          ]
+        },
+        {
+          "heading": "Test attribution and exceptions",
+          "paragraphs": [
+            "Define identifier, duplicates, attribution window and dispute handling. Test repeat submissions, existing memberships and incomplete payments. Staff need decision evidence without exposing another person’s private history."
+          ]
+        },
+        {
+          "heading": "Measure full costs and outcomes",
+          "paragraphs": [
+            "Separate contacts, qualifying actions, benefits and staff effort. Set period, reviewer and change conditions. Do not count every contact as an acquired member. Keep referrals separate from requests for positive reviews."
+          ]
+        },
+        {
+          "heading": "A practical test",
+          "paragraphs": [
+            "One person appears under two referrals. Apply the published rule and event record instead of automatically giving two benefits. Missing rules are a pre-launch gap. This is not an existing Oaklane Gym programme."
+          ]
+        }
+      ],
+      "checklist_title": "Review checklist",
+      "checklist": [
+        "Eligibility and benefits have conditions.",
+        "Contact and data flows are deliberate.",
+        "Duplicates and disputes have a procedure."
+      ],
+      "faq": [
+        [
+          "Does a referral establish a new member?",
+          "No. Distinguish contact, qualifying action and membership."
+        ]
+      ]
+    },
+    "de": {
+      "slug": "empfehlungsprogramm-fitnessstudio",
+      "title": "Empfehlungsprogramm: Regeln und Tests",
+      "meta": "Teilnahme, Zuordnung und Kosten vor dem Start definieren.",
+      "dek": "Empfehlung ist kein Kauf. Erklären Sie Teilnahme, Handlung und mögliche Vorteile.",
+      "intro": "Empfehlung ist kein Kauf. Erklären Sie Teilnahme, Handlung und mögliche Vorteile.",
+      "category": "Beziehungen und Angebote",
+      "excerpt": "Teilnahme, Zuordnung und Kosten vor dem Start definieren.",
+      "read_minutes": 2,
+      "notice": "Information für die eigene Prüfung. Beispiele und Verfahrensvorschläge beschreiben keine bestätigten Ergebnisse oder implementierten Leistungen von Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Regeln festlegen",
+          "paragraphs": [
+            "Erfassen Sie Personen, Zeitraum, Handlung und Ausnahmen. Einladung, Anfrage und Vertrag sind getrennt. Vorteile brauchen Bedingungen, Grenzen und Rückabwicklung. Prüfen Sie Regeln und Abrechnung fachkundig."
+          ]
+        },
+        {
+          "heading": "Interessierte selbst handeln lassen",
+          "paragraphs": [
+            "Bieten Sie Information und freiwilligen Schritt. Fordern Sie keine Freundeslisten. Prüfen Sie Daten und Kontaktregeln örtlich. Empfehlung bedeutet keine automatische Kampagnenanmeldung."
+          ]
+        },
+        {
+          "heading": "Zuordnung testen",
+          "paragraphs": [
+            "Definieren Sie Kennung, Dubletten, Zeitraum und Streitklärung. Testen Sie bestehende Verträge und offene Zahlung. Das Team braucht Nachweise ohne fremde private Historie."
+          ]
+        },
+        {
+          "heading": "Wirkung und Kosten messen",
+          "paragraphs": [
+            "Trennen Sie Kontakte, Handlungen, Vorteile und Arbeit. Bestimmen Sie Zeitraum und Änderung. Nicht jeder Kontakt ist Mitglied. Empfehlungen bleiben von positiven Bewertungen getrennt."
+          ]
+        },
+        {
+          "heading": "Ein Test",
+          "paragraphs": [
+            "Eine Person kommt über zwei Empfehlungen. Wenden Sie veröffentlichte Regeln und Protokoll an statt doppelter Vorteile. Fehlende Regeln sind Startlücken. Kein bestehendes Oaklane-Gym-Programm."
+          ]
+        }
+      ],
+      "checklist_title": "Prüfliste",
+      "checklist": [
+        "Bedingungen sind klar.",
+        "Kontakt ist bewusst gestaltet.",
+        "Dubletten haben Verfahren."
+      ],
+      "faq": [
+        [
+          "Ist eine Empfehlung ein Mitglied?",
+          "Nein. Kontakt, Handlung und Mitgliedschaft trennen."
+        ]
+      ]
+    },
+    "fr": {
+      "slug": "programme-parrainage-salle-sport",
+      "title": "Parrainage du club : règles et tests",
+      "meta": "Définir éligibilité, attribution et coûts avant lancement.",
+      "dek": "Parrainage n’est pas achat. Précisez personnes, action et avantage éventuel.",
+      "intro": "Parrainage n’est pas achat. Précisez personnes, action et avantage éventuel.",
+      "category": "Relations et offre",
+      "excerpt": "Définir éligibilité, attribution et coûts avant lancement.",
+      "read_minutes": 2,
+      "notice": "Guide pédagogique pour votre analyse. Exemples et procédures proposées ne décrivent ni résultats confirmés ni services déployés d’Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Définir les règles",
+          "paragraphs": [
+            "Notez participants, période, action et exclusions. Séparez invitation, demande et adhésion. L’avantage a conditions, limites et annulation. Faites vérifier règlement et comptabilité."
+          ]
+        },
+        {
+          "heading": "Laisser agir l’intéressé",
+          "paragraphs": [
+            "Offrez information et étape volontaire. Ne demandez pas les listes d’amis. Examinez données et règles locales. Le parrainage n’inscrit pas automatiquement à toute campagne."
+          ]
+        },
+        {
+          "heading": "Tester l’attribution",
+          "paragraphs": [
+            "Fixez identifiant, doublons, période et litige. Testez adhérent existant et paiement incomplet. L’équipe a besoin de preuves sans révéler l’historique d’autrui."
+          ]
+        },
+        {
+          "heading": "Mesurer résultat et coût",
+          "paragraphs": [
+            "Séparez contacts, actions, avantages et travail. Fixez revue et modification. Tout contact n’est pas membre. Distinguez parrainage et avis positifs."
+          ]
+        },
+        {
+          "heading": "Un test",
+          "paragraphs": [
+            "Une personne arrive par deux parrains. Appliquez règle publiée et historique, sans double avantage automatique. Une règle absente bloque la préparation. Aucun programme Oaklane Gym confirmé."
+          ]
+        }
+      ],
+      "checklist_title": "Points à vérifier",
+      "checklist": [
+        "Les conditions sont claires.",
+        "Le contact est choisi.",
+        "Les doublons ont une procédure."
+      ],
+      "faq": [
+        [
+          "Un parrainage prouve-t-il une adhésion ?",
+          "Non. Contact, action et adhésion sont distincts."
+        ]
+      ]
+    },
+    "uk": {
+      "slug": "prohrama-rekomendatsii-sportzal",
+      "title": "Програма рекомендацій: правила й тести",
+      "meta": "Визначте участь, атрибуцію й витрати до запуску.",
+      "dek": "Рекомендація не є покупкою. Поясніть учасників, дію й можливу вигоду.",
+      "intro": "Рекомендація не є покупкою. Поясніть учасників, дію й можливу вигоду.",
+      "category": "Відносини й пропозиція",
+      "excerpt": "Визначте участь, атрибуцію й витрати до запуску.",
+      "read_minutes": 2,
+      "notice": "Освітній матеріал для власного аналізу. Приклади та запропоновані процедури не описують підтверджених результатів або впроваджених послуг Oaklane Gym.",
+      "sections": [
+        {
+          "heading": "Опишіть правила",
+          "paragraphs": [
+            "Вкажіть людей, період, дію та винятки. Запрошення, запит і членство різні. Вигода має умови, ліміти й скасування. Правила й облік перевірте з радниками."
+          ]
+        },
+        {
+          "heading": "Дайте людині діяти",
+          "paragraphs": [
+            "Запропонуйте інформацію й добровільний крок. Не просіть списків друзів. Оцініть дані й місцеві правила контакту. Рекомендація не підписує на всі кампанії."
+          ]
+        },
+        {
+          "heading": "Перевірте атрибуцію",
+          "paragraphs": [
+            "Визначте ідентифікатор, дублікати, строк і спори. Тестуйте чинне членство й незавершений платіж. Команда потребує доказів без чужої приватної історії."
+          ]
+        },
+        {
+          "heading": "Вимірюйте результат і ціну",
+          "paragraphs": [
+            "Розділіть контакти, дії, вигоди й працю. Вкажіть перегляд і зміни. Не кожний контакт є членом. Відокремте рекомендації від позитивних відгуків."
+          ]
+        },
+        {
+          "heading": "Приклад",
+          "paragraphs": [
+            "Одна особа має два джерела. Застосуйте правила й журнал замість подвійної вигоди. Відсутнє правило — прогалина до запуску. Це не чинна програма Oaklane Gym."
+          ]
+        }
+      ],
+      "checklist_title": "Перелік перевірки",
+      "checklist": [
+        "Умови зрозумілі.",
+        "Контакт свідомий.",
+        "Дублікати мають процедуру."
+      ],
+      "faq": [
+        [
+          "Чи рекомендація є членством?",
+          "Ні. Контакт, дія й членство різні."
+        ]
+      ]
+    }
+  }
+}
